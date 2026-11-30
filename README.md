@@ -2,7 +2,7 @@
 
 PopAgent tests whether combining predictive experts, adapting their weights, and preserving specialist knowledge improves decisions in perpetual-futures markets. The target is a modular research system with causal evaluation, a reconciled derivatives ledger, joint portfolio allocation and independent risk controls.
 
-**Status: November 30, 2026.** Free-data pilots and an independent Hyperliquid collector exist. The integrated V2 runtime and its learning experiments remain to be built. Pilot results have **not established a robust trading advantage** and do not test the full PopAgent learning mechanism.
+**Status: November 30, 2026.** Free-data pilots and an independent Hyperliquid collector exist. V2 foundation and the four-expert single-asset offline simulator pass 64 tests, deterministic replay and accounting checks. Synthetic controls now include 240 cases; cached BTC/ETH/SOL four-expert comparisons also completed without a robust equal-weight gain. Integrated portfolio/learning gates remain open. Pilot results have **not established a robust trading advantage** and do not test the full PopAgent learning mechanism.
 
 **Canonical plan:** [V2.2 master roadmap](docs/v2/MASTER_ROADMAP.md) · [All task checkboxes and evidence](docs/v2/PROGRESS.md) · [Acceptance gates and data readiness](docs/v2/GATES.md). V2.2 supersedes the earlier phase ordering. Historical reports and frozen protocols remain intact.
 
@@ -12,10 +12,10 @@ PopAgent tests whether combining predictive experts, adapting their weights, and
 |---|---|
 | Historical pilots | Matched price/funding/flow comparison, BTC/ETH/SOL replication and liquidation feasibility reports published; evidence and limitations below. |
 | Hyperliquid | Public collection active at the local read-only check, **16:31 UTC / 11:31 a.m. EST on November 30**. Last published checkpoint: **15:39 UTC**, zero usable complete flow hours, zero forward predictions and zero simulated trades. Raw incoming trades do not establish usable training coverage. |
-| Binance | Frozen runner exists; access returned HTTP 451 earlier. Automation **paused**. **Wait for the user's explicit permission before any Binance access or resume; VPN/connectivity availability is not permission.** |
-| V2 implementation | No `trading_agents/v2/` namespace yet; useful components are isolated in pilot branches. No V2 acceptance gate or capacity tier has passed. |
+| Binance | Frozen runner exists; access returned HTTP 451 earlier. The user explicitly authorized access on November 30; time/BTC mark/book probes returned HTTP 200. Source/state integrity passed; live refresh recorded 4,560 observations; original hourly schedule resumed. No predictions/fills yet at this checkpoint; no orders or credentials. |
+| V2 implementation | Isolated `trading_agents/v2/` foundation implemented on `codex/v2-foundation-2026-11-30`: 64 V2 tests pass; G1/G2/G3 scoped engineering/control gates pass. Four-expert BTC financial integration and cached BTC/ETH/SOL forecasting complete; no alpha promotion. No scientific or scale promotion is claimed. |
 | Integration | [PR #4](https://github.com/HowardLiYH/PopAgent/pull/4) and [PR #5](https://github.com/HowardLiYH/PopAgent/pull/5) are open drafts. #5 is stacked on #4's branch. Documentation on `main` does not mean pilot code is merged. |
-| Cost and operation | Pilot external data/API/cloud spend: $0. Local compute/storage and existing Codex capacity are still resources. Preserve the existing 5 GB collection cap and schedules; no new paid source or order execution is enabled. |
+| Cost and operation | Pilot external data/API/cloud spend: $0. Local compute/storage and existing Codex capacity are still resources. Preserve the existing 5 GB collection cap; the health-check schedule was cancelled at the user’s request; no new paid source or order execution is enabled. |
 
 The [dated evidence snapshot](docs/v2/status/2026-11-30.json) records pre-documentation branch heads and local observations. [Published Hyperliquid status](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/status.json) may lag the local collector. This README is a checkpoint, not a live dashboard.
 
@@ -43,7 +43,7 @@ Average forecasts only when asset, target, horizon and units match. Event probab
 
 ## Implementation todo list
 
-**M0 audit and migration preparation completed on the audit branch (not merged into main):** [source audit](https://github.com/HowardLiYH/PopAgent/blob/3e31f35d2722b3fac4456dbf13b390d904587fc4/docs/v2/AUDIT.md) · [32-component migration map](https://github.com/HowardLiYH/PopAgent/blob/3e31f35d2722b3fac4456dbf13b390d904587fc4/docs/v2/MIGRATION.md) · [experiment identities](https://github.com/HowardLiYH/PopAgent/blob/3e31f35d2722b3fac4456dbf13b390d904587fc4/docs/v2/EXPERIMENT_IDENTITIES.md) · [draft PR #6](https://github.com/HowardLiYH/PopAgent/pull/6). Baseline: 84 passed / one pre-existing legacy failure; 21 new isolation/migration tests pass. F00/F01/F09 are complete on the audit branch; F07/F08 and M0/G0 remain open for integration and V2 runtime checks.
+**M0 audit and migration preparation completed:** [source audit](https://github.com/HowardLiYH/PopAgent/blob/e26dc8b80e103f98718327e8c8eaf6798d963bfd/docs/v2/AUDIT.md) · [32-component migration map](https://github.com/HowardLiYH/PopAgent/blob/e26dc8b80e103f98718327e8c8eaf6798d963bfd/docs/v2/MIGRATION.md) · [experiment identities](https://github.com/HowardLiYH/PopAgent/blob/e26dc8b80e103f98718327e8c8eaf6798d963bfd/docs/v2/EXPERIMENT_IDENTITIES.md) · [draft PR #6](https://github.com/HowardLiYH/PopAgent/pull/6). Baseline: 84 passed / one pre-existing legacy failure; 21 new isolation/migration tests pass. F00/F01/F09 are complete on the audit branch; F07 and M0 integration remain open; G0 scoped engineering and F08 runtime separation pass V2 tests.
 
 Check a box only when its scoped acceptance evidence is recorded in [PROGRESS](docs/v2/PROGRESS.md) and [GATES](docs/v2/GATES.md). Partial pilot components leave V2 milestone boxes unchecked. A completed scientific comparison can report a negative result; enabling its mechanism needs a separate promotion decision.
 
@@ -51,10 +51,11 @@ Check a box only when its scoped acceptance evidence is recorded in [PROGRESS](d
 - [x] **F00 — Source audit and baseline:** immutable source/config inventory, dependency snapshot and rechecked legacy issues.
 - [x] **F01 — Preserve and isolate legacy behavior:** explicit synthetic reproduction opt-in for CLI/backtest library routes, with labeled output.
 - [x] **F09 — Separate experiment identities:** disabled engineering/development/confirmation/shadow reservations and unchanged frozen-pilot references.
+- [x] **F02–F06 / F08 — V2 foundation:** immutable contracts, offline modes, target/timing rules, manifests, CI and runtime separation. [Validation](https://github.com/HowardLiYH/PopAgent/blob/e26dc8b80e103f98718327e8c8eaf6798d963bfd/docs/v2/FOUNDATION_VALIDATION.md).
 - [ ] **M0 — Foundation audit:** review and map existing components; isolate legacy behavior; add typed contracts, target/timing rules, manifests and replay/shadow guards. **G0**.
-- [ ] **M1 — Tiny reliable BTC replay:** cash and one price policy; golden accounting, conservative fills, risk/OMS and two reproducible reconciled runs. **G1**.
-- [ ] **M2 — Miniature PopAgent:** BTC, two domains × two distinct compatible experts, conventional aggregation and the complete decision-to-feedback loop. **G2**.
-- [ ] **M3 — Synthetic mechanism benchmark:** recurring regimes, delayed feedback, known controls and paired seeds. Can start after M0 contracts, before M1 finishes. **G3**.
+- [x] **M1 — Tiny reliable BTC replay (scoped engineering):** cash and one price policy; golden accounting, conservative fills, risk/OMS and two reproducible reconciled runs. **G1**; [validation and limitations](https://github.com/HowardLiYH/PopAgent/blob/e26dc8b80e103f98718327e8c8eaf6798d963bfd/docs/v2/M1_SIMULATOR_VALIDATION.md).
+- [x] **M2 — Miniature PopAgent (scoped engineering):** BTC, two domains × two distinct compatible experts, conventional aggregation and complete decision-to-feedback loop; 12 cost/latency controls. [Validation](https://github.com/HowardLiYH/PopAgent/blob/e26dc8b80e103f98718327e8c8eaf6798d963bfd/docs/v2/M2_BASELINE_REPORT.md). **G2**.
+- [x] **M3 — Synthetic mechanism benchmark:** recurring regimes, delayed feedback, known controls and paired seeds. 240 declared control/sensitivity cases; [results](https://github.com/HowardLiYH/PopAgent/blob/e26dc8b80e103f98718327e8c8eaf6798d963bfd/docs/v2/M3_SYNTHETIC_REPORT.md). **G3 engineering/control pass; synthetic only.**
 - [ ] **M4 — Core learning experiment:** matched flat, contextual and structurally constrained hierarchical aggregation; predictive and financial endpoints kept distinct. **G4**.
 - [ ] **M5 — Continual specialization:** competence memory, reversible archive and compatible transfer with independent ablations and recurrence tests. **G5**.
 - [ ] **D0 — Independent data feasibility:** dataset-specific coverage, availability, licensing, retention and cost decisions. **GD**.
@@ -69,9 +70,9 @@ Check a box only when its scoped acceptance evidence is recorded in [PROGRESS](d
 
 ### Next acceptance milestones and procedure
 
-**Next implementation package: PR-01, contracts and guards (F02–F06).** PR-00 audit/migration preparation is in [draft PR #6](https://github.com/HowardLiYH/PopAgent/pull/6); the map does not mean components have been ported. F07 remains open for approved integration, and F08 for checks against the actual V2 runtime. No pilot PR was merged.
+**Foundation and scoped M1 engineering complete on [draft PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). M2/G2 and M3/G3 also pass scoped acceptance. Active continuation: M4 structural study, M7 joint portfolio and data/systems work.** PR-00 audit/migration preparation is in [draft PR #6](https://github.com/HowardLiYH/PopAgent/pull/6); the map does not mean components have been ported. F07 remains open for approved integration, while F08 runtime checks now pass. No pilot PR was merged.
 
-The next two acceptance milestones are **M0/G0**, then **M1/G1**. Proceed through contracts/guards, a reproducible fixture, full quantity-based ledger, causal replay, deterministic risk and simulated OMS. G1 requires accounting and timing correctness, not positive returns. Keep the minimal BTC configuration runnable as the system grows.
+Scoped G0/G1 engineering evidence is available; F07 integration remains open. The next acceptance milestones are **M4/G4** and the early **M7/G7** portfolio/systems foundations. Preserve the validated contracts, causal replay, quantity-based ledger, deterministic risk and simulated OMS as learning and joint allocation are added. G1 requires accounting and timing correctness, not positive returns. Keep the minimal BTC configuration runnable as the system grows.
 
 After M0, synthetic work can proceed independently. M2 connects four genuinely distinct experts across two domains; M4 compares learning mechanisms as soon as M2/M3 are ready. M7 develops the joint portfolio early, with G7 required before definitive joint financial claims.
 
@@ -99,18 +100,18 @@ After M0, synthetic work can proceed independently. M2 connects four genuinely d
 
 ### Current blockers by experiment
 
-- **Binance access:** waits for explicit user permission; does not block local work or independent Hyperliquid research.
+- **Binance access:** permission granted and public connectivity restored. Preserve the original frozen calendar, missed slots and journals; resumption does not backdate predictions.
 - **Frozen full Hyperliquid candidate:** still needs 5,000 **usable matched** training rows plus verified funding/settlement reference evidence. From-scratch hourly flow takes about 208 days before warm-up, gaps and fitting cutoffs. Keep the full three-forecast candidate inactive until its original gates pass.
 - **Development baseline:** the existing 3,000-row, two-forecast diagnostic is a separate exploratory experiment. A new simpler prospective trial needs its own frozen protocol and journal.
 - **Liquidation claims:** sparse maps and missing cutoff/event evidence block predictive claims. M4/M5, independent options work and M7 can continue.
-- **V2 financial evidence:** integrated contracts, accounting, causal replay and risk/OMS gates remain incomplete. Existing independent asset tests do not validate a joint portfolio.
+- **V2 financial evidence:** single-asset engineering invariants and the one-week four-expert funding/feedback replay pass. Historical availability and bar execution remain approximations; joint portfolio validation is pending.
 
 ## Completed pilot work and what it established
 
 - [x] **Repair the research backtest in a separate implementation.** Added signed-quantity accounting, fees/funding, chronological feature construction, matured labels, matched comparisons and reproducible artifacts. The primary flow-addition evidence gate did not pass. [Matched experiment](https://github.com/HowardLiYH/PopAgent/blob/codex/free-pilot-2026-11-29/pilots/free/results/STAGE2_RESULTS.md).
 - [x] **Check other periods and ETH/SOL.** The original encouraging BTC equal-forecast window reproduced, but broader cross-asset replication failed and results were sensitive to costs/delay. This does not establish a transferable strategy. [Robustness report](https://github.com/HowardLiYH/PopAgent/blob/codex/free-pilot-2026-11-29/pilots/free/equal_robustness/results/FINAL_ROBUSTNESS.md).
 - [x] **Audit free liquidation data before spending.** Thirteen sparse position-snapshot dates supported aggregate-map prototypes. Missing precise cutoff/availability evidence and sparse coverage prevented a credible daily predictive backtest. [Liquidation feasibility](https://github.com/HowardLiYH/PopAgent/blob/codex/free-pilot-2026-11-29/pilots/free/results/STAGE3_LIQUIDATION.md).
-- [x] **Build the frozen Binance forward runner.** Implemented source locks, audit journals, prediction-before-fill ordering and simulated-trade exports. Setup validation recorded 28 passing tests across the relevant pilot suites. The feed was blocked and the automation is now paused; no successful forward performance is claimed. [Setup evidence](https://github.com/HowardLiYH/PopAgent/blob/codex/free-pilot-2026-11-29/pilots/free/forward/results/SETUP_REPORT.md). That report records the original setup schedule; the pause in this README is the later operating status.
+- [x] **Build the frozen Binance forward runner.** Implemented source locks, audit journals, prediction-before-fill ordering and simulated-trade exports. Setup validation recorded 28 passing tests across the relevant pilot suites. The feed was initially blocked. Public access is restored, frozen integrity passed and the original hourly automation resumed; no forward performance is claimed. [Setup evidence](https://github.com/HowardLiYH/PopAgent/blob/codex/free-pilot-2026-11-29/pilots/free/forward/results/SETUP_REPORT.md). That report records the original setup; the current resumption checkpoint is in [the access evidence](https://github.com/HowardLiYH/PopAgent/blob/e26dc8b80e103f98718327e8c8eaf6798d963bfd/artifacts/v2/binance-access-20261130/resumption.json).
 - [x] **Build an independent Hyperliquid feasibility pilot.** Public mainnet/testnet information access succeeded. The initial frozen sample contains 4,987 closed hourly candles and 4,989 funding events per asset, without internal hourly gaps. Continuous public trades/contexts, deduplication, integrity checks and coverage reconciliation are implemented. Sixteen deterministic tests passed. A sampled complete minute matched official trade counts and volumes for all three assets. [Setup evidence](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/SETUP_REPORT.md).
 - [x] **Run an immediate Hyperliquid price/funding diagnostic.** Across 359 matched four-hour decisions per asset in October–November 2026, all tested models had slightly higher mean squared forecast error than predicting zero return. All six adjusted pairwise improvement intervals included zero. [Diagnostic results](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/diagnostic_results.json).
 
@@ -141,13 +142,13 @@ The verified local setup uses Python 3.11+, `/usr/local/bin/python3`, `SSL_CERT_
 | Operation | Current behavior |
 |---|---|
 | Collector | Continuous local public trade/context stream while the computer is awake and connected; no OS login service or hosted daemon is provisioned. |
-| Supervisor | Local Codex automation `hyperliquid-free-pilot-health`, hourly at minute 7. Refreshes closed candles/funding and checks health/integrity. Cloning the repository does not install this automation. |
+| Supervisor | `hyperliquid-free-pilot-health` was deleted at the user’s request on November 30. The separate local collector was not stopped. No automatic hourly refresh/health supervision is currently scheduled. |
 | Publication | Compact daily checkpoints, plus the first reconciled complete hourly flow observation for all assets or a persistent integrity halt. |
 | Storage | Raw observations, response bodies and SQLite state stay local under ignored `state/`. Collection stops at 5 GB; a longer campaign needs a reviewed retention/archive plan. |
 | Missing data | Gaps remain visible. Partial hours are not zero-filled; trade count and volume must reconcile with official candles before flow is usable. |
 | Historical reproducibility | Frozen hashes identify the original samples. The rolling candle API cannot reproduce the same historical window indefinitely; retain the original local observations. |
 | Source changes | Protocol and implementation locks are checked. Preserve journals and document intentional revisions; do not regenerate a lock to bypass a failure. |
-| Binance | **Wait for explicit user permission before any Binance network access, connectivity test, VPN-dependent request, or automation resume.** `frozen-popagent-paper-test` remains paused. VPN availability alone is not permission. Local cached evidence may be inspected; do not restart its calendar or pool its results with Hyperliquid. |
+| Binance | The user explicitly authorized Binance work after enabling their VPN; public connectivity passed. Frozen state verified; original hourly schedule ACTIVE again. Preserve its original calendar and keep results separate from Hyperliquid. |
 
 The current collector records trades and asset contexts; it is not a complete liquidation-position collector, historical oracle archive, or full L2 order-book engine. At setup there were no complete hourly flow intervals yet. The [published coverage file](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/status.json) records later progress. Acquiring 5,000 hourly flow observations from scratch takes about 208 days before warm-up, gaps and monthly fitting cutoffs; no immediate full-model activation is promised.
 
@@ -157,7 +158,7 @@ The current collector records trades and asset contexts; it is not a complete li
 |---|---|
 | [`pilots/free/`](https://github.com/HowardLiYH/PopAgent/tree/codex/free-pilot-2026-11-29/pilots/free) | Corrected historical research, accounting primitives and liquidation feasibility. |
 | [`pilots/free/equal_robustness/`](https://github.com/HowardLiYH/PopAgent/tree/codex/free-pilot-2026-11-29/pilots/free/equal_robustness) | Frozen period/asset robustness and sensitivity tests. |
-| [`pilots/free/forward/`](https://github.com/HowardLiYH/PopAgent/tree/codex/free-pilot-2026-11-29/pilots/free/forward) | Frozen Binance paper runner; currently paused. |
+| [`pilots/free/forward/`](https://github.com/HowardLiYH/PopAgent/tree/codex/free-pilot-2026-11-29/pilots/free/forward) | Frozen Binance paper runner; original schedule resumed. |
 | [`pilots/hyperliquid/`](https://github.com/HowardLiYH/PopAgent/tree/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid) | Independent free collector, data gates, exploratory forecast diagnostic and paper-ledger primitives. |
 | `trading_agents/v2/` | Planned integration namespace; not implemented yet. |
 | `trading_agents/`, `data_pipeline/`, `configs/`, `tests/` | Legacy application and reusable infrastructure; require component-level audit before V2 reuse. |
@@ -175,7 +176,7 @@ Historical descriptions and commands remain available in Git history and the leg
 
 For every authorized implementation stage, update the relevant task checkboxes in [PROGRESS](docs/v2/PROGRESS.md), the gate evidence in [GATES](docs/v2/GATES.md), and this milestone list when its status changes. Publish reviewable stages to GitHub with code/protocol, validation and result links. Mark completion only after the required evidence exists; keep failed, blocked, deferred and inconclusive findings visible. Do not treat software correctness, data readiness, scientific support and current operation as interchangeable.
 
-[Repository instructions](AGENTS.md) preserve this workflow and the explicit Binance permission requirement. This update does not activate new experiments or change frozen pilots.
+[Repository instructions](AGENTS.md) preserve this workflow and record the current explicit Binance authorization. This update does not activate new experiments or change frozen pilots.
 
 ## License and attribution
 
