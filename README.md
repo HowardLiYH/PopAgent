@@ -8,14 +8,14 @@ PopAgent tests whether combining predictive experts, adapting their weights, and
 
 ## Where we are now
 
-**Publication Stage 14 — historical funding acquisition and architecture documentation.**
+**Publication Stage 15 — historical funding accepted; longer portfolio study preregistered.**
 **Roadmap focus: D0 data readiness and M7 longer portfolio evaluation.** These stage
 numbers describe incremental GitHub deliveries; they are separate from roadmap
 milestones M0–M9.
 
-- **Latest completed delivery:** [Stage 13](https://github.com/HowardLiYH/PopAgent/commit/2bdab401c32a3c7ca2c39b591bd396a8dda0570a), audited M5 results: 192 cases, 16 complete record archives, no component promoted.
-- **Current work:** [fixed-scope funding acquisition](docs/v2/FUNDING_ACQUISITION_PROTOCOL.md), BTC/ETH/SOL, January 2025–October 2026, 66 public requests. Downloader validation passes; the complete historical cache is not yet accepted.
-- **Next:** validate settlement coverage, freeze and run longer joint financial comparisons, then continue data eligibility, systems/recovery and integration work.
+- **Latest completed delivery:** [historical settlement cache](docs/v2/FUNDING_HISTORY_VALIDATION.md): 6,021 verified records, 66 public requests, $0. [Stage 13 M5 results](docs/v2/M5_CONTINUAL_LEARNING_REPORT.md): 192 cases, no component promoted.
+- **Current work:** [longer joint utility protocol](docs/v2/M7_LONG_UTILITY_PROTOCOL.md), two chronological periods, nine policies and three cost/latency profiles. Inputs are cached; runner implementation/validation comes before evaluation.
+- **Next:** implement and validate the longer study, run all 54 declared trials offline, then continue data eligibility, systems/recovery and integration work.
 - **Task register:** **63 of 126 tasks validated**, 63 unchecked. This counts documented deliverables; it is not a percentage of production readiness.
 - **Validation:** **96 V2 offline tests pass.** G0–G3 have scoped engineering/control acceptance; M4/M5 candidates earn no scientific promotion. No capacity tier is certified.
 - **Branch boundary:** current implementation is on [draft PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). This README is synchronized to `main`; it does not merge the implementation or pilots.
@@ -27,7 +27,8 @@ milestones M0–M9.
 | 6–7 | Frozen hierarchy controls and M4 results | Candidate rejected; longer utility still open |
 | 8–9 | Shared BTC/ETH/SOL account, risk admission and 21 joint engineering replays | Longer comparative and generalization tests |
 | 10–13 | Preregistered M5 memory, archive, parameter-retention and transfer studies | No promotion; real recurrence confirmation open |
-| **14 — active** | Bounded historical downloader validated; README architecture expanded | Download and accept full funding cache |
+| 14 | Bounded historical downloader validated; eight architecture diagrams published | Completed |
+| **15 — active** | Complete funding cache verified; longer utility protocol frozen | Implement/validate runner, then 54 offline trials |
 
 ```mermaid
 flowchart LR

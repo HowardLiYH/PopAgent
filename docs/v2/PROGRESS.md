@@ -32,7 +32,7 @@ Existing working changes to the Binance runtime status and daily journal are out
 3. **M1 / F10–F18:** fixture → ledger/golden tests → causal replay → risk/OMS → two-run tiny BTC acceptance. Reach G0 then G1; no profitability requirement.
 4. **Parallel when prerequisites hold:** D0 source/retention planning and GS measurement, M3 synthetic controls, then M2 four-expert slice. Begin M7 on stable M2 interfaces; do not delay M4 for liquidation/options or multi-asset completion.
 
-**Active publication stage: 14 — bounded historical funding acquisition and architecture documentation.** The downloader passes 96 V2 tests; [scope and source](FUNDING_ACQUISITION_PROTOCOL.md) are frozen before requests. Complete cache acceptance and longer utility remain open.
+**Active publication stage: 15 — historical funding accepted; longer utility protocol frozen.** [6,021 verified settlements](FUNDING_HISTORY_VALIDATION.md) are cached; the [54-trial protocol](M7_LONG_UTILITY_PROTOCOL.md) precedes strategy evaluation. 96 V2 tests pass. Longer L46/P75 results and P76 independent generalization remain open.
 
 **Active continuation:** Foundation, local fixture and scoped G1 engineering validation complete on [PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). M2/G2 and M3/G3 now have scoped acceptance. M4 core comparison is complete with no hierarchy promotion; longer utility remains open. M5 synthetic comparisons are complete without promotion; real confirmation remains open. Continue longer M7 utility, integration and data/systems tasks; Binance is authorized and working.
 

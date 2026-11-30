@@ -1,0 +1,27 @@
+{
+  "source_manifest_sha256": "f9639850c8908756e5b6a452a332cf0cc1d06649be47ad191be5ed882e752f35",
+  "all_receipt_hashes_valid": true,
+  "network_requests": 66,
+  "by_asset": {
+    "BTCUSDT": {
+      "records": 2007,
+      "expected_settlement_grid_complete": true,
+      "max_absolute_event_jitter_ms": 26,
+      "receipt_files": 22
+    },
+    "ETHUSDT": {
+      "records": 2007,
+      "expected_settlement_grid_complete": true,
+      "max_absolute_event_jitter_ms": 26,
+      "receipt_files": 22
+    },
+    "SOLUSDT": {
+      "records": 2007,
+      "expected_settlement_grid_complete": true,
+      "max_absolute_event_jitter_ms": 26,
+      "receipt_files": 22
+    }
+  },
+  "external_cost_usd": 0,
+  "strategy_evaluation_performed": false
+}
