@@ -46,6 +46,15 @@ def main():
         "network_attempts": [],
         "command": "python tools/audit/offline_tests.py " + args.suite,
     }
+    # The parent commit alone does not identify uncommitted code under test.
+    tested_paths = [path for directory in ("trading_agents", "data_pipeline", "pilots", "tests", "tools/audit")
+                    for path in (ROOT / directory).rglob("*.py")]
+    tested_paths += list((ROOT / "configs/v2/experiments").glob("*.json"))
+    mapping = ROOT / "docs/v2/migration_map.json"
+    if mapping.exists():
+        tested_paths.append(mapping)
+    report["tested_files_sha256"] = {str(path.relative_to(ROOT)): hashlib.sha256(path.read_bytes()).hexdigest()
+                                     for path in sorted(tested_paths)}
 
     def deny_network(event, _args):
         if event in {"socket.connect", "socket.getaddrinfo", "socket.sendto",
@@ -87,7 +96,9 @@ def main():
                             self.failures.append(report.nodeid)
 
                 counts = Counts()
-                exit_code = int(pytest.main([str(ROOT / SUITES[args.suite]), "-q", "--tb=short"], plugins=[counts]))
+                targets = ([str(path) for path in sorted((ROOT / "tests").glob("test_*.py"))]
+                           if args.suite == "legacy" else [str(ROOT / SUITES[args.suite])])
+                exit_code = int(pytest.main(targets + ["-q", "--tb=short"], plugins=[counts]))
                 report.update(vars(counts))
             else:
                 suite = unittest.defaultTestLoader.discover(str(ROOT / SUITES[args.suite]), pattern="test_*.py")
@@ -103,7 +114,7 @@ def main():
     report["log_sha256"] = hashlib.sha256(log.read_bytes()).hexdigest()
     report["finished_utc"] = datetime.now(timezone.utc).isoformat()
     args.output.write_text(json.dumps(report, indent=2) + "\n")
-    print(json.dumps(report, indent=2))
+    print(json.dumps({key: value for key, value in report.items() if key != "tested_files_sha256"}, indent=2))
     return report["exit_code"]
 
 

@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **6 tasks validated (5 documentation + F00 audit); 120 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
+**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **8 tasks validated (DOC00–DOC04, F00, F01, F09); 118 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
 
 ## How to read and maintain this register
 
@@ -27,10 +27,12 @@ Existing working changes to the Binance runtime status and daily journal are out
 
 ## Current priority and handoff
 
-1. **Active package: PR-00 / F00–F01, F07–F09.** F00 source audit complete ([report](AUDIT.md)); migration/isolation/identity work follows. Existing legacy test failure remains explicit; no PR merge performed.
+1. **PR-00 audit/migration preparation completed within scope:** F00/F01/F09 validated; [component map](MIGRATION.md) complete. F07 integration and F08 actual V2 runtime separation remain open dependencies. [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6) is a draft on the HL pilot branch. Existing legacy test failure remains explicit.
 2. **PR-01 / F02–F06:** implement immutable contracts, run-mode guards, target/availability/maturity rules, manifests and ADRs. This enables independent M3 synthetic work.
 3. **M1 / F10–F18:** fixture → ledger/golden tests → causal replay → risk/OMS → two-run tiny BTC acceptance. Reach G0 then G1; no profitability requirement.
 4. **Parallel when prerequisites hold:** D0 source/retention planning and GS measurement, M3 synthetic controls, then M2 four-expert slice. Begin M7 on stable M2 interfaces; do not delay M4 for liquidation/options or multi-asset completion.
+
+**Next implementation package:** PR-01 / F02–F06, followed by the data fixture and M1 accounting/replay. This audit does not implement those contracts.
 
 **Named blockers:** BINANCE_PERMISSION (no Binance network access or resume until explicit permission); V2_FOUNDATION (contracts/runtime not integrated); FULL_FLOW_SAMPLE (frozen 5,000 usable-row rule unmet); SETTLEMENT_REFERENCE (historical mark/oracle/funding evidence incomplete); LIQUIDATION_TIMING (sparse maps and unverified availability/events); UNREGISTERED_STUDIES (new protocols/thresholds required before scientific tests). These block the affected experiments only.
 
@@ -38,7 +40,7 @@ Existing working changes to the Binance runtime status and daily journal are out
 
 ## Documentation validation
 
-Documentation checks passed: exact source-copy SHA-256; 126 unique task IDs matching the master; five checked DOC tasks only; all milestone/gate/study/capacity IDs; 45 local Markdown links/anchors; 17 referenced Git artifact paths; valid snapshot JSON; and `git diff --check`. Results are recorded in the [dated snapshot](status/2026-11-30.json). The publication contains documentation paths only. No code tests are claimed for a documentation-only change. Store subsequent implementation validation with its own task and run IDs.
+Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique task IDs matching the master; five checked DOC tasks only; all milestone/gate/study/capacity IDs; 45 local Markdown links/anchors; 17 referenced Git artifact paths; valid snapshot JSON; and `git diff --check`. Results are recorded in the [dated snapshot](status/2026-11-30.json). That initial publication contained documentation paths only. Its checks did not include code tests; subsequent audit/isolation runs are linked under F00/F01/F09. Store subsequent implementation validation with its own task and run IDs.
 
 <a id="docs"></a>
 
@@ -63,7 +65,7 @@ Documentation checks passed: exact source-copy SHA-256; 126 unique task IDs matc
   - **Next:** Maintain with future stages.
 
 - [x] <a id="doc04"></a> **DOC04** — `VALIDATED` — Present the documentation diff, evidence used, open issues and next implementation PR.
-  - **Evidence / decision:** Documentation-only changes to README, master/progress/gates, dated snapshot and repository instructions; handoff and next package below. Implementation has not started in this revision.
+  - **Evidence / decision:** Documentation-only changes to README, master/progress/gates, dated snapshot and repository instructions; handoff and next package below. Implementation had not started in that documentation-only stage.
   - **Next:** Maintain with future stages.
 
 <a id="m0"></a>
@@ -77,9 +79,10 @@ Documentation checks passed: exact source-copy SHA-256; 126 unique task IDs matc
   - **Evidence / decision:** [Source audit](AUDIT.md), [immutable inventory](../../artifacts/v2/m0-audit-20261130/baseline/source_snapshot.json), resolved dependency pins, offline 84 passed / 1 pre-existing legacy failure; all 44 pilot tests pass. Zero recorded network attempts. This completes the audit, not G0.
   - **Next:** Complete default legacy isolation, migration classifications and distinct experiment identities; then F02–F06 contracts/guards.
 
-- [ ] <a id="f01"></a> **F01** — `IN_PROGRESS` — Tag/archive v1 or record immutable snapshot, legacy configurations and known limitations.
-  - **Evidence / decision:** [dated reconciliation](status/2026-11-30.json). Immutable legacy main reference retained; default-path isolation and legacy config inventory remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f01"></a> **F01** — `VALIDATED` — Immutable legacy/config snapshot preserved; synthetic CLI/default backtests isolated.
+  - **Owner / run:** Codex / `m0-audit-20261130`; [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6).
+  - **Evidence / decision:** [Source snapshot](../../artifacts/v2/m0-audit-20261130/baseline/source_snapshot.json), [isolation and migration](MIGRATION.md), [21 passing migration tests](../../artifacts/v2/m0-audit-20261130/isolation/migration.json). Explicit opt-in and labels preserve historical reproduction; financial defects remain documented.
+  - **Next:** Keep the archived comparison separate; implement actual V2 guards under F02–F04.
 
 - [ ] <a id="f02"></a> **F02** — `TODO` — Set up isolated `trading_agents/v2/` and config/test directories, or reuse existing v2 structure.
   - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
@@ -101,17 +104,20 @@ Documentation checks passed: exact source-copy SHA-256; 126 unique task IDs matc
   - **Evidence / decision:** [protocol pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/protocol.json). Pilot locks/manifests exist; V2 config schema, ordering, metrics and ADRs remain.
   - **Next:** Complete the remaining acceptance work described above and in the master.
 
-- [ ] <a id="f07"></a> **F07** — `IN_PROGRESS` — Review PR #4 against the actual base, tests and evidence; resolve conflicts without rewriting frozen reports or raw data.
-  - **Evidence / decision:** [dated reconciliation](status/2026-11-30.json). PR states/base chain checked; full source review, tests and approved integration remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [ ] <a id="f07"></a> **F07** — `IN_PROGRESS` — Review pilot PRs against their actual bases and preserve frozen evidence through integration.
+  - **Owner / run:** Codex / `m0-audit-20261130`; [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6).
+  - **Evidence / decision:** [PR review](../../artifacts/v2/m0-audit-20261130/baseline/pr_review.json), [source audit](AUDIT.md): current base/head/test review done; both merge simulations clean. PRs remain unmerged.
+  - **Next:** Approved integration of #4 then #5 base reconciliation/review remains; no merge/rebase/retarget in this audit.
 
-- [ ] <a id="f08"></a> **F08** — `IN_PROGRESS` — Map each pilot artifact/component to its destination contract: data adapter, point-in-time feature generation, label queue, signed ledger, costs, risk/OMS, forecasting and evaluation.
-  - **Evidence / decision:** [hyperliquid pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/SETUP_REPORT.md). Candidate pilot primitives identified; component-to-contract classification and regression map remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [ ] <a id="f08"></a> **F08** — `IN_PROGRESS` — Map every pilot module/artifact family to a destination contract and verify runtime separation.
+  - **Owner / run:** Codex / `m0-audit-20261130`; [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6).
+  - **Evidence / decision:** [32-component map](MIGRATION.md), [machine-readable decisions](migration_map.json), [migration tests](../../artifacts/v2/m0-audit-20261130/isolation/migration.json). Mapping/evidence coverage and current legacy default isolation complete.
+  - **Next:** Complete actual V2 import and no-order/no-synthetic route tests when F02–F04 creates the runtime; mapping alone does not pass that clause.
 
-- [ ] <a id="f09"></a> **F09** — `IN_PROGRESS` — Establish distinct configurations/run IDs for (a) tiny engineering replay, (b) exploratory learning/development, (c) confirmatory historical test, (d) existing frozen forward experiment, and (e) later prospective shadow.
-  - **Evidence / decision:** [protocol pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/protocol.json). Frozen and diagnostic experiments are separate; V2 engineering/development/confirmation/shadow run IDs remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f09"></a> **F09** — `VALIDATED` — Establish separate engineering, exploratory, confirmatory, frozen-forward and prospective-shadow identities/configuration reservations.
+  - **Owner / run:** Codex / `m0-audit-20261130`; [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6).
+  - **Evidence / decision:** [Identity decisions](EXPERIMENT_IDENTITIES.md), [disabled registry](../../configs/v2/experiments/run_registry.json), [uniqueness/frozen-hash checks](../../artifacts/v2/m0-audit-20261130/isolation/migration.json). Existing protocols and journals unchanged.
+  - **Next:** Implement executable config schemas under F06; reserve untouched confirmation and freeze P90 separately. Reservations are not activated protocols.
 
 - [ ] <a id="d00"></a> **D00** — `IN_PROGRESS` — Audit read-only BTC data samples, fee/funding conventions, historical mark/oracle and metadata availability.
   - **Evidence / decision:** [hyperliquid pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/SETUP_REPORT.md). Pilot OHLCV/funding samples exist; historical mark/oracle, units, metadata and a V2 fixture require verification.
