@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-11-30T15:32:48.305463+00:00",
+  "tests_passed": 16,
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /usr/local/bin/python3 -m unittest discover -s pilots/hyperliquid -p test_*.py -v",
+  "scope": [
+    "past-only feature and monthly fit invariance",
+    "ridge versus augmented least squares",
+    "funding actual-time availability",
+    "pagination and duplicate/conflict rejection",
+    "rollback and journal/observation tamper detection",
+    "partial-hour flow rejection",
+    "signed oracle-based funding, retries and post-cost exposure"
+  ],
+  "fixture_only": true,
+  "live_performance_claim": false
+}
