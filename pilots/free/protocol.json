@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "frozen_client_date": "2026-11-29",
+  "status": "Frozen before this pilot's model runs. Earlier audits inspected 2023-March 2026 price/funding results and July-December 2025 flow results. This is research, not a prospective trading trial.",
+  "market": "Binance BTCUSDT USD-M perpetual; no Hyperliquid execution claim",
+  "data_start": "2020-01-01",
+  "data_end_exclusive": "2026-11-01",
+  "prediction_start": "2023-01-01",
+  "periods": {
+    "previous_history": ["2023-01-01", "2026-04-01"],
+    "uninspected_extension": ["2026-04-01", "2026-11-01"],
+    "full": ["2023-01-01", "2026-11-01"]
+  },
+  "primary_horizon_hours": 4,
+  "secondary_horizons_hours": [1, 8, 24],
+  "ridge_alpha": 100.0,
+  "model": "Monthly expanding Ridge, at least 5000 complete hourly training rows; train-only standardization and clipping; labels mature strictly before fit. No parameter selection on reported periods.",
+  "features": {
+    "A0_price": "log returns 1/4/8/24/72/168h, realized volatility 24/168h, 24h/168h volume ratio",
+    "A1_funding": "A0 plus latest known funding per hour, rolling mean 24/168h, deviation from 168h mean",
+    "A2_flow": "A1 plus taker buy imbalance 1/4/24h",
+    "A2_flow_basis": "Secondary ablation: A2 plus mark/trade close basis and 24h basis mean"
+  },
+  "scope_note": "No OI in this pilot: isolate same-venue price/funding/trade flow without relying on unverified cross-venue OI. Basis is a separate reported ablation so it cannot be mistaken for flow value.",
+  "timing": "Decision t uses bar t-2 (completed t-1h); an extra full hour after completion. Funding features use only already settled rates. Targets are arithmetic mark-open returns from t to t+h. UTC calendar grid, no compressing gaps. All models use the same complete feature/target rows, training rows and evaluation dates.",
+  "policy": {"name": "mean-variance with L1 turnover penalty", "risk_lambda": 5.0, "target_gross_cap": 0.5, "initial_equity": 10000, "primary_cost_bps_per_side": 6, "cost_sensitivity_bps_per_side": [0, 12], "expected_funding": "last known rate per hour times horizon", "variance": "past hourly realized variance times horizon", "missing_decision": "flatten at a scheduled decision when common forecasts unavailable"},
+  "ledger": "Signed BTC quantity; hourly mark-to-market; actual funding settlement rates only at scheduled settlements, pre-rebalance position; proportional all-in trading costs on actual delta quantity including final close. Target sizing solves post-cost equity exactly. Settlement timestamp jitter <=60s normalized to scheduled hour; hourly mark-open proxy. Same policy, risk, costs and dates for all models. No maker queue or full exchange margin model.",
+  "combination": "Equal vs fixed-share secondary, eta=2 share=.01, pre-test target variance only, bounded squared loss divided by 16*variance; update only matured labels. No hierarchy/memory/transfer claim.",
+  "inference": {"bootstrap_resamples": 2000, "primary_block_days": 7, "sensitivity_block_days": [1, 14], "seed": 20261129, "paired_comparisons": ["A1_funding-A0_price", "A2_flow-A1_funding", "A2_flow_basis-A2_flow", "fixed_share-equal"], "primary_comparison": "4h A2_flow vs A1_funding in uninspected_extension", "decision_rule": "Report effect sizes and intervals; do not choose models/horizons after seeing results. A further research GO requires positive primary forecast skill improvement, net-return improvement at 6bp, and no material drawdown worsening; an interval spanning zero is inconclusive. Practical magnitude must be discussed, not reduced to significance alone."},
+  "liquidation_gate": "No paid services or requester-pays requests. Inventory public HF daily vs monthly coverage; sample positions across dates; validate units, missingness by notional, balanced long/short quantities, explicit cutoffs, revisions and liquidation labels. No daily-map predictive study if only monthly maps or unverifiable cutoffs are available.",
+  "budget": "USD 0 in provider/API/cloud spend; local CPU and public downloads only"
+}
