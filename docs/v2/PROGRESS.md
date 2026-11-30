@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **5 documentation tasks validated; 121 implementation/research tasks remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
+**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **6 tasks validated (5 documentation + F00 audit); 120 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
 
 ## How to read and maintain this register
 
@@ -27,14 +27,14 @@ Existing working changes to the Binance runtime status and daily journal are out
 
 ## Current priority and handoff
 
-1. **Next implementation package: PR-00 / F00–F01, F07–F09.** Audit current code and tests, preserve legacy/config snapshots, classify reusable components, document migration and distinct run identities. Do not merge PRs merely to make the checklist look complete.
+1. **Active package: PR-00 / F00–F01, F07–F09.** F00 source audit complete ([report](AUDIT.md)); migration/isolation/identity work follows. Existing legacy test failure remains explicit; no PR merge performed.
 2. **PR-01 / F02–F06:** implement immutable contracts, run-mode guards, target/availability/maturity rules, manifests and ADRs. This enables independent M3 synthetic work.
 3. **M1 / F10–F18:** fixture → ledger/golden tests → causal replay → risk/OMS → two-run tiny BTC acceptance. Reach G0 then G1; no profitability requirement.
 4. **Parallel when prerequisites hold:** D0 source/retention planning and GS measurement, M3 synthetic controls, then M2 four-expert slice. Begin M7 on stable M2 interfaces; do not delay M4 for liquidation/options or multi-asset completion.
 
 **Named blockers:** BINANCE_PERMISSION (no Binance network access or resume until explicit permission); V2_FOUNDATION (contracts/runtime not integrated); FULL_FLOW_SAMPLE (frozen 5,000 usable-row rule unmet); SETTLEMENT_REFERENCE (historical mark/oracle/funding evidence incomplete); LIQUIDATION_TIMING (sparse maps and unverified availability/events); UNREGISTERED_STUDIES (new protocols/thresholds required before scientific tests). These block the affected experiments only.
 
-**Documentation diff/handoff:** root README replaces the old phases with V2.2 milestones, five tracks and capacity targets; this register and GATES add evidence/decisions; MASTER_ROADMAP preserves the supplied plan; the dated JSON preserves inspected state; AGENTS records checklist and Binance rules. This is a separate documentation commit. The next implementation PR is PR-00, not an automatic continuation into a new mechanism or collector.
+**Earlier documentation handoff (before this audit):** root README replaces the old phases with V2.2 milestones, five tracks and capacity targets; this register and GATES add evidence/decisions; MASTER_ROADMAP preserves the supplied plan; the dated JSON preserves inspected state; AGENTS records checklist and Binance rules. This is a separate documentation commit. The next implementation PR is PR-00, not an automatic continuation into a new mechanism or collector.
 
 ## Documentation validation
 
@@ -70,11 +70,12 @@ Documentation checks passed: exact source-copy SHA-256; 126 unique task IDs matc
 
 ## M0 — Audit, contracts and guards
 
-**Dependency:** Current source audit → contracts/guards; D0 is independent. **Owner:** Unassigned until execution is assigned.
+**Dependency:** Current source audit → contracts/guards; D0 is independent. **Owner:** Codex for the PR-00 audit/migration package.
 
-- [ ] <a id="f00"></a> **F00** — `IN_PROGRESS` — Record current commit SHA, branch, dependency lock, entrypoints, test baseline, artifact inventory and v1 issues from §2.
-  - **Evidence / decision:** [dated reconciliation](status/2026-11-30.json). Branch/artifact inventory only; dependency lock, current code issues and fresh test baseline still need audit.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f00"></a> **F00** — `VALIDATED` — Record current source/config/dependency/artifact inventory and recheck every §2.1 issue.
+  - **Owner / run:** Codex / `m0-audit-20261130`; reviewed commit `a1ea777ad7513c4e0ace997e17246c300791ca90`.
+  - **Evidence / decision:** [Source audit](AUDIT.md), [immutable inventory](../../artifacts/v2/m0-audit-20261130/baseline/source_snapshot.json), resolved dependency pins, offline 84 passed / 1 pre-existing legacy failure; all 44 pilot tests pass. Zero recorded network attempts. This completes the audit, not G0.
+  - **Next:** Complete default legacy isolation, migration classifications and distinct experiment identities; then F02–F06 contracts/guards.
 
 - [ ] <a id="f01"></a> **F01** — `IN_PROGRESS` — Tag/archive v1 or record immutable snapshot, legacy configurations and known limitations.
   - **Evidence / decision:** [dated reconciliation](status/2026-11-30.json). Immutable legacy main reference retained; default-path isolation and legacy config inventory remain.

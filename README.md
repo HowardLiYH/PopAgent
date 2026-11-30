@@ -43,9 +43,12 @@ Average forecasts only when asset, target, horizon and units match. Event probab
 
 ## Implementation todo list
 
+**M0 source audit stage 1 completed:** [audit and baseline](docs/v2/AUDIT.md). Offline tests: 84 passed, one pre-existing legacy failure; all 44 pilot tests passed. Audit work is on `codex/m0-source-audit-2026-11-30`; M0/G0 remains open.
+
 Check a box only when its scoped acceptance evidence is recorded in [PROGRESS](docs/v2/PROGRESS.md) and [GATES](docs/v2/GATES.md). Partial pilot components leave V2 milestone boxes unchecked. A completed scientific comparison can report a negative result; enabling its mechanism needs a separate promotion decision.
 
 - [x] **DOC00–DOC04 — Documentation handoff:** import V2.2, reconcile dated status, publish the task/gate registers and record the next implementation package.
+- [x] **F00 — Source audit and baseline:** immutable source/config inventory, dependency snapshot and rechecked legacy issues.
 - [ ] **M0 — Foundation audit:** review and map existing components; isolate legacy behavior; add typed contracts, target/timing rules, manifests and replay/shadow guards. **G0**.
 - [ ] **M1 — Tiny reliable BTC replay:** cash and one price policy; golden accounting, conservative fills, risk/OMS and two reproducible reconciled runs. **G1**.
 - [ ] **M2 — Miniature PopAgent:** BTC, two domains × two distinct compatible experts, conventional aggregation and the complete decision-to-feedback loop. **G2**.
