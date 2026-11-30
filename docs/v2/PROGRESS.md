@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **8 tasks validated (DOC00–DOC04, F00, F01, F09); 118 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
+**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **14 tasks validated (DOC00–DOC04, F00–F06, F08–F09); 112 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
 
 ## How to read and maintain this register
 
@@ -27,12 +27,12 @@ Existing working changes to the Binance runtime status and daily journal are out
 
 ## Current priority and handoff
 
-1. **PR-00 audit/migration preparation completed within scope:** F00/F01/F09 validated; [component map](MIGRATION.md) complete. F07 integration and F08 actual V2 runtime separation remain open dependencies. [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6) is a draft on the HL pilot branch. Existing legacy test failure remains explicit.
-2. **PR-01 / F02–F06:** implement immutable contracts, run-mode guards, target/availability/maturity rules, manifests and ADRs. This enables independent M3 synthetic work.
+1. **PR-00 audit/migration preparation completed within scope:** F00/F01/F09 validated; [component map](MIGRATION.md) complete. F07 integration remains open; F08 actual V2 runtime separation now passes foundation tests. [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6) is a draft on the HL pilot branch. Existing legacy test failure remains explicit.
+2. **PR-01 / F02–F06 complete:** immutable contracts, offline run-mode guards, timing rules, manifests and ADRs validated. M3 synthetic work is now enabled.
 3. **M1 / F10–F18:** fixture → ledger/golden tests → causal replay → risk/OMS → two-run tiny BTC acceptance. Reach G0 then G1; no profitability requirement.
 4. **Parallel when prerequisites hold:** D0 source/retention planning and GS measurement, M3 synthetic controls, then M2 four-expert slice. Begin M7 on stable M2 interfaces; do not delay M4 for liquidation/options or multi-asset completion.
 
-**Next implementation package:** PR-01 / F02–F06, followed by the data fixture and M1 accounting/replay. This audit does not implement those contracts.
+**Active continuation:** F02–F06/F08 validated on the V2 branch. Next: audited local fixture and M1 accounting/replay, independent synthetic studies and data/capacity work; Binance remains permission-gated.
 
 **Named blockers:** BINANCE_PERMISSION (no Binance network access or resume until explicit permission); V2_FOUNDATION (contracts/runtime not integrated); FULL_FLOW_SAMPLE (frozen 5,000 usable-row rule unmet); SETTLEMENT_REFERENCE (historical mark/oracle/funding evidence incomplete); LIQUIDATION_TIMING (sparse maps and unverified availability/events); UNREGISTERED_STUDIES (new protocols/thresholds required before scientific tests). These block the affected experiments only.
 
@@ -84,35 +84,34 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Evidence / decision:** [Source snapshot](../../artifacts/v2/m0-audit-20261130/baseline/source_snapshot.json), [isolation and migration](MIGRATION.md), [21 passing migration tests](../../artifacts/v2/m0-audit-20261130/isolation/migration.json). Explicit opt-in and labels preserve historical reproduction; financial defects remain documented.
   - **Next:** Keep the archived comparison separate; implement actual V2 guards under F02–F04.
 
-- [ ] <a id="f02"></a> **F02** — `TODO` — Set up isolated `trading_agents/v2/` and config/test directories, or reuse existing v2 structure.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="f02"></a> **F02** — `VALIDATED` — Set up isolated `trading_agents/v2/` and config/test directories, or reuse existing v2 structure.
+  - **Owner / evidence:** Codex; `foundation-20261130`, [foundation validation](FOUNDATION_VALIDATION.md): 28 offline V2 tests and 21 migration tests pass; lint/format pass.
+  - **Next:** Preserve contracts and invariants through fixture, accounting and learning integration.
 
-- [ ] <a id="f03"></a> **F03** — `TODO` — Implement immutable market/forecast/outcome/order/portfolio contracts, UTC event/availability/received times, stable IDs, units and versioned instrument metadata.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="f03"></a> **F03** — `VALIDATED` — Implement immutable market/forecast/outcome/order/portfolio contracts, UTC event/availability/received times, stable IDs, units and versioned instrument metadata.
+  - **Owner / evidence:** Codex; `foundation-20261130`, [foundation validation](FOUNDATION_VALIDATION.md): 28 offline V2 tests and 21 migration tests pass; lint/format pass.
+  - **Next:** Preserve contracts and invariants through fixture, accounting and learning integration.
 
-- [ ] <a id="f04"></a> **F04** — `TODO` — Create replay/shadow environment guard: no signed requests or secrets, explicit disabled-by-default test mode.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="f04"></a> **F04** — `VALIDATED` — Create replay/shadow environment guard: no signed requests or secrets, explicit disabled-by-default test mode.
+  - **Owner / evidence:** Codex; `foundation-20261130`, [foundation validation](FOUNDATION_VALIDATION.md): 28 offline V2 tests and 21 migration tests pass; lint/format pass.
+  - **Next:** Preserve contracts and invariants through fixture, accounting and learning integration.
 
-- [ ] <a id="f05"></a> **F05** — `TODO` — Define `mark_return_4h` as primary initial common return target (simple mark-to-mark return), `mark_return_1h` and direction as secondary targets; freeze timestamps, horizons, outcome maturity and label overlap policy.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="f05"></a> **F05** — `VALIDATED` — Define `mark_return_4h` as primary initial common return target (simple mark-to-mark return), `mark_return_1h` and direction as secondary targets; freeze timestamps, horizons, outcome maturity and label overlap policy.
+  - **Owner / evidence:** Codex; `foundation-20261130`, [foundation validation](FOUNDATION_VALIDATION.md): 28 offline V2 tests and 21 migration tests pass; lint/format pass.
+  - **Next:** Preserve contracts and invariants through fixture, accounting and learning integration.
 
-- [ ] <a id="f06"></a> **F06** — `IN_PROGRESS` — Define manifests, experiment configuration schema, deterministic event ordering, chronological splits, artifact format and ADRs for accounting and causality.
-  - **Evidence / decision:** [protocol pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/protocol.json). Pilot locks/manifests exist; V2 config schema, ordering, metrics and ADRs remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f06"></a> **F06** — `VALIDATED` — Define manifests, experiment configuration schema, deterministic event ordering, chronological splits, artifact format and ADRs for accounting and causality.
+  - **Owner / evidence:** Codex; `foundation-20261130`, [foundation validation](FOUNDATION_VALIDATION.md): 28 offline V2 tests and 21 migration tests pass; lint/format pass.
+  - **Next:** Preserve contracts and invariants through fixture, accounting and learning integration.
 
 - [ ] <a id="f07"></a> **F07** — `IN_PROGRESS` — Review pilot PRs against their actual bases and preserve frozen evidence through integration.
   - **Owner / run:** Codex / `m0-audit-20261130`; [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6).
   - **Evidence / decision:** [PR review](../../artifacts/v2/m0-audit-20261130/baseline/pr_review.json), [source audit](AUDIT.md): current base/head/test review done; both merge simulations clean. PRs remain unmerged.
   - **Next:** Approved integration of #4 then #5 base reconciliation/review remains; no merge/rebase/retarget in this audit.
 
-- [ ] <a id="f08"></a> **F08** — `IN_PROGRESS` — Map every pilot module/artifact family to a destination contract and verify runtime separation.
-  - **Owner / run:** Codex / `m0-audit-20261130`; [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6).
-  - **Evidence / decision:** [32-component map](MIGRATION.md), [machine-readable decisions](migration_map.json), [migration tests](../../artifacts/v2/m0-audit-20261130/isolation/migration.json). Mapping/evidence coverage and current legacy default isolation complete.
-  - **Next:** Complete actual V2 import and no-order/no-synthetic route tests when F02–F04 creates the runtime; mapping alone does not pass that clause.
+- [x] <a id="f08"></a> **F08** — `VALIDATED` — Map every pilot module/artifact family to a destination contract and verify runtime separation.
+  - **Owner / evidence:** Codex; `foundation-20261130`, [foundation validation](FOUNDATION_VALIDATION.md): 28 offline V2 tests and 21 migration tests pass; lint/format pass.
+  - **Next:** Preserve contracts and invariants through fixture, accounting and learning integration.
 
 - [x] <a id="f09"></a> **F09** — `VALIDATED` — Establish separate engineering, exploratory, confirmatory, frozen-forward and prospective-shadow identities/configuration reservations.
   - **Owner / run:** Codex / `m0-audit-20261130`; [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6).
