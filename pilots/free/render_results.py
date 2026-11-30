@@ -85,7 +85,9 @@ Validation: accounting golden cases, independent cash-plus-inventory reconciliat
     ax.axhline(0,color='gray',linewidth=.7)
     ax.set(title='BTC perpetual: matched 4h pilot, April–October 2026',ylabel='Net return (%)')
     ax.legend(ncol=3,fontsize=8);ax.grid(alpha=.2);fig.tight_layout()
-    fig.savefig(OUT/'equity_extension.svg');fig.savefig(ROOT/'artifacts/equity_extension.png',dpi=160);plt.close(fig)
+    svg=OUT/'equity_extension.svg'
+    fig.savefig(svg);fig.savefig(ROOT/'artifacts/equity_extension.png',dpi=160);plt.close(fig)
+    svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines())+'\n')
 
 
 if __name__=='__main__': main()
