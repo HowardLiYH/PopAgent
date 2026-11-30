@@ -1,0 +1,15 @@
+{
+  "reservation_id": "v2-final-unseen-window-001",
+  "status": "reserved_not_runnable",
+  "start_utc": "2027-01-01T00:00:00Z",
+  "end_utc_exclusive": "2027-04-01T00:00:00Z",
+  "allow_efficacy_inspection": false,
+  "network_enabled": false,
+  "orders_allowed": false,
+  "conditions": [
+    "Freeze final candidate, all baselines, endpoints, minimum sample and stopping rules before this window",
+    "Do not tune V2 using reserved-period model outcomes or efficacy dashboards",
+    "If these conditions are not met, invalidate the reservation and predeclare a fresh future window",
+    "This reservation does not activate a study or change any existing frozen forward calendar"
+  ]
+}

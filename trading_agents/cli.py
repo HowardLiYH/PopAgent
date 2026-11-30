@@ -3,17 +3,13 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-from .workflow import (
-    run_single_iteration,
-    run_multi_asset,
-    WorkflowEngine,
-)
+from .legacy_guard import EVIDENCE_KIND, LegacyExperimentError, require_legacy_opt_in
 
 
 def main():
     """Main entry point for CLI."""
     parser = argparse.ArgumentParser(
-        description="Multi-Agent Trading System",
+        description="Legacy PopAgent commands; V2 research runtime is not implemented yet",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
@@ -98,7 +94,7 @@ Examples:
     # Selector (PopAgent) command
     selector_parser = subparsers.add_parser(
         "selector",
-        help="Run PopAgent with adaptive method selection"
+        help="Legacy synthetic adaptive-selection reproduction (explicit opt-in)"
     )
     selector_parser.add_argument(
         "--config",
@@ -127,7 +123,7 @@ Examples:
     # Population (legacy) command
     population_parser = subparsers.add_parser(
         "population",
-        help="Run legacy fixed-variant population (use 'selector' for new approach)"
+        help="Legacy synthetic fixed-variant reproduction (explicit opt-in)"
     )
     population_parser.add_argument(
         "--config",
@@ -144,7 +140,7 @@ Examples:
     # Backtest command (population-based historical backtest)
     backtest_parser = subparsers.add_parser(
         "backtest",
-        help="Run population-based historical backtest with real price data"
+        help="Legacy proxy-reward backtest; historical prices do not validate its PnL"
     )
     backtest_parser.add_argument(
         "--config",
@@ -249,9 +245,22 @@ Examples:
         help="Directory containing experiment logs"
     )
 
+    for legacy_parser in (selector_parser, population_parser, backtest_parser):
+        legacy_parser.add_argument(
+            "--legacy-synthetic", action="store_true",
+            help="Explicitly reproduce legacy synthetic/proxy behavior; not financial evidence",
+        )
+
     args = parser.parse_args()
+    if args.command in {"selector", "population", "backtest"}:
+        try:
+            require_legacy_opt_in(args.legacy_synthetic)
+        except LegacyExperimentError as exc:
+            parser.error(str(exc))
+        print("LEGACY SYNTHETIC/PROXY EXPERIMENT: not validated financial performance.")
 
     if args.command == "run":
+        from .workflow import run_single_iteration
         result = run_single_iteration(
             symbol=args.symbol,
             interval=args.interval,
@@ -268,6 +277,7 @@ Examples:
         print(f"Scores: {result['scores']}")
 
     elif args.command == "multi":
+        from .workflow import run_multi_asset
         result = run_multi_asset(
             config_path=args.config,
             symbols=args.symbols,
@@ -291,6 +301,7 @@ Examples:
             print("Set BYBIT_TESTNET_KEY and BYBIT_TESTNET_SECRET environment variables")
 
     elif args.command == "report":
+        from .workflow import WorkflowEngine
         engine = WorkflowEngine(config_path=args.config)
         results = engine.admin.send_performance_report(args.days)
         print(f"\n{'='*60}")
@@ -301,6 +312,7 @@ Examples:
             print(f"  {channel}: {status}")
 
     elif args.command == "status":
+        from .workflow import WorkflowEngine
         engine = WorkflowEngine(config_path=args.config)
         status = engine.admin.get_status()
         print(f"\n{'='*60}")
@@ -350,6 +362,7 @@ def _print_multi_results(result: dict):
 
 def _run_selector_mode(args):
     """Run PopAgent with adaptive method selection."""
+    require_legacy_opt_in(getattr(args, "legacy_synthetic", False))
     import pandas as pd
     from .population import (
         SelectorWorkflow,
@@ -421,11 +434,12 @@ def _run_selector_mode(args):
 
 def _run_population_mode(args):
     """Run legacy fixed-variant population mode."""
+    require_legacy_opt_in(getattr(args, "legacy_synthetic", False))
     print(f"\n{'='*60}")
     print("POPULATION MODE (Legacy Fixed Variants)")
     print(f"{'='*60}")
     print("\n⚠️  This is the legacy approach with fixed agent variants.")
-    print("   Use 'selector' command for the new adaptive method selection.\n")
+    print("   Both population and selector are legacy synthetic/proxy demonstrations.\n")
 
     from .population import PopulationWorkflow
 
@@ -443,6 +457,7 @@ def _run_population_mode(args):
 
 def _run_backtest_mode(args):
     """Run population-based historical backtest (single or multi-asset)."""
+    require_legacy_opt_in(getattr(args, "legacy_synthetic", False))
     from datetime import datetime, timezone
     from pathlib import Path
     import pandas as pd
@@ -523,14 +538,17 @@ def _run_backtest_mode(args):
     engine = BacktestEngine(
         initial_capital=args.capital,
         commission=0.001,
+        allow_legacy_synthetic=args.legacy_synthetic,
     )
 
     # Create logger
     symbols_str = "_".join(symbols)
     logger = ExperimentLogger(
-        experiment_id=f"backtest_{symbols_str}_{datetime.now().strftime('%Y%m%d_%H%M%S')}",
+        experiment_id=f"legacy_synthetic_backtest_{symbols_str}_{datetime.now().strftime('%Y%m%d_%H%M%S')}",
         log_dir=args.log_dir,
         config={
+            "evidence_kind": EVIDENCE_KIND,
+            "financial_performance_validated": False,
             "symbols": symbols,
             "multi_asset": is_multi_asset,
             "population_size": args.population_size,

@@ -1,0 +1,19 @@
+name: V2 offline acceptance
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '${{ matrix.python }}'
+      - run: pip install -r configs/v2/requirements.txt
+      - run: python -m ruff check trading_agents/v2 tests/v2 tools/v2
+      - run: python -m ruff format --check trading_agents/v2 tests/v2 tools/v2
+      - run: python tools/v2/check.py
