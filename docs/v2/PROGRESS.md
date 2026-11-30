@@ -23,16 +23,16 @@ The master file is an exact copy of the supplied V2.2 document, SHA-256 `8da4a5b
 | Checked-in coverage | [HL status at reviewed commit](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/status.json), 15:39:02 UTC; zero usable completed flow hours, forward predictions and simulated trades |
 | Validation boundary | Read-only repository/PR/local evidence inspection. No exchange requests, fresh source-code test run, experimental rerun, full F00 audit or new literature/provider/license verification in this documentation stage. |
 
-Existing working changes to the Binance runtime status and daily journal are outside this documentation change. PRs remain unmerged; frozen protocols, code, reports and schedules are not changed.
+At the initial documentation snapshot, PRs were unmerged. Subsequent merges and the remaining propagation gap are recorded in the [Stage 16 integration snapshot](REVIEW_FOLLOWUP_20261130.md#integration-snapshot). Frozen pilot sources, protocols and calendars remain unchanged.
 
 ## Current priority and handoff
 
-1. **PR-00 audit/migration preparation completed within scope:** F00/F01/F09 validated; [component map](MIGRATION.md) complete. F07 integration remains open; F08 actual V2 runtime separation now passes foundation tests. [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6) is a draft on the HL pilot branch. Existing legacy test failure remains explicit.
+1. **PR-00 audit/migration preparation completed within scope:** F00/F01/F09 validated; [component map](MIGRATION.md) complete. F07 integration remains open; F08 actual V2 runtime separation now passes foundation tests. [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6) has merged into the HL development branch; main integration remains open. Existing legacy test failure remains explicit.
 2. **PR-01 / F02–F06 complete:** immutable contracts, offline run-mode guards, timing rules, manifests and ADRs validated. M3 synthetic work is now enabled.
 3. **M1 / F10–F18:** fixture → ledger/golden tests → causal replay → risk/OMS → two-run tiny BTC acceptance. Reach G0 then G1; no profitability requirement.
 4. **Parallel when prerequisites hold:** D0 source/retention planning and GS measurement, M3 synthetic controls, then M2 four-expert slice. Begin M7 on stable M2 interfaces; do not delay M4 for liquidation/options or multi-asset completion.
 
-**Active publication stage: 15 — historical funding accepted; longer utility protocol frozen.** [6,021 verified settlements](FUNDING_HISTORY_VALIDATION.md) are cached; the [54-trial protocol](M7_LONG_UTILITY_PROTOCOL.md) precedes strategy evaluation. 96 V2 tests pass. Longer L46/P75 results and P76 independent generalization remain open.
+**Active publication stage: 16 — longer utility runner validated before primary outcomes.** [Runner evidence](M7_LONG_RUNNER_VALIDATION.md): 101 offline tests, all 21 prior replay identities preserved, nine repeated/restored development policies. Execute the frozen 54 trials next. [Review follow-up](REVIEW_FOLLOWUP_20261130.md) maps 26 recommendations to existing tasks; the master and 63/126 validated count are unchanged.
 
 **Active continuation:** Foundation, local fixture and scoped G1 engineering validation complete on [PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). M2/G2 and M3/G3 now have scoped acceptance. M4 core comparison is complete with no hierarchy promotion; longer utility remains open. M5 synthetic comparisons are complete without promotion; real confirmation remains open. Continue longer M7 utility, integration and data/systems tasks; Binance is authorized and working.
 
@@ -108,8 +108,8 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 - [ ] <a id="f07"></a> **F07** — `IN_PROGRESS` — Review pilot PRs against their actual bases and preserve frozen evidence through integration.
   - **Owner / run:** Codex / `m0-audit-20261130`; [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6).
-  - **Evidence / decision:** [PR review](../../artifacts/v2/m0-audit-20261130/baseline/pr_review.json), [source audit](AUDIT.md): current base/head/test review done; both merge simulations clean. PRs remain unmerged.
-  - **Next:** Approved integration of #4 then #5 base reconciliation/review remains; no merge/rebase/retarget in this audit.
+  - **Evidence / decision:** [PR review](../../artifacts/v2/m0-audit-20261130/baseline/pr_review.json), [source audit](AUDIT.md): current base/head/test review done; both merge simulations clean. PRs #5–#7 later merged into development bases; the open #4 head lacks V2. See the [updated integration snapshot](REVIEW_FOLLOWUP_20261130.md#integration-snapshot).
+  - **Next:** Review the actual merged trees and prepare propagation from the V2-bearing HL branch through the remaining main boundary. No new merge or live worktree change is performed by this status update.
 
 - [x] <a id="f08"></a> **F08** — `VALIDATED` — Map every pilot module/artifact family to a destination contract and verify runtime separation.
   - **Owner / evidence:** Codex; `foundation-20261130`, [foundation validation](FOUNDATION_VALIDATION.md): 28 offline V2 tests and 21 migration tests pass; lint/format pass.

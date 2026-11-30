@@ -1,0 +1,71 @@
+# November 30 progress review: evidence check and execution priorities
+
+The supplied review's central conclusion is supported: engineering progress exceeds the evidence for algorithmic or financial superiority. Its numerical M2/M4/M5 summaries agree with the published reports. The qualitative scores are the reviewer's judgments, not measured readiness probabilities. The master roadmap and old promotion decisions remain unchanged.
+
+The slow hierarchy stays a rejected candidate. The faster ablations diagnose a possible schedule bottleneck within those controlled settings; they do not prove a generally superior hierarchy. Competence memory warrants a bounded profiling study: its 2.013× fixed-share CPU ratio is close to one ceiling, but 2.516× discounted CPU also fails. A fresh evaluation must retain end-to-end cost, report timing variability, preserve prediction/learning semantics and address noisy, irrelevant and changing contexts. Separating logging overhead cannot erase the original result. Real-data frozen-expert studies do not establish continual parameter adaptation.
+
+The three-asset grid is an auditable reference, explicitly unsuitable for naïve 20–50 asset expansion. A scalable solver needs constraint and objective comparisons against that reference before financial evaluation. Expert diversity is a hypothesis to test through residual correlation and incremental value, not an assumption that more domains improve returns.
+
+## Integration snapshot
+
+Verified using GitHub PR metadata and fetched Git trees on November 30, 2026:
+
+| Boundary | Verified status | Consequence |
+|---|---|---|
+| #7 → M0 branch | Merged as `c3ccc781c42d3f1cacb536a18d7e854ca6ad9a28` | Tree exactly equals Stage 15 `e8c05b0` |
+| #6 → Hyperliquid branch | Merged as `5037319248fa1732a22f1638c6dc0e23d2b7b58a` | Same complete V2 tree |
+| #5 → free-pilot branch | Merged as `88f3c79f51a922b6fb9a775688fbf9cd569a57ba` | Its HL parent is earlier `a1ea777`; V2 absent |
+| #4 → main | Open; head `88f3c79` at inspection | V2 still needs propagation and integration review |
+| Stage 16 | New `codex/v2-long-utility-2026-11-30`, based on `5037319` | Carries forward merged history; live pilot worktrees unchanged |
+
+Thus the review's “four open draft PRs” is stale. Main still has status documentation without the V2 implementation. The README repository-map error is corrected. Merge status alone is not independent scientific review or acceptance. F07 stays open until the actual integration and preservation checks complete.
+
+## Follow-up checklist mapped to the existing roadmap
+
+These 26 review actions are a working priority list, not 26 additional master tasks. Check only evidence-backed completion; the 126-task denominator remains fixed.
+
+### P0: frozen portfolio study
+
+- [x] Implement and validate the longer runner — L46/P75; [Stage 16 evidence](M7_LONG_RUNNER_VALIDATION.md). External independent replication remains open.
+- [ ] Execute all 54 declared trials without outcome-driven tuning — L46/P75.
+- [ ] Audit/report net return, drawdown, realized exposure, turnover and uncertainty — L46/P75.
+- [x] Keep reused history separate from confirmation — F09; [frozen protocol](M7_LONG_UTILITY_PROTOCOL.md).
+
+### P0: integration and review
+
+- [ ] Review all stacked PR diffs against actual merged bases — F07; merge-tree map above is the first step.
+- [ ] Obtain independent reproduction of accounting and learning evidence — F07/M9; same-agent reruns do not fulfill independent review.
+- [ ] Integrate stable V2 infrastructure and preserve frozen evidence — F07/M8.
+- [x] Correct current README namespace and branch-status inconsistencies — DOC/F07; dated historical snapshots retain their original meaning.
+
+### P1: competence memory
+
+- [ ] Profile memory's computational overhead — L50/L56/GS.
+- [ ] Measure learning, validation, hashing and logging separately, retaining full cost — L56/GS.
+- [ ] Optimize implementation with exact semantic equivalence checks — L50/L56.
+- [ ] Freeze fresh resource/accuracy comparisons with fixed-share and discounted controls — L56.
+- [ ] Test irrelevant, noisy and changing contexts under that new protocol — L56.
+
+### P1: financial expert quality
+
+- [ ] Audit eligible OI, basis and trade-flow features — D0/M6a.
+- [ ] Establish microstructure baselines on eligible data — D60–D61.
+- [ ] Measure residual correlation and conditional competence — M2/M5/M8.
+- [ ] Preregister real-data rolling-refit and continual-adaptation comparisons — L55/L56.
+- [ ] Audit liquidation and options feasibility independently — D04/M6a/M6b.
+
+### P1: systems and scale
+
+- [ ] Certify C0/C1 against declared workload and resource budgets — GS.
+- [ ] Validate bounded retention, archive integrity and recovery — D06/GS.
+- [ ] Profile the three-asset optimizer — GS/M7.
+- [ ] Implement a scalable optimizer and compare with the small-grid reference — GS/M7.
+
+### P2: later evidence
+
+- [ ] Run untouched time/asset validation — P76/M9; examined history is ineligible.
+- [ ] Revisit gated transfer only under a justified fresh protocol — L54/L56.
+- [ ] Integrate domains that demonstrate incremental value — M6/M8.
+- [ ] Complete system ablations and prospective shadow evaluation — M8/M9.
+
+No paid sources, new collectors/services/schedules, real orders or deployment promotion are introduced. The existing frozen pilot calendar, source locks and missed-slot record remain intact.

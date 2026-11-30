@@ -341,3 +341,89 @@ def test_joint_correlation_changes_allocation_and_duplicate_times_rejected():
     assert np.abs(correlated).sum() < np.abs(independent).sum()
     with pytest.raises(ValueError, match="unique"):
         covariance(np.ones((40, 3)), np.zeros(40, dtype=int), 1)
+
+
+def test_common_risk_cap_matches_independent_reference_and_never_scales_up():
+    from trading_agents.v2.utility import cap_predicted_risk
+
+    w = np.array([0.25, 0.25, -0.25])
+    cov = np.eye(3) * 0.04
+    actual, report = cap_predicted_risk(w, cov)
+    reference = 0.005 / np.sqrt(sum(0.04 * v * v for v in w))
+    np.testing.assert_allclose(actual, w * reference, atol=1e-15, rtol=0)
+    assert report["predicted_sd_after"] == pytest.approx(0.005)
+    small = np.array([0.01, -0.01, 0])
+    same, _ = cap_predicted_risk(small, cov)
+    np.testing.assert_array_equal(same, small)
+    zero, _ = cap_predicted_risk(np.zeros(3), cov)
+    np.testing.assert_array_equal(zero, np.zeros(3))
+
+
+def test_common_risk_cap_rejects_invalid_covariance_and_bounds_exposures():
+    from trading_agents.v2.utility import cap_predicted_risk
+
+    for cov in (-np.eye(3), np.full((3, 3), np.nan), np.eye(2)):
+        with pytest.raises(ValueError):
+            cap_predicted_risk([0.1, 0.1, 0.1], cov)
+    w, report = cap_predicted_risk([1, -0.5, 0.25], np.eye(3) * 1e-6)
+    assert abs(w).sum() <= 0.375 + 1e-15 and abs(w).max() <= 0.25
+    assert report["scale_down"] <= 1 and not report["actual_risk_equalized"]
+
+
+def test_shared_checkpoint_compaction_restores_exact_state_after_json():
+    import json
+    from trading_agents.v2.utility import pack_checkpoint, unpack_checkpoint
+    from trading_agents.v2.provenance import canonical
+
+    e = prepared()
+    e.admit(targets(e), e.snapshot()["version"], 100)
+    e.ingest(trade(ASSETS[0], "100"))
+    checkpoint = e.checkpoint()
+    packed = json.loads(canonical(pack_checkpoint(checkpoint)))
+    expanded = unpack_checkpoint(packed)
+    restored = JointPaperEngine.restore(expanded)
+    assert digest(checkpoint) == digest(expanded) == digest(restored.checkpoint())
+    assert all(
+        "shared_ledger_sha256" in o["state"]["ledger"]
+        for o in packed["joint_checkpoint"]["state"]["oms"]
+    )
+
+
+def test_shared_checkpoint_compaction_rejects_mutated_ledger():
+    from trading_agents.v2.utility import pack_checkpoint, unpack_checkpoint
+
+    packed = pack_checkpoint(prepared().checkpoint())
+    packed["shared_ledger"]["journal"][0]["hash"] = "0" * 64
+    with pytest.raises(ValueError, match="reference"):
+        unpack_checkpoint(packed)
+
+
+def test_long_utility_paired_blocks_recover_constant_difference():
+    from tools.v2.run_long_utility import comparisons, PERIODS, PROFILES, POLICIES
+
+    rows, returns = {}, {}
+    for period, _, _ in PERIODS:
+        for profile, _, _ in PROFILES:
+            for policy in POLICIES:
+                key = (period, profile, policy)
+                rows[key] = {
+                    "turnover_initial_equity_units": 1.0,
+                    "replay_cpu_seconds": 1.0,
+                    "max_drawdown": 0.01,
+                }
+                returns[key] = np.linspace(-0.001, 0.001, 60) + (
+                    0.0001 if policy == "hierarchical" else 0
+                )
+    result = comparisons(rows, returns)
+    primary = [
+        r
+        for r in result
+        if r["method"] == "hierarchical" and r["baseline"] == "fixed_share"
+    ]
+    assert len(primary) == 6
+    for row in primary:
+        assert row["mean_net_return_difference"] == pytest.approx(0.0001)
+        np.testing.assert_allclose(
+            row["paired_95_percent_interval"], [0.0001, 0.0001], atol=1e-18, rtol=0
+        )
+        assert row["all_criteria_pass"] and not row["confirmatory"]

@@ -30,6 +30,8 @@ from trading_agents.v2.contracts import (  # noqa: E402
 from trading_agents.v2.experts import REGISTRY  # noqa: E402
 from trading_agents.v2.joint import JointPaperEngine  # noqa: E402
 from trading_agents.v2.learning import OnlineAggregator  # noqa: E402
+from trading_agents.v2.hierarchy import HierarchicalAggregator  # noqa: E402
+from trading_agents.v2.utility import cap_predicted_risk, MATCHED_LIMITS  # noqa: E402
 from trading_agents.v2.metrics import equity_metrics, forecast_metrics  # noqa: E402
 from trading_agents.v2.portfolio import covariance, optimize  # noqa: E402
 from trading_agents.v2.provenance import digest, canonical, publish, file_digest  # noqa: E402
@@ -48,9 +50,12 @@ METHODS = (
 )
 
 
-def inputs(seed_root):
-    beginning = pd.Timestamp("2025-01-01", tz="UTC")
-    ending = pd.Timestamp("2025-01-08", tz="UTC")
+def inputs(seed_root, beginning="2025-01-01", ending="2025-01-08", funding_root=None):
+    beginning = pd.Timestamp(beginning, tz="UTC")
+    ending = pd.Timestamp(ending, tz="UTC")
+    hours = int((ending - beginning).total_seconds() // 3600)
+    if hours <= 0 or hours > 366 * 24 or beginning.hour != 0 or ending.hour != 0:
+        raise ValueError("bounded UTC day-aligned window required")
     previous = ROOT / "artifacts/v2/m2-cached-001-r4"
     manifest = json.loads((previous / "manifest.json").read_text())["files"]
     frames, contexts, predictions, versions, metadata, events, provenance = (
@@ -75,7 +80,7 @@ def inputs(seed_root):
             & frame.eligible_outcome
         ]
         selected = frame[(frame.index >= beginning) & (frame.index < ending)]
-        if len(selected) != 168 or not selected.eligible_features.all():
+        if len(selected) != hours or not selected.eligible_features.all():
             raise ValueError("incomplete joint input coverage")
         for suffix in ("-forecasts.csv.gz", "-models.json"):
             if file_digest(previous / (symbol + suffix)) != manifest[symbol + suffix]:
@@ -160,12 +165,37 @@ def inputs(seed_root):
             + symbol[:-4].lower()
             + "-2025-01-funding.json"
         )
-        receipt = json.loads(receipt_path.read_text())
-        if (
-            len(receipt["response"]) != 21
-            or len({r["fundingTime"] for r in receipt["response"]}) != 21
-        ):
-            raise ValueError("incomplete funding sample")
+        if funding_root is None:
+            receipt = json.loads(receipt_path.read_text())
+            if (
+                len(receipt["response"]) != 21
+                or len({r["fundingTime"] for r in receipt["response"]}) != 21
+            ):
+                raise ValueError("incomplete funding sample")
+        else:
+            funding_root = Path(funding_root)
+            funding_manifest = json.loads((funding_root / "manifest.json").read_text())[
+                "files"
+            ]
+            funding_rows = []
+            receipt_hashes = {}
+            for path in sorted(funding_root.glob(symbol + "-*.json")):
+                if file_digest(path) != funding_manifest[path.name]:
+                    raise ValueError("funding receipt hash mismatch")
+                receipt_hashes[path.name] = file_digest(path)
+                funding_rows.extend(json.loads(path.read_text())["response"])
+            selected_funding = [
+                r
+                for r in funding_rows
+                if first <= r["fundingTime"] < ending.value // 1000000
+            ]
+            nominal = [
+                (r["fundingTime"] + 14400000) // 28800000 * 28800000
+                for r in selected_funding
+            ]
+            if nominal != list(range(first, int(ending.value // 1000000), 28800000)):
+                raise ValueError("incomplete eight-hour settlement grid")
+            receipt = {"response": selected_funding}
         for row in receipt["response"]:
             ms = row["fundingTime"]
             if row["symbol"] != symbol or not first <= ms < ending.value // 1000000:
@@ -193,7 +223,9 @@ def inputs(seed_root):
             )
         provenance[symbol] = {
             "seed": source,
-            "funding_receipt_sha256": file_digest(receipt_path),
+            "funding_receipt_sha256": file_digest(receipt_path)
+            if funding_root is None
+            else digest(receipt_hashes),
             "forecasts_sha256": manifest[symbol + "-forecasts.csv.gz"],
             "models_sha256": manifest[symbol + "-models.json"],
         }
@@ -237,7 +269,7 @@ def inputs(seed_root):
     )
 
 
-def replay(data, method, slippage="0.0002", latency_ms=1):
+def replay(data, method, slippage="0.0002", latency_ms=1, matched=False):
     metadata, events, frames, contexts, predictions, versions, joint_cov, _ = data
     engine = JointPaperEngine(
         metadata,
@@ -248,10 +280,14 @@ def replay(data, method, slippage="0.0002", latency_ms=1):
     )
     instruments = {m.instrument.instrument_id: m.instrument for m in metadata}
     modes = {
-        symbol: OnlineAggregator(
-            4,
-            method if method in ("equal", "fixed_share", "contextual") else "equal",
-            context_dim=4,
+        symbol: (
+            HierarchicalAggregator(tuple(s.domain for s in REGISTRY), context_dim=4)
+            if method == "hierarchical"
+            else OnlineAggregator(
+                4,
+                method if method in ("equal", "fixed_share", "contextual") else "equal",
+                context_dim=4,
+            )
         )
         for symbol in SYMBOLS
     }
@@ -268,6 +304,7 @@ def replay(data, method, slippage="0.0002", latency_ms=1):
         [],
         [],
     )
+    common_abstentions = []
     for clock, group in sorted(grouped.items()):
         for event in group:
             engine.ingest(event)
@@ -289,6 +326,16 @@ def replay(data, method, slippage="0.0002", latency_ms=1):
             continue
         origin = pd.Timestamp(clock - 300000, unit="ms", tz="UTC")
         if origin not in joint_cov:
+            continue
+        if not all(origin in predictions[s].index for s in SYMBOLS):
+            if not matched:
+                raise ValueError("missing engineering forecast")
+            common_abstentions.append(
+                {
+                    "origin": origin.isoformat(),
+                    "reason": "missing immutable common forecast row",
+                }
+            )
             continue
         means, funding = [], []
         for symbol in SYMBOLS:
@@ -328,7 +375,7 @@ def replay(data, method, slippage="0.0002", latency_ms=1):
                 weights = np.array(
                     [float(s.expert_id == "perp_ridge") for s in REGISTRY]
                 )
-            if method in ("cash", "passive_long", "static_risk"):
+            if method in ("cash", "passive_long", "static_risk", "momentum"):
                 mean = 0.0
                 weights = np.zeros(4)
             aggregate.append(
@@ -339,7 +386,7 @@ def replay(data, method, slippage="0.0002", latency_ms=1):
                     "mean": mean,
                     "weights": weights.tolist(),
                     "prediction_used_for_allocation": method
-                    not in ("cash", "passive_long", "static_risk"),
+                    not in ("cash", "passive_long", "static_risk", "momentum"),
                 }
             )
             means.append(mean)
@@ -388,6 +435,13 @@ def replay(data, method, slippage="0.0002", latency_ms=1):
             report = {
                 "policy": "past covariance inverse-volatility long, gross at most .375"
             }
+        elif method == "momentum":
+            weights = 0.125 * np.sign(
+                [float(frames[s].loc[origin, "return_24h"]) for s in SYMBOLS]
+            )
+            report = {
+                "policy": "sign of causal 24-hour mark return, .125 each before caps"
+            }
         else:
             weights, report = optimize(
                 means,
@@ -396,7 +450,19 @@ def replay(data, method, slippage="0.0002", latency_ms=1):
                 funding=funding,
                 cost=0.0004 + float(slippage),
                 scenarios=[[-0.3, -0.4, -0.5], [0.3, 0.4, 0.5]],
+                limits=MATCHED_LIMITS if matched else None,
             )
+        if matched and method != "passive_long":
+            weights, capped = cap_predicted_risk(weights, cov)
+            report = {
+                "pre_cap_policy": report,
+                "risk_budget": capped,
+                "expected_return_final": float(np.asarray(means) @ weights),
+                "expected_funding_final": float(np.asarray(funding) @ weights),
+                "expected_execution_cost_final": float(
+                    (0.0004 + float(slippage)) * np.abs(weights - current).sum()
+                ),
+            }
         optimization.append(
             {
                 "decision_ms": now,
@@ -471,7 +537,7 @@ def replay(data, method, slippage="0.0002", latency_ms=1):
         (f for oms in engine.oms.values() for f in oms.fills),
         key=lambda f: (f.time_ms, f.fill_id),
     )
-    return {
+    result = {
         "method": method,
         "forecasts": forecasts,
         "aggregate": aggregate,
@@ -495,6 +561,10 @@ def replay(data, method, slippage="0.0002", latency_ms=1):
             funding_cost="5",
         ),
     }
+    if matched:
+        result["common_abstentions"] = common_abstentions
+        result["matched_risk_budget"] = True
+    return result
 
 
 def run(seed_root, output):

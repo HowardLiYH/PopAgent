@@ -30,3 +30,6 @@ data/
 logs/
 dashboard/node_modules/
 dashboard/.next/
+
+# Large reproducibility checkpoints: public manifests retain their hashes.
+artifacts/v2/m7-long-utility-*/checkpoints/
