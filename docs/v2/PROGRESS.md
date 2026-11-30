@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **14 tasks validated (DOC00–DOC04, F00–F06, F08–F09); 112 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
+**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **26 tasks validated; 100 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
 
 ## How to read and maintain this register
 
@@ -32,9 +32,9 @@ Existing working changes to the Binance runtime status and daily journal are out
 3. **M1 / F10–F18:** fixture → ledger/golden tests → causal replay → risk/OMS → two-run tiny BTC acceptance. Reach G0 then G1; no profitability requirement.
 4. **Parallel when prerequisites hold:** D0 source/retention planning and GS measurement, M3 synthetic controls, then M2 four-expert slice. Begin M7 on stable M2 interfaces; do not delay M4 for liquidation/options or multi-asset completion.
 
-**Active continuation:** F02–F06/F08 validated on the V2 branch. Next: audited local fixture and M1 accounting/replay, independent synthetic studies and data/capacity work; Binance remains permission-gated.
+**Active continuation:** Foundation, local fixture and scoped G1 engineering validation complete on [PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). Next: eligible reduced expert runtime, synthetic studies and data/capacity work; Binance remains permission-gated.
 
-**Named blockers:** BINANCE_PERMISSION (no Binance network access or resume until explicit permission); V2_FOUNDATION (contracts/runtime not integrated); FULL_FLOW_SAMPLE (frozen 5,000 usable-row rule unmet); SETTLEMENT_REFERENCE (historical mark/oracle/funding evidence incomplete); LIQUIDATION_TIMING (sparse maps and unverified availability/events); UNREGISTERED_STUDIES (new protocols/thresholds required before scientific tests). These block the affected experiments only.
+**Named blockers:** BINANCE_PERMISSION (no Binance network access or resume until explicit permission); REAL_MARK_SAMPLE (insufficient eligible historical marks); FULL_FLOW_SAMPLE (frozen 5,000 usable-row rule unmet); SETTLEMENT_REFERENCE (historical mark/oracle/funding evidence incomplete); LIQUIDATION_TIMING (sparse maps and unverified availability/events); UNREGISTERED_STUDIES (new protocols/thresholds required before scientific tests). These block the affected experiments only.
 
 **Earlier documentation handoff (before this audit):** root README replaces the old phases with V2.2 milestones, five tracks and capacity targets; this register and GATES add evidence/decisions; MASTER_ROADMAP preserves the supplied plan; the dated JSON preserves inspected state; AGENTS records checklist and Binance rules. This is a separate documentation commit. The next implementation PR is PR-00, not an automatic continuation into a new mechanism or collector.
 
@@ -118,13 +118,13 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Evidence / decision:** [Identity decisions](EXPERIMENT_IDENTITIES.md), [disabled registry](../../configs/v2/experiments/run_registry.json), [uniqueness/frozen-hash checks](../../artifacts/v2/m0-audit-20261130/isolation/migration.json). Existing protocols and journals unchanged.
   - **Next:** Implement executable config schemas under F06; reserve untouched confirmation and freeze P90 separately. Reservations are not activated protocols.
 
-- [ ] <a id="d00"></a> **D00** — `IN_PROGRESS` — Audit read-only BTC data samples, fee/funding conventions, historical mark/oracle and metadata availability.
-  - **Evidence / decision:** [hyperliquid pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/SETUP_REPORT.md). Pilot OHLCV/funding samples exist; historical mark/oracle, units, metadata and a V2 fixture require verification.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="d00"></a> **D00** — `VALIDATED` — Audit read-only BTC data samples, fee/funding conventions, historical mark/oracle and metadata availability.
+  - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [data feasibility](DATA_FEASIBILITY.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
 
-- [ ] <a id="d01"></a> **D01** — `IN_PROGRESS` — Start feasibility work in §12.8; separate raw data from modeled inputs.
-  - **Evidence / decision:** [liquidation pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE3_LIQUIDATION.md). Earlier feasibility evidence exists; V2 dataset-specific feasibility audit remains.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="d01"></a> **D01** — `VALIDATED` — Start feasibility work in §12.8; separate raw data from modeled inputs.
+  - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [data feasibility](DATA_FEASIBILITY.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
 
 <a id="m1"></a>
 
@@ -132,41 +132,41 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 **Dependency:** M0 contracts/guards and a verified fixture; G1 before financial experiments. **Owner:** Unassigned until execution is assigned.
 
-- [ ] <a id="f10"></a> **F10** — `IN_PROGRESS` — Load fixture and historical BTC observations with immutable manifest, UTC ordering, metadata and source availability; reject duplicates, invalid values and stale data per policy.
-  - **Evidence / decision:** [hyperliquid pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/SETUP_REPORT.md). Pilot ingestion/QC exists; V2 manifest/availability adapter and fixture acceptance remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f10"></a> **F10** — `VALIDATED` — Load fixture and historical BTC observations with immutable manifest, UTC ordering, metadata and source availability; reject duplicates, invalid values and stale data per policy.
+  - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
 
-- [ ] <a id="f11"></a> **F11** — `IN_PROGRESS` — Implement deterministic event merge, decision clock and label queue; ensure completed bar observations cannot trade at the same bar's open.
-  - **Evidence / decision:** [binance pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/forward/results/SETUP_REPORT.md). Pilot prediction/label ordering exists; deterministic integrated V2 event merge and queue remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f11"></a> **F11** — `VALIDATED` — Implement deterministic event merge, decision clock and label queue; ensure completed bar observations cannot trade at the same bar's open.
+  - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
 
-- [ ] <a id="f12"></a> **F12** — `IN_PROGRESS` — Implement signed base quantity and quantity-based position ledger: long/short, entry basis, realized/unrealized PnL, collateral, fees, funding, external flows, partial close, reversal and marked equity.
-  - **Evidence / decision:** [hyperliquid pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/SETUP_REPORT.md). Signed pilot ledger primitives exist; complete entry basis, partial/reversal and external-flow accounting remains.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f12"></a> **F12** — `VALIDATED` — Implement signed base quantity and quantity-based position ledger: long/short, entry basis, realized/unrealized PnL, collateral, fees, funding, external flows, partial close, reversal and marked equity.
+  - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
 
-- [ ] <a id="f13"></a> **F13** — `IN_PROGRESS` — Implement next-observation conservative fill model, explicit latency/slippage/fee assumptions and no-fill/partial-fill behavior appropriate to data fidelity.
-  - **Evidence / decision:** [matched pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE2_RESULTS.md). Pilot cost/delay sensitivity exists; explicit integrated no-fill/partial-fill model remains.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f13"></a> **F13** — `VALIDATED` — Implement next-observation conservative fill model, explicit latency/slippage/fee assumptions and no-fill/partial-fill behavior appropriate to data fidelity.
+  - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
 
-- [ ] <a id="f14"></a> **F14** — `IN_PROGRESS` — Implement minimal signed target policy (flat/long/short and capped exposure), target-to-delta conversion, rounding, risk checks, basic margin bounds and safe failure behavior.
-  - **Evidence / decision:** [binance pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/forward/results/SETUP_REPORT.md). Pilot signed sizing exists; V2 instrument rounding, margin bounds and complete risk contract remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f14"></a> **F14** — `VALIDATED` — Implement minimal signed target policy (flat/long/short and capped exposure), target-to-delta conversion, rounding, risk checks, basic margin bounds and safe failure behavior.
+  - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
 
-- [ ] <a id="f15"></a> **F15** — `IN_PROGRESS` — Implement simulated OMS/reconciliation and idempotent fills/funding.
-  - **Evidence / decision:** [hyperliquid pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/SETUP_REPORT.md). Pilot event deduplication exists; full simulated OMS/reconciliation and fidelity boundaries remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f15"></a> **F15** — `VALIDATED` — Implement simulated OMS/reconciliation and idempotent fills/funding.
+  - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
 
-- [ ] <a id="f16"></a> **F16** — `IN_PROGRESS` — Add independent hand-calculated golden cases for long, short, funding sign, fee sign, partial close, reversal, duplicate/restart, margin reserve, external cash flow, no trade and fixed-quantity leverage invariance.
-  - **Evidence / decision:** [hyperliquid pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/SETUP_REPORT.md). Recorded pilot accounting tests cover a subset; complete independent G1 golden suite remains.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f16"></a> **F16** — `VALIDATED` — Add independent hand-calculated golden cases for long, short, funding sign, fee sign, partial close, reversal, duplicate/restart, margin reserve, external cash flow, no trade and fixed-quantity leverage invariance.
+  - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
 
-- [ ] <a id="f17"></a> **F17** — `IN_PROGRESS` — Add future-mutation leakage test, label maturity test, same-bar test, duplicate events, timestamp tie-break tests and replay/shadow no-signing test.
-  - **Evidence / decision:** [binance pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/forward/results/SETUP_REPORT.md). Recorded causality/idempotency tests are prior evidence; complete V2 leakage/tie-break/mode suite remains.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f17"></a> **F17** — `VALIDATED` — Add future-mutation leakage test, label maturity test, same-bar test, duplicate events, timestamp tie-break tests and replay/shadow no-signing test.
+  - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
 
-- [ ] <a id="f18"></a> **F18** — `IN_PROGRESS` — Run tiny BTC historical replay for no trade and one precommitted price-only policy.
-  - **Evidence / decision:** [matched pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE2_RESULTS.md). Historical pilot reports exist; the tiny integrated V2 replay, PnL bridge and two-run reproduction remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f18"></a> **F18** — `VALIDATED` — Run tiny BTC historical replay for no trade and one precommitted price-only policy.
+  - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
 
 <a id="m2"></a>
 
@@ -334,9 +334,9 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 **Dependency:** Read-only source audit; expanded collection/budget requires its own authorization. **Owner:** Unassigned until execution is assigned.
 
-- [ ] <a id="d02"></a> **D02** — `IN_PROGRESS` — Audit available historical BTC L2/trades, contexts/funding, mark/oracle, position snapshots/realized liquidation labels.
-  - **Evidence / decision:** [liquidation pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE3_LIQUIDATION.md). Sparse liquidation and market data feasibility assessed; fresh V2 field/timing/coverage audit remains.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="d02"></a> **D02** — `VALIDATED` — Audit available historical BTC L2/trades, contexts/funding, mark/oracle, position snapshots/realized liquidation labels.
+  - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [data feasibility](DATA_FEASIBILITY.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
 
 - [ ] <a id="d03"></a> **D03** — `IN_PROGRESS` — Begin permitted read-only prospective collection of aggregate position observations, L2, trades, contexts and funding; add monitoring and versioned manifests.
   - **Evidence / decision:** [coverage pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/status.json). Trades/contexts collection exists; L2/aggregate positions are not complete and no collection expansion is authorized here.

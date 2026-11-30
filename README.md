@@ -2,7 +2,7 @@
 
 PopAgent tests whether combining predictive experts, adapting their weights, and preserving specialist knowledge improves decisions in perpetual-futures markets. The target is a modular research system with causal evaluation, a reconciled derivatives ledger, joint portfolio allocation and independent risk controls.
 
-**Status: November 30, 2026.** Free-data pilots and an independent Hyperliquid collector exist. V2 contracts, timing rules, offline mode guards and manifests now pass foundation tests; the integrated simulator and learning experiments are next. Pilot results have **not established a robust trading advantage** and do not test the full PopAgent learning mechanism.
+**Status: November 30, 2026.** Free-data pilots and an independent Hyperliquid collector exist. V2 foundation and the single-asset offline simulator now pass engineering checks (40 tests and two identical tiny BTC replays). Learning studies and broader data/portfolio gates remain open. Pilot results have **not established a robust trading advantage** and do not test the full PopAgent learning mechanism.
 
 **Canonical plan:** [V2.2 master roadmap](docs/v2/MASTER_ROADMAP.md) · [All task checkboxes and evidence](docs/v2/PROGRESS.md) · [Acceptance gates and data readiness](docs/v2/GATES.md). V2.2 supersedes the earlier phase ordering. Historical reports and frozen protocols remain intact.
 
@@ -13,7 +13,7 @@ PopAgent tests whether combining predictive experts, adapting their weights, and
 | Historical pilots | Matched price/funding/flow comparison, BTC/ETH/SOL replication and liquidation feasibility reports published; evidence and limitations below. |
 | Hyperliquid | Public collection active at the local read-only check, **16:31 UTC / 11:31 a.m. EST on November 30**. Last published checkpoint: **15:39 UTC**, zero usable complete flow hours, zero forward predictions and zero simulated trades. Raw incoming trades do not establish usable training coverage. |
 | Binance | Frozen runner exists; access returned HTTP 451 earlier. Automation **paused**. **Wait for the user's explicit permission before any Binance access or resume; VPN/connectivity availability is not permission.** |
-| V2 implementation | Isolated `trading_agents/v2/` foundation implemented on `codex/v2-foundation-2026-11-30`: 28 V2 tests and 21 migration tests pass. No whole milestone or capacity tier is certified yet. |
+| V2 implementation | Isolated `trading_agents/v2/` foundation implemented on `codex/v2-foundation-2026-11-30`: 40 V2 tests pass, with scoped G1 single-asset replay acceptance. No scientific or scale promotion is claimed. |
 | Integration | [PR #4](https://github.com/HowardLiYH/PopAgent/pull/4) and [PR #5](https://github.com/HowardLiYH/PopAgent/pull/5) are open drafts. #5 is stacked on #4's branch. Documentation on `main` does not mean pilot code is merged. |
 | Cost and operation | Pilot external data/API/cloud spend: $0. Local compute/storage and existing Codex capacity are still resources. Preserve the existing 5 GB collection cap; the health-check schedule was cancelled at the user’s request; no new paid source or order execution is enabled. |
 
@@ -53,7 +53,7 @@ Check a box only when its scoped acceptance evidence is recorded in [PROGRESS](d
 - [x] **F09 — Separate experiment identities:** disabled engineering/development/confirmation/shadow reservations and unchanged frozen-pilot references.
 - [x] **F02–F06 / F08 — V2 foundation:** immutable contracts, offline modes, target/timing rules, manifests, CI and runtime separation. [Validation](docs/v2/FOUNDATION_VALIDATION.md).
 - [ ] **M0 — Foundation audit:** review and map existing components; isolate legacy behavior; add typed contracts, target/timing rules, manifests and replay/shadow guards. **G0**.
-- [ ] **M1 — Tiny reliable BTC replay:** cash and one price policy; golden accounting, conservative fills, risk/OMS and two reproducible reconciled runs. **G1**.
+- [x] **M1 — Tiny reliable BTC replay (scoped engineering):** cash and one price policy; golden accounting, conservative fills, risk/OMS and two reproducible reconciled runs. **G1**; [validation and limitations](docs/v2/M1_SIMULATOR_VALIDATION.md).
 - [ ] **M2 — Miniature PopAgent:** BTC, two domains × two distinct compatible experts, conventional aggregation and the complete decision-to-feedback loop. **G2**.
 - [ ] **M3 — Synthetic mechanism benchmark:** recurring regimes, delayed feedback, known controls and paired seeds. Can start after M0 contracts, before M1 finishes. **G3**.
 - [ ] **M4 — Core learning experiment:** matched flat, contextual and structurally constrained hierarchical aggregation; predictive and financial endpoints kept distinct. **G4**.
@@ -70,9 +70,9 @@ Check a box only when its scoped acceptance evidence is recorded in [PROGRESS](d
 
 ### Next acceptance milestones and procedure
 
-**Foundation complete: F02–F06/F08. Active continuation: audited local fixture, M1 simulator and independent synthetic/data/capacity work.** PR-00 audit/migration preparation is in [draft PR #6](https://github.com/HowardLiYH/PopAgent/pull/6); the map does not mean components have been ported. F07 remains open for approved integration, while F08 runtime checks now pass. No pilot PR was merged.
+**Foundation and scoped M1 engineering complete on [draft PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). Active continuation: reduced expert runtime, synthetic controls and data/capacity work.** PR-00 audit/migration preparation is in [draft PR #6](https://github.com/HowardLiYH/PopAgent/pull/6); the map does not mean components have been ported. F07 remains open for approved integration, while F08 runtime checks now pass. No pilot PR was merged.
 
-The next two acceptance milestones are **M0/G0**, then **M1/G1**. Proceed through contracts/guards, a reproducible fixture, full quantity-based ledger, causal replay, deterministic risk and simulated OMS. G1 requires accounting and timing correctness, not positive returns. Keep the minimal BTC configuration runnable as the system grows.
+Scoped G0/G1 engineering evidence is available; F07 integration remains open. The next acceptance milestones are **M2/G2** and **M3/G3**. Proceed through contracts/guards, a reproducible fixture, full quantity-based ledger, causal replay, deterministic risk and simulated OMS. G1 requires accounting and timing correctness, not positive returns. Keep the minimal BTC configuration runnable as the system grows.
 
 After M0, synthetic work can proceed independently. M2 connects four genuinely distinct experts across two domains; M4 compares learning mechanisms as soon as M2/M3 are ready. M7 develops the joint portfolio early, with G7 required before definitive joint financial claims.
 
@@ -104,7 +104,7 @@ After M0, synthetic work can proceed independently. M2 connects four genuinely d
 - **Frozen full Hyperliquid candidate:** still needs 5,000 **usable matched** training rows plus verified funding/settlement reference evidence. From-scratch hourly flow takes about 208 days before warm-up, gaps and fitting cutoffs. Keep the full three-forecast candidate inactive until its original gates pass.
 - **Development baseline:** the existing 3,000-row, two-forecast diagnostic is a separate exploratory experiment. A new simpler prospective trial needs its own frozen protocol and journal.
 - **Liquidation claims:** sparse maps and missing cutoff/event evidence block predictive claims. M4/M5, independent options work and M7 can continue.
-- **V2 financial evidence:** integrated contracts, accounting, causal replay and risk/OMS gates remain incomplete. Existing independent asset tests do not validate a joint portfolio.
+- **V2 financial evidence:** single-asset engineering invariants pass; the tiny sparse fixture has no mature four-hour outcomes or historical settlement oracle. Eligible market samples and joint portfolio validation remain incomplete.
 
 ## Completed pilot work and what it established
 

@@ -297,6 +297,8 @@ class AccountState(Contract):
 
 
 class RiskDecision(Contract):
+    max_gross_fraction: Probability
+    target_sha256: Digest
     decision_id: Name
     asof_ms: Millis
     approved: bool
