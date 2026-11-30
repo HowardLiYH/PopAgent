@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **56 tasks validated; 70 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
+**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **63 tasks validated; 63 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
 
 ## How to read and maintain this register
 
@@ -32,7 +32,7 @@ Existing working changes to the Binance runtime status and daily journal are out
 3. **M1 / F10–F18:** fixture → ledger/golden tests → causal replay → risk/OMS → two-run tiny BTC acceptance. Reach G0 then G1; no profitability requirement.
 4. **Parallel when prerequisites hold:** D0 source/retention planning and GS measurement, M3 synthetic controls, then M2 four-expert slice. Begin M7 on stable M2 interfaces; do not delay M4 for liquidation/options or multi-asset completion.
 
-**Active continuation:** Foundation, local fixture and scoped G1 engineering validation complete on [PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). M2/G2 and M3/G3 now have scoped acceptance. M4 core comparison is complete with no hierarchy promotion; longer utility remains open. Continue M5, M7 and data/systems tasks; Binance is authorized and working.
+**Active continuation:** Foundation, local fixture and scoped G1 engineering validation complete on [PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). M2/G2 and M3/G3 now have scoped acceptance. M4 core comparison is complete with no hierarchy promotion; longer utility remains open. M5 synthetic comparisons are complete without promotion; real confirmation remains open. Continue longer M7 utility, integration and data/systems tasks; Binance is authorized and working.
 
 **Named blockers:** BINANCE_PERMISSION resolved for current work: explicit user permission and HTTP 200 public probes; frozen source/state verified, successful 4,572-observation manual refresh at 21:20 UTC; existing hourly schedule configured ACTIVE but automatic execution after resumption not yet verified; four missed decisions retained; HL_MARK_SAMPLE (insufficient Hyperliquid marks; separate cached Binance marks found locally and eligible only for exploratory work); FULL_FLOW_SAMPLE (frozen 5,000 usable-row rule unmet); SETTLEMENT_REFERENCE (historical mark/oracle/funding evidence incomplete); LIQUIDATION_TIMING (sparse maps and unverified availability/events); UNREGISTERED_STUDIES (new protocols/thresholds required before scientific tests). These block the affected experiments only.
 
@@ -292,41 +292,41 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 **Dependency:** M4 strongest validated aggregator, which may be flat; synthetic recurrence can proceed independently. **Owner:** Codex; draft PR #7.
 
-- [ ] <a id="l50"></a> **L50** — `IN_PROGRESS` — Establish the strongest M4 aggregator as the common base; run the same experiments even if that base is flat.
-  - **Evidence / decision:** [M5 predeclared protocol](M5_CONTINUAL_PROTOCOL.md) and [verified prior-art map](NOVELTY_CHECKPOINT.md), Stage 10 / PR #7. Fixed-share common baseline; separate routing memory, actual parameter adaptation and future-validated transfer. No M5 outcomes yet.
-  - **Next:** Implement and validate the declared controls before evaluating fresh seeds; promote components independently only if frozen criteria pass.
+- [x] <a id="l50"></a> **L50** — `VALIDATED` — Establish the strongest M4 aggregator as the common base; run the same experiments even if that base is flat.
+  - **Evidence / decision:** [M5 completed synthetic report](M5_CONTINUAL_LEARNING_REPORT.md), Stage 13 / PR #7; 192 predeclared cases, paired uncertainty, 16 deterministic repeats and complete log audit. No component meets all promotion criteria; negative findings retained.
+  - **Next:** Retain simple controls; real-market confirmation requires a separately justified untouched recurrence sample.
 
-- [ ] <a id="l51"></a> **L51** — `IN_PROGRESS` — Implement contextual competence memory with shrinkage, past-only context representation, cold-start/fallback and versioned evidence.
-  - **Evidence / decision:** [M5 foundation validation](M5_FOUNDATION_VALIDATION.md), Stage 11 / PR #7; 87 offline tests including maturity/version/loss checks, shadow separation, archive budgets and checkpoint identity. Frozen-model implementation only.
-  - **Next:** Run the predeclared component controls; scientific promotion remains unearned.
+- [x] <a id="l51"></a> **L51** — `VALIDATED` — Implement contextual competence memory with shrinkage, past-only context representation, cold-start/fallback and versioned evidence.
+  - **Evidence / decision:** [M5 completed synthetic report](M5_CONTINUAL_LEARNING_REPORT.md), Stage 13 / PR #7; 192 predeclared cases, paired uncertainty, 16 deterministic repeats and complete log audit. No component meets all promotion criteria; negative findings retained.
+  - **Next:** Retain simple controls; real-market confirmation requires a separately justified untouched recurrence sample.
 
-- [ ] <a id="l52"></a> **L52** — `IN_PROGRESS` — Implement reversible dormancy/archive preserving checkpoints and historical evidence.
-  - **Evidence / decision:** [M5 foundation validation](M5_FOUNDATION_VALIDATION.md), Stage 11 / PR #7; 87 offline tests including maturity/version/loss checks, shadow separation, archive budgets and checkpoint identity. Frozen-model implementation only.
-  - **Next:** Run the predeclared component controls; scientific promotion remains unearned.
+- [x] <a id="l52"></a> **L52** — `VALIDATED` — Implement reversible dormancy/archive preserving checkpoints and historical evidence.
+  - **Evidence / decision:** [M5 completed synthetic report](M5_CONTINUAL_LEARNING_REPORT.md), Stage 13 / PR #7; 192 predeclared cases, paired uncertainty, 16 deterministic repeats and complete log audit. No component meets all promotion criteria; negative findings retained.
+  - **Next:** Retain simple controls; real-market confirmation requires a separately justified untouched recurrence sample.
 
-- [ ] <a id="l53"></a> **L53** — `IN_PROGRESS` — Add a separate model-update experiment with common refit/online update schedules, frozen experts, ordinary rolling refits and optional replay/regularization/checkpoint restoration.
-  - **Evidence / decision:** [M5 runner validation](M5_RUNNER_VALIDATION.md), Stage 12 / PR #7; 94 tests, development seeds only, protected and future-label invariance. Published primary protocol remains fixed.
-  - **Next:** Evaluate all predeclared fresh seeds and archive paired comparisons; no promotion before the complete results.
+- [x] <a id="l53"></a> **L53** — `VALIDATED` — Add a separate model-update experiment with common refit/online update schedules, frozen experts, ordinary rolling refits and optional replay/regularization/checkpoint restoration.
+  - **Evidence / decision:** [M5 completed synthetic report](M5_CONTINUAL_LEARNING_REPORT.md), Stage 13 / PR #7; 192 predeclared cases, paired uncertainty, 16 deterministic repeats and complete log audit. No component meets all promotion criteria; negative findings retained.
+  - **Next:** Retain simple controls; real-market confirmation requires a separately justified untouched recurrence sample.
 
-- [ ] <a id="l54"></a> **L54** — `IN_PROGRESS` — Define no-transfer, unconditional transfer and hierarchical partial pooling controls.
-  - **Evidence / decision:** [M5 runner validation](M5_RUNNER_VALIDATION.md), Stage 12 / PR #7; 94 tests, development seeds only, protected and future-label invariance. Published primary protocol remains fixed.
-  - **Next:** Evaluate all predeclared fresh seeds and archive paired comparisons; no promotion before the complete results.
+- [x] <a id="l54"></a> **L54** — `VALIDATED` — Define no-transfer, unconditional transfer and hierarchical partial pooling controls.
+  - **Evidence / decision:** [M5 completed synthetic report](M5_CONTINUAL_LEARNING_REPORT.md), Stage 13 / PR #7; 192 predeclared cases, paired uncertainty, 16 deterministic repeats and complete log audit. No component meets all promotion criteria; negative findings retained.
+  - **Next:** Retain simple controls; real-market confirmation requires a separately justified untouched recurrence sample.
 
-- [ ] <a id="l55"></a> **L55** — `IN_PROGRESS` — Compare memory alone, archive alone, transfer alone and justified combinations with component-matched baselines.
-  - **Evidence / decision:** [M5 runner validation](M5_RUNNER_VALIDATION.md), Stage 12 / PR #7; 94 tests, development seeds only, protected and future-label invariance. Published primary protocol remains fixed.
-  - **Next:** Evaluate all predeclared fresh seeds and archive paired comparisons; no promotion before the complete results.
+- [x] <a id="l55"></a> **L55** — `VALIDATED` — Compare memory alone, archive alone, transfer alone and justified combinations with component-matched baselines.
+  - **Evidence / decision:** [M5 completed synthetic report](M5_CONTINUAL_LEARNING_REPORT.md), Stage 13 / PR #7; 192 predeclared cases, paired uncertainty, 16 deterministic repeats and complete log audit. No component meets all promotion criteria; negative findings retained.
+  - **Next:** Retain simple controls; real-market confirmation requires a separately justified untouched recurrence sample.
 
 - [ ] <a id="l56"></a> **L56** — `IN_PROGRESS` — Run primary synthetic recurrence tests, then frozen BTC walk-forward confirmation where enough independent recurring episodes exist.
-  - **Evidence / decision:** [M5 runner validation](M5_RUNNER_VALIDATION.md), Stage 12 / PR #7; 94 tests, development seeds only, protected and future-label invariance. Published primary protocol remains fixed.
-  - **Next:** Evaluate all predeclared fresh seeds and archive paired comparisons; no promotion before the complete results.
+  - **Evidence / decision:** [M5 report](M5_CONTINUAL_LEARNING_REPORT.md): primary synthetic studies complete, real BTC recurrence confirmation unavailable. Examined historical windows are not untouched evidence.
+  - **Next:** Freeze a separate eligible confirmation protocol/sample; do not infer market recurrence from synthetic gains.
 
-- [ ] <a id="l57"></a> **L57** — `TODO` — Add optional bounded candidate admission/retirement experiment only after a fixed registry comparison.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="l57"></a> **L57** — `DEFERRED` — Add optional bounded candidate admission/retirement experiment only after a fixed registry comparison.
+  - **Evidence / decision:** Optional dynamic candidates deferred after fixed-library comparisons; no M5 component is promoted.
+  - **Next:** Revisit only under a separate bounded protocol with evidence justifying added complexity.
 
-- [ ] <a id="l58"></a> **L58** — `IN_PROGRESS` — Literature/novelty checkpoint: map the final mechanism to fixed-share/expert tracking, contextual mixtures, continual learning, replay, modular networks, quality diversity and transfer.
-  - **Evidence / decision:** [M5 predeclared protocol](M5_CONTINUAL_PROTOCOL.md) and [verified prior-art map](NOVELTY_CHECKPOINT.md), Stage 10 / PR #7. Fixed-share common baseline; separate routing memory, actual parameter adaptation and future-validated transfer. No M5 outcomes yet.
-  - **Next:** Implement and validate the declared controls before evaluating fresh seeds; promote components independently only if frozen criteria pass.
+- [x] <a id="l58"></a> **L58** — `VALIDATED` — Literature/novelty checkpoint: map the final mechanism to fixed-share/expert tracking, contextual mixtures, continual learning, replay, modular networks, quality diversity and transfer.
+  - **Evidence / decision:** [M5 completed synthetic report](M5_CONTINUAL_LEARNING_REPORT.md), Stage 13 / PR #7; 192 predeclared cases, paired uncertainty, 16 deterministic repeats and complete log audit. No component meets all promotion criteria; negative findings retained.
+  - **Next:** Retain simple controls; real-market confirmation requires a separately justified untouched recurrence sample.
 
 <a id="d0"></a>
 

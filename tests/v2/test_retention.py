@@ -164,3 +164,30 @@ def test_routing_budget_observed_feedback_and_deterministic_replay():
             assert np.max(active[128:].sum(axis=1)) <= 3
             assert np.max(observed[128:].sum(axis=1)) <= 4
             assert metrics["test_observations"] <= 384 * 4
+
+
+def test_bootstrap_analysis_is_invariant_to_json_key_sorting():
+    from tools.v2.run_continual import analysis
+    from trading_agents.v2.provenance import canonical
+
+    rows = []
+    names = ("frozen", "rolling", "replay", "bank")
+    for family in ("stationary", "aba", "abc", "no_context"):
+        for seed in (31, 32, 33):
+            rows.append(
+                {
+                    "seed": seed,
+                    "family": family,
+                    "metrics": {
+                        name: {
+                            "mse": (j + 1) * seed / 100,
+                            "post_return_mse": (j + 1) / seed,
+                            "cpu_seconds": 0.1,
+                        }
+                        for j, name in enumerate(names)
+                    },
+                }
+            )
+    first = analysis("parameters", rows)
+    second = analysis("parameters", json.loads(canonical(rows)))
+    assert canonical(first) == canonical(second)

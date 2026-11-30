@@ -129,8 +129,12 @@ def analysis(study, rows):
         )
         worsened = any(
             r["paired_95_percent_interval"] is not None
-            and r["paired_95_percent_interval"][0] > 0
-            for r in required
+            and r["paired_95_percent_interval"][0] > bound
+            for r, bound in (
+                [(r, 0.0) for r in required]
+                + [(r, 0.01) for r in protected]
+                + ([(full_registry, 0.01)] if full_registry is not None else [])
+            )
         )
         decisions.append(
             {
@@ -158,7 +162,25 @@ def analysis(study, rows):
         study
     ]
     for family in STUDIES[study][1]:
-        for method in rows[0]["metrics"]:
+        # Preserve the declared order across canonical JSON (which sorts keys).
+        methods = {
+            "routing": (
+                "fixed_share",
+                "rolling",
+                "discounted",
+                "contextual",
+                "memory",
+                "fixed",
+                "pruned",
+                "random",
+                "round_robin",
+                "archive",
+                "memory_archive",
+            ),
+            "parameters": ("frozen", "rolling", "replay", "bank"),
+            "transfer": ("none", "copy", "pool", "gated"),
+        }[study]
+        for method in methods:
             comparisons.append(contrast(rows, (family,), "mse", method, reference, rng))
     return comparisons, decisions
 
