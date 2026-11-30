@@ -2,7 +2,7 @@
 
 PopAgent tests whether combining predictive experts, adapting their weights, and preserving specialist knowledge improves decisions in perpetual-futures markets. The target is a modular research system with causal evaluation, a reconciled derivatives ledger, joint portfolio allocation and independent risk controls.
 
-**Status: November 30, 2026.** Free-data pilots and an independent Hyperliquid collector exist. V2 foundation and the single-asset offline simulator now pass engineering checks (40 tests and two identical tiny BTC replays). Learning studies and broader data/portfolio gates remain open. Pilot results have **not established a robust trading advantage** and do not test the full PopAgent learning mechanism.
+**Status: November 30, 2026.** Free-data pilots and an independent Hyperliquid collector exist. V2 foundation and the single-asset offline simulator now pass engineering checks (40 tests and two identical tiny BTC replays). Synthetic controls now include 240 cases; cached-market and broader portfolio/learning gates remain open. Pilot results have **not established a robust trading advantage** and do not test the full PopAgent learning mechanism.
 
 **Canonical plan:** [V2.2 master roadmap](docs/v2/MASTER_ROADMAP.md) · [All task checkboxes and evidence](docs/v2/PROGRESS.md) · [Acceptance gates and data readiness](docs/v2/GATES.md). V2.2 supersedes the earlier phase ordering. Historical reports and frozen protocols remain intact.
 
@@ -13,7 +13,7 @@ PopAgent tests whether combining predictive experts, adapting their weights, and
 | Historical pilots | Matched price/funding/flow comparison, BTC/ETH/SOL replication and liquidation feasibility reports published; evidence and limitations below. |
 | Hyperliquid | Public collection active at the local read-only check, **16:31 UTC / 11:31 a.m. EST on November 30**. Last published checkpoint: **15:39 UTC**, zero usable complete flow hours, zero forward predictions and zero simulated trades. Raw incoming trades do not establish usable training coverage. |
 | Binance | Frozen runner exists; access returned HTTP 451 earlier. Automation **paused**. **Wait for the user's explicit permission before any Binance access or resume; VPN/connectivity availability is not permission.** |
-| V2 implementation | Isolated `trading_agents/v2/` foundation implemented on `codex/v2-foundation-2026-11-30`: 40 V2 tests pass, with scoped G1 single-asset replay acceptance. No scientific or scale promotion is claimed. |
+| V2 implementation | Isolated `trading_agents/v2/` foundation implemented on `codex/v2-foundation-2026-11-30`: 53 V2 tests pass, with scoped G1 replay and G3 synthetic-control acceptance. No scientific or scale promotion is claimed. |
 | Integration | [PR #4](https://github.com/HowardLiYH/PopAgent/pull/4) and [PR #5](https://github.com/HowardLiYH/PopAgent/pull/5) are open drafts. #5 is stacked on #4's branch. Documentation on `main` does not mean pilot code is merged. |
 | Cost and operation | Pilot external data/API/cloud spend: $0. Local compute/storage and existing Codex capacity are still resources. Preserve the existing 5 GB collection cap; the health-check schedule was cancelled at the user’s request; no new paid source or order execution is enabled. |
 
@@ -55,7 +55,7 @@ Check a box only when its scoped acceptance evidence is recorded in [PROGRESS](d
 - [ ] **M0 — Foundation audit:** review and map existing components; isolate legacy behavior; add typed contracts, target/timing rules, manifests and replay/shadow guards. **G0**.
 - [x] **M1 — Tiny reliable BTC replay (scoped engineering):** cash and one price policy; golden accounting, conservative fills, risk/OMS and two reproducible reconciled runs. **G1**; [validation and limitations](docs/v2/M1_SIMULATOR_VALIDATION.md).
 - [ ] **M2 — Miniature PopAgent:** BTC, two domains × two distinct compatible experts, conventional aggregation and the complete decision-to-feedback loop. **G2**.
-- [ ] **M3 — Synthetic mechanism benchmark:** recurring regimes, delayed feedback, known controls and paired seeds. Can start after M0 contracts, before M1 finishes. **G3**.
+- [x] **M3 — Synthetic mechanism benchmark:** recurring regimes, delayed feedback, known controls and paired seeds. 240 declared control/sensitivity cases; [results](docs/v2/M3_SYNTHETIC_REPORT.md). **G3 engineering/control pass; synthetic only.**
 - [ ] **M4 — Core learning experiment:** matched flat, contextual and structurally constrained hierarchical aggregation; predictive and financial endpoints kept distinct. **G4**.
 - [ ] **M5 — Continual specialization:** competence memory, reversible archive and compatible transfer with independent ablations and recurrence tests. **G5**.
 - [ ] **D0 — Independent data feasibility:** dataset-specific coverage, availability, licensing, retention and cost decisions. **GD**.

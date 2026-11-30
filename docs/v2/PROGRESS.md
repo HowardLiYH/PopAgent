@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **26 tasks validated; 100 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
+**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **33 tasks validated; 93 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
 
 ## How to read and maintain this register
 
@@ -34,7 +34,7 @@ Existing working changes to the Binance runtime status and daily journal are out
 
 **Active continuation:** Foundation, local fixture and scoped G1 engineering validation complete on [PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). Next: eligible reduced expert runtime, synthetic studies and data/capacity work; Binance remains permission-gated.
 
-**Named blockers:** BINANCE_PERMISSION (no Binance network access or resume until explicit permission); REAL_MARK_SAMPLE (insufficient eligible historical marks); FULL_FLOW_SAMPLE (frozen 5,000 usable-row rule unmet); SETTLEMENT_REFERENCE (historical mark/oracle/funding evidence incomplete); LIQUIDATION_TIMING (sparse maps and unverified availability/events); UNREGISTERED_STUDIES (new protocols/thresholds required before scientific tests). These block the affected experiments only.
+**Named blockers:** BINANCE_PERMISSION (no Binance network access or resume until explicit permission); HL_MARK_SAMPLE (insufficient Hyperliquid marks; separate cached Binance marks found locally and eligible only for exploratory work); FULL_FLOW_SAMPLE (frozen 5,000 usable-row rule unmet); SETTLEMENT_REFERENCE (historical mark/oracle/funding evidence incomplete); LIQUIDATION_TIMING (sparse maps and unverified availability/events); UNREGISTERED_STUDIES (new protocols/thresholds required before scientific tests). These block the affected experiments only.
 
 **Earlier documentation handoff (before this audit):** root README replaces the old phases with V2.2 milestones, five tracks and capacity targets; this register and GATES add evidence/decisions; MASTER_ROADMAP preserves the supplied plan; the dated JSON preserves inspected state; AGENTS records checklist and Binance rules. This is a separate documentation commit. The next implementation PR is PR-00, not an automatic continuation into a new mechanism or collector.
 
@@ -190,9 +190,9 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
   - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
 
-- [ ] <a id="l20"></a> **L20** — `IN_PROGRESS` — Implement equal-weight, training-selected best fixed expert, exponential weighting/Hedge and fixed-share baseline; add rolling/discounted weights.
-  - **Evidence / decision:** [matched pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE2_RESULTS.md). Equal/fixed-share pilot baselines exist; full V2 baseline suite and independent numerical reference remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="l20"></a> **L20** — `VALIDATED` — Implement equal-weight, training-selected best fixed expert, exponential weighting/Hedge and fixed-share baseline; add rolling/discounted weights.
+  - **Owner / evidence:** Codex; [M3 report](M3_SYNTHETIC_REPORT.md), 96 control + 144 sweep cases, frozen protocols/seeds, paired intervals and 53 offline tests.
+  - **Decision / next:** Synthetic mechanism controls only; no market-alpha or hierarchy promotion. Continue separately registered real-data and structural comparisons.
 
 - [ ] <a id="f24"></a> **F24** — `IN_PROGRESS` — Add simple shared single-asset mean-variance/turnover-cost optimizer or fixed signed sizing rule, with identical risk/execution for all comparisons.
   - **Evidence / decision:** [matched pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE2_RESULTS.md). Shared pilot signed sizing exists; V2 optimizer/risk interface and funding double-count audit remain.
@@ -224,29 +224,29 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 **Dependency:** M0 contracts; does not wait for M1 or market data. **Owner:** Unassigned until execution is assigned.
 
-- [ ] <a id="l30"></a> **L30** — `TODO` — Define synthetic task generator: latent regimes A/B/A, recurring but noisy observable context, specialist competence by regime, shared noise, redundant specialists, gradual and abrupt shifts, rare regimes, novel unseen regime and missing experts.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="l30"></a> **L30** — `VALIDATED` — Define synthetic task generator: latent regimes A/B/A, recurring but noisy observable context, specialist competence by regime, shared noise, redundant specialists, gradual and abrupt shifts, rare regimes, novel unseen regime and missing experts.
+  - **Owner / evidence:** Codex; [M3 report](M3_SYNTHETIC_REPORT.md), 96 control + 144 sweep cases, frozen protocols/seeds, paired intervals and 53 offline tests.
+  - **Decision / next:** Synthetic mechanism controls only; no market-alpha or hierarchy promotion. Continue separately registered real-data and structural comparisons.
 
-- [ ] <a id="l31"></a> **L31** — `TODO` — Use a simple shared target (e.g.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="l31"></a> **L31** — `VALIDATED` — Use a simple shared target (e.g.
+  - **Owner / evidence:** Codex; [M3 report](M3_SYNTHETIC_REPORT.md), 96 control + 144 sweep cases, frozen protocols/seeds, paired intervals and 53 offline tests.
+  - **Decision / next:** Synthetic mechanism controls only; no market-alpha or hierarchy promotion. Continue separately registered real-data and structural comparisons.
 
-- [ ] <a id="l32"></a> **L32** — `TODO` — Implement an independent benchmark runner using the same expert/aggregator/outcome contracts as real BTC.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="l32"></a> **L32** — `VALIDATED` — Implement an independent benchmark runner using the same expert/aggregator/outcome contracts as real BTC.
+  - **Owner / evidence:** Codex; [M3 report](M3_SYNTHETIC_REPORT.md), 96 control + 144 sweep cases, frozen protocols/seeds, paired intervals and 53 offline tests.
+  - **Decision / next:** Synthetic mechanism controls only; no market-alpha or hierarchy promotion. Continue separately registered real-data and structural comparisons.
 
-- [ ] <a id="l33"></a> **L33** — `TODO` — Evaluate equal weights, best fixed expert, Hedge, fixed-share, rolling/discounted weights and flat contextual gate.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="l33"></a> **L33** — `VALIDATED` — Evaluate equal weights, best fixed expert, Hedge, fixed-share, rolling/discounted weights and flat contextual gate.
+  - **Owner / evidence:** Codex; [M3 report](M3_SYNTHETIC_REPORT.md), 96 control + 144 sweep cases, frozen protocols/seeds, paired intervals and 53 offline tests.
+  - **Decision / next:** Synthetic mechanism controls only; no market-alpha or hierarchy promotion. Continue separately registered real-data and structural comparisons.
 
-- [ ] <a id="l34"></a> **L34** — `TODO` — Define primary synthetic outcome (e.g.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="l34"></a> **L34** — `VALIDATED` — Define primary synthetic outcome (e.g.
+  - **Owner / evidence:** Codex; [M3 report](M3_SYNTHETIC_REPORT.md), 96 control + 144 sweep cases, frozen protocols/seeds, paired intervals and 53 offline tests.
+  - **Decision / next:** Synthetic mechanism controls only; no market-alpha or hierarchy promotion. Continue separately registered real-data and structural comparisons.
 
-- [ ] <a id="l35"></a> **L35** — `TODO` — Build invariance tests (normalized weights, no future labels, missing masks, deterministic seeds, extreme losses, no-context cases); publish generator code and all seeds/configurations.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="l35"></a> **L35** — `VALIDATED` — Build invariance tests (normalized weights, no future labels, missing masks, deterministic seeds, extreme losses, no-context cases); publish generator code and all seeds/configurations.
+  - **Owner / evidence:** Codex; [M3 report](M3_SYNTHETIC_REPORT.md), 96 control + 144 sweep cases, frozen protocols/seeds, paired intervals and 53 offline tests.
+  - **Decision / next:** Synthetic mechanism controls only; no market-alpha or hierarchy promotion. Continue separately registered real-data and structural comparisons.
 
 <a id="m4"></a>
 
