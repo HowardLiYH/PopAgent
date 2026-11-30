@@ -1,0 +1,262 @@
+[
+  {
+    "date": "2025-12-15",
+    "rows": 198684,
+    "columns": [
+      "user",
+      "market",
+      "size",
+      "notional",
+      "entry_price",
+      "liquidation_price",
+      "leverage_type",
+      "leverage",
+      "funding_pnl",
+      "account_value",
+      "account_mode"
+    ],
+    "metadata_keys": [],
+    "explicit_time_columns": [],
+    "duplicate_user_market": 0
+  },
+  {
+    "date": "2026-01-01",
+    "rows": 202493,
+    "columns": [
+      "user",
+      "market",
+      "size",
+      "notional",
+      "entry_price",
+      "liquidation_price",
+      "leverage_type",
+      "leverage",
+      "funding_pnl",
+      "account_value",
+      "account_mode"
+    ],
+    "metadata_keys": [],
+    "explicit_time_columns": [],
+    "duplicate_user_market": 0
+  },
+  {
+    "date": "2026-02-01",
+    "rows": 198295,
+    "columns": [
+      "user",
+      "market",
+      "size",
+      "notional",
+      "entry_price",
+      "liquidation_price",
+      "leverage_type",
+      "leverage",
+      "funding_pnl",
+      "account_value",
+      "account_mode"
+    ],
+    "metadata_keys": [],
+    "explicit_time_columns": [],
+    "duplicate_user_market": 0
+  },
+  {
+    "date": "2026-03-01",
+    "rows": 210244,
+    "columns": [
+      "user",
+      "market",
+      "size",
+      "notional",
+      "entry_price",
+      "liquidation_price",
+      "leverage_type",
+      "leverage",
+      "funding_pnl",
+      "account_value",
+      "account_mode"
+    ],
+    "metadata_keys": [],
+    "explicit_time_columns": [],
+    "duplicate_user_market": 0
+  },
+  {
+    "date": "2026-04-01",
+    "rows": 235542,
+    "columns": [
+      "user",
+      "market",
+      "size",
+      "notional",
+      "entry_price",
+      "liquidation_price",
+      "leverage_type",
+      "leverage",
+      "funding_pnl",
+      "account_value",
+      "account_mode"
+    ],
+    "metadata_keys": [],
+    "explicit_time_columns": [],
+    "duplicate_user_market": 0
+  },
+  {
+    "date": "2026-05-01",
+    "rows": 263255,
+    "columns": [
+      "user",
+      "market",
+      "size",
+      "notional",
+      "entry_price",
+      "liquidation_price",
+      "leverage_type",
+      "leverage",
+      "funding_pnl",
+      "account_value",
+      "account_mode"
+    ],
+    "metadata_keys": [],
+    "explicit_time_columns": [],
+    "duplicate_user_market": 0
+  },
+  {
+    "date": "2026-06-01",
+    "rows": 292651,
+    "columns": [
+      "user",
+      "market",
+      "size",
+      "notional",
+      "entry_price",
+      "liquidation_price",
+      "leverage_type",
+      "leverage",
+      "funding_pnl",
+      "account_value",
+      "account_mode"
+    ],
+    "metadata_keys": [],
+    "explicit_time_columns": [],
+    "duplicate_user_market": 0
+  },
+  {
+    "date": "2026-07-01",
+    "rows": 299773,
+    "columns": [
+      "user",
+      "market",
+      "size",
+      "notional",
+      "entry_price",
+      "liquidation_price",
+      "leverage_type",
+      "leverage",
+      "funding_pnl",
+      "account_value",
+      "account_mode"
+    ],
+    "metadata_keys": [],
+    "explicit_time_columns": [],
+    "duplicate_user_market": 0
+  },
+  {
+    "date": "2026-08-01",
+    "rows": 323113,
+    "columns": [
+      "user",
+      "market",
+      "size",
+      "notional",
+      "entry_price",
+      "liquidation_price",
+      "leverage_type",
+      "leverage",
+      "funding_pnl",
+      "account_value",
+      "account_mode"
+    ],
+    "metadata_keys": [],
+    "explicit_time_columns": [],
+    "duplicate_user_market": 0
+  },
+  {
+    "date": "2026-09-01",
+    "rows": 353681,
+    "columns": [
+      "user",
+      "market",
+      "size",
+      "notional",
+      "entry_price",
+      "liquidation_price",
+      "leverage_type",
+      "leverage",
+      "funding_pnl",
+      "account_value",
+      "account_mode"
+    ],
+    "metadata_keys": [],
+    "explicit_time_columns": [],
+    "duplicate_user_market": 0
+  },
+  {
+    "date": "2026-10-01",
+    "rows": 415662,
+    "columns": [
+      "user",
+      "market",
+      "size",
+      "notional",
+      "entry_price",
+      "liquidation_price",
+      "leverage_type",
+      "leverage",
+      "funding_pnl",
+      "account_value",
+      "account_mode"
+    ],
+    "metadata_keys": [],
+    "explicit_time_columns": [],
+    "duplicate_user_market": 0
+  },
+  {
+    "date": "2026-11-01",
+    "rows": 421780,
+    "columns": [
+      "user",
+      "market",
+      "size",
+      "notional",
+      "entry_price",
+      "liquidation_price",
+      "leverage_type",
+      "leverage",
+      "funding_pnl",
+      "account_value",
+      "account_mode"
+    ],
+    "metadata_keys": [],
+    "explicit_time_columns": [],
+    "duplicate_user_market": 0
+  },
+  {
+    "date": "2026-11-17",
+    "rows": 395022,
+    "columns": [
+      "user",
+      "market",
+      "size",
+      "notional",
+      "entry_price",
+      "liquidation_price",
+      "leverage_type",
+      "leverage",
+      "funding_pnl",
+      "account_value",
+      "account_mode"
+    ],
+    "metadata_keys": [],
+    "explicit_time_columns": [],
+    "duplicate_user_market": 0
+  }
+]

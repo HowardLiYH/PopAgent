@@ -1,5 +1,7 @@
 # PopAgent: Multi-Agent LLM Trading with Adaptive Method Selection
 
+**Free research pilot (November 29, 2026):** the [corrected backtest and reproduction instructions](pilots/free/README.md) use a separate causal ledger and public data. Read the [matched price/funding/flow results](pilots/free/results/STAGE2_RESULTS.md) and [liquidation-data feasibility audit](pilots/free/results/STAGE3_LIQUIDATION.md). The primary research gate did not pass; the pilot does not validate the legacy performance claims or authorize live trading.
+
 ## 🧬 Core Innovation: Agents Learn to SELECT Methods
 
 Unlike fixed-strategy trading systems, **PopAgent** maintains populations of agents that **learn to SELECT** which methods to use from a shared inventory. This creates a meta-learning system where agents discover optimal method combinations through continual learning.

@@ -25,6 +25,10 @@ The archive downloader verifies every ZIP against Binance's published SHA-256 ch
 
 Read `results/STAGE2_RESULTS.md` for the matched experiment and its predeclared gate. Forecast/equity/fill parquet artifacts are regenerated locally under `artifacts/`; compact metrics, manifests and source code are committed. The April–October 2026 extension is new to these local experiments, not a prospective live trial. No OI, order-book, hierarchy, memory or transfer conclusion follows from this study.
 
+For the free liquidation-data audit, run `python pilots/free/liquidation_feasibility.py`. It downloads about 202 MB of the public Hugging Face subset at a pinned revision, verifies provider LFS SHA-256 hashes, and publishes aggregate quality checks and prototype maps. It never requests the billed S3 archive. See `results/STAGE3_LIQUIDATION.md` for coverage, missing thresholds, cutoff limitations and the decision. Public source license: [Hydromancer Reservoir, CC BY 4.0](https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir). Derived map tables credit this provider; wallet-level records remain local.
+
+The final recommendation remains **no spending or full-system escalation**. The primary flow experiment did not pass its gate; the free liquidation subset supports engineering prototypes but does not satisfy the daily-series and historical-cutoff requirements. These are research findings, not instructions to deploy a strategy.
+
 Funding cashflows use realized settlement rates at scheduled boundaries on the pre-rebalance quantity. Millisecond timestamp jitter is rounded only after validation. Hourly mark-open values approximate the settlement mark. Positions are sized against equity after trading costs; all trades, including the final close, pay costs. Equity includes flat periods and the starting value. Drawdown is hourly, not tick-level. No historical fee-tier, queue, market-impact or full liquidation-engine accuracy is claimed.
 
 Data remain local and ignored. Published manifests record URLs, hashes, sizes, checksums and quality checks. No credentials, accounts, paid requests, or user-specific filesystem paths are required by the pilot.
