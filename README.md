@@ -1,590 +1,139 @@
-# PopAgent: Multi-Agent LLM Trading with Adaptive Method Selection
+# PopAgent: Perpetuals Research and Adaptive Expert Selection
 
-## 🧬 Core Innovation: Agents Learn to SELECT Methods
+PopAgent investigates whether combining predictive experts and preserving specialist knowledge can improve decisions in perpetual-futures markets. The current work establishes reliable data, causal evaluation and derivatives accounting before adding adaptive populations, liquidation intelligence or options models.
 
-Unlike fixed-strategy trading systems, **PopAgent** maintains populations of agents that **learn to SELECT** which methods to use from a shared inventory. This creates a meta-learning system where agents discover optimal method combinations through continual learning.
+**Status reviewed: November 30, 2026.** We have completed several free-data research pilots and started independent Hyperliquid collection. The integrated V2 runtime is still under construction. The research evidence has **not** established a robust trading advantage.
 
-```
-┌─────────────────────────────────────────────────────────────────────────┐
-│                    POPAGENT: METHOD SELECTION LEARNING                  │
-├─────────────────────────────────────────────────────────────────────────┤
-│                                                                         │
-│  INVENTORY (15 methods)              AGENT POPULATION (5 agents)       │
-│  ┌─────────────────────┐             ┌───────────────────────────┐     │
-│  │ ☐ RSI               │             │ Agent 1                   │     │
-│  │ ☐ MACD              │◄── selects ─│ Preferences: RSI↑ HMM↑    │     │
-│  │ ☐ BollingerBands    │             │ Picks: [RSI, HMM, Kalman] │     │
-│  │ ☐ HMM_Regime        │             └───────────────────────────┘     │
-│  │ ☐ KalmanFilter      │             ┌───────────────────────────┐     │
-│  │ ☐ WaveletTransform  │◄── selects ─│ Agent 2                   │     │
-│  │ ☐ STL_Decomposition │             │ Preferences: MACD↑ STL↑   │     │
-│  │ ☐ VolatilityClustering           │ Picks: [MACD, STL, Wavelet│     │
-│  │ ☐ ... (more)        │             └───────────────────────────┘     │
-│  └─────────────────────┘                        ...                     │
-│           │                                                             │
-│           ▼                                                             │
-│  ┌─────────────────────────────────────────────────────────────────┐   │
-│  │                    CONTINUAL LEARNING                            │   │
-│  │                                                                  │   │
-│  │  1. Agents select methods → Execute pipeline → Get reward       │   │
-│  │  2. Update preferences: pref[method] += α × (reward - baseline) │   │
-│  │  3. Transfer: Best agent's preferences → Other agents           │   │
-│  │  4. Diversity: Ensure agents don't all select same methods      │   │
-│  └─────────────────────────────────────────────────────────────────┘   │
-│                                                                         │
-└─────────────────────────────────────────────────────────────────────────┘
-```
+## Where we are now
 
----
+| Area | Current state |
+|---|---|
+| Free historical research | Corrected price/funding/flow backtests, BTC/ETH/SOL robustness checks and liquidation-data feasibility audit completed within their declared pilot scope. |
+| Hyperliquid pilot | Public BTC/ETH/SOL trade and asset-context collection active locally at the status check; closed candles and funding refreshed by an hourly supervisor. |
+| Hyperliquid strategy | Full three-component model remains gated. **Zero forward predictions and zero simulated trades at setup.** Tested ledger primitives are present; a production forward execution loop is not activated. |
+| Binance forward experiment | Runner and audit infrastructure built; live requests returned HTTP 451. Its automation is **paused at the user's request** until explicitly resumed. |
+| V2 integration | No `trading_agents/v2/` namespace yet. New validated work lives in isolated `pilots/` modules on the research branches. |
+| Legacy application | Original agent, selector, dashboard and CLI code remains in the repository. Synthetic reward paths and surrogate models still require replacement/isolation. |
+| Budget | External data/API/cloud spending for these pilots: **$0**. No exchange credentials or orders used. Local collection depends on the computer; scheduled supervision uses existing Codex app capacity. |
 
-## 🎯 Why This Is Novel
+This README tracks work across branches. The pilot implementations are published in [PR #4](https://github.com/HowardLiYH/PopAgent/pull/4) and [PR #5](https://github.com/HowardLiYH/PopAgent/pull/5); this status update does not imply that their code has merged into `main`. PR #5 is stacked on the earlier free-pilot branch.
 
-| Traditional Approach | PopAgent Approach |
-|---------------------|-------------------|
-| Fixed agent strategies | Agents SELECT methods dynamically |
-| Learn parameters | Learn WHICH methods to use |
-| Single best agent | Population discovers combinations |
-| Static configurations | Adapts to market conditions |
-| Train-then-deploy | **Online learning** (models update every bar) |
+**Start here:** [Hyperliquid setup and results](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/SETUP_REPORT.md) · [Hyperliquid operating guide](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/README.md) · [Latest published coverage checkpoint](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/status.json)
 
-### Research Contribution
-- **Meta-Learning for Trading**: Agents learn to select strategies, not just tune parameters
-- **Selection Pressure**: Inventory (15) > Selection (3) creates meaningful choices
-- **Preference Transfer**: Knowledge sharing is about WHAT to select
-- **Context-Aware Selection**: Different methods for different market regimes
-- **Online Learning**: Models update after EVERY observation (like real hedge funds)
+The status above is a dated observation. Published checkpoints may lag the live local collector; they are not a hosted monitoring service.
 
----
+## Completed pilot work and what it established
 
-## 🧠 Feature-Aligned Learning (v0.9.8) - The Right Way
+- [x] **Repair the research backtest in a separate implementation.** Added signed-quantity accounting, fees/funding, chronological feature construction, matured labels, matched comparisons and reproducible artifacts. The primary flow-addition evidence gate did not pass. [Matched experiment](https://github.com/HowardLiYH/PopAgent/blob/codex/free-pilot-2026-11-29/pilots/free/results/STAGE2_RESULTS.md).
+- [x] **Check other periods and ETH/SOL.** The original encouraging BTC equal-forecast window reproduced, but broader cross-asset replication failed and results were sensitive to costs/delay. This does not establish a transferable strategy. [Robustness report](https://github.com/HowardLiYH/PopAgent/blob/codex/free-pilot-2026-11-29/pilots/free/equal_robustness/results/FINAL_ROBUSTNESS.md).
+- [x] **Audit free liquidation data before spending.** Thirteen sparse position-snapshot dates supported aggregate-map prototypes. Missing precise cutoff/availability evidence and sparse coverage prevented a credible daily predictive backtest. [Liquidation feasibility](https://github.com/HowardLiYH/PopAgent/blob/codex/free-pilot-2026-11-29/pilots/free/results/STAGE3_LIQUIDATION.md).
+- [x] **Build the frozen Binance forward runner.** Implemented source locks, audit journals, prediction-before-fill ordering and simulated-trade exports. Setup validation recorded 28 passing tests across the relevant pilot suites. The feed was blocked and the automation is now paused; no successful forward performance is claimed. [Setup evidence](https://github.com/HowardLiYH/PopAgent/blob/codex/free-pilot-2026-11-29/pilots/free/forward/results/SETUP_REPORT.md). That report records the original setup schedule; the pause in this README is the later operating status.
+- [x] **Build an independent Hyperliquid feasibility pilot.** Public mainnet/testnet information access succeeded. The initial frozen sample contains 4,987 closed hourly candles and 4,989 funding events per asset, without internal hourly gaps. Continuous public trades/contexts, deduplication, integrity checks and coverage reconciliation are implemented. Sixteen deterministic tests passed. A sampled complete minute matched official trade counts and volumes for all three assets. [Setup evidence](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/SETUP_REPORT.md).
+- [x] **Run an immediate Hyperliquid price/funding diagnostic.** Across 359 matched four-hour decisions per asset in October–November 2026, all tested models had slightly higher mean squared forecast error than predicting zero return. All six adjusted pairwise improvement intervals included zero. [Diagnostic results](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/diagnostic_results.json).
 
-**Key insight: Update frequency should match FEATURE TIMESCALE, not model complexity!**
+The Hyperliquid diagnostic uses a separately declared **3,000-row** training minimum and a **two-forecast** mean. The full candidate still requires **5,000 usable matched rows** and averages price, price-plus-funding, and price-plus-funding-plus-flow forecasts. These are different experiments. Historical diagnostic forecasts are not forward predictions; forecast-error reductions are not investment returns.
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│           FEATURE-ALIGNED LEARNING ARCHITECTURE                 │
-├─────────────────────────────────────────────────────────────────┤
-│                                                                 │
-│  FAST FEATURES (momentum, vol) ─────────► Update: EVERY BAR    │
-│  Model: Any (even XGBoost!)     Why: These change every 4h     │
-│                                                                 │
-│  MEDIUM FEATURES (trend, daily) ────────► Update: EVERY 6 BARS │
-│  Model: Any                     Why: Trend changes daily       │
-│                                                                 │
-│  SLOW FEATURES (regime, corr) ──────────► Update: EVERY 42 BARS│
-│  Model: Any (even simple!)      Why: Regime changes weekly     │
-│                                                                 │
-└─────────────────────────────────────────────────────────────────┘
+## V2 implementation roadmap
+
+The phases below track the implementation plan's dependency order. **Partial** means working pilot components exist but the complete V2 acceptance gate has not passed. Testing assets independently does not constitute a joint portfolio implementation.
+
+| Phase | Status | Implemented or investigated | Remaining acceptance work |
+|---|---|---|---|
+| **0 — Scientific foundation and feasibility** | Partial | Source audit, experiment protocols, data manifests/hashes, free-data coverage checks and evidence gates. | V2 typed contracts, explicit run modes, architecture decision records, legacy CLI isolation and regression fixtures for old failure modes. |
+| **1 — BTC replay and derivatives accounting** | Partial | Separate causal backtests; signed quantity, costs/funding, reconciliation and audit tests; Hyperliquid ledger primitives. | Integrated Hyperliquid event replay, entry basis and realized/unrealized accounting, external flows, conservative execution, margin baseline, deterministic risk and order-state handling. |
+| **2 — Predictive baseline and microstructure** | Substantial pilot work; partial V2 | Ridge price/funding/flow comparisons, equal/fixed-share baselines, simple signed target sizing, matched chronology and cost/delay sensitivity. | Complete Hyperliquid matched flow history, OI/basis integration, book/spread/depth/OFI features, calibration and end-to-end risk-controlled replay. |
+| **3 — Liquidation intelligence** | Feasibility/prototype | Dataset audit and aggregate-map prototype. | Reliable point-in-time coverage, frozen hit/cascade labels, distance/volatility baselines, predictive models, calibration and incremental-value tests. |
+| **4 — Crypto options and joint fragility** | Not started | Deferred pending simpler evidence and data feasibility. | Options metadata/quotes/Greeks/OI, inventory-proxy scenarios and gamma/depth/liquidation interaction tests. |
+| **5 — Multi-asset portfolio and adaptive population** | Early partial | BTC/ETH/SOL tested separately. | Shared covariance/scenarios, joint portfolio constraints, typed expert registry, compatible targets, contextual/hierarchical aggregation and recurrence ablations. |
+| **6 — Memory and validated transfer** | Not started in V2 | Legacy transfer code exists but has not earned validation under the corrected framework. | Reversible archive, specialist memory, versioned evidence, gated transfer and controlled comparisons; advanced models only after simpler baselines. |
+| **7 — Prospective operation and reliability** | Partial | Frozen Binance runner; independent Hyperliquid live collection, audit logs and hourly supervision. | Integrated Hyperliquid forward predictions/trades, settlement fidelity, full fault injection, sustained coverage and final reproducible reporting. Testnet execution adapter remains unimplemented. |
+
+## Next implementation procedure
+
+The next acceptance milestone is one auditable BTC loop:
+
+```text
+available market events -> causal forecast -> risk-approved signed target
+-> later simulated fill -> reconciled marked equity -> matured outcome
 ```
 
-| Wrong Approach (Model-Based) | Right Approach (Feature-Based) |
-|------------------------------|-------------------------------|
-| Simple model → fast update | Fast-changing feature → fast update |
-| Complex model → slow update | Slow-changing feature → slow update |
-| Computational constraint drives design | Data dynamics drive design |
+1. **Create the V2 foundation.** Introduce `trading_agents/v2/` with validated configuration, instrument/quantity units, availability timestamps, forecast/target/outcome contracts, and replay/shadow modes. Document decisions and isolate synthetic legacy rewards from the default financial research path.
+2. **Integrate the accounting and replay components.** Connect Hyperliquid events to the signed ledger. Specify fees, fill timing, entry basis, partial closes/reversals, external flows and mark-versus-oracle semantics. Add a conservative supported margin baseline and explicit unsupported cases.
+3. **Add deterministic risk and order handling.** Validate freshness, exposure caps, instrument metadata, margin and rounding. Include flat/reduce-only outcomes and explicit failure states. Forecasts must be committed before later fill observations; rewards arrive only after their labels mature.
+4. **Pass the first end-to-end demonstration.** Run hand-computable long/short, partial-close, reversal, fee and funding fixtures, then a small supported historical BTC replay with cash and price-only baselines. Require exact equity reconciliation, future-data mutation tests and duplicate/restart checks. This engineering work can proceed while longer flow history accumulates.
+5. **Complete the Hyperliquid data gates.** Reconcile full hours of signed trade flow, establish enough matched training history and verify settlement-time oracle evidence. Do not lower the full-model minimum or substitute current oracle prices for missing historical settlement values.
+6. **Freeze and activate a separate Hyperliquid forward experiment.** Specify the model, execution/cost assumptions, calendar, accounting rules, comparison set and coverage threshold before its first prediction. Keep the earlier Binance record and the exploratory diagnostic separate.
+7. **Expand only when evidence supports it.** Evaluate liquidation information first, then options and adaptive population/memory mechanisms through matched ablations. Publish negative results. Additional data costs or model complexity require demonstrated usefulness.
 
-### How It Works:
+### Outstanding checklist for the next milestone
 
-```
-Bar 1:   Observe → Predict → Trade → See outcome → UPDATE WEIGHTS
-Bar 2:   Observe → Predict (better) → Trade → See outcome → UPDATE WEIGHTS
-Bar 3:   Observe → Predict (even better) → Trade → See outcome → UPDATE WEIGHTS
-...
-Bar 8700: Model has been learning for 4 years
-```
+- [ ] Add the V2 namespace, contracts, run-mode guards and architecture decisions.
+- [ ] Isolate legacy synthetic reward and unsupported model claims from the financial research entrypoint.
+- [ ] Integrate Hyperliquid replay, complete ledger accounting, risk checks and order-state transitions.
+- [ ] Add margin, stale-feed, partial-fill, failure/restart and golden accounting fixtures.
+- [ ] Produce one reconciled end-to-end BTC replay with cash and price-only comparisons.
+- [ ] Establish sufficient matched price/funding/flow history and settlement-oracle evidence.
+- [ ] Freeze the new Hyperliquid forward protocol and start genuine prediction/trade logs.
 
-### Feature Groups and Models:
+## Operating the current pilots
 
-| Feature Group | Features | Update Freq | Models Used |
-|---------------|----------|-------------|-------------|
-| **Fast** | ret_1bar, ret_5bar, vol_intrabar, momentum | Every bar | OnlineLinear + OnlineRidge |
-| **Medium** | trend_strength, daily_vol, sma_ratio | Every 6 bars | Ridge with batch refit |
-| **Slow** | regime, cross_correlation | Every 42 bars | RandomForest + regime means |
+The newest pilot code is on `codex/hyperliquid-pilot-2026-11-30`, not necessarily on `main`. For a new checkout:
 
-### Online Models (used in Fast features):
-
-| Model | Algorithm | What It Learns |
-|-------|-----------|----------------|
-| `OnlineLinearRegression` | SGD | Return prediction |
-| `OnlineRidge` | Recursive Least Squares | Trend prediction |
-| `OnlineVolatility` | EWMA | Volatility estimation |
-| `OnlineRegimeDetector` | Bayesian HMM | Market regime (Bull/Bear/Neutral) |
-
-### Code Example:
-
-```python
-# Online models update after EVERY bar:
-for bar in price_data:
-    features = extract_features(bar)
-
-    # Predict BEFORE seeing outcome
-    prediction = model.predict(features)
-
-    # Execute trade
-    execute_trade(prediction)
-
-    # Next bar: see actual outcome
-    actual_return = next_bar.close / bar.close - 1
-
-    # UPDATE model weights with observation
-    model.update(features, actual_return)  # ← This is online learning!
+```sh
+git clone --branch codex/hyperliquid-pilot-2026-11-30 https://github.com/HowardLiYH/PopAgent.git
+cd PopAgent
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r pilots/hyperliquid/requirements.txt
 ```
 
----
+Read the [Hyperliquid operating guide](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/README.md) before bootstrapping data or starting collection. In an existing initialized checkout:
 
-## 🎰 RL Enhancements (v0.7.0)
-
-Three lightweight, theoretically-grounded RL improvements for robust learning:
-
-### 1. Thompson Sampling (Bayesian Exploration)
-
-Instead of deterministic UCB, agents sample from Beta distributions to naturally balance exploration and exploitation:
-
-```
-For each method m:
-  sample ~ Beta(α_m, β_m)
-  # High uncertainty → high variance → more exploration
-  # High success rate → high mean → more exploitation
+```sh
+python pilots/hyperliquid/pilot.py status
+python pilots/hyperliquid/pilot.py verify
+python -m unittest discover -s pilots/hyperliquid -p 'test_*.py' -v
 ```
 
-| Scenario | Alpha | Beta | Behavior |
-|----------|-------|------|----------|
-| New method | 1 | 1 | Uniform sampling (explore) |
-| 10 wins, 2 losses | 11 | 3 | High mean, exploit |
-| 3 wins, 10 losses | 4 | 11 | Low mean, avoid |
+The verified local setup uses Python 3.11+, `/usr/local/bin/python3`, `SSL_CERT_FILE=/etc/ssl/cert.pem`, `OPENBLAS_NUM_THREADS=1` and `OMP_NUM_THREADS=1`. The certificate path is specific to that machine; use a valid certificate bundle on another host and keep TLS verification enabled.
 
-### 2. Contextual Baselines (Regime-Aware Learning)
+| Operation | Current behavior |
+|---|---|
+| Collector | Continuous local public trade/context stream while the computer is awake and connected; no OS login service or hosted daemon is provisioned. |
+| Supervisor | Local Codex automation `hyperliquid-free-pilot-health`, hourly at minute 7. Refreshes closed candles/funding and checks health/integrity. Cloning the repository does not install this automation. |
+| Publication | Compact daily checkpoints, plus the first reconciled complete hourly flow observation for all assets or a persistent integrity halt. |
+| Storage | Raw observations, response bodies and SQLite state stay local under ignored `state/`. Collection stops at 5 GB; a longer campaign needs a reviewed retention/archive plan. |
+| Missing data | Gaps remain visible. Partial hours are not zero-filled; trade count and volume must reconcile with official candles before flow is usable. |
+| Historical reproducibility | Frozen hashes identify the original samples. The rolling candle API cannot reproduce the same historical window indefinitely; retain the original local observations. |
+| Source changes | Protocol and implementation locks are checked. Preserve journals and document intentional revisions; do not regenerate a lock to bypass a failure. |
+| Binance | `frozen-popagent-paper-test` stays paused until the user explicitly resumes it. Do not restart its calendar or merge its results with Hyperliquid. |
 
-Per-regime baselines for proper credit assignment:
+The current collector records trades and asset contexts; it is not a complete liquidation-position collector, historical oracle archive, or full L2 order-book engine. At setup there were no complete hourly flow intervals yet. The [published coverage file](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/status.json) records later progress. Acquiring 5,000 hourly flow observations from scratch takes about 208 days before warm-up, gaps and monthly fitting cutoffs; no immediate full-model activation is promised.
 
-```
-Bull market: +2% is average (baseline = 2.5%)  → advantage ≈ 0
-Bear market: +2% is exceptional (baseline = -0.5%) → advantage ≈ +2.5%
-```
+## Repository map and evidence
 
-Agents learn **context-specific** method preferences, not global averages.
+| Path | Role |
+|---|---|
+| [`pilots/free/`](https://github.com/HowardLiYH/PopAgent/tree/codex/free-pilot-2026-11-29/pilots/free) | Corrected historical research, accounting primitives and liquidation feasibility. |
+| [`pilots/free/equal_robustness/`](https://github.com/HowardLiYH/PopAgent/tree/codex/free-pilot-2026-11-29/pilots/free/equal_robustness) | Frozen period/asset robustness and sensitivity tests. |
+| [`pilots/free/forward/`](https://github.com/HowardLiYH/PopAgent/tree/codex/free-pilot-2026-11-29/pilots/free/forward) | Frozen Binance paper runner; currently paused. |
+| [`pilots/hyperliquid/`](https://github.com/HowardLiYH/PopAgent/tree/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid) | Independent free collector, data gates, exploratory forecast diagnostic and paper-ledger primitives. |
+| `trading_agents/v2/` | Planned integration namespace; not implemented yet. |
+| `trading_agents/`, `data_pipeline/`, `configs/`, `tests/` | Legacy application and reusable infrastructure; require component-level audit before V2 reuse. |
+| `dashboard/`, `docs/ARCHITECTURE.md`, `paper/` | Existing UI and historical design/paper material; not evidence that the V2 roadmap is complete. |
 
-### 3. Multi-Step Returns (Temporal Credit Assignment)
+Hyperliquid stages were published separately: [protocol](https://github.com/HowardLiYH/PopAgent/commit/56e20b1298f858093c99b9c732f0b78fc0654df3), [implementation and tests](https://github.com/HowardLiYH/PopAgent/commit/c66bfd1c81fc8c9299c35c1c10a8ebee42d626d7), and [observed results/collection setup](https://github.com/HowardLiYH/PopAgent/commit/fd303a0f168488102d876706e911bfedba9d410f).
 
-Discounted future rewards for methods that sacrifice short-term for long-term:
+## Legacy research context
 
-```
-G_t = r_t + γ·r_{t+1} + γ²·r_{t+2} + ...
+The original project explores populations that select methods from inventories, online updates, contextual preferences and knowledge transfer. These remain research hypotheses. The existing selector contains synthetic reward bonuses/noise, and some named forecasting/calibration methods are surrogates. Their outputs do not validate financial performance, novelty, or superiority of a particular update schedule.
 
-Method A: Immediate +1%, then +0.5%, +0.5%  →  G = 1.86%
-Method B: Immediate -0.5%, then +3%, +2%   →  G = 4.32% ✓
-```
+Historical descriptions and commands remain available in Git history and the legacy source. The current pilots do not run through the original `trading_agents.cli` backtest/live paths. The planned `trading_agents.v2.cli` commands will only be documented as runnable after implementation and acceptance tests.
 
-Multi-step returns properly credit methods that set up future gains.
+## Maintaining this status
 
-### Configuration
+For each completed stage, commit the implementation/protocol, validation evidence and result report, then update this README's date, phase status and links. Distinguish **implemented**, **tested**, **currently running** and **empirically supported**. A passing software test or an active feed does not establish predictive value. Record paused/blocked states and negative results, and keep frozen protocols and prior experiments intact.
 
-```yaml
-population:
-  use_thompson_sampling: true
-  gamma: 0.9        # Discount factor
-  n_step: 3         # Steps for multi-step returns
-```
-
----
-
-## 📊 Method Inventories
-
-Each role has **10-15 methods** available, but agents only select **3** at a time:
-
-### Analyst (15 methods)
-| Category | Methods |
-|----------|---------|
-| Technical | RSI, MACD, BollingerBands, ADX, Stochastic |
-| Statistical | Autocorrelation, VolatilityClustering, MeanReversion, Cointegration |
-| Decomposition | STL, WaveletTransform, FourierAnalysis |
-| ML | HMM_Regime, KalmanFilter, IsolationForest |
-
-### Researcher (12 methods)
-| Category | Methods |
-|----------|---------|
-| Statistical | ARIMA, ExponentialSmoothing, VectorAutoregression, GARCH |
-| ML | RandomForest, GradientBoosting, LSTM, TemporalFusion |
-| Uncertainty | BootstrapEnsemble, QuantileRegression, BayesianInference, ConformalPrediction |
-
-### Trader (10 methods)
-| Category | Methods |
-|----------|---------|
-| Execution | AggressiveMarket, PassiveLimit, TWAP, VWAP |
-| Sizing | KellyCriterion, FixedFractional, VolatilityScaled |
-| Entry | MomentumEntry, ContrarianEntry, BreakoutEntry |
-
-### Risk (10 methods)
-| Category | Methods |
-|----------|---------|
-| Position | MaxLeverage, MaxPositionSize, ConcentrationLimit |
-| Loss | MaxDrawdown, DailyStopLoss, TrailingStop |
-| Metrics | VaRLimit, ExpectedShortfall |
-| Dynamic | VolatilityAdjusted, RegimeAware |
-
----
-
-## ⚙️ Quick Start
-
-### Step 1: Create Conda Environment (Recommended)
-```bash
-# Create and activate conda environment
-conda create -n mas python=3.11 -y
-conda activate mas
-
-# Install core packages
-conda install pandas numpy matplotlib requests pyyaml -y
-conda install -c conda-forge openai -y
-
-# Install project
-cd /path/to/MAS_Final_With_Agents
-pip install -e .
-```
-
-### Step 2: Run Population Backtest
-```bash
-# Single asset backtest
-python -m trading_agents.cli backtest --symbol BTC
-
-# Multi-asset backtest
-python -m trading_agents.cli backtest --symbols BTC,ETH,SOL,DOGE,XRP
-
-# With options
-python -m trading_agents.cli backtest --symbol BTC \
-    --population-size 5 \
-    --capital 10000 \
-    --start 2024-01-01 \
-    --end 2024-06-01
-```
-
-### Step 3: Visualization Dashboard (Optional)
-
-**Terminal 1 - Start API server:**
-```bash
-conda activate mas
-python -m trading_agents.cli api --port 8000
-```
-
-**Terminal 2 - Start React dashboard:**
-```bash
-cd dashboard
-npm install
-npm run dev
-```
-
-Open **http://localhost:3000** in your browser.
-
-### Step 4: Run Ablation Study (LLM vs News Effects)
-```bash
-# Run all 4 conditions: A=Baseline, B=LLM, C=News, D=Full
-python -m trading_agents.cli ablation --condition all \
-    --symbols BTC,ETH,SOL,XRP,DOGE \
-    --start 2022-01-01 \
-    --end 2024-12-01
-
-# Run single condition (e.g., baseline only)
-python -m trading_agents.cli ablation --condition A
-```
-
-| Condition | LLM | News | Description |
-|-----------|-----|------|-------------|
-| A (Baseline) | No | No | Pure Thompson Sampling |
-| B (LLM Only) | Yes | No | LLM reasoning, no news |
-| C (News Only) | No | Yes | News as features |
-| D (Full) | Yes | Yes | Complete system |
-
-### Step 5: Real-Time Learning Mode (Live Trading)
-```bash
-# Run real-time learning with 4-hour iterations
-python -m trading_agents.cli live --symbols BTC,ETH,SOL,XRP,DOGE
-
-# With options
-python -m trading_agents.cli live \
-    --symbols BTC,ETH,SOL \
-    --interval 4.0 \
-    --use-llm \
-    --use-news \
-    --testnet  # Execute on Bybit testnet
-
-# Test single iteration (no waiting)
-python -m trading_agents.cli live --test-once
-```
-
-**Key difference from backtesting:**
-- **Backtest**: Simulates historical data rapidly (1000+ iterations in minutes)
-- **Live Mode**: Waits actual 4 hours between iterations, fetches live data
-
-| Mode | Data Source | Wait Time | Use Case |
-|------|-------------|-----------|----------|
-| Backtest | Historical CSV | None | Research, hyperparameter tuning |
-| Live | Real-time API | 4 hours | Continuous learning, paper trading |
-
-### Step 6: Export for NeurIPS Paper
-```bash
-python -m trading_agents.cli export --experiment-id <exp_id> --output-dir exports/neurips
-```
-
-### Alternative: Method Selection Learning Mode
-```bash
-python -m trading_agents.cli selector --config configs/multi_asset.yaml
-```
-
-### Configuration
-```yaml
-# configs/multi_asset.yaml
-population:
-  mode: "selector"  # Use method selection (vs "fixed" for legacy)
-  size: 5           # 5 agents per role
-  max_methods: 3    # Each agent picks 3 methods
-  transfer_frequency: 10
-  learning_rate: 0.1
-  exploration_rate: 0.15
-```
-
----
-
-## 🔄 Learning Workflow
-
-```
-Iteration N:
-│
-├── 1. METHOD SELECTION
-│   └── Each agent selects 3 methods from inventory (UCB + preferences)
-│       Agent 1: [RSI, HMM_Regime, KalmanFilter]
-│       Agent 2: [MACD, STL_Decomposition, WaveletTransform]
-│       ...
-│
-├── 2. PIPELINE SAMPLING
-│   └── Sample 25 combinations of (analyst, researcher, trader, risk)
-│
-├── 3. EVALUATION
-│   └── Run each pipeline → measure PnL
-│
-├── 4. PREFERENCE UPDATE (Reinforcement Learning)
-│   └── For each method used:
-│       preference[method] += learning_rate × (reward - baseline)
-│
-├── 5. KNOWLEDGE TRANSFER (every 10 iterations)
-│   └── Best agent's preferences → Other agents (soft update τ=0.1)
-│
-├── 6. DIVERSITY CHECK
-│   └── If selection diversity < threshold → increase exploration
-│
-└── 7. Next Iteration
-```
-
----
-
-## 📁 Project Structure
-
-```
-trading_agents/
-├── population/                    # Population-based method selection
-│   ├── selector.py                # MethodSelector class (core innovation)
-│   ├── inventories.py             # 15 methods per role
-│   ├── selector_workflow.py       # Selection-based workflow
-│   └── ...                        # Transfer, diversity, scoring
-├── agents/                        # Agent implementations
-├── inventory/                     # Method implementations
-│   ├── online_models.py           # Online learning (SGD, RLS, HMM)
-│   ├── feature_aligned_learner.py # Feature-timescale-aligned learning (v0.9.8)
-│   └── ...                        # Analyst, Researcher, Trader, Risk methods
-├── backtesting/                   # Backtesting engine
-│   ├── engine.py                  # BacktestEngine with population support
-│   └── executor.py                # Order execution simulation
-├── services/                      # LLM, events, notifications
-│   ├── experiment_logger.py       # Structured logging (JSONL)
-│   ├── scheduler.py               # 4-hour paper trading scheduler
-│   └── neurips_export.py          # Publication-ready exports
-├── api/                           # Dashboard API
-│   └── server.py                  # FastAPI + WebSocket server
-└── config/                        # Configuration management
-
-dashboard/                         # React Visualization Dashboard
-├── src/components/                # AgentPopulation, MethodInventory, etc.
-└── ...                            # Next.js app
-
-tests/                             # Test suite
-├── conftest.py                    # Pytest fixtures
-└── test_*.py                      # Mock and integration tests
-```
-
----
-
-## 📔 Change History
-
-* (2025.07.03) First Meeting
-* (2025.08.28) Project Proposal and Workflow First Draft
-* (2025.09.18) Completed Micro & Macro News and Price Data Fetch
-* (2025.10.17) Created config-driven, raw multi-agent pipeline
-* (2025.12.19) **Major Architecture Refactoring v0.2.0**
-* (2025.12.19) **Multi-Asset Data Pipeline v0.3.0** (5 coins)
-* (2025.12.19) **Admin Agent & Paper Trading v0.4.0**
-* (2025.12.19) **Bocha Search Integration v0.4.1**
-* (2025.12.19) **PopAgent v0.5.0: Population-Based Learning**
-* (2025.12.19) **PopAgent v0.6.0: Adaptive Method Selection**
-   * Agents now SELECT methods from inventory (not fixed strategies)
-   * Extended inventories: 15/12/10/10 methods per role
-   * Selection learning via UCB + reinforcement learning
-   * Preference-based knowledge transfer
-   * Context-aware method selection
-* (2025.12.19) **PopAgent v0.7.0: RL Enhancements**
-   * Thompson Sampling for Bayesian exploration
-   * Contextual baselines for regime-aware learning
-   * Multi-step returns for temporal credit assignment
-* (2025.12.20) **PopAgent v0.8.0: Testing & Visualization**
-   * Complete test suite with mock data fixtures
-   * Population-based backtesting (`run_population_backtest`)
-   * React dashboard for visualization (Next.js + Tailwind)
-   * FastAPI backend with WebSocket live updates
-   * 4-hour paper trading scheduler
-   * NeurIPS export utilities (figures, tables, traces)
-* (2025.12.20) **PopAgent v0.9.0: Online Learning (Hedge Fund Style)**
-   * **TRUE Online Learning**: Models update weights after EVERY observation
-   * `OnlineLinearRegression`: SGD-based return predictor
-   * `OnlineRidge`: Recursive Least Squares with forgetting factor
-   * `OnlineVolatility`: EWMA variance estimation
-   * `OnlineRegimeDetector`: Bayesian HMM with incremental updates
-   * Persistent model state across sessions
-   * Real-time learning mode (`python -m trading_agents.cli live`)
-* (2025.12.20) **PopAgent v0.9.1-v0.9.6: Incremental Improvements**
-   * v0.9.1: Stay-flat metrics tracking (avoid trading in uncertainty)
-   * v0.9.4: Simplified trading logic (online model decides trade/no-trade)
-   * v0.9.5: Fixed momentum as PRIMARY driver (not overridden by untrained models)
-   * v0.9.6: Real pipeline execution, regime detector responsiveness fixes
-* (2025.12.21) **PopAgent v0.9.8: Feature-Aligned Learning** 🆕
-   * **KEY INSIGHT**: Update frequency should match FEATURE TIMESCALE, not model complexity!
-   * Deprecated hybrid learning (model complexity → frequency approach was flawed)
-   * New `FeatureAlignedLearner` with 3 feature groups:
-     * **Fast features** (momentum, vol spikes): Update EVERY bar
-     * **Medium features** (trend, daily vol): Update every 6 bars (~daily)
-     * **Slow features** (regime, correlations): Update every 42 bars (~weekly)
-   * Each group can use ANY model complexity - complexity ≠ update frequency
-   * Adaptive blending weights based on market conditions
-   * `feature_aligned_learner.py`: 500+ lines of principled learning architecture
-
----
-
-## 🧪 Ablation Experiments
-
-### Planned Experiments for NeurIPS Paper
-
-#### 1. Learning Approach Comparison
-| Experiment | Description | Hypothesis |
-|------------|-------------|------------|
-| **A: Online-Only** | Pure SGD, update every bar | Fast adaptation, poor pattern capture |
-| **B: Batch-Only** | Refit RF/XGB weekly | Good patterns, slow adaptation |
-| **C: Hybrid (Model-Based)** | Simple→fast, Complex→slow | Suboptimal: wrong dimension |
-| **D: Feature-Aligned** | Fast features→fast, Slow→slow | ✓ Best: matches data dynamics |
-
-```bash
-python -m trading_agents.cli ablation --experiment learning_approach \
-    --conditions online,batch,hybrid,feature_aligned
-```
-
-#### 2. Feature Timescale Sensitivity
-| Config | Fast Freq | Medium Freq | Slow Freq |
-|--------|-----------|-------------|-----------|
-| Aggressive | 1 bar | 3 bars | 21 bars |
-| **Default** | 1 bar | 6 bars | 42 bars |
-| Conservative | 1 bar | 12 bars | 84 bars |
-
-#### 3. Method Selection vs Fixed Strategies
-| Condition | Strategy | Expected Outcome |
-|-----------|----------|-----------------|
-| Fixed-Best | Always use top-3 methods | Good baseline, no adaptation |
-| Fixed-Random | Random method selection | Poor performance |
-| **PopAgent** | Learned selection | Adapts to regime changes |
-
-#### 4. Population Size Effect
-| Pop Size | Diversity | Convergence Speed | Final Performance |
-|----------|-----------|-------------------|-------------------|
-| 3 | Low | Fast | Risk of local optima |
-| **5** | Medium | Balanced | Default setting |
-| 10 | High | Slow | Better exploration |
-
-#### 5. Knowledge Transfer Frequency
-| Transfer Every | Effect |
-|---------------|--------|
-| 5 iterations | Rapid homogenization |
-| **10 iterations** | Balanced (default) |
-| 20 iterations | More diversity, slower learning |
-
-#### 6. Cross-Asset Learning
-| Condition | Description |
-|-----------|-------------|
-| Independent | Each asset learns separately |
-| **Shared Population** | Single population, cross-asset features |
-| Transfer Across Assets | BTC insights → altcoins |
-
-### Metrics to Report
-- Sharpe Ratio (primary)
-- Total Return %
-- Maximum Drawdown
-- Win Rate
-- Stay-Flat Rate (% of iterations with no trade)
-- Learning Improvement (avg PnL last 10% vs first 10%)
-- Selection Diversity (entropy of method usage)
-
----
-
-## 🎯 NeurIPS 2026 Target
-
-### Paper Title
-*"PopAgent: Adaptive Method Selection in Multi-Agent LLM Trading via Continual Learning"*
-
-### Core Contributions
-1. **Method Selection as Meta-Learning** - Agents learn WHAT to use, not just HOW
-2. **Inventory > Agents** - Selection pressure creates meaningful learning
-3. **Preference Transfer** - Novel knowledge sharing mechanism
-4. **Context-Aware Selection** - Adapt to market regimes
-
-### Experiments
-- 5 crypto assets (BTC, ETH, SOL, DOGE, XRP)
-- 2 years of 4h data
-- Compare: Fixed strategies vs Method Selection
-- Ablations: Transfer frequency, inventory size, exploration rate
-
----
-
-## 🚀 Multi-Asset Trading
-
-Trades **5 cryptocurrencies** with cross-asset market context:
-
-| Coin | Symbol | Description |
-|------|--------|-------------|
-| Bitcoin | BTC | Primary market benchmark |
-| Ethereum | ETH | Smart contract platform |
-| Solana | SOL | High-performance L1 |
-| Dogecoin | DOGE | Meme coin / retail sentiment |
-| Ripple | XRP | Payment-focused crypto |
-
-### Cross-Asset Features (8 signals)
-- BTC dominance, altcoin momentum, ETH/BTC ratio
-- Cross OI delta, aggregate funding, risk-on/off
-- Market volatility, cross-correlation
-
----
-
-## Configuration
-
-### Multi-Asset with Method Selection
-```yaml
-data:
-  multi_asset: true
-  symbols: [BTC, ETH, SOL, DOGE, XRP]
-  bybit_csv_dir: "data/bybit"
-
-population:
-  mode: "selector"
-  size: 5
-  max_methods: 3
-  transfer_frequency: 10
-  learning_rate: 0.1
-```
-
----
-
-## License & Attribution
+## License and attribution
 
 This implementation builds on **TradingAgents** (Apache-2.0) and **Population-Based Training** research.
