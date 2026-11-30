@@ -296,29 +296,29 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Evidence / decision:** [M5 predeclared protocol](M5_CONTINUAL_PROTOCOL.md) and [verified prior-art map](NOVELTY_CHECKPOINT.md), Stage 10 / PR #7. Fixed-share common baseline; separate routing memory, actual parameter adaptation and future-validated transfer. No M5 outcomes yet.
   - **Next:** Implement and validate the declared controls before evaluating fresh seeds; promote components independently only if frozen criteria pass.
 
-- [x] <a id="l51"></a> **L51** — `VALIDATED` — Implement contextual competence memory with shrinkage, past-only context representation, cold-start/fallback and versioned evidence.
+- [ ] <a id="l51"></a> **L51** — `IN_PROGRESS` — Implement contextual competence memory with shrinkage, past-only context representation, cold-start/fallback and versioned evidence.
   - **Evidence / decision:** [M5 foundation validation](M5_FOUNDATION_VALIDATION.md), Stage 11 / PR #7; 87 offline tests including maturity/version/loss checks, shadow separation, archive budgets and checkpoint identity. Frozen-model implementation only.
   - **Next:** Run the predeclared component controls; scientific promotion remains unearned.
 
-- [x] <a id="l52"></a> **L52** — `VALIDATED` — Implement reversible dormancy/archive preserving checkpoints and historical evidence.
+- [ ] <a id="l52"></a> **L52** — `IN_PROGRESS` — Implement reversible dormancy/archive preserving checkpoints and historical evidence.
   - **Evidence / decision:** [M5 foundation validation](M5_FOUNDATION_VALIDATION.md), Stage 11 / PR #7; 87 offline tests including maturity/version/loss checks, shadow separation, archive budgets and checkpoint identity. Frozen-model implementation only.
   - **Next:** Run the predeclared component controls; scientific promotion remains unearned.
 
-- [ ] <a id="l53"></a> **L53** — `TODO` — Add a separate model-update experiment with common refit/online update schedules, frozen experts, ordinary rolling refits and optional replay/regularization/checkpoint restoration.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="l53"></a> **L53** — `IN_PROGRESS` — Add a separate model-update experiment with common refit/online update schedules, frozen experts, ordinary rolling refits and optional replay/regularization/checkpoint restoration.
+  - **Evidence / decision:** [M5 runner validation](M5_RUNNER_VALIDATION.md), Stage 12 / PR #7; 94 tests, development seeds only, protected and future-label invariance. Published primary protocol remains fixed.
+  - **Next:** Evaluate all predeclared fresh seeds and archive paired comparisons; no promotion before the complete results.
 
-- [ ] <a id="l54"></a> **L54** — `TODO` — Define no-transfer, unconditional transfer and hierarchical partial pooling controls.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="l54"></a> **L54** — `IN_PROGRESS` — Define no-transfer, unconditional transfer and hierarchical partial pooling controls.
+  - **Evidence / decision:** [M5 runner validation](M5_RUNNER_VALIDATION.md), Stage 12 / PR #7; 94 tests, development seeds only, protected and future-label invariance. Published primary protocol remains fixed.
+  - **Next:** Evaluate all predeclared fresh seeds and archive paired comparisons; no promotion before the complete results.
 
-- [ ] <a id="l55"></a> **L55** — `TODO` — Compare memory alone, archive alone, transfer alone and justified combinations with component-matched baselines.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="l55"></a> **L55** — `IN_PROGRESS` — Compare memory alone, archive alone, transfer alone and justified combinations with component-matched baselines.
+  - **Evidence / decision:** [M5 runner validation](M5_RUNNER_VALIDATION.md), Stage 12 / PR #7; 94 tests, development seeds only, protected and future-label invariance. Published primary protocol remains fixed.
+  - **Next:** Evaluate all predeclared fresh seeds and archive paired comparisons; no promotion before the complete results.
 
-- [ ] <a id="l56"></a> **L56** — `TODO` — Run primary synthetic recurrence tests, then frozen BTC walk-forward confirmation where enough independent recurring episodes exist.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="l56"></a> **L56** — `IN_PROGRESS` — Run primary synthetic recurrence tests, then frozen BTC walk-forward confirmation where enough independent recurring episodes exist.
+  - **Evidence / decision:** [M5 runner validation](M5_RUNNER_VALIDATION.md), Stage 12 / PR #7; 94 tests, development seeds only, protected and future-label invariance. Published primary protocol remains fixed.
+  - **Next:** Evaluate all predeclared fresh seeds and archive paired comparisons; no promotion before the complete results.
 
 - [ ] <a id="l57"></a> **L57** — `TODO` — Add optional bounded candidate admission/retirement experiment only after a fixed registry comparison.
   - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
