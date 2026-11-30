@@ -290,11 +290,11 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 ## M5 — Continual specialization
 
-**Dependency:** M4 strongest validated aggregator, which may be flat; synthetic recurrence can proceed independently. **Owner:** Unassigned until execution is assigned.
+**Dependency:** M4 strongest validated aggregator, which may be flat; synthetic recurrence can proceed independently. **Owner:** Codex; draft PR #7.
 
-- [ ] <a id="l50"></a> **L50** — `TODO` — Establish the strongest M4 aggregator as the common base; run the same experiments even if that base is flat.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="l50"></a> **L50** — `IN_PROGRESS` — Establish the strongest M4 aggregator as the common base; run the same experiments even if that base is flat.
+  - **Evidence / decision:** [M5 predeclared protocol](M5_CONTINUAL_PROTOCOL.md) and [verified prior-art map](NOVELTY_CHECKPOINT.md), Stage 10 / PR #7. Fixed-share common baseline; separate routing memory, actual parameter adaptation and future-validated transfer. No M5 outcomes yet.
+  - **Next:** Implement and validate the declared controls before evaluating fresh seeds; promote components independently only if frozen criteria pass.
 
 - [ ] <a id="l51"></a> **L51** — `TODO` — Implement contextual competence memory with shrinkage, past-only context representation, cold-start/fallback and versioned evidence.
   - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
@@ -324,9 +324,9 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
   - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
 
-- [ ] <a id="l58"></a> **L58** — `TODO` — Literature/novelty checkpoint: map the final mechanism to fixed-share/expert tracking, contextual mixtures, continual learning, replay, modular networks, quality diversity and transfer.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="l58"></a> **L58** — `IN_PROGRESS` — Literature/novelty checkpoint: map the final mechanism to fixed-share/expert tracking, contextual mixtures, continual learning, replay, modular networks, quality diversity and transfer.
+  - **Evidence / decision:** [M5 predeclared protocol](M5_CONTINUAL_PROTOCOL.md) and [verified prior-art map](NOVELTY_CHECKPOINT.md), Stage 10 / PR #7. Fixed-share common baseline; separate routing memory, actual parameter adaptation and future-validated transfer. No M5 outcomes yet.
+  - **Next:** Implement and validate the declared controls before evaluating fresh seeds; promote components independently only if frozen criteria pass.
 
 <a id="d0"></a>
 

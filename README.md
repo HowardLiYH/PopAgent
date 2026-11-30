@@ -57,7 +57,7 @@ Check a box only when its scoped acceptance evidence is recorded in [PROGRESS](d
 - [x] **M2 — Miniature PopAgent (scoped engineering):** BTC, two domains × two distinct compatible experts, conventional aggregation and complete decision-to-feedback loop; 12 cost/latency controls. [Validation](docs/v2/M2_BASELINE_REPORT.md). **G2**.
 - [x] **M3 — Synthetic mechanism benchmark:** recurring regimes, delayed feedback, known controls and paired seeds. 240 declared control/sensitivity cases; [results](docs/v2/M3_SYNTHETIC_REPORT.md). **G3 engineering/control pass; synthetic only.**
 - [ ] **M4 — Core learning experiment:** [frozen comparison completed](docs/v2/M4_HIERARCHY_ABLATION.md), hierarchy not supported; longer risk-matched utility (L46) remains open. **G4 scientific promotion fails for this candidate.**
-- [ ] **M5 — Continual specialization:** competence memory, reversible archive and compatible transfer with independent ablations and recurrence tests. **G5**.
+- [ ] **M5 — Continual specialization:** [protocol frozen before outcomes](docs/v2/M5_CONTINUAL_PROTOCOL.md) for separate competence memory, reversible archive, actual parameter adaptation and compatible transfer tests; [prior-art map](docs/v2/NOVELTY_CHECKPOINT.md). **G5**.
 - [ ] **D0 — Independent data feasibility:** dataset-specific coverage, availability, licensing, retention and cost decisions. **GD**.
 - [ ] **M6a — Microstructure and liquidation:** incremental information tests; aggregate maps/event studies only when their inputs are eligible. **G6a**.
 - [ ] **M6b — Options intelligence:** point-in-time chains, Greek units, inventory-proxy scenarios and incremental-value tests. **G6b**.
