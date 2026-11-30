@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **43 tasks validated; 83 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
+**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **44 tasks validated; 82 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
 
 ## How to read and maintain this register
 
@@ -120,11 +120,11 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 - [x] <a id="d00"></a> **D00** — `VALIDATED` — Audit read-only BTC data samples, fee/funding conventions, historical mark/oracle and metadata availability.
   - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [data feasibility](DATA_FEASIBILITY.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
-  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible studies; Binance access is now explicitly authorized.
 
 - [x] <a id="d01"></a> **D01** — `VALIDATED` — Start feasibility work in §12.8; separate raw data from modeled inputs.
   - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [data feasibility](DATA_FEASIBILITY.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
-  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible studies; Binance access is now explicitly authorized.
 
 <a id="m1"></a>
 
@@ -134,39 +134,39 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 - [x] <a id="f10"></a> **F10** — `VALIDATED` — Load fixture and historical BTC observations with immutable manifest, UTC ordering, metadata and source availability; reject duplicates, invalid values and stale data per policy.
   - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
-  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible studies; Binance access is now explicitly authorized.
 
 - [x] <a id="f11"></a> **F11** — `VALIDATED` — Implement deterministic event merge, decision clock and label queue; ensure completed bar observations cannot trade at the same bar's open.
   - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
-  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible studies; Binance access is now explicitly authorized.
 
 - [x] <a id="f12"></a> **F12** — `VALIDATED` — Implement signed base quantity and quantity-based position ledger: long/short, entry basis, realized/unrealized PnL, collateral, fees, funding, external flows, partial close, reversal and marked equity.
   - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
-  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible studies; Binance access is now explicitly authorized.
 
 - [x] <a id="f13"></a> **F13** — `VALIDATED` — Implement next-observation conservative fill model, explicit latency/slippage/fee assumptions and no-fill/partial-fill behavior appropriate to data fidelity.
   - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
-  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible studies; Binance access is now explicitly authorized.
 
 - [x] <a id="f14"></a> **F14** — `VALIDATED` — Implement minimal signed target policy (flat/long/short and capped exposure), target-to-delta conversion, rounding, risk checks, basic margin bounds and safe failure behavior.
   - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
-  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible studies; Binance access is now explicitly authorized.
 
 - [x] <a id="f15"></a> **F15** — `VALIDATED` — Implement simulated OMS/reconciliation and idempotent fills/funding.
   - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
-  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible studies; Binance access is now explicitly authorized.
 
 - [x] <a id="f16"></a> **F16** — `VALIDATED` — Add independent hand-calculated golden cases for long, short, funding sign, fee sign, partial close, reversal, duplicate/restart, margin reserve, external cash flow, no trade and fixed-quantity leverage invariance.
   - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
-  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible studies; Binance access is now explicitly authorized.
 
 - [x] <a id="f17"></a> **F17** — `VALIDATED` — Add future-mutation leakage test, label maturity test, same-bar test, duplicate events, timestamp tie-break tests and replay/shadow no-signing test.
   - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
-  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible studies; Binance access is now explicitly authorized.
 
 - [x] <a id="f18"></a> **F18** — `VALIDATED` — Run tiny BTC historical replay for no trade and one precommitted price-only policy.
   - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [M1 validation](M1_SIMULATOR_VALIDATION.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
-  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible studies; Binance access is now explicitly authorized.
 
 <a id="m2"></a>
 
@@ -252,23 +252,23 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 ## M4 — Flat versus hierarchical adaptation
 
-**Dependency:** M2 expert sandbox and M3 controls; no M6/M7 prerequisite for BTC forecast tests. **Owner:** Unassigned until execution is assigned.
+**Dependency:** M2 expert sandbox and M3 controls; no M6/M7 prerequisite for BTC forecast tests. **Owner:** Codex; draft PR #7.
 
-- [ ] <a id="l40"></a> **L40** — `TODO` — Freeze common expert registry, domain membership and target(s).
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="l40"></a> **L40** — `VALIDATED` — Freeze common expert registry, domain membership and target(s).
+  - **Evidence / decision:** Frozen [learning specification](LEARNING_SPEC.md) and [execution protocol](M4_RUN_PROTOCOL.md); structural gate and independent gradient/effective-weight tests. Stage 6 on PR #7; 69 offline tests pass.
+  - **Next:** Run the declared synthetic-first and cached comparisons; no mechanism promotion before results.
 
-- [ ] <a id="l41"></a> **L41** — `TODO` — Implement strong flat contextual gate with regularization, using causal volatility/trend/funding/liquidity state as available.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="l41"></a> **L41** — `IMPLEMENTED` — Implement strong flat contextual gate with regularization, using causal volatility/trend/funding/liquidity state as available.
+  - **Evidence / decision:** Frozen [learning specification](LEARNING_SPEC.md) and [execution protocol](M4_RUN_PROTOCOL.md); structural gate and independent gradient/effective-weight tests. Stage 6 on PR #7; 69 offline tests pass.
+  - **Next:** Run the declared synthetic-first and cached comparisons; no mechanism promotion before results.
 
-- [ ] <a id="l42"></a> **L42** — `TODO` — Implement within-domain and between-domain gates following §7.3.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="l42"></a> **L42** — `IMPLEMENTED` — Implement within-domain and between-domain gates following §7.3.
+  - **Evidence / decision:** Frozen [learning specification](LEARNING_SPEC.md) and [execution protocol](M4_RUN_PROTOCOL.md); structural gate and independent gradient/effective-weight tests. Stage 6 on PR #7; 69 offline tests pass.
+  - **Next:** Run the declared synthetic-first and cached comparisons; no mechanism promotion before results.
 
-- [ ] <a id="l43"></a> **L43** — `TODO` — Implement flattened equivalent using the same effective weights as a correctness check.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="l43"></a> **L43** — `IMPLEMENTED` — Implement flattened equivalent using the same effective weights as a correctness check.
+  - **Evidence / decision:** Frozen [learning specification](LEARNING_SPEC.md) and [execution protocol](M4_RUN_PROTOCOL.md); structural gate and independent gradient/effective-weight tests. Stage 6 on PR #7; 69 offline tests pass.
+  - **Next:** Run the declared synthetic-first and cached comparisons; no mechanism promotion before results.
 
 - [ ] <a id="l44"></a> **L44** — `TODO` — Run synthetic experiments first: shifts, recurrence, noisy/irrelevant context, stationary, redundant experts.
   - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
@@ -336,7 +336,7 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 - [x] <a id="d02"></a> **D02** — `VALIDATED` — Audit available historical BTC L2/trades, contexts/funding, mark/oracle, position snapshots/realized liquidation labels.
   - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [data feasibility](DATA_FEASIBILITY.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
-  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible local studies; no Binance access.
+  - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible studies; Binance access is now explicitly authorized.
 
 - [ ] <a id="d03"></a> **D03** — `IN_PROGRESS` — Begin permitted read-only prospective collection of aggregate position observations, L2, trades, contexts and funding; add monitoring and versioned manifests.
   - **Evidence / decision:** [coverage pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/status.json). Trades/contexts collection exists; L2/aggregate positions are not complete and no collection expansion is authorized here.
