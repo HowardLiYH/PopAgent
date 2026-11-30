@@ -43,9 +43,14 @@ Average forecasts only when asset, target, horizon and units match. Event probab
 
 ## Implementation todo list
 
+**M0 audit and migration preparation completed on the audit branch (not merged into main):** [source audit](https://github.com/HowardLiYH/PopAgent/blob/3e31f35d2722b3fac4456dbf13b390d904587fc4/docs/v2/AUDIT.md) · [32-component migration map](https://github.com/HowardLiYH/PopAgent/blob/3e31f35d2722b3fac4456dbf13b390d904587fc4/docs/v2/MIGRATION.md) · [experiment identities](https://github.com/HowardLiYH/PopAgent/blob/3e31f35d2722b3fac4456dbf13b390d904587fc4/docs/v2/EXPERIMENT_IDENTITIES.md) · [draft PR #6](https://github.com/HowardLiYH/PopAgent/pull/6). Baseline: 84 passed / one pre-existing legacy failure; 21 new isolation/migration tests pass. F00/F01/F09 are complete on the audit branch; F07/F08 and M0/G0 remain open for integration and V2 runtime checks.
+
 Check a box only when its scoped acceptance evidence is recorded in [PROGRESS](docs/v2/PROGRESS.md) and [GATES](docs/v2/GATES.md). Partial pilot components leave V2 milestone boxes unchecked. A completed scientific comparison can report a negative result; enabling its mechanism needs a separate promotion decision.
 
 - [x] **DOC00–DOC04 — Documentation handoff:** import V2.2, reconcile dated status, publish the task/gate registers and record the next implementation package.
+- [x] **F00 — Source audit and baseline:** immutable source/config inventory, dependency snapshot and rechecked legacy issues.
+- [x] **F01 — Preserve and isolate legacy behavior:** explicit synthetic reproduction opt-in for CLI/backtest library routes, with labeled output.
+- [x] **F09 — Separate experiment identities:** disabled engineering/development/confirmation/shadow reservations and unchanged frozen-pilot references.
 - [ ] **M0 — Foundation audit:** review and map existing components; isolate legacy behavior; add typed contracts, target/timing rules, manifests and replay/shadow guards. **G0**.
 - [ ] **M1 — Tiny reliable BTC replay:** cash and one price policy; golden accounting, conservative fills, risk/OMS and two reproducible reconciled runs. **G1**.
 - [ ] **M2 — Miniature PopAgent:** BTC, two domains × two distinct compatible experts, conventional aggregation and the complete decision-to-feedback loop. **G2**.
@@ -64,7 +69,7 @@ Check a box only when its scoped acceptance evidence is recorded in [PROGRESS](d
 
 ### Next acceptance milestones and procedure
 
-**Next implementation package: PR-00, source audit and migration map** (a work-package label, not an existing GitHub PR). Complete F00–F01 and F07–F09: inspect current code/tests, preserve a legacy snapshot, map reusable pilot components, review stacked PR dependencies and separate experiment/run identities. The documentation review has not completed that code audit.
+**Next implementation package: PR-01, contracts and guards (F02–F06).** PR-00 audit/migration preparation is in [draft PR #6](https://github.com/HowardLiYH/PopAgent/pull/6); the map does not mean components have been ported. F07 remains open for approved integration, and F08 for checks against the actual V2 runtime. No pilot PR was merged.
 
 The next two acceptance milestones are **M0/G0**, then **M1/G1**. Proceed through contracts/guards, a reproducible fixture, full quantity-based ledger, causal replay, deterministic risk and simulated OMS. G1 requires accounting and timing correctness, not positive returns. Keep the minimal BTC configuration runnable as the system grows.
 
@@ -164,13 +169,13 @@ Hyperliquid stages were published separately: [protocol](https://github.com/Howa
 
 The original project explores populations that select methods from inventories, online updates, contextual preferences and knowledge transfer. These remain research hypotheses. The existing selector contains synthetic reward bonuses/noise, and some named forecasting/calibration methods are surrogates. Their outputs do not validate financial performance, novelty, or superiority of a particular update schedule.
 
-Historical descriptions and commands remain available in Git history and the legacy source. The current pilots do not run through the original `trading_agents.cli` backtest/live paths. The planned `trading_agents.v2.cli` commands will only be documented as runnable after implementation and acceptance tests.
+Historical descriptions and commands remain available in Git history and the legacy source. The current pilots do not run through the original `trading_agents.cli` backtest/live paths. On the audit branch, legacy `backtest`, `selector` and `population` require explicit `--legacy-synthetic`; public `BacktestEngine` runs require `allow_legacy_synthetic=True`. Their outputs are labeled as legacy synthetic/proxy evidence. The planned `trading_agents.v2.cli` commands will only be documented as runnable after implementation and acceptance tests.
 
 ## Maintaining the checklist
 
 For every authorized implementation stage, update the relevant task checkboxes in [PROGRESS](docs/v2/PROGRESS.md), the gate evidence in [GATES](docs/v2/GATES.md), and this milestone list when its status changes. Publish reviewable stages to GitHub with code/protocol, validation and result links. Mark completion only after the required evidence exists; keep failed, blocked, deferred and inconclusive findings visible. Do not treat software correctness, data readiness, scientific support and current operation as interchangeable.
 
-[Repository instructions](AGENTS.md) preserve this workflow and the explicit Binance permission requirement. This documentation change does not activate new experiments or change frozen pilots.
+[Repository instructions](AGENTS.md) preserve this workflow and the explicit Binance permission requirement. This update does not activate new experiments or change frozen pilots.
 
 ## License and attribution
 
