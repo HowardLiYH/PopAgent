@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **53 tasks validated; 73 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
+**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **56 tasks validated; 70 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
 
 ## How to read and maintain this register
 
@@ -451,8 +451,8 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 **Dependency:** G1 plus stable M2 interfaces; begins independently of M4–M6. **Owner:** Codex; draft PR #7.
 
 - [ ] <a id="p70"></a> **P70** — `IN_PROGRESS` — Generalize instrument keys, metadata, mark/oracle/funding streams, signed quantity and state accounting to ETH/SOL.
-  - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
-  - **Next:** Full deterministic shared BTC/ETH/SOL replay, then separately frozen longer comparisons.
+  - **Evidence / decision:** [Joint replay validation](M7_PORTFOLIO_VALIDATION.md), Stage 9 / PR #7; 21 repeated trials and restored shared-account checkpoints, 81 tests, complete target/risk/cost logs and funding bridges. Conservative 1× cross scope; no efficacy or venue liquidation claim. Non-USDT conversion/dynamic universe remain unsupported.
+  - **Next:** Preserve joint invariants; separately freeze longer risk-matched/generalization studies and complete eligible data/systems work.
 
 - [x] <a id="p71"></a> **P71** — `VALIDATED` — Build joint return scenarios/shrinkage covariance with past-only estimation, PSD tests and missing asset handling.
   - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
@@ -462,25 +462,25 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
   - **Next:** Full deterministic shared BTC/ETH/SOL replay, then separately frozen longer comparisons.
 
-- [ ] <a id="p73"></a> **P73** — `IMPLEMENTED` — Implement exact supported initial/maintenance margin, cross vs isolated scenarios, pending-order accounting, rounding and risk resizes/rejections.
-  - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
-  - **Next:** Full deterministic shared BTC/ETH/SOL replay, then separately frozen longer comparisons.
+- [x] <a id="p73"></a> **P73** — `VALIDATED` — Implement exact supported initial/maintenance margin, cross vs isolated scenarios, pending-order accounting, rounding and risk resizes/rejections.
+  - **Evidence / decision:** [Joint replay validation](M7_PORTFOLIO_VALIDATION.md), Stage 9 / PR #7; 21 repeated trials and restored shared-account checkpoints, 81 tests, complete target/risk/cost logs and funding bridges. Conservative 1× cross scope; no efficacy or venue liquidation claim.
+  - **Next:** Preserve joint invariants; separately freeze longer risk-matched/generalization studies and complete eligible data/systems work.
 
-- [ ] <a id="p74"></a> **P74** — `IMPLEMENTED` — Extend OMS/simulator with multi-asset partial fills, order expiration, reversals, stale feeds, unknown status and reconciliation; no blind retries.
-  - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
-  - **Next:** Full deterministic shared BTC/ETH/SOL replay, then separately frozen longer comparisons.
+- [x] <a id="p74"></a> **P74** — `VALIDATED` — Extend OMS/simulator with multi-asset partial fills, order expiration, reversals, stale feeds, unknown status and reconciliation; no blind retries.
+  - **Evidence / decision:** [Joint replay validation](M7_PORTFOLIO_VALIDATION.md), Stage 9 / PR #7; 21 repeated trials and restored shared-account checkpoints, 81 tests, complete target/risk/cost logs and funding bridges. Conservative 1× cross scope; no efficacy or venue liquidation claim.
+  - **Next:** Preserve joint invariants; separately freeze longer risk-matched/generalization studies and complete eligible data/systems work.
 
-- [ ] <a id="p75"></a> **P75** — `TODO` — Compare cash, specified passive long, static risk-scaled portfolio, single model, equal weight, fixed-share, strongest contextual gate and eligible PopAgent mechanisms with risk-matched and natural benchmarks.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="p75"></a> **P75** — `IN_PROGRESS` — Compare cash, specified passive long, static risk-scaled portfolio, single model, equal weight, fixed-share, strongest contextual gate and eligible PopAgent mechanisms with risk-matched and natural benchmarks.
+  - **Evidence / decision:** [Joint replay validation](M7_PORTFOLIO_VALIDATION.md), Stage 9 / PR #7; 21 repeated trials and restored shared-account checkpoints, 81 tests, complete target/risk/cost logs and funding bridges. Conservative 1× cross scope; no efficacy or venue liquidation claim. Longer risk-matched acceptance remains open.
+  - **Next:** Preserve joint invariants; separately freeze longer risk-matched/generalization studies and complete eligible data/systems work.
 
 - [ ] <a id="p76"></a> **P76** — `TODO` — Evaluate transfer/generalization across assets with held-out asset/time tests; do not assume correlated assets supply independent observations.
   - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
   - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
 
-- [ ] <a id="p77"></a> **P77** — `IMPLEMENTED` — Demonstrate BTC, ETH and SOL targets decided against one reconciled equity/margin state and one global risk budget.
-  - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
-  - **Next:** Full deterministic shared BTC/ETH/SOL replay, then separately frozen longer comparisons.
+- [x] <a id="p77"></a> **P77** — `VALIDATED` — Demonstrate BTC, ETH and SOL targets decided against one reconciled equity/margin state and one global risk budget.
+  - **Evidence / decision:** [Joint replay validation](M7_PORTFOLIO_VALIDATION.md), Stage 9 / PR #7; 21 repeated trials and restored shared-account checkpoints, 81 tests, complete target/risk/cost logs and funding bridges. Conservative 1× cross scope; no efficacy or venue liquidation claim.
+  - **Next:** Preserve joint invariants; separately freeze longer risk-matched/generalization studies and complete eligible data/systems work.
 
 <a id="gx"></a>
 

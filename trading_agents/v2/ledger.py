@@ -236,6 +236,16 @@ class Ledger:
             "state_hash": digest(self.snapshot()),
         }
 
+    def bridge(self):
+        return {
+            "initial": str(self.initial),
+            "external_flows": str(self.flows),
+            "mark_and_execution_pnl": str(self.mark_pnl),
+            "fees": str(self.fees),
+            "funding_pnl": str(self.funding),
+            "final_equity": str(self.reconcile()),
+        }
+
     @classmethod
     def restore(cls, checkpoint):
         ledger = cls(checkpoint["initial"], checkpoint["currency"])

@@ -158,8 +158,10 @@ class JointPaperEngine:
                 raise PermissionError("unknown or stale authoritative state")
             if self._pending():
                 raise PermissionError("pending batch reserves collateral")
-            if len(targets) != 3 or {t.instrument for t in targets} != set(
-                self.metadata
+            if (
+                len(targets) != 3
+                or {t.instrument for t in targets} != set(self.metadata)
+                or len({t.decision_id for t in targets}) != 3
             ):
                 raise ValueError("complete unique instrument targets required")
             now = targets[0].asof_ms
@@ -227,20 +229,24 @@ class JointPaperEngine:
             if gross + turnover * self.fee_buffer > account.equity:
                 raise PermissionError("joint collateral including pending fees")
             approved = []
+            decisions = {
+                target.decision_id: RiskDecision(
+                    decision_id=digest((batch_id, target.decision_id)),
+                    target_sha256=digest(target),
+                    max_gross_fraction=self.limits.gross,
+                    asof_ms=now,
+                    approved=True,
+                    reasons=(),
+                    account_snapshot_id=account.snapshot_id,
+                    target_id=target.decision_id,
+                )
+                for target in targets
+            }
             # Validate all targets first. Each per-asset OMS then binds its target
             # and identical ledger snapshot. Submission cannot change ledger cash.
             try:
                 for target, intent in intents:
-                    risk = RiskDecision(
-                        decision_id=digest((batch_id, target.decision_id)),
-                        target_sha256=digest(target),
-                        max_gross_fraction=self.limits.gross,
-                        asof_ms=now,
-                        approved=True,
-                        reasons=(),
-                        account_snapshot_id=account.snapshot_id,
-                        target_id=target.decision_id,
-                    )
+                    risk = decisions[target.decision_id]
                     self.oms[target.instrument].submit(intent, risk, target)
                     approved.append((target.instrument, intent.intent_id, risk))
             except BaseException:
@@ -260,7 +266,7 @@ class JointPaperEngine:
                 "before_version": expected_version,
                 "account_snapshot_id": account.snapshot_id,
                 "targets": targets,
-                "risk": tuple(r for _, _, r in approved),
+                "risk": tuple(decisions[t.decision_id] for t in targets),
                 "intents": tuple(intent for _, intent in intents),
                 "reserved_gross": str(gross),
                 "reserved_fees": str(turnover * self.fee_buffer),
