@@ -2,6 +2,8 @@
 
 This is an independent data-feasibility pilot for BTC, ETH and SOL using public Hyperliquid mainnet data. The Binance experiment stays paused and unchanged. No wallet, exchange credentials, order submission, paid API or AWS requester-pays download is used.
 
+**Setup complete:** [observed results and operating status](results/SETUP_REPORT.md), [machine-readable status](results/status.json), and [draft PR #5](https://github.com/HowardLiYH/PopAgent/pull/5). Free continuous collection is active locally. The first historical price/funding diagnostic does not beat a zero-return forecast on MSE for any asset/model; full-model forward trading remains gated.
+
 Stage 1 freezes `protocol.json` before evaluating model outcomes. Stage 2 adds acquisition, a continuous trade/context collector, coverage reconciliation, an exploratory price/funding diagnostic, and tested paper-accounting primitives. Stage 3 publishes real observations, diagnostic results and local operating status.
 
 The original equal mean of three forecasts is **not ready for a new forward performance test**. The native endpoint supplies at most 5,000 candles, before warm-up/labels; the original minimum is 5,000 usable training rows. Historical signed flow and settlement-time oracle prices also need verification. Public trade-stream collection starts building an independent history. A disconnected or unreconciled hour cannot become a zero-flow observation.

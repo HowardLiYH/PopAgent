@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-11-30T15:39:02.056000+00:00",
+  "side_semantics_validated": true,
+  "assets": {
+    "BTC": {
+      "closed_candles": 5002,
+      "first": "2026-05-06T05:00:00+00:00",
+      "last": "2026-11-30T14:00:00+00:00",
+      "missing_candle_hours": 0,
+      "funding_events": 5004,
+      "missing_funding_hours": 0,
+      "duplicate_canonical_funding_hours": 0,
+      "recorded_trades": 3341,
+      "reconciled_flow_hours": 0,
+      "usable_flow_hours": 0,
+      "flow_hours": [
+        {
+          "time": 1796050800000,
+          "trades": 3341,
+          "volume": 411.21395000000126,
+          "buy_volume_candidate": 234.54379000000023,
+          "candle_trades": null,
+          "candle_volume": null,
+          "volume_count_reconciled": false
+        }
+      ]
+    },
+    "ETH": {
+      "closed_candles": 5002,
+      "first": "2026-05-06T05:00:00+00:00",
+      "last": "2026-11-30T14:00:00+00:00",
+      "missing_candle_hours": 0,
+      "funding_events": 5004,
+      "missing_funding_hours": 0,
+      "duplicate_canonical_funding_hours": 0,
+      "recorded_trades": 1489,
+      "reconciled_flow_hours": 0,
+      "usable_flow_hours": 0,
+      "flow_hours": [
+        {
+          "time": 1796050800000,
+          "trades": 1489,
+          "volume": 3264.0476000000026,
+          "buy_volume_candidate": 2507.673099999996,
+          "candle_trades": null,
+          "candle_volume": null,
+          "volume_count_reconciled": false
+        }
+      ]
+    },
+    "SOL": {
+      "closed_candles": 5002,
+      "first": "2026-05-06T05:00:00+00:00",
+      "last": "2026-11-30T14:00:00+00:00",
+      "missing_candle_hours": 0,
+      "funding_events": 5004,
+      "missing_funding_hours": 0,
+      "duplicate_canonical_funding_hours": 0,
+      "recorded_trades": 770,
+      "reconciled_flow_hours": 0,
+      "usable_flow_hours": 0,
+      "flow_hours": [
+        {
+          "time": 1796050800000,
+          "trades": 770,
+          "volume": 22060.18000000001,
+          "buy_volume_candidate": 19563.500000000022,
+          "candle_trades": null,
+          "candle_volume": null,
+          "volume_count_reconciled": false
+        }
+      ]
+    }
+  },
+  "full_model_paper_status": "GATED_DATA_FEASIBILITY",
+  "blocking_reasons": [
+    "5000 complete matched training rows not established",
+    "Historical settlement oracle evidence not established",
+    "Separate full-model forward protocol not yet activated"
+  ],
+  "forward_predictions": 0,
+  "simulated_trades": 0,
+  "provider_spend_usd": 0,
+  "local_bytes": 19440157,
+  "checkpoint": {
+    "events": 80,
+    "records": 35804,
+    "head_hash": "21fdb1eed457107adfae085e7bcfb15fa5bfc1559b6e505b0eb007c661fd82fb"
+  },
+  "collector": {
+    "status": "collecting",
+    "pid": 4479,
+    "received_at": 1796053122364,
+    "observed_trade_messages": 4272,
+    "unique_trades_added": 4272,
+    "reconnects": 0,
+    "last_trade_received_ms": {
+      "BTC": 1796053122363,
+      "ETH": 1796053121674,
+      "SOL": 1796053121016
+    },
+    "stream_prefix_hash": "c594af7419cb686b8530f1b6a8b8edf7d48fe67bcf288e41ed29311d49cfc1a8",
+    "local_bytes": 19440157,
+    "heartbeat_age_seconds": 19.851
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "cutoff_exclusive": "2026-11-30T00:00:00+00:00",
+  "assets": {
+    "BTC": {
+      "candle_rows": 4987,
+      "candles_sha256": "a312b5d2ce871758faca80c8929d250dc9b9ab0e88de3935d20d2798a71980dc",
+      "funding_rows": 4989,
+      "funding_sha256": "f27ae0b8a9eae213e10e3532581b417958490d2486087f81666a20fe2a21158b"
+    },
+    "ETH": {
+      "candle_rows": 4987,
+      "candles_sha256": "6936181bfd441814a1d3863eca6d484f30aa30b5f81a2d4e956ea4540daae4ff",
+      "funding_rows": 4989,
+      "funding_sha256": "47fc326ef395831bba0d875a6a84d01722b05e68062914b7972a58a10bf40003"
+    },
+    "SOL": {
+      "candle_rows": 4987,
+      "candles_sha256": "d1bd6556a26866804e7125965bb1c38157501892ef27fb94c288b91d278df844",
+      "funding_rows": 4989,
+      "funding_sha256": "5171c1b78e30145514b12d76a04b628bb0de40b5f01f7926f868264ebd94b048"
+    }
+  }
+}

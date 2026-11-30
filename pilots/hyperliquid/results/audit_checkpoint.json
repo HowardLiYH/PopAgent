@@ -1,0 +1,10 @@
+{
+  "events": 81,
+  "records": 36023,
+  "head_hash": "bf251bb2ba887af5a4fcc2932cb7fdcde2369e47482528a4fb2b7008cfad1942",
+  "generated_at": "2026-11-30T15:39:29.292000+00:00",
+  "observation_manifest_sha256": "a4c8a795ffe88f7079a90bca2fca0f13939fb0e155895fb8c4b3aaeaf357d8be",
+  "observation_hash_count": 36023,
+  "method": "SHA256 of canonical ordered [kind,coin,key,record_hash] rows; consistent SQLite read snapshot",
+  "source_lock_sha256": "d14231dfc27e5e322e8c58b5e57b2ed5bd7712f93c7c2b80d778ca758ebda3d6"
+}

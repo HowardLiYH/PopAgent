@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "coin": "SOL",
+      "time": 1796052866071,
+      "tid": 341083879490220,
+      "stream_side": "A",
+      "crossed_fill_side": "A",
+      "passed": true
+    },
+    {
+      "coin": "BTC",
+      "time": 1796052866017,
+      "tid": 1077099479681415,
+      "stream_side": "B",
+      "crossed_fill_side": "B",
+      "passed": true
+    }
+  ],
+  "method": "public matching coin/time/tid/price/size and crossed=true fill; no private credentials",
+  "limitation": "small empirical schema check, not proof of stream completeness"
+}
