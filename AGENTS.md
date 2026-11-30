@@ -1,0 +1,6 @@
+# PopAgent repository workflow
+
+- Use [docs/v2/MASTER_ROADMAP.md](docs/v2/MASTER_ROADMAP.md) as the implementation specification and [docs/v2/PROGRESS.md](docs/v2/PROGRESS.md) as the live task checklist. Read the relevant task and gate before an implementation stage.
+- At each completed authorized stage, update task checkboxes, evidence and gate decisions; update the root README milestone checklist when its status changes. Check a box only after its scoped acceptance evidence exists. Keep software validation, data readiness and scientific promotion separate. Publish reviewable stages to GitHub under the user's standing instruction.
+- Preserve frozen pilot protocols, source locks, raw evidence and reports. Record new experiments with distinct IDs. Keep unrelated working changes intact; documentation changes do not authorize PR merges, new services, collectors, schedules, purchases or orders.
+- **Binance permission gate:** wait for the user's explicit permission before any Binance network access, connectivity test, VPN-dependent request or Binance automation resume. The user will arrange the VPN. Connectivity alone is not authorization. Local cached Binance files may be inspected without network access; independent Hyperliquid and local research can proceed within their authorized scope.

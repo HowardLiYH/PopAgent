@@ -1,0 +1,69 @@
+{
+  "checked_utc": "2026-11-30T16:31:50.021673+00:00",
+  "check_scope": "local read-only files, SQLite and GitHub metadata; no exchange network calls or test reruns",
+  "collector": {
+    "status": "collecting",
+    "heartbeat_age_seconds": 14.43,
+    "trade_counts": {
+      "BTC": 23248,
+      "ETH": 8802,
+      "SOL": 3785
+    },
+    "local_bytes": 35394995
+  },
+  "automations": {
+    "frozen-popagent-paper-test": "PAUSED",
+    "hyperliquid-free-pilot-health": "ACTIVE"
+  },
+  "source_locks_match": {
+    "pilots/hyperliquid": true,
+    "pilots/free/forward": true
+  },
+  "last_published_status_utc": "2026-11-30T15:39:02.056000+00:00",
+  "last_published_usable_flow_hours": {
+    "BTC": 0,
+    "ETH": 0,
+    "SOL": 0
+  },
+  "forward_predictions": 0,
+  "simulated_trades": 0,
+  "documentation_protocol": "V2.2 documentation reconciliation; not F00 source audit",
+  "master_roadmap_sha256": "8da4a5b4c54f46aed2e4c34ddda8925ac511064e755dc649ae985b2f73bed0e2",
+  "pre_documentation_heads": {
+    "main": "e75b3b06a529d5e643b6fcc4624b8929eb44f07a",
+    "codex/free-pilot-2026-11-29": "5c6b2f523ac2c4ec654d629ee7193836a4bd68dc",
+    "codex/hyperliquid-pilot-2026-11-30": "9a9c41f922c88bb563a579f0f0092d2e03781be9"
+  },
+  "pull_requests": {
+    "4": {
+      "state": "open",
+      "draft": true,
+      "base": "main",
+      "head": "codex/free-pilot-2026-11-29"
+    },
+    "5": {
+      "state": "open",
+      "draft": true,
+      "base": "codex/free-pilot-2026-11-29",
+      "head": "codex/hyperliquid-pilot-2026-11-30"
+    }
+  },
+  "v2_namespace_present": false,
+  "binance_access_requires_explicit_user_permission": true,
+  "documentation_validation": {
+    "task_ids": 126,
+    "checked_tasks": [
+      "DOC00",
+      "DOC01",
+      "DOC02",
+      "DOC03",
+      "DOC04"
+    ],
+    "master_sha256": "8da4a5b4c54f46aed2e4c34ddda8925ac511064e755dc649ae985b2f73bed0e2",
+    "local_links_checked": 45,
+    "git_artifact_links_checked": 17,
+    "result": "PASS",
+    "errors": [],
+    "scope": "Static documentation verification only; no runtime/code tests or exchange calls"
+  }
+}
