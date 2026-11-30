@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "experiment_id": "equal-forward-2026-11-30",
+  "frozen_client_date": "2026-11-30",
+  "base_commit": "40a54836bb38effb75177b1cf606a35e1e211524",
+  "start_utc": "2026-11-30 08:00:00+00:00",
+  "end_utc": "2027-05-29 08:00:00+00:00",
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT"
+  ],
+  "accounts": [
+    "equal",
+    "A0_price",
+    "long_0_5",
+    "cash"
+  ],
+  "model": {
+    "components": [
+      "A0_price",
+      "A1_funding",
+      "A2_flow"
+    ],
+    "combination": "arithmetic mean of three forecasts within each asset",
+    "ridge_alpha": 100,
+    "minimum_training_rows": 5000,
+    "refit": "monthly expanding, labels t+4h strictly before month boundary",
+    "feature_delay_rows": 2,
+    "horizon_hours": 4,
+    "risk_lambda": 5,
+    "target_cap": 0.5,
+    "initial_equity_per_account": 10000,
+    "cost_bps_per_side": 6
+  },
+  "history_starts": {
+    "BTCUSDT": "2020-01-01",
+    "ETHUSDT": "2020-01-01",
+    "SOLUSDT": "2020-10-01"
+  },
+  "cadence_utc_hours": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "decision_grace_seconds": 300,
+  "max_clock_skew_seconds": 5,
+  "max_quote_age_seconds": 10,
+  "network": {
+    "base_url": "https://fapi.binance.com",
+    "method": "GET only",
+    "authentication": "none",
+    "paid_access": false,
+    "redirects": false
+  },
+  "execution": "Persist all component and equal forecasts before requesting a new quote. Simulated fill at a fresh post-prediction bid/ask midpoint plus the fixed 6 bp all-in cost, with a concurrent mark. This is a forward observation-time execution proxy; do not reuse past candle opens or claim exact backtest execution equivalence.",
+  "funding": "Apply each actual settlement once to quantity held before the new fill, using the provider settlement mark. Require complete 8h funding cadence for new API history and current fundingInfo; block on a cadence change rather than infer a missing payment. Old seed history retains its verified metadata and SOL exception.",
+  "availability": "Closed bars only, preserve first-observed times. Never generate or fill missed historical decisions. Missing/stale inputs or late scheduler means an explicit missed decision; retain existing inventory and mark it only when valid data return. No synthetic flatten, zero return or successful-trade claim during an outage.",
+  "fit_freeze": "Keep hyperparameters and features unchanged. Coefficients refit only by the declared monthly rule, with train-only standardization, clipping and recentering. Persist each monthly fit and its input hash before prediction; reuse it without revisions. No fallback to an old month model.",
+  "audit": "SQLite transactions, unique event IDs, hash-chained append-only event log, immutable raw response objects, source/protocol lock. A prediction commit and a fill commit are separate. Recovery cannot duplicate a fill or funding event. Local hash chains detect corruption but require external checkpoints for stronger timestamp/tamper evidence.",
+  "primary_evaluation": {
+    "duration_days": 180,
+    "comparisons": "equal versus cash and equal versus A0 for all three assets (six contrasts)",
+    "inference": "5000 shared-date circular daily block bootstrap draws; 7 day primary, 1/14 day sensitivities; Bonferroni family size 6; report CAGR and drawdown separately",
+    "coverage_gate": "At least 95% of scheduled decisions executed or valid no-trade decisions for each asset, complete funding/accounting and timestamped daily equity coverage; otherwise inconclusive operational test, never delete missing dates",
+    "early_reviews": "30-day operational checks only; no efficacy peeking, retuning, outcome-based restart or extending to wait for a win"
+  },
+  "initial_state": "All 12 independent paper accounts are flat with 10000 each; no real capital or exchange account. No combined portfolio claim.",
+  "budget": "Free public data and local CPU only. No paid API, cloud job, order endpoint or exchange credentials.",
+  "sources": {
+    "features_and_backtest": "pilots/free/experiment.py",
+    "ledger": "pilots/free/core.py",
+    "history_manifest_sha256": "08926cb316d055c7195436b792be7e741456f6579b3140d547ad314a4110ee13"
+  },
+  "known_access_status_at_freeze": "Official GET /fapi/v1/time returned HTTP 451 restricted-location response at setup. Remain blocked until this same endpoint is legitimately available; no proxy, alternate-host bypass, venue substitution or stale-archive substitution."
+}
