@@ -1,0 +1,48 @@
+{
+  "purpose": "User-authorized minimal public Binance connectivity probe; no credentials/orders/scheduler changes",
+  "requests": [
+    {
+      "endpoint": "/fapi/v1/time",
+      "requested_ms": 1796067425831,
+      "received_ms": 1796067427265,
+      "status": 200,
+      "body_sha256": "8a6e88bc310555edd72263bc6d9a4b468ce0a55749739fa5fc343c87b56e0c9f",
+      "response": {
+        "serverTime": 1796067427115
+      }
+    },
+    {
+      "endpoint": "/fapi/v1/premiumIndex?symbol=BTCUSDT",
+      "requested_ms": 1796067427265,
+      "received_ms": 1796067427792,
+      "status": 200,
+      "body_sha256": "6f1d136545ae79f9e3a8828a447ab5dcaa9aa4d8d83a4340a800b8527e4d4059",
+      "response": {
+        "symbol": "BTCUSDT",
+        "markPrice": "58077.00000000",
+        "indexPrice": "58103.05760870",
+        "estimatedSettlePrice": "58233.90740374",
+        "lastFundingRate": "0.00005109",
+        "interestRate": "0.00010000",
+        "nextFundingTime": 1796083200000,
+        "time": 1796067427000
+      }
+    },
+    {
+      "endpoint": "/fapi/v1/ticker/bookTicker?symbol=BTCUSDT",
+      "requested_ms": 1796067427792,
+      "received_ms": 1796067428315,
+      "status": 200,
+      "body_sha256": "fef00580232a04be784617332d91d912ba7087e35c13de6fccbd37a36ca9e5d3",
+      "response": {
+        "symbol": "BTCUSDT",
+        "bidPrice": "58067.30",
+        "bidQty": "2.244",
+        "askPrice": "58067.40",
+        "askQty": "8.014",
+        "time": 1796067427955,
+        "lastUpdateId": 12288373905077
+      }
+    }
+  ]
+}

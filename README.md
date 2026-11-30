@@ -2,7 +2,7 @@
 
 PopAgent tests whether combining predictive experts, adapting their weights, and preserving specialist knowledge improves decisions in perpetual-futures markets. The target is a modular research system with causal evaluation, a reconciled derivatives ledger, joint portfolio allocation and independent risk controls.
 
-**Status: November 30, 2026.** Free-data pilots and an independent Hyperliquid collector exist. V2 foundation and the single-asset offline simulator now pass engineering checks (40 tests and two identical tiny BTC replays). Synthetic controls now include 240 cases; cached-market and broader portfolio/learning gates remain open. Pilot results have **not established a robust trading advantage** and do not test the full PopAgent learning mechanism.
+**Status: November 30, 2026.** Free-data pilots and an independent Hyperliquid collector exist. V2 foundation and the single-asset offline simulator now pass engineering checks (40 tests and two identical tiny BTC replays). Synthetic controls now include 240 cases; cached BTC/ETH/SOL four-expert comparisons also completed without a robust equal-weight gain. Integrated portfolio/learning gates remain open. Pilot results have **not established a robust trading advantage** and do not test the full PopAgent learning mechanism.
 
 **Canonical plan:** [V2.2 master roadmap](docs/v2/MASTER_ROADMAP.md) · [All task checkboxes and evidence](docs/v2/PROGRESS.md) · [Acceptance gates and data readiness](docs/v2/GATES.md). V2.2 supersedes the earlier phase ordering. Historical reports and frozen protocols remain intact.
 
@@ -12,8 +12,8 @@ PopAgent tests whether combining predictive experts, adapting their weights, and
 |---|---|
 | Historical pilots | Matched price/funding/flow comparison, BTC/ETH/SOL replication and liquidation feasibility reports published; evidence and limitations below. |
 | Hyperliquid | Public collection active at the local read-only check, **16:31 UTC / 11:31 a.m. EST on November 30**. Last published checkpoint: **15:39 UTC**, zero usable complete flow hours, zero forward predictions and zero simulated trades. Raw incoming trades do not establish usable training coverage. |
-| Binance | Frozen runner exists; access returned HTTP 451 earlier. Automation **paused**. **Wait for the user's explicit permission before any Binance access or resume; VPN/connectivity availability is not permission.** |
-| V2 implementation | Isolated `trading_agents/v2/` foundation implemented on `codex/v2-foundation-2026-11-30`: 53 V2 tests pass, with scoped G1 replay and G3 synthetic-control acceptance. No scientific or scale promotion is claimed. |
+| Binance | Frozen runner exists; access returned HTTP 451 earlier. The user explicitly authorized access on November 30; time/BTC mark/book probes returned HTTP 200. Source/state integrity passed; live refresh recorded 4,560 observations; original hourly schedule resumed. No predictions/fills yet at this checkpoint; no orders or credentials. |
+| V2 implementation | Isolated `trading_agents/v2/` foundation implemented on `codex/v2-foundation-2026-11-30`: 56 V2 tests pass; G1 replay/G3 synthetic controls pass within scope. Four-expert cached BTC/ETH/SOL forecasting completed; G2 financial integration remains open. No scientific or scale promotion is claimed. |
 | Integration | [PR #4](https://github.com/HowardLiYH/PopAgent/pull/4) and [PR #5](https://github.com/HowardLiYH/PopAgent/pull/5) are open drafts. #5 is stacked on #4's branch. Documentation on `main` does not mean pilot code is merged. |
 | Cost and operation | Pilot external data/API/cloud spend: $0. Local compute/storage and existing Codex capacity are still resources. Preserve the existing 5 GB collection cap; the health-check schedule was cancelled at the user’s request; no new paid source or order execution is enabled. |
 
@@ -100,7 +100,7 @@ After M0, synthetic work can proceed independently. M2 connects four genuinely d
 
 ### Current blockers by experiment
 
-- **Binance access:** waits for explicit user permission; does not block local work or independent Hyperliquid research.
+- **Binance access:** permission granted and public connectivity restored. Preserve the original frozen calendar, missed slots and journals; resumption does not backdate predictions.
 - **Frozen full Hyperliquid candidate:** still needs 5,000 **usable matched** training rows plus verified funding/settlement reference evidence. From-scratch hourly flow takes about 208 days before warm-up, gaps and fitting cutoffs. Keep the full three-forecast candidate inactive until its original gates pass.
 - **Development baseline:** the existing 3,000-row, two-forecast diagnostic is a separate exploratory experiment. A new simpler prospective trial needs its own frozen protocol and journal.
 - **Liquidation claims:** sparse maps and missing cutoff/event evidence block predictive claims. M4/M5, independent options work and M7 can continue.
@@ -148,7 +148,7 @@ The verified local setup uses Python 3.11+, `/usr/local/bin/python3`, `SSL_CERT_
 | Missing data | Gaps remain visible. Partial hours are not zero-filled; trade count and volume must reconcile with official candles before flow is usable. |
 | Historical reproducibility | Frozen hashes identify the original samples. The rolling candle API cannot reproduce the same historical window indefinitely; retain the original local observations. |
 | Source changes | Protocol and implementation locks are checked. Preserve journals and document intentional revisions; do not regenerate a lock to bypass a failure. |
-| Binance | **Wait for explicit user permission before any Binance network access, connectivity test, VPN-dependent request, or automation resume.** `frozen-popagent-paper-test` remains paused. VPN availability alone is not permission. Local cached evidence may be inspected; do not restart its calendar or pool its results with Hyperliquid. |
+| Binance | The user explicitly authorized Binance work after enabling their VPN; public connectivity passed. Frozen state verified; original hourly schedule ACTIVE again. Preserve its original calendar and keep results separate from Hyperliquid. |
 
 The current collector records trades and asset contexts; it is not a complete liquidation-position collector, historical oracle archive, or full L2 order-book engine. At setup there were no complete hourly flow intervals yet. The [published coverage file](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/status.json) records later progress. Acquiring 5,000 hourly flow observations from scratch takes about 208 days before warm-up, gaps and monthly fitting cutoffs; no immediate full-model activation is promised.
 

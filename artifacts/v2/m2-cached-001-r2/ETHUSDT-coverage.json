@@ -1,0 +1,1 @@
+{"eligible_cadence_rows_including_validation":6209,"features_missing_rows":24,"financial_claims":false,"l2":"unavailable","maturity_policy":"strict-before; labels tied at decision wait until next clock","oi":"unavailable","outcome_missing_rows":4,"point_in_time_historical_availability_verified":false,"raw_mark_rows":59904,"test_rows":4013,"training_rows":35035}
