@@ -206,6 +206,8 @@ class Forecast(Contract):
     def valid_forecast(self):
         if not self.asof_ms <= self.produced_ms <= self.valid_until_ms:
             raise ValueError("forecast chronology invalid")
+        if self.produced_ms >= self.asof_ms + self.horizon_seconds * 1000:
+            raise ValueError("forecast produced after target horizon ended")
         probability = self.units == "probability"
         if probability != (self.distribution.family == "bernoulli"):
             raise ValueError("distribution and target units disagree")

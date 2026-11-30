@@ -36,6 +36,11 @@ pruning uses only origins 0–91, whose labels mature before the validation boun
 The inference budget below applies from test origin 128; report warm-up and test
 costs separately. No pruning selection uses test outcomes.
 
+The synthetic stream precomputes specialist values. An inference job here means an
+allowed forecast observation, not measured production model-inference latency.
+Report observation budgets and gate CPU separately; no hardware savings claim
+follows from fewer observations in this generator.
+
 Archive comparisons allow three active experts and one additional dormant shadow
 forecast per clock. A shadow forecast can update competence after maturity but
 never contributes to that clock's aggregate prediction. Uncomputed dormant experts
@@ -130,3 +135,16 @@ new settings from these tests. Combinations involving transfer require individua
 supported components and a new protocol; no such combination is assumed here.
 Optional dynamic candidate generation remains deferred. No external data/API cost
 or new collector/service is required for these synthetic studies.
+
+## Pre-outcome endpoint clarification (Stage 11)
+
+No primary seeds have been evaluated. Routing primary recurrence MSE uses the M3
+definition (regime A among origins 128–511), macro-averaged across the seven
+nonstationary families; stationary is its separate protected comparison. Parameter
+retention primary MSE is origins 340–511 in ABA and no-context families; ABC tests
+novelty separately. Transfer recurrence primary MSE is the second attempt's
+post-selection window in ABA and no-context; all attempts/families are also
+reported. Seed-cluster resampling keeps the specified families paired. CPU ratios
+include the implemented component work on all cases, with shared generation and
+evaluation excluded and warm-up/test costs separated. The bank refits the bin of
+the latest newly mature observation; current unlabeled outcomes are never used.

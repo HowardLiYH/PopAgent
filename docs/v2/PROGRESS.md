@@ -34,7 +34,7 @@ Existing working changes to the Binance runtime status and daily journal are out
 
 **Active continuation:** Foundation, local fixture and scoped G1 engineering validation complete on [PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). M2/G2 and M3/G3 now have scoped acceptance. M4 core comparison is complete with no hierarchy promotion; longer utility remains open. Continue M5, M7 and data/systems tasks; Binance is authorized and working.
 
-**Named blockers:** BINANCE_PERMISSION resolved for current work: explicit user permission and HTTP 200 public probes; frozen source/state verified, successful 4,560-observation refresh and existing hourly schedule resumed; HL_MARK_SAMPLE (insufficient Hyperliquid marks; separate cached Binance marks found locally and eligible only for exploratory work); FULL_FLOW_SAMPLE (frozen 5,000 usable-row rule unmet); SETTLEMENT_REFERENCE (historical mark/oracle/funding evidence incomplete); LIQUIDATION_TIMING (sparse maps and unverified availability/events); UNREGISTERED_STUDIES (new protocols/thresholds required before scientific tests). These block the affected experiments only.
+**Named blockers:** BINANCE_PERMISSION resolved for current work: explicit user permission and HTTP 200 public probes; frozen source/state verified, successful 4,572-observation manual refresh at 21:20 UTC; existing hourly schedule configured ACTIVE but automatic execution after resumption not yet verified; four missed decisions retained; HL_MARK_SAMPLE (insufficient Hyperliquid marks; separate cached Binance marks found locally and eligible only for exploratory work); FULL_FLOW_SAMPLE (frozen 5,000 usable-row rule unmet); SETTLEMENT_REFERENCE (historical mark/oracle/funding evidence incomplete); LIQUIDATION_TIMING (sparse maps and unverified availability/events); UNREGISTERED_STUDIES (new protocols/thresholds required before scientific tests). These block the affected experiments only.
 
 **Earlier documentation handoff (before this audit):** root README replaces the old phases with V2.2 milestones, five tracks and capacity targets; this register and GATES add evidence/decisions; MASTER_ROADMAP preserves the supplied plan; the dated JSON preserves inspected state; AGENTS records checklist and Binance rules. This is a separate documentation commit. The next implementation PR is PR-00, not an automatic continuation into a new mechanism or collector.
 
@@ -296,13 +296,13 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Evidence / decision:** [M5 predeclared protocol](M5_CONTINUAL_PROTOCOL.md) and [verified prior-art map](NOVELTY_CHECKPOINT.md), Stage 10 / PR #7. Fixed-share common baseline; separate routing memory, actual parameter adaptation and future-validated transfer. No M5 outcomes yet.
   - **Next:** Implement and validate the declared controls before evaluating fresh seeds; promote components independently only if frozen criteria pass.
 
-- [ ] <a id="l51"></a> **L51** — `TODO` — Implement contextual competence memory with shrinkage, past-only context representation, cold-start/fallback and versioned evidence.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="l51"></a> **L51** — `VALIDATED` — Implement contextual competence memory with shrinkage, past-only context representation, cold-start/fallback and versioned evidence.
+  - **Evidence / decision:** [M5 foundation validation](M5_FOUNDATION_VALIDATION.md), Stage 11 / PR #7; 87 offline tests including maturity/version/loss checks, shadow separation, archive budgets and checkpoint identity. Frozen-model implementation only.
+  - **Next:** Run the predeclared component controls; scientific promotion remains unearned.
 
-- [ ] <a id="l52"></a> **L52** — `TODO` — Implement reversible dormancy/archive preserving checkpoints and historical evidence.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="l52"></a> **L52** — `VALIDATED` — Implement reversible dormancy/archive preserving checkpoints and historical evidence.
+  - **Evidence / decision:** [M5 foundation validation](M5_FOUNDATION_VALIDATION.md), Stage 11 / PR #7; 87 offline tests including maturity/version/loss checks, shadow separation, archive budgets and checkpoint identity. Frozen-model implementation only.
+  - **Next:** Run the predeclared component controls; scientific promotion remains unearned.
 
 - [ ] <a id="l53"></a> **L53** — `TODO` — Add a separate model-update experiment with common refit/online update schedules, frozen experts, ordinary rolling refits and optional replay/regularization/checkpoint restoration.
   - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
