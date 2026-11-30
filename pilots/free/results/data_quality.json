@@ -1,0 +1,22 @@
+{
+  "price": {
+    "hours": 59904,
+    "missing_hours": 0,
+    "duplicate_hours": 0
+  },
+  "mark": {
+    "hours": 59904,
+    "missing_hours": 0,
+    "duplicate_hours": 0
+  },
+  "funding": {
+    "settlements": 7488,
+    "max_jitter_seconds": 0.047,
+    "intervals_hours": [
+      8
+    ],
+    "gaps_match_intervals": true
+  },
+  "first": "2020-01-01 00:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00"
+}

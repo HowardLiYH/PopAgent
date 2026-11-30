@@ -60,6 +60,21 @@ class AccountingTests(unittest.TestCase):
         np.testing.assert_array_equal(w[:21], w2[:21])
         np.testing.assert_array_equal(w[0], np.ones(3)/3)
 
+    def test_against_independent_cash_plus_inventory_account(self):
+        rng = np.random.default_rng(27)
+        l = Ledger(); cash = 10000.; q = 0.
+        for mark, offset, rate, target in zip(rng.uniform(80,120,100),
+                rng.uniform(-.2,.2,100), rng.uniform(-.001,.001,100),
+                rng.uniform(-.5,.5,100)):
+            trade=mark+offset
+            cash -= q*mark*rate
+            l.mark_and_fund(mark,rate)
+            self.assertAlmostEqual(l.equity,cash+q*mark,places=8)
+            fill=l.rebalance(target,trade,mark,.0006)
+            cash -= fill['delta']*trade+abs(fill['delta'])*trade*.0006
+            q += fill['delta']
+            self.assertAlmostEqual(l.equity,cash+q*mark,places=8)
+
 
 if __name__ == '__main__':
     unittest.main()

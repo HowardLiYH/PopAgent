@@ -1,0 +1,25 @@
+{
+  "primary_horizon": 4,
+  "primary_period": "uninspected_extension",
+  "candidate": "A2_flow",
+  "baseline": "A1_funding",
+  "primary_gate_passed": false,
+  "decision": "INCONCLUSIVE / NO ESCALATION",
+  "reasons": [
+    "Forecast MSE is worse on the extension; its paired improvement interval spans zero.",
+    "Net return is higher, but its paired mean-return difference interval spans zero.",
+    "Full-history strength is not replicated with convincing incremental evidence in the extension."
+  ],
+  "net_return_difference_percentage_points": 4.74366280653169,
+  "mse_improvement_percent_of_zero_mse": -0.62741717367351,
+  "mse_improvement_ci_percent_of_zero_mse": [
+    -1.54771126817171,
+    0.44243223889241
+  ],
+  "mean_hourly_return_difference_bps": 0.095233287421862,
+  "mean_hourly_return_difference_ci_bps": [
+    -0.4518208814625691,
+    0.7148400338705555
+  ],
+  "spending_recommendation": "Continue only bounded free checks; no subscriptions or production trading."
+}
