@@ -8,3 +8,5 @@ __pycache__/
 !results/*.json
 !results/*.jsonl
 !results/*.csv
+!results/daily/
+!results/daily/*.jsonl

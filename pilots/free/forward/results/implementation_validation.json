@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "tests": 28,
+  "original_tests": 9,
+  "robustness_tests": 6,
+  "forward_tests": 13,
+  "python": "3.11.1",
+  "numpy": "2.4.0",
+  "pandas": "2.3.3",
+  "suites": [
+    {
+      "directory": "pilots/free",
+      "output": "test_against_independent_cash_plus_inventory_account (test_core.AccountingTests.test_against_independent_cash_plus_inventory_account) ... ok\ntest_basis_costs_reversal_and_post_cost_cap (test_core.AccountingTests.test_basis_costs_reversal_and_post_cost_cap) ... ok\ntest_drift_requires_trade_even_with_constant_target (test_core.AccountingTests.test_drift_requires_trade_even_with_constant_target) ... ok\ntest_future_labels_cannot_change_past_weights (test_core.AccountingTests.test_future_labels_cannot_change_past_weights) ... ok\ntest_initial_loss_and_final_exit_in_metrics (test_core.AccountingTests.test_initial_loss_and_final_exit_in_metrics) ... ok\ntest_quantity_pnl_independent_of_leverage_and_unrelated_capital (test_core.AccountingTests.test_quantity_pnl_independent_of_leverage_and_unrelated_capital) ... ok\ntest_settlement_only_and_sign (test_core.AccountingTests.test_settlement_only_and_sign) ... ok\ntest_information_cutoff_and_matched_training (test_experiment.PipelineTests.test_information_cutoff_and_matched_training) ... ok\ntest_no_trades_on_unscheduled_hours_and_flatten_on_missing (test_experiment.PipelineTests.test_no_trades_on_unscheduled_hours_and_flatten_on_missing) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.052s\n\nOK\n"
+    },
+    {
+      "directory": "pilots/free/equal_robustness",
+      "output": "test_calendar_holes_are_rejected (test_statistics.AlignedStatisticsTests.test_calendar_holes_are_rejected) ... ok\ntest_daily_compounding_and_midnight_assignment (test_statistics.AlignedStatisticsTests.test_daily_compounding_and_midnight_assignment) ... ok\ntest_shared_resampling_preserves_cross_asset_dependence (test_statistics.AlignedStatisticsTests.test_shared_resampling_preserves_cross_asset_dependence) ... ok\ntest_base_asset_units_do_not_change_returns (test_transfer.TransferTests.test_base_asset_units_do_not_change_returns) ... ok\ntest_only_documented_funding_transition_is_allowed (test_transfer.TransferTests.test_only_documented_funding_transition_is_allowed) ... ok\ntest_ridge_matches_frozen_original_algorithm (test_transfer.TransferTests.test_ridge_matches_frozen_original_algorithm) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.027s\n\nOK\n"
+    },
+    {
+      "directory": "pilots/free/forward",
+      "output": "test_blocked_live_feed_makes_no_prediction_or_fill (test_forward.ForwardTests.test_blocked_live_feed_makes_no_prediction_or_fill) ... ok\ntest_complete_tick_fits_commits_and_fills_with_public_schema_fixture (test_forward.ForwardTests.test_complete_tick_fits_commits_and_fills_with_public_schema_fixture) ... ok\ntest_error_keeps_existing_inventory_without_fake_flatten (test_forward.ForwardTests.test_error_keeps_existing_inventory_without_fake_flatten) ... ok\ntest_hash_chain_and_conflicting_duplicate_detect_corruption (test_forward.ForwardTests.test_hash_chain_and_conflicting_duplicate_detect_corruption) ... ok\ntest_missed_slot_is_never_backfilled (test_forward.ForwardTests.test_missed_slot_is_never_backfilled) ... ok\ntest_prediction_is_durable_before_fill_and_restart_is_idempotent (test_forward.ForwardTests.test_prediction_is_durable_before_fill_and_restart_is_idempotent) ... ok\ntest_private_endpoint_never_reaches_network (test_forward.ForwardTests.test_private_endpoint_never_reaches_network) ... ok\ntest_realized_funding_uses_held_quantity_once (test_forward.ForwardTests.test_realized_funding_uses_held_quantity_once) ... ok\ntest_saved_fit_matches_historical_ridge_exactly (test_forward.ForwardTests.test_saved_fit_matches_historical_ridge_exactly) ... ok\ntest_source_lock_refuses_model_changes (test_forward.ForwardTests.test_source_lock_refuses_model_changes) ... ok\ntest_sql_transaction_rolls_back_partial_events (test_forward.ForwardTests.test_sql_transaction_rolls_back_partial_events) ... ok\ntest_stale_pre_prediction_and_expired_quotes_cannot_fill (test_forward.ForwardTests.test_stale_pre_prediction_and_expired_quotes_cannot_fill) ... ok\ntest_unclosed_candle_and_missing_hour_are_rejected (test_forward.ForwardTests.test_unclosed_candle_and_missing_hour_are_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 13 tests in 0.290s\n\nOK\n"
+    }
+  ],
+  "interpretation": "Deterministic engineering fixtures only; no forward PnL or live-feed success inferred",
+  "source_sha256": {
+    "bootstrap.py": "194d2a5ddad395ab36626e3ad9af8155df27c78b2bea7c0ecb1d4f6102036bcc",
+    "audit.py": "afbc426203530f264a285cf513271fa9e72b1adcb48d138dec112164439e7c0d",
+    "market.py": "9725c2130700300b34cfd6bd5d791cd299920b8d2233c08c576977ab59cb0bc9",
+    "paper.py": "6467627abfefc7026964a4f4a133e34650cb2a2765032488423247c24771ccf3",
+    "model.py": "1c29f609f04bb7e8d476bdcff99550f192ca327b7b4f250dfb8d16790cc6f0e3",
+    "test_forward.py": "3be92f733342157d5f60fcc3457549dc81a52a785bee64e39e41a5bb6877e132"
+  }
+}
