@@ -47,6 +47,18 @@ def compare(seed_root, output):
         "network_enabled": False,
     }
     publish(output, "config.json", config)
+    (output / "protocol.md").write_bytes(
+        (ROOT / "docs/v2/M2_CACHED_PROTOCOL.md").read_bytes()
+    )
+    publish(
+        output,
+        "source_snapshot.json",
+        {
+            str(p.relative_to(ROOT)): p.read_text()
+            for directory in ("trading_agents/v2", "tools/v2")
+            for p in sorted((ROOT / directory).glob("*.py"))
+        },
+    )
     summaries = []
     rng = np.random.default_rng(20261130)
     started = time.perf_counter()
@@ -119,6 +131,8 @@ def compare(seed_root, output):
         for i, (origin, row) in enumerate(eligible.iterrows()):
             now = int(row.decision_time.value // 1000000)
             asof = int(origin.value // 1000000)
+            if int(row.feature_available.value // 1000000) > now - 1:
+                raise ValueError("features not available before forecast production")
             for key, outcome in tuple(pending):
                 if outcome.available_ms < now:
                     for gate in gates.values():

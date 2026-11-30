@@ -207,3 +207,32 @@ def switching_oracle(losses, max_switches=2):
                     )
                 state[switches, expert] = cost + row[expert]
     return float(state.min())
+
+
+def factor_weights(weights, domains):
+    """Factor an effective simplex into domain mass and conditional local weights.
+
+    This is an identity, not a new learning mechanism or expressivity advantage.
+    Zero-mass domains have zero local weights and do not affect the forecast.
+    """
+    weights = np.asarray(weights, dtype=float)
+    if (
+        len(weights) != len(domains)
+        or np.any(weights < 0)
+        or not np.isfinite(weights).all()
+    ):
+        raise ValueError("invalid effective weights")
+    if weights.sum() > 0 and not np.isclose(weights.sum(), 1, atol=1e-12, rtol=0):
+        raise ValueError("effective weights must sum to one or zero")
+    result = {}
+    for domain in sorted(set(domains)):
+        indices = [i for i, d in enumerate(domains) if d == domain]
+        mass = float(weights[indices].sum())
+        result[domain] = {
+            "mass": mass,
+            "indices": indices,
+            "local_weights": (weights[indices] / mass).tolist()
+            if mass > 0
+            else [0.0] * len(indices),
+        }
+    return result

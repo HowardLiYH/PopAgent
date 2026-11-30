@@ -36,3 +36,16 @@ correlation and multiple exploratory comparisons prevent confirmatory promotion.
 No financial performance inference from mark-close forecasts without validated
 settlement references and a separately declared execution simulation. Frozen future
 shadow/untouched research gates remain open. No parameter changes after inspection.
+
+## Timing erratum before further execution
+
+The strict-before implementation requires production after feature publication. Revision r3 places the decision one millisecond after the assumed five-minute publication and production at publication. r2 produced the forecast one millisecond before that modeled availability. This also makes four-hour labels mature before the next decision instead of waiting another four hours. Correctness fix only: all dates, experts, model parameters, loss scales and comparison rules remain unchanged. Earlier r2 artifacts remain published but are superseded for causal acceptance. No efficacy promotion is made from either run.
+
+## Reserved final window
+
+[Reservation](../../configs/v2/experiments/confirmation_reservation.json): 2027-01-01
+through 2027-03-31 inclusive, disabled and reserved for a separately frozen final
+candidate/protocol. No efficacy inspection or tuning on that window. If the final
+candidate and stopping/sample rules are not frozen before it begins, invalidate it
+and reserve a fresh future window. This is a reservation, not an active confirmatory
+experiment and not a change to the original 180-day forward pilot.

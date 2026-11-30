@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **37 tasks validated; 89 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
+**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **43 tasks validated; 83 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
 
 ## How to read and maintain this register
 
@@ -32,7 +32,7 @@ Existing working changes to the Binance runtime status and daily journal are out
 3. **M1 / F10–F18:** fixture → ledger/golden tests → causal replay → risk/OMS → two-run tiny BTC acceptance. Reach G0 then G1; no profitability requirement.
 4. **Parallel when prerequisites hold:** D0 source/retention planning and GS measurement, M3 synthetic controls, then M2 four-expert slice. Begin M7 on stable M2 interfaces; do not delay M4 for liquidation/options or multi-asset completion.
 
-**Active continuation:** Foundation, local fixture and scoped G1 engineering validation complete on [PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). Next: eligible reduced expert runtime, synthetic studies and data/capacity work; Binance remains permission-gated.
+**Active continuation:** Foundation, local fixture and scoped G1 engineering validation complete on [PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). M2/G2 and M3/G3 now have scoped acceptance. Continue M4, M7 and data/systems tasks; Binance is authorized and working.
 
 **Named blockers:** BINANCE_PERMISSION resolved for current work: explicit user permission and HTTP 200 public probes; frozen source/state verified, successful 4,560-observation refresh and existing hourly schedule resumed; HL_MARK_SAMPLE (insufficient Hyperliquid marks; separate cached Binance marks found locally and eligible only for exploratory work); FULL_FLOW_SAMPLE (frozen 5,000 usable-row rule unmet); SETTLEMENT_REFERENCE (historical mark/oracle/funding evidence incomplete); LIQUIDATION_TIMING (sparse maps and unverified availability/events); UNREGISTERED_STUDIES (new protocols/thresholds required before scientific tests). These block the affected experiments only.
 
@@ -175,48 +175,48 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 **Dependency:** G1 and eligible common-target data; compatible registry before aggregation. **Owner:** Unassigned until execution is assigned.
 
 - [x] <a id="f20"></a> **F20** — `VALIDATED` — Build past-only lagged returns, trend, volatility, volume, funding, OI, basis and mark/oracle features where available.
-  - **Owner / evidence:** Codex; `v2-cached-marks-exploratory-001` r2; [M2 forecast report](M2_BASELINE_REPORT.md), BTC/ETH/SOL matched mark targets, four frozen experts, delayed updates, paired blocks and 56 tests.
-  - **Decision / next:** Forecasting scope complete; no robust equal-weight advantage or untouched confirmation. Financial integration and G2 remain open.
+  - **Owner / evidence:** Codex; `v2-cached-marks-exploratory-001` r4; [M2 forecast report](M2_BASELINE_REPORT.md), BTC/ETH/SOL matched mark targets, four frozen experts, delayed updates, paired blocks and 64 tests.
+  - **Decision / next:** Forecasting scope complete; no robust equal-weight advantage or untouched confirmation. Integrated G2 engineering now passes with explicit fidelity limits.
 
 - [x] <a id="f21"></a> **F21** — `VALIDATED` — Implement regularized single-model baseline using the combined feature set.
-  - **Owner / evidence:** Codex; `v2-cached-marks-exploratory-001` r2; [M2 forecast report](M2_BASELINE_REPORT.md), BTC/ETH/SOL matched mark targets, four frozen experts, delayed updates, paired blocks and 56 tests.
-  - **Decision / next:** Forecasting scope complete; no robust equal-weight advantage or untouched confirmation. Financial integration and G2 remain open.
+  - **Owner / evidence:** Codex; `v2-cached-marks-exploratory-001` r4; [M2 forecast report](M2_BASELINE_REPORT.md), BTC/ETH/SOL matched mark targets, four frozen experts, delayed updates, paired blocks and 64 tests.
+  - **Decision / next:** Forecasting scope complete; no robust equal-weight advantage or untouched confirmation. Integrated G2 engineering now passes with explicit fidelity limits.
 
-- [ ] <a id="f22"></a> **F22** — `IN_PROGRESS` — Define training/validation/test windows before evaluating; purge overlapping outcome labels, account for serial dependence and reserve an untouched final window.
-  - **Evidence / decision:** [robustness pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/equal_robustness/results/FINAL_ROBUSTNESS.md). Pilot splits/sensitivity are recorded; a new V2 protocol and untouched evaluation window remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f22"></a> **F22** — `VALIDATED` — Define training/validation/test windows before evaluating; purge overlapping outcome labels, account for serial dependence and reserve an untouched final window.
+  - **Owner / evidence:** Codex; [M2 validation](M2_BASELINE_REPORT.md), cached forecast r4 and integrated BTC r3; 12 reproducible cost/latency controls and 64 offline tests.
+  - **Decision / next:** G2 engineering scope passes; final unseen window reserved/disabled, not evaluated. No alpha or hierarchy promotion. Continue M4 and joint portfolio/systems gates.
 
 - [x] <a id="f23"></a> **F23** — `VALIDATED` — Run full-information prequential forecasting: all eligible experts emit forecasts; all mature outcomes score once.
-  - **Owner / evidence:** Codex; `v2-cached-marks-exploratory-001` r2; [M2 forecast report](M2_BASELINE_REPORT.md), BTC/ETH/SOL matched mark targets, four frozen experts, delayed updates, paired blocks and 56 tests.
-  - **Decision / next:** Forecasting scope complete; no robust equal-weight advantage or untouched confirmation. Financial integration and G2 remain open.
+  - **Owner / evidence:** Codex; `v2-cached-marks-exploratory-001` r4; [M2 forecast report](M2_BASELINE_REPORT.md), BTC/ETH/SOL matched mark targets, four frozen experts, delayed updates, paired blocks and 64 tests.
+  - **Decision / next:** Forecasting scope complete; no robust equal-weight advantage or untouched confirmation. Integrated G2 engineering now passes with explicit fidelity limits.
 
 - [x] <a id="l20"></a> **L20** — `VALIDATED` — Implement equal-weight, training-selected best fixed expert, exponential weighting/Hedge and fixed-share baseline; add rolling/discounted weights.
   - **Owner / evidence:** Codex; [M3 report](M3_SYNTHETIC_REPORT.md), 96 control + 144 sweep cases, frozen protocols/seeds, paired intervals and 53 offline tests.
   - **Decision / next:** Synthetic mechanism controls only; no market-alpha or hierarchy promotion. Continue separately registered real-data and structural comparisons.
 
-- [ ] <a id="f24"></a> **F24** — `IN_PROGRESS` — Add simple shared single-asset mean-variance/turnover-cost optimizer or fixed signed sizing rule, with identical risk/execution for all comparisons.
-  - **Evidence / decision:** [matched pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE2_RESULTS.md). Shared pilot signed sizing exists; V2 optimizer/risk interface and funding double-count audit remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f24"></a> **F24** — `VALIDATED` — Add simple shared single-asset mean-variance/turnover-cost optimizer or fixed signed sizing rule, with identical risk/execution for all comparisons.
+  - **Owner / evidence:** Codex; [M2 validation](M2_BASELINE_REPORT.md), cached forecast r4 and integrated BTC r3; 12 reproducible cost/latency controls and 64 offline tests.
+  - **Decision / next:** G2 engineering scope passes; final unseen window reserved/disabled, not evaluated. No alpha or hierarchy promotion. Continue M4 and joint portfolio/systems gates.
 
-- [ ] <a id="f25"></a> **F25** — `IN_PROGRESS` — Add predictive mean losses (MSE/MAE), directional and distribution scores if applicable, and net equity metrics from a regular marked series.
-  - **Evidence / decision:** [diagnostic pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/diagnostic_results.json). Pilot forecast/equity metrics exist; integrated score and risk/exposure/coverage reporting remains.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f25"></a> **F25** — `VALIDATED` — Add predictive mean losses (MSE/MAE), directional and distribution scores if applicable, and net equity metrics from a regular marked series.
+  - **Owner / evidence:** Codex; [M2 validation](M2_BASELINE_REPORT.md), cached forecast r4 and integrated BTC r3; 12 reproducible cost/latency controls and 64 offline tests.
+  - **Decision / next:** G2 engineering scope passes; final unseen window reserved/disabled, not evaluated. No alpha or hierarchy promotion. Continue M4 and joint portfolio/systems gates.
 
 - [x] <a id="d20"></a> **D20** — `VALIDATED` — Run A0 (price) vs A1 (price + perpetual context) using the same model class, data window and feature mask policy; add A2 only with eligible microstructure data.
-  - **Owner / evidence:** Codex; `v2-cached-marks-exploratory-001` r2; [M2 forecast report](M2_BASELINE_REPORT.md), BTC/ETH/SOL matched mark targets, four frozen experts, delayed updates, paired blocks and 56 tests.
-  - **Decision / next:** Forecasting scope complete; no robust equal-weight advantage or untouched confirmation. Financial integration and G2 remain open.
+  - **Owner / evidence:** Codex; `v2-cached-marks-exploratory-001` r4; [M2 forecast report](M2_BASELINE_REPORT.md), BTC/ETH/SOL matched mark targets, four frozen experts, delayed updates, paired blocks and 64 tests.
+  - **Decision / next:** Forecasting scope complete; no robust equal-weight advantage or untouched confirmation. Integrated G2 engineering now passes with explicit fidelity limits.
 
-- [ ] <a id="f26"></a> **F26** — `IN_PROGRESS` — Generate paired comparison report, sensitivity to execution costs/latency, complete registry and run manifests.
-  - **Evidence / decision:** [robustness pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/equal_robustness/results/FINAL_ROBUSTNESS.md). Paired pilot reports/sensitivity exist; V2 expert registry and complete benchmark artifacts remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="f26"></a> **F26** — `VALIDATED` — Generate paired comparison report, sensitivity to execution costs/latency, complete registry and run manifests.
+  - **Owner / evidence:** Codex; [M2 validation](M2_BASELINE_REPORT.md), cached forecast r4 and integrated BTC r3; 12 reproducible cost/latency controls and 64 offline tests.
+  - **Decision / next:** G2 engineering scope passes; final unseen window reserved/disabled, not evaluated. No alpha or hierarchy promotion. Continue M4 and joint portfolio/systems gates.
 
-- [ ] <a id="f27"></a> **F27** — `TODO` — Assemble miniature PopAgent using the same final architectural boundaries (§3.2): validated input snapshot → four compatible forecasts across two domains → within/global aggregation → centralized optimizer → deterministic risk → simulated OMS/fills → reconciled ledger → mature feedback.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="f27"></a> **F27** — `VALIDATED` — Assemble miniature PopAgent using the same final architectural boundaries (§3.2): validated input snapshot → four compatible forecasts across two domains → within/global aggregation → centralized optimizer → deterministic risk → simulated OMS/fills → reconciled ledger → mature feedback.
+  - **Owner / evidence:** Codex; [M2 validation](M2_BASELINE_REPORT.md), cached forecast r4 and integrated BTC r3; 12 reproducible cost/latency controls and 64 offline tests.
+  - **Decision / next:** G2 engineering scope passes; final unseen window reserved/disabled, not evaluated. No alpha or hierarchy promotion. Continue M4 and joint portfolio/systems gates.
 
-- [ ] <a id="f28"></a> **F28** — `TODO` — Verify optional domain/expert failure, late output, all-experts-unavailable and fallback tests.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="f28"></a> **F28** — `VALIDATED` — Verify optional domain/expert failure, late output, all-experts-unavailable and fallback tests.
+  - **Owner / evidence:** Codex; [M2 validation](M2_BASELINE_REPORT.md), cached forecast r4 and integrated BTC r3; 12 reproducible cost/latency controls and 64 offline tests.
+  - **Decision / next:** G2 engineering scope passes; final unseen window reserved/disabled, not evaluated. No alpha or hierarchy promotion. Continue M4 and joint portfolio/systems gates.
 
 <a id="m3"></a>
 

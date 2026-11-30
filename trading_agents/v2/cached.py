@@ -102,7 +102,8 @@ def features(frames):
     future = mark_by_origin.reindex(origin + pd.Timedelta(hours=4)).to_numpy()
     f["outcome"] = future / mark_by_origin.to_numpy() - 1
     f["label_available"] = origin + pd.Timedelta(hours=4, minutes=5)
-    f["decision_time"] = origin + pd.Timedelta(minutes=5)
+    f["feature_available"] = origin + pd.Timedelta(minutes=5)
+    f["decision_time"] = origin + pd.Timedelta(minutes=5, milliseconds=1)
     f["eligible_features"] = np.isfinite(f[list(COLUMNS)]).all(axis=1)
     f["eligible_outcome"] = np.isfinite(f.outcome)
     return f

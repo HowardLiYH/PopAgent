@@ -25,7 +25,9 @@ def test_features_exact_horizon_closed_bar_and_lagged_funding():
     assert origin == data["mark"].index[50] + pd.Timedelta(hours=1)
     assert result.loc[origin, "outcome"] == pytest.approx(154 / 150 - 1)
     assert result.loc[origin, "funding_per_hour"] == pytest.approx(0.0001)
-    assert result.loc[origin, "decision_time"] == origin + pd.Timedelta(minutes=5)
+    assert result.loc[origin, "decision_time"] == origin + pd.Timedelta(
+        minutes=5, milliseconds=1
+    )
     assert result.loc[origin, "label_available"] == origin + pd.Timedelta(
         hours=4, minutes=5
     )
@@ -61,3 +63,9 @@ def test_invalid_dates_and_training_boundary():
     cut = pd.Timestamp("2024-01-01", tz="UTC")
     training = result[result.label_available < cut]
     assert (training.index + pd.Timedelta(hours=4) < cut).all()
+
+
+def test_features_available_before_forecast_and_decision():
+    f = features(frames())
+    assert (f.feature_available < f.decision_time).all()
+    assert (f.feature_available <= f.decision_time - pd.Timedelta(milliseconds=1)).all()

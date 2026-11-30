@@ -38,3 +38,5 @@ and rejected; no true enable flag exists. The guard is a trusted-code defense, n
 OS sandbox against hostile code/native extensions, and cannot erase ambient process
 memory. A future public-data adapter needs separate tests/capabilities; Binance stays
 permission-gated. No frozen pilot source/protocol was changed.
+
+Stage 5 extension: `public_data.py` is a separate bounded acquisition adapter with explicit venue permission, fixed official HTTPS origin, GET-only endpoint/parameter whitelist, no credential/sign/order routes, redirect denial and request/response limits. Replay/shadow execution remains under the offline guard and consumes persisted observations. The user explicitly authorized Binance work on 2026-11-30; no old default permission is inferred from connectivity.

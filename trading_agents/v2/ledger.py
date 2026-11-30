@@ -52,7 +52,19 @@ class Ledger:
             raise ValueError(
                 "late accounting event requires historical exposure reconstruction"
             )
-        backup = deepcopy(self.__dict__)
+        # Accounting rollback copies only mutable account state. Journals and
+        # deduplication indices are appended only after successful reconciliation.
+        names = (
+            "cash",
+            "fees",
+            "funding",
+            "flows",
+            "mark_pnl",
+            "positions",
+            "marks",
+            "last_ms",
+        )
+        backup = {name: deepcopy(getattr(self, name)) for name in names}
         try:
             with localcontext() as ctx:
                 ctx.prec = 40
@@ -65,7 +77,6 @@ class Ledger:
             )
             self.seen[event_id] = identity
         except BaseException:
-            self.__dict__.clear()
             self.__dict__.update(backup)
             raise
         return True

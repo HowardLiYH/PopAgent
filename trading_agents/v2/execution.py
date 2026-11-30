@@ -164,6 +164,7 @@ class SimulatedOMS:
         self.approvals = {}
         self.fills = []
         self.observations = {}
+        self.active = set()
 
     def submit(self, intent, risk, target):
         intent = OrderIntent.model_validate(intent)
@@ -214,6 +215,7 @@ class SimulatedOMS:
         self.remaining[intent.intent_id] = intent.quantity_base
         self.status[intent.intent_id] = "pending"
         self.approvals[intent.intent_id] = risk
+        self.active.add(intent.intent_id)
         return True
 
     def cancel(self, intent_id, reason="cancelled"):
@@ -221,6 +223,7 @@ class SimulatedOMS:
             raise ValueError("unknown intent")
         self.remaining[intent_id] = Decimal("0")
         self.status[intent_id] = reason
+        self.active.discard(intent_id)
 
     def observe(self, event):
         identity = digest(event)
@@ -235,7 +238,8 @@ class SimulatedOMS:
             if event.payload.kind == "trade"
             else Decimal("0")
         )
-        for key, order in sorted(self.orders.items()):
+        for key in sorted(self.active):
+            order = self.orders[key]
             remaining = self.remaining[key]
             if remaining == 0:
                 continue
@@ -377,4 +381,5 @@ class SimulatedOMS:
                 raise ValueError("invalid restored order quantities")
         if any(f.fill_id not in oms.ledger.seen for f in oms.fills):
             raise ValueError("fill/ledger mismatch")
+        oms.active = {key for key, value in oms.remaining.items() if value > 0}
         return oms

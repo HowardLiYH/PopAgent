@@ -1,7 +1,7 @@
 """Serial engineering replay: receipt -> decision -> later print -> ledger."""
 
 from decimal import Decimal
-from .contracts import Distribution, Forecast, PortfolioTarget
+from .contracts import Distribution, Forecast, PortfolioTarget, ExpertEvidence
 from .execution import RiskEngine, SimulatedOMS, target_to_intent
 from .ledger import Ledger
 from .provenance import digest
@@ -16,9 +16,21 @@ def replay(
     fee_rate="0.00045",
     slippage="0.0002",
     latency_ms=1,
+    expert_provider=None,
+    gate=None,
+    decision_cadence_ms=None,
+    order_ttl_ms=120000,
 ):
     if policy not in ("no_trade", "two_mark_trend"):
         raise ValueError("unregistered engineering policy")
+    if (expert_provider is None) != (gate is None):
+        raise ValueError("expert provider and aggregator must be supplied together")
+    if order_ttl_ms <= 0 or (
+        decision_cadence_ms is not None and decision_cadence_ms <= 0
+    ):
+        raise ValueError("positive timing configuration required")
+    if gate is not None:
+        policy = "four_expert_" + gate.mode
     events = ordered_events(events)
     if not events or any(e.instrument != metadata.instrument for e in events):
         raise ValueError("nonempty single-instrument fixture required")
@@ -36,10 +48,37 @@ def replay(
     equity = []
     outcomes = []
     risks = []
+    expert_forecasts = []
+    evidence = []
+    gate_log = []
+    prediction_keys = {}
 
     def decide(clock):
         matured = labels.mature(clock)
         outcomes.extend(matured)
+        if gate is not None:
+            for outcome in matured:
+                key = prediction_keys.get(outcome.start_ms)
+                if key is None:
+                    continue
+                record = gate.pending[key]
+                for expert in record["forecasts"]:
+                    if expert is not None:
+                        evidence.append(
+                            ExpertEvidence(
+                                evidence_id=digest(
+                                    (expert.forecast_id, outcome.outcome_id)
+                                ),
+                                forecast_id=expert.forecast_id,
+                                outcome_id=outcome.outcome_id,
+                                expert_id=expert.expert_id,
+                                target_id=expert.target_id,
+                                scored_ms=clock,
+                                loss=(expert.distribution.mean - outcome.value) ** 2,
+                                loss_name="squared_error",
+                            )
+                        )
+                gate.update(key, outcome, clock)
         # Pending IOC orders are cancelled at a new target clock.
         for key in tuple(oms.remaining):
             if oms.remaining[key] > 0:
@@ -52,6 +91,36 @@ def replay(
         if policy == "two_mark_trend" and len(visible) >= 2:
             signal = latest.payload.mark_price / visible[-2].payload.mark_price - 1
         feature_id = digest(tuple(e.event_id for e in visible[-2:]))
+        used_forecasts = ()
+        if expert_provider is not None:
+            from .experts import eligible_forecasts
+
+            raw_forecasts, context = expert_provider(tuple(visible), clock)
+            eligible, reasons = eligible_forecasts(
+                raw_forecasts,
+                clock,
+                metadata.instrument,
+                "mark_return_4h",
+                latest.clock.event_ms,
+            )
+            key = str(latest.clock.event_ms)
+            mean, weights = gate.predict(key, eligible, context, clock)
+            prediction_keys[latest.clock.event_ms] = key
+            signal = Decimal(str(mean))
+            used_forecasts = tuple(f for f in eligible if f is not None)
+            expert_forecasts.extend(used_forecasts)
+            from .learning import factor_weights
+
+            domain_factors = factor_weights(weights, expert_provider.domains)
+            gate_log.append(
+                {
+                    "decision_ms": clock,
+                    "asof_ms": latest.clock.event_ms,
+                    "weights": weights.tolist(),
+                    "within_global_factorization": domain_factors,
+                    "failure_reasons": reasons,
+                }
+            )
         f = Forecast(
             forecast_id=digest((policy, clock, feature_id)),
             expert_id=policy,
@@ -83,7 +152,8 @@ def replay(
             else 0.0,
             leverage_setting=1,
             margin_mode="cross",
-            forecast_ids=(f.forecast_id,),
+            forecast_ids=tuple(x.forecast_id for x in used_forecasts)
+            or (f.forecast_id,),
             risk_snapshot_id=snapshot.snapshot_id,
         )
         r = risk_engine.evaluate(
@@ -95,7 +165,7 @@ def replay(
             current = ledger.positions.get(
                 metadata.instrument, {"quantity": Decimal("0")}
             )["quantity"]
-            intent = target_to_intent(t, current, metadata, clock + 120000)
+            intent = target_to_intent(t, current, metadata, clock + order_ttl_ms)
             if intent:
                 oms.submit(intent, r, t)
 
@@ -116,7 +186,11 @@ def replay(
             if start:
                 labels.add(mark_outcome(start, event))
             by_time[event.clock.event_ms] = event
-            pending.add(now + 1)
+            if (
+                decision_cadence_ms is None
+                or event.clock.event_ms % decision_cadence_ms == 0
+            ):
+                pending.add(now + 1)
         elif event.payload.kind == "funding":
             # Late funding must not charge today's quantity for an old exposure.
             ledger.settle(event.instrument, event.payload, event.clock.event_ms)
@@ -129,6 +203,9 @@ def replay(
             oms.cancel(key, "end_of_fixture")
     return {
         "policy": policy,
+        "expert_forecasts": expert_forecasts,
+        "expert_evidence": evidence,
+        "gate_log": gate_log,
         "forecasts": forecasts,
         "decisions": decisions,
         "risk": risks,
@@ -149,6 +226,10 @@ def replay(
             "Engineering sparse-fixture replay; no financial-performance inference",
             "Trade-print participation model, not executable order-book reconstruction",
             "No outcome imputation; four-hour endpoints may be absent",
-            "No historical funding reference supplied; zero settlements means unavailable, not zero funding rates",
+            (
+                "Recorded settlement references supplied; margin/liquidation fidelity remains restricted"
+                if any(e.payload.kind == "funding" for e in events)
+                else "No historical funding reference supplied; zero settlements means unavailable, not zero funding rates"
+            ),
         ),
     }
