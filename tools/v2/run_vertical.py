@@ -9,6 +9,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 import pandas as pd  # noqa: E402
+import numpy as np  # noqa: E402
 from trading_agents.v2.cached import features, load_cached, COLUMNS  # noqa: E402
 from trading_agents.v2.contracts import (  # noqa: E402
     EventClock,
@@ -26,9 +27,10 @@ from trading_agents.v2.metrics import equity_metrics, forecast_metrics  # noqa: 
 from trading_agents.v2.replay import replay  # noqa: E402
 from trading_agents.v2.guards import ExecutionMode, offline_runtime  # noqa: E402
 from trading_agents.v2.provenance import digest, canonical, file_digest, publish  # noqa: E402
+from trading_agents.v2.structural_study import gates  # noqa: E402
 
 
-def run(seed_root, funding_path, output):
+def run(seed_root, funding_path, output, structural=False):
     if output.exists():
         raise ValueError("new output directory required")
     raw, source = load_cached(
@@ -50,6 +52,20 @@ def run(seed_root, funding_path, output):
         (frame.index >= pd.Timestamp("2025-01-01", tz="UTC"))
         & (frame.index < pd.Timestamp("2025-01-08", tz="UTC"))
     ]
+    context_rows = None
+    if structural:
+        cols = [0, 3, 5]
+        train = training[list(COLUMNS)].to_numpy()[:, cols]
+        scaled = np.clip(
+            (selected[list(COLUMNS)].to_numpy()[:, cols] - train.mean(axis=0))
+            / np.maximum(train.std(axis=0), 1e-12),
+            -5,
+            5,
+        )
+        context_rows = {
+            int(origin.value // 1000000): np.r_[1.0, scaled[j]]
+            for j, origin in enumerate(selected.index)
+        }
     instrument = InstrumentKey(
         venue="binance",
         market="linear_perpetual",
@@ -135,16 +151,19 @@ def run(seed_root, funding_path, output):
                 ),
             )
         )
+    protocol = "M4_RUN_PROTOCOL.md" if structural else "M2_VERTICAL_PROTOCOL.md"
     config = {
-        "run_id": "v2-integrated-btc-week-001",
-        "protocol_sha256": file_digest(ROOT / "docs/v2/M2_VERTICAL_PROTOCOL.md"),
+        "run_id": "m4-financial-001" if structural else "v2-integrated-btc-week-001",
+        "protocol_sha256": file_digest(ROOT / "docs/v2" / protocol),
         "seed_files": source,
         "funding_receipt_sha256": file_digest(funding_path),
         "source_sha256": {
             str(p.relative_to(ROOT)): file_digest(p)
             for p in sorted((ROOT / "trading_agents/v2").glob("*.py"))
         },
-        "methods": ["no_trade", "equal", "hedge", "fixed_share"],
+        "methods": ["no_trade", "equal", "fixed_share", "contextual", "hierarchical"]
+        if structural
+        else ["no_trade", "equal", "hedge", "fixed_share"],
         "assumptions": [
             {"slippage": "0.0002", "latency_ms": 1},
             {"slippage": "0.0006", "latency_ms": 1},
@@ -154,9 +173,7 @@ def run(seed_root, funding_path, output):
         "financial_efficacy_claim": False,
     }
     publish(output, "config.json", config)
-    (output / "protocol.md").write_bytes(
-        (ROOT / "docs/v2/M2_VERTICAL_PROTOCOL.md").read_bytes()
-    )
+    (output / "protocol.md").write_bytes((ROOT / "docs/v2" / protocol).read_bytes())
     publish(
         output,
         "source_snapshot.json",
@@ -174,16 +191,23 @@ def run(seed_root, funding_path, output):
         for assumptions in config["assumptions"]:
 
             def execute():
+                gate = None
+                if method != "no_trade":
+                    gate = (
+                        gates(tuple(m.spec.domain for m in models), 4)[method]
+                        if structural
+                        else OnlineAggregator(4, method)
+                    )
                 return replay(
                     events,
                     metadata,
                     fee_rate="0.0004",
                     order_ttl_ms=7200000,
                     decision_cadence_ms=14400000,
-                    expert_provider=ExpertProvider(models, rows)
+                    expert_provider=ExpertProvider(models, rows, context_rows)
                     if method != "no_trade"
                     else None,
-                    gate=OnlineAggregator(4, method) if method != "no_trade" else None,
+                    gate=gate,
                     **assumptions,
                 )
 
@@ -253,6 +277,7 @@ if __name__ == "__main__":
     p.add_argument("seed_root", type=Path)
     p.add_argument("funding", type=Path)
     p.add_argument("output", type=Path)
+    p.add_argument("--structural", action="store_true")
     args = p.parse_args()
     with offline_runtime(ExecutionMode()):
-        run(args.seed_root, args.funding, args.output)
+        run(args.seed_root, args.funding, args.output, structural=args.structural)

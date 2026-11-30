@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **44 tasks validated; 82 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
+**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **50 tasks validated; 76 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
 
 ## How to read and maintain this register
 
@@ -32,7 +32,7 @@ Existing working changes to the Binance runtime status and daily journal are out
 3. **M1 / F10–F18:** fixture → ledger/golden tests → causal replay → risk/OMS → two-run tiny BTC acceptance. Reach G0 then G1; no profitability requirement.
 4. **Parallel when prerequisites hold:** D0 source/retention planning and GS measurement, M3 synthetic controls, then M2 four-expert slice. Begin M7 on stable M2 interfaces; do not delay M4 for liquidation/options or multi-asset completion.
 
-**Active continuation:** Foundation, local fixture and scoped G1 engineering validation complete on [PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). M2/G2 and M3/G3 now have scoped acceptance. Continue M4, M7 and data/systems tasks; Binance is authorized and working.
+**Active continuation:** Foundation, local fixture and scoped G1 engineering validation complete on [PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). M2/G2 and M3/G3 now have scoped acceptance. M4 core comparison is complete with no hierarchy promotion; longer utility remains open. Continue M5, M7 and data/systems tasks; Binance is authorized and working.
 
 **Named blockers:** BINANCE_PERMISSION resolved for current work: explicit user permission and HTTP 200 public probes; frozen source/state verified, successful 4,560-observation refresh and existing hourly schedule resumed; HL_MARK_SAMPLE (insufficient Hyperliquid marks; separate cached Binance marks found locally and eligible only for exploratory work); FULL_FLOW_SAMPLE (frozen 5,000 usable-row rule unmet); SETTLEMENT_REFERENCE (historical mark/oracle/funding evidence incomplete); LIQUIDATION_TIMING (sparse maps and unverified availability/events); UNREGISTERED_STUDIES (new protocols/thresholds required before scientific tests). These block the affected experiments only.
 
@@ -255,36 +255,36 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 **Dependency:** M2 expert sandbox and M3 controls; no M6/M7 prerequisite for BTC forecast tests. **Owner:** Codex; draft PR #7.
 
 - [x] <a id="l40"></a> **L40** — `VALIDATED` — Freeze common expert registry, domain membership and target(s).
-  - **Evidence / decision:** Frozen [learning specification](LEARNING_SPEC.md) and [execution protocol](M4_RUN_PROTOCOL.md); structural gate and independent gradient/effective-weight tests. Stage 6 on PR #7; 69 offline tests pass.
-  - **Next:** Run the declared synthetic-first and cached comparisons; no mechanism promotion before results.
+  - **Evidence / decision:** [M4 report](M4_HIERARCHY_ABLATION.md), Stage 7 / PR #7; 96 synthetic cases, 12,039 matched market origins, 15 repeated financial controls, 69 tests and manifest-verified logs. Frozen hierarchy not supported; no promotion.
+  - **Next:** Retain simple controls; continue M5/M7 and separately freeze any longer utility study.
 
-- [ ] <a id="l41"></a> **L41** — `IMPLEMENTED` — Implement strong flat contextual gate with regularization, using causal volatility/trend/funding/liquidity state as available.
-  - **Evidence / decision:** Frozen [learning specification](LEARNING_SPEC.md) and [execution protocol](M4_RUN_PROTOCOL.md); structural gate and independent gradient/effective-weight tests. Stage 6 on PR #7; 69 offline tests pass.
-  - **Next:** Run the declared synthetic-first and cached comparisons; no mechanism promotion before results.
+- [x] <a id="l41"></a> **L41** — `VALIDATED` — Implement strong flat contextual gate with regularization, using causal volatility/trend/funding/liquidity state as available.
+  - **Evidence / decision:** [M4 report](M4_HIERARCHY_ABLATION.md), Stage 7 / PR #7; 96 synthetic cases, 12,039 matched market origins, 15 repeated financial controls, 69 tests and manifest-verified logs. Frozen hierarchy not supported; no promotion.
+  - **Next:** Retain simple controls; continue M5/M7 and separately freeze any longer utility study.
 
-- [ ] <a id="l42"></a> **L42** — `IMPLEMENTED` — Implement within-domain and between-domain gates following §7.3.
-  - **Evidence / decision:** Frozen [learning specification](LEARNING_SPEC.md) and [execution protocol](M4_RUN_PROTOCOL.md); structural gate and independent gradient/effective-weight tests. Stage 6 on PR #7; 69 offline tests pass.
-  - **Next:** Run the declared synthetic-first and cached comparisons; no mechanism promotion before results.
+- [x] <a id="l42"></a> **L42** — `VALIDATED` — Implement within-domain and between-domain gates following §7.3.
+  - **Evidence / decision:** [M4 report](M4_HIERARCHY_ABLATION.md), Stage 7 / PR #7; 96 synthetic cases, 12,039 matched market origins, 15 repeated financial controls, 69 tests and manifest-verified logs. Frozen hierarchy not supported; no promotion.
+  - **Next:** Retain simple controls; continue M5/M7 and separately freeze any longer utility study.
 
-- [ ] <a id="l43"></a> **L43** — `IMPLEMENTED` — Implement flattened equivalent using the same effective weights as a correctness check.
-  - **Evidence / decision:** Frozen [learning specification](LEARNING_SPEC.md) and [execution protocol](M4_RUN_PROTOCOL.md); structural gate and independent gradient/effective-weight tests. Stage 6 on PR #7; 69 offline tests pass.
-  - **Next:** Run the declared synthetic-first and cached comparisons; no mechanism promotion before results.
+- [x] <a id="l43"></a> **L43** — `VALIDATED` — Implement flattened equivalent using the same effective weights as a correctness check.
+  - **Evidence / decision:** [M4 report](M4_HIERARCHY_ABLATION.md), Stage 7 / PR #7; 96 synthetic cases, 12,039 matched market origins, 15 repeated financial controls, 69 tests and manifest-verified logs. Frozen hierarchy not supported; no promotion.
+  - **Next:** Retain simple controls; continue M5/M7 and separately freeze any longer utility study.
 
-- [ ] <a id="l44"></a> **L44** — `TODO` — Run synthetic experiments first: shifts, recurrence, noisy/irrelevant context, stationary, redundant experts.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="l44"></a> **L44** — `VALIDATED` — Run synthetic experiments first: shifts, recurrence, noisy/irrelevant context, stationary, redundant experts.
+  - **Evidence / decision:** [M4 report](M4_HIERARCHY_ABLATION.md), Stage 7 / PR #7; 96 synthetic cases, 12,039 matched market origins, 15 repeated financial controls, 69 tests and manifest-verified logs. Frozen hierarchy not supported; no promotion.
+  - **Next:** Retain simple controls; continue M5/M7 and separately freeze any longer utility study.
 
-- [ ] <a id="l45"></a> **L45** — `TODO` — Run real-data chronological prequential comparisons on BTC across multiple windows.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="l45"></a> **L45** — `VALIDATED` — Run real-data chronological prequential comparisons on BTC across multiple windows.
+  - **Evidence / decision:** [M4 report](M4_HIERARCHY_ABLATION.md), Stage 7 / PR #7; 96 synthetic cases, 12,039 matched market origins, 15 repeated financial controls, 69 tests and manifest-verified logs. Frozen hierarchy not supported; no promotion.
+  - **Next:** Retain simple controls; continue M5/M7 and separately freeze any longer utility study.
 
-- [ ] <a id="l46"></a> **L46** — `TODO` — Evaluate forecast loss as primary endpoint for RQ4 and net risk-matched utility as secondary.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="l46"></a> **L46** — `IN_PROGRESS` — Evaluate forecast loss as primary endpoint for RQ4 and net risk-matched utility as secondary.
+  - **Evidence / decision:** [M4 report](M4_HIERARCHY_ABLATION.md), Stage 7 / PR #7; 96 synthetic cases, 12,039 matched market origins, 15 repeated financial controls, 69 tests and manifest-verified logs. Frozen hierarchy not supported; no promotion. One-week utility evidence is engineering-only; longer eligible utility comparison remains open.
+  - **Next:** Retain simple controls; continue M5/M7 and separately freeze any longer utility study.
 
-- [ ] <a id="l47"></a> **L47** — `TODO` — Freeze report, record all trials and classify the structural mechanism `supported`, `inconclusive`, or `not supported`.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="l47"></a> **L47** — `VALIDATED` — Freeze report, record all trials and classify the structural mechanism `supported`, `inconclusive`, or `not supported`.
+  - **Evidence / decision:** [M4 report](M4_HIERARCHY_ABLATION.md), Stage 7 / PR #7; 96 synthetic cases, 12,039 matched market origins, 15 repeated financial controls, 69 tests and manifest-verified logs. Frozen hierarchy not supported; no promotion.
+  - **Next:** Retain simple controls; continue M5/M7 and separately freeze any longer utility study.
 
 <a id="m5"></a>
 
