@@ -1,26 +1,104 @@
-# PopAgent: Perpetuals Research and Adaptive Expert Selection
+# PopAgent: Adaptive Expert Populations for Perpetuals Research
 
-PopAgent investigates whether combining predictive experts and preserving specialist knowledge can improve decisions in perpetual-futures markets. The current work establishes reliable data, causal evaluation and derivatives accounting before adding adaptive populations, liquidation intelligence or options models.
+PopAgent tests whether combining predictive experts, adapting their weights, and preserving specialist knowledge improves decisions in perpetual-futures markets. The target is a modular research system with causal evaluation, a reconciled derivatives ledger, joint portfolio allocation and independent risk controls.
 
-**Status reviewed: November 30, 2026.** We have completed several free-data research pilots and started independent Hyperliquid collection. The integrated V2 runtime is still under construction. The research evidence has **not** established a robust trading advantage.
+**Status: November 30, 2026.** Free-data pilots and an independent Hyperliquid collector exist. The integrated V2 runtime and its learning experiments remain to be built. Pilot results have **not established a robust trading advantage** and do not test the full PopAgent learning mechanism.
 
-## Where we are now
+**Canonical plan:** [V2.2 master roadmap](docs/v2/MASTER_ROADMAP.md) · [All task checkboxes and evidence](docs/v2/PROGRESS.md) · [Acceptance gates and data readiness](docs/v2/GATES.md). V2.2 supersedes the earlier phase ordering. Historical reports and frozen protocols remain intact.
 
-| Area | Current state |
+## Current status and operating constraints
+
+| Area | Verified state |
 |---|---|
-| Free historical research | Corrected price/funding/flow backtests, BTC/ETH/SOL robustness checks and liquidation-data feasibility audit completed within their declared pilot scope. |
-| Hyperliquid pilot | Public BTC/ETH/SOL trade and asset-context collection active locally at the status check; closed candles and funding refreshed by an hourly supervisor. |
-| Hyperliquid strategy | Full three-component model remains gated. **Zero forward predictions and zero simulated trades at setup.** Tested ledger primitives are present; a production forward execution loop is not activated. |
-| Binance forward experiment | Runner and audit infrastructure built; live requests returned HTTP 451. Its automation is **paused at the user's request** until explicitly resumed. |
-| V2 integration | No `trading_agents/v2/` namespace yet. New validated work lives in isolated `pilots/` modules on the research branches. |
-| Legacy application | Original agent, selector, dashboard and CLI code remains in the repository. Synthetic reward paths and surrogate models still require replacement/isolation. |
-| Budget | External data/API/cloud spending for these pilots: **$0**. No exchange credentials or orders used. Local collection depends on the computer; scheduled supervision uses existing Codex app capacity. |
+| Historical pilots | Matched price/funding/flow comparison, BTC/ETH/SOL replication and liquidation feasibility reports published; evidence and limitations below. |
+| Hyperliquid | Public collection active at the local read-only check, **16:31 UTC / 11:31 a.m. EST on November 30**. Last published checkpoint: **15:39 UTC**, zero usable complete flow hours, zero forward predictions and zero simulated trades. Raw incoming trades do not establish usable training coverage. |
+| Binance | Frozen runner exists; access returned HTTP 451 earlier. Automation **paused**. **Wait for the user's explicit permission before any Binance access or resume; VPN/connectivity availability is not permission.** |
+| V2 implementation | No `trading_agents/v2/` namespace yet; useful components are isolated in pilot branches. No V2 acceptance gate or capacity tier has passed. |
+| Integration | [PR #4](https://github.com/HowardLiYH/PopAgent/pull/4) and [PR #5](https://github.com/HowardLiYH/PopAgent/pull/5) are open drafts. #5 is stacked on #4's branch. Documentation on `main` does not mean pilot code is merged. |
+| Cost and operation | Pilot external data/API/cloud spend: $0. Local compute/storage and existing Codex capacity are still resources. Preserve the existing 5 GB collection cap and schedules; no new paid source or order execution is enabled. |
 
-This README tracks work across branches. The pilot implementations are published in [PR #4](https://github.com/HowardLiYH/PopAgent/pull/4) and [PR #5](https://github.com/HowardLiYH/PopAgent/pull/5); this status update does not imply that their code has merged into `main`. PR #5 is stacked on the earlier free-pilot branch.
+The [dated evidence snapshot](docs/v2/status/2026-11-30.json) records pre-documentation branch heads and local observations. [Published Hyperliquid status](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/status.json) may lag the local collector. This README is a checkpoint, not a live dashboard.
 
-**Start here:** [Hyperliquid setup and results](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/SETUP_REPORT.md) · [Hyperliquid operating guide](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/README.md) · [Latest published coverage checkpoint](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/status.json)
+## Target architecture
 
-The status above is a dated observation. Published checkpoints may lag the live local collector; they are not a hosted monitoring service.
+The six planned domains are **statistical price, funding/positioning, microstructure, liquidation intelligence, options/hedging, and cross-market intelligence**. They are eligible modules to evaluate, not six working capabilities today.
+
+```mermaid
+flowchart TD
+    A[Timestamped market data and quality checks] --> B[Causal feature snapshots]
+    B --> C[Experts across six eligible domains]
+    C --> D[Within-domain and global aggregation]
+    D --> E[Joint forecasts, scenarios and costs]
+    E --> F[Central portfolio optimizer]
+    F --> G[Independent deterministic risk]
+    G --> H[Simulated OMS and fills]
+    H --> I[Reconciled ledger and account state]
+    I --> F
+    I --> J[Mature outcomes and evidence]
+    J --> K[Validated learning, memory and transfer]
+    K --> D
+```
+
+Average forecasts only when asset, target, horizon and units match. Event probabilities, funding costs and tail scenarios need their own typed interfaces. Optional LLM work supports research or timestamped feature extraction; it cannot authorize orders, numerical leverage or risk changes.
+
+## Implementation todo list
+
+Check a box only when its scoped acceptance evidence is recorded in [PROGRESS](docs/v2/PROGRESS.md) and [GATES](docs/v2/GATES.md). Partial pilot components leave V2 milestone boxes unchecked. A completed scientific comparison can report a negative result; enabling its mechanism needs a separate promotion decision.
+
+- [x] **DOC00–DOC04 — Documentation handoff:** import V2.2, reconcile dated status, publish the task/gate registers and record the next implementation package.
+- [ ] **M0 — Foundation audit:** review and map existing components; isolate legacy behavior; add typed contracts, target/timing rules, manifests and replay/shadow guards. **G0**.
+- [ ] **M1 — Tiny reliable BTC replay:** cash and one price policy; golden accounting, conservative fills, risk/OMS and two reproducible reconciled runs. **G1**.
+- [ ] **M2 — Miniature PopAgent:** BTC, two domains × two distinct compatible experts, conventional aggregation and the complete decision-to-feedback loop. **G2**.
+- [ ] **M3 — Synthetic mechanism benchmark:** recurring regimes, delayed feedback, known controls and paired seeds. Can start after M0 contracts, before M1 finishes. **G3**.
+- [ ] **M4 — Core learning experiment:** matched flat, contextual and structurally constrained hierarchical aggregation; predictive and financial endpoints kept distinct. **G4**.
+- [ ] **M5 — Continual specialization:** competence memory, reversible archive and compatible transfer with independent ablations and recurrence tests. **G5**.
+- [ ] **D0 — Independent data feasibility:** dataset-specific coverage, availability, licensing, retention and cost decisions. **GD**.
+- [ ] **M6a — Microstructure and liquidation:** incremental information tests; aggregate maps/event studies only when their inputs are eligible. **G6a**.
+- [ ] **M6b — Options intelligence:** point-in-time chains, Greek units, inventory-proxy scenarios and incremental-value tests. **G6b**.
+- [ ] **M6c — Cross-market intelligence:** direct crypto-linked sources first; source-specific ablations and cost decisions. **G6c**.
+- [ ] **M7 — Joint BTC/ETH/SOL portfolio:** one equity/margin state and global risk budget, joint scenarios, optimizer, risk and OMS tests. Starts once M2 interfaces are stable; does not wait for M4–M6. **G7**.
+- [ ] **GX — Optional dynamic population and compute allocation:** R9/R10 under matched search/retraining budgets; explicit deferral is valid.
+- [ ] **GS — Systems and scale:** measured C0–C4 workload profiles, durable state, bounded resources, recovery and fault tests; begins alongside M0.
+- [ ] **M8 — Integrated research system:** eligible domains and supported mechanisms, joint portfolio, component ablations and accepted workload. **G8 / R11**.
+- [ ] **M9 — Frozen prospective shadow and research release:** timestamped predictions, simulated trades, matured outcomes and reproducible findings. **G9**. Testnet orders are optional and separately authorized.
+
+### Next acceptance milestones and procedure
+
+**Next implementation package: PR-00, source audit and migration map** (a work-package label, not an existing GitHub PR). Complete F00–F01 and F07–F09: inspect current code/tests, preserve a legacy snapshot, map reusable pilot components, review stacked PR dependencies and separate experiment/run identities. The documentation review has not completed that code audit.
+
+The next two acceptance milestones are **M0/G0**, then **M1/G1**. Proceed through contracts/guards, a reproducible fixture, full quantity-based ledger, causal replay, deterministic risk and simulated OMS. G1 requires accounting and timing correctness, not positive returns. Keep the minimal BTC configuration runnable as the system grows.
+
+After M0, synthetic work can proceed independently. M2 connects four genuinely distinct experts across two domains; M4 compares learning mechanisms as soon as M2/M3 are ready. M7 develops the joint portfolio early, with G7 required before definitive joint financial claims.
+
+### Five parallel tracks
+
+| Track | Scope and dependency |
+|---|---|
+| A — Learning | M3 → M4 → M5; R1–R11. Optional R9/R10 belong to GX. Core comparisons do not wait for options or liquidation data. |
+| B — Data | D0/GD: independent readiness decision for each dataset; preserve frozen experiments and existing collection limits. |
+| C — Financial intelligence | M6a/M6b/M6c and liquidation studies L1–L8; each addition earns inclusion through its own data and value gates. |
+| D — Portfolio | M7 once M2 interfaces stabilize; jointly allocate BTC/ETH/SOL and validate shared state/risk. |
+| E — Systems and scale | GS from M0 onward: measure capacity, retention, latency, faults and recovery. |
+
+### Capacity targets, not deployed capabilities
+
+| Tier | Proposed assets / expert implementations / horizons | Acceptance scope |
+|---|---|---|
+| C0 | 1 / 1–2 / 1 | Correct serial BTC reference replay. |
+| C1 | 1–3 / 4–8 / 1–2 | Miniature architecture; G7 for a joint three-asset portfolio. |
+| C2 | 5–10 / 12–24 / 2–4 | Bounded workers, eligible domains and verified archive/recovery. |
+| C3 | 20–25 / 20–40 / 2–4 | Sustained multi-source shadow, durable state and restore/soak tests. |
+| C4 | 50+ / up to 100 / configurable | Optional justified stress capacity; no deployment quota. |
+
+**No tier is certified yet.** Model implementations, trained instances and inference jobs are different counts. Scaling uses declared replay/synthetic workloads before claiming operational capacity or expanding the actual asset universe.
+
+### Current blockers by experiment
+
+- **Binance access:** waits for explicit user permission; does not block local work or independent Hyperliquid research.
+- **Frozen full Hyperliquid candidate:** still needs 5,000 **usable matched** training rows plus verified funding/settlement reference evidence. From-scratch hourly flow takes about 208 days before warm-up, gaps and fitting cutoffs. Keep the full three-forecast candidate inactive until its original gates pass.
+- **Development baseline:** the existing 3,000-row, two-forecast diagnostic is a separate exploratory experiment. A new simpler prospective trial needs its own frozen protocol and journal.
+- **Liquidation claims:** sparse maps and missing cutoff/event evidence block predictive claims. M4/M5, independent options work and M7 can continue.
+- **V2 financial evidence:** integrated contracts, accounting, causal replay and risk/OMS gates remain incomplete. Existing independent asset tests do not validate a joint portfolio.
 
 ## Completed pilot work and what it established
 
@@ -32,48 +110,6 @@ The status above is a dated observation. Published checkpoints may lag the live 
 - [x] **Run an immediate Hyperliquid price/funding diagnostic.** Across 359 matched four-hour decisions per asset in October–November 2026, all tested models had slightly higher mean squared forecast error than predicting zero return. All six adjusted pairwise improvement intervals included zero. [Diagnostic results](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/diagnostic_results.json).
 
 The Hyperliquid diagnostic uses a separately declared **3,000-row** training minimum and a **two-forecast** mean. The full candidate still requires **5,000 usable matched rows** and averages price, price-plus-funding, and price-plus-funding-plus-flow forecasts. These are different experiments. Historical diagnostic forecasts are not forward predictions; forecast-error reductions are not investment returns.
-
-## V2 implementation roadmap
-
-The phases below track the implementation plan's dependency order. **Partial** means working pilot components exist but the complete V2 acceptance gate has not passed. Testing assets independently does not constitute a joint portfolio implementation.
-
-| Phase | Status | Implemented or investigated | Remaining acceptance work |
-|---|---|---|---|
-| **0 — Scientific foundation and feasibility** | Partial | Source audit, experiment protocols, data manifests/hashes, free-data coverage checks and evidence gates. | V2 typed contracts, explicit run modes, architecture decision records, legacy CLI isolation and regression fixtures for old failure modes. |
-| **1 — BTC replay and derivatives accounting** | Partial | Separate causal backtests; signed quantity, costs/funding, reconciliation and audit tests; Hyperliquid ledger primitives. | Integrated Hyperliquid event replay, entry basis and realized/unrealized accounting, external flows, conservative execution, margin baseline, deterministic risk and order-state handling. |
-| **2 — Predictive baseline and microstructure** | Substantial pilot work; partial V2 | Ridge price/funding/flow comparisons, equal/fixed-share baselines, simple signed target sizing, matched chronology and cost/delay sensitivity. | Complete Hyperliquid matched flow history, OI/basis integration, book/spread/depth/OFI features, calibration and end-to-end risk-controlled replay. |
-| **3 — Liquidation intelligence** | Feasibility/prototype | Dataset audit and aggregate-map prototype. | Reliable point-in-time coverage, frozen hit/cascade labels, distance/volatility baselines, predictive models, calibration and incremental-value tests. |
-| **4 — Crypto options and joint fragility** | Not started | Deferred pending simpler evidence and data feasibility. | Options metadata/quotes/Greeks/OI, inventory-proxy scenarios and gamma/depth/liquidation interaction tests. |
-| **5 — Multi-asset portfolio and adaptive population** | Early partial | BTC/ETH/SOL tested separately. | Shared covariance/scenarios, joint portfolio constraints, typed expert registry, compatible targets, contextual/hierarchical aggregation and recurrence ablations. |
-| **6 — Memory and validated transfer** | Not started in V2 | Legacy transfer code exists but has not earned validation under the corrected framework. | Reversible archive, specialist memory, versioned evidence, gated transfer and controlled comparisons; advanced models only after simpler baselines. |
-| **7 — Prospective operation and reliability** | Partial | Frozen Binance runner; independent Hyperliquid live collection, audit logs and hourly supervision. | Integrated Hyperliquid forward predictions/trades, settlement fidelity, full fault injection, sustained coverage and final reproducible reporting. Testnet execution adapter remains unimplemented. |
-
-## Next implementation procedure
-
-The next acceptance milestone is one auditable BTC loop:
-
-```text
-available market events -> causal forecast -> risk-approved signed target
--> later simulated fill -> reconciled marked equity -> matured outcome
-```
-
-1. **Create the V2 foundation.** Introduce `trading_agents/v2/` with validated configuration, instrument/quantity units, availability timestamps, forecast/target/outcome contracts, and replay/shadow modes. Document decisions and isolate synthetic legacy rewards from the default financial research path.
-2. **Integrate the accounting and replay components.** Connect Hyperliquid events to the signed ledger. Specify fees, fill timing, entry basis, partial closes/reversals, external flows and mark-versus-oracle semantics. Add a conservative supported margin baseline and explicit unsupported cases.
-3. **Add deterministic risk and order handling.** Validate freshness, exposure caps, instrument metadata, margin and rounding. Include flat/reduce-only outcomes and explicit failure states. Forecasts must be committed before later fill observations; rewards arrive only after their labels mature.
-4. **Pass the first end-to-end demonstration.** Run hand-computable long/short, partial-close, reversal, fee and funding fixtures, then a small supported historical BTC replay with cash and price-only baselines. Require exact equity reconciliation, future-data mutation tests and duplicate/restart checks. This engineering work can proceed while longer flow history accumulates.
-5. **Complete the Hyperliquid data gates.** Reconcile full hours of signed trade flow, establish enough matched training history and verify settlement-time oracle evidence. Do not lower the full-model minimum or substitute current oracle prices for missing historical settlement values.
-6. **Freeze and activate a separate Hyperliquid forward experiment.** Specify the model, execution/cost assumptions, calendar, accounting rules, comparison set and coverage threshold before its first prediction. Keep the earlier Binance record and the exploratory diagnostic separate.
-7. **Expand only when evidence supports it.** Evaluate liquidation information first, then options and adaptive population/memory mechanisms through matched ablations. Publish negative results. Additional data costs or model complexity require demonstrated usefulness.
-
-### Outstanding checklist for the next milestone
-
-- [ ] Add the V2 namespace, contracts, run-mode guards and architecture decisions.
-- [ ] Isolate legacy synthetic reward and unsupported model claims from the financial research entrypoint.
-- [ ] Integrate Hyperliquid replay, complete ledger accounting, risk checks and order-state transitions.
-- [ ] Add margin, stale-feed, partial-fill, failure/restart and golden accounting fixtures.
-- [ ] Produce one reconciled end-to-end BTC replay with cash and price-only comparisons.
-- [ ] Establish sufficient matched price/funding/flow history and settlement-oracle evidence.
-- [ ] Freeze the new Hyperliquid forward protocol and start genuine prediction/trade logs.
 
 ## Operating the current pilots
 
@@ -106,7 +142,7 @@ The verified local setup uses Python 3.11+, `/usr/local/bin/python3`, `SSL_CERT_
 | Missing data | Gaps remain visible. Partial hours are not zero-filled; trade count and volume must reconcile with official candles before flow is usable. |
 | Historical reproducibility | Frozen hashes identify the original samples. The rolling candle API cannot reproduce the same historical window indefinitely; retain the original local observations. |
 | Source changes | Protocol and implementation locks are checked. Preserve journals and document intentional revisions; do not regenerate a lock to bypass a failure. |
-| Binance | `frozen-popagent-paper-test` stays paused until the user explicitly resumes it. Do not restart its calendar or merge its results with Hyperliquid. |
+| Binance | **Wait for explicit user permission before any Binance network access, connectivity test, VPN-dependent request, or automation resume.** `frozen-popagent-paper-test` remains paused. VPN availability alone is not permission. Local cached evidence may be inspected; do not restart its calendar or pool its results with Hyperliquid. |
 
 The current collector records trades and asset contexts; it is not a complete liquidation-position collector, historical oracle archive, or full L2 order-book engine. At setup there were no complete hourly flow intervals yet. The [published coverage file](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/status.json) records later progress. Acquiring 5,000 hourly flow observations from scratch takes about 208 days before warm-up, gaps and monthly fitting cutoffs; no immediate full-model activation is promised.
 
@@ -130,9 +166,11 @@ The original project explores populations that select methods from inventories, 
 
 Historical descriptions and commands remain available in Git history and the legacy source. The current pilots do not run through the original `trading_agents.cli` backtest/live paths. The planned `trading_agents.v2.cli` commands will only be documented as runnable after implementation and acceptance tests.
 
-## Maintaining this status
+## Maintaining the checklist
 
-For each completed stage, commit the implementation/protocol, validation evidence and result report, then update this README's date, phase status and links. Distinguish **implemented**, **tested**, **currently running** and **empirically supported**. A passing software test or an active feed does not establish predictive value. Record paused/blocked states and negative results, and keep frozen protocols and prior experiments intact.
+For every authorized implementation stage, update the relevant task checkboxes in [PROGRESS](docs/v2/PROGRESS.md), the gate evidence in [GATES](docs/v2/GATES.md), and this milestone list when its status changes. Publish reviewable stages to GitHub with code/protocol, validation and result links. Mark completion only after the required evidence exists; keep failed, blocked, deferred and inconclusive findings visible. Do not treat software correctness, data readiness, scientific support and current operation as interchangeable.
+
+[Repository instructions](AGENTS.md) preserve this workflow and the explicit Binance permission requirement. This documentation change does not activate new experiments or change frozen pilots.
 
 ## License and attribution
 
