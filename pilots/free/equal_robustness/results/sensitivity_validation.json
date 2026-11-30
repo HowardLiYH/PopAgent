@@ -1,0 +1,32 @@
+{
+  "stage": "sensitivity",
+  "status": "passed",
+  "tests_passed": 15,
+  "suites": [
+    {
+      "directory": ".",
+      "output": "test_against_independent_cash_plus_inventory_account (test_core.AccountingTests.test_against_independent_cash_plus_inventory_account) ... ok\ntest_basis_costs_reversal_and_post_cost_cap (test_core.AccountingTests.test_basis_costs_reversal_and_post_cost_cap) ... ok\ntest_drift_requires_trade_even_with_constant_target (test_core.AccountingTests.test_drift_requires_trade_even_with_constant_target) ... ok\ntest_future_labels_cannot_change_past_weights (test_core.AccountingTests.test_future_labels_cannot_change_past_weights) ... ok\ntest_initial_loss_and_final_exit_in_metrics (test_core.AccountingTests.test_initial_loss_and_final_exit_in_metrics) ... ok\ntest_quantity_pnl_independent_of_leverage_and_unrelated_capital (test_core.AccountingTests.test_quantity_pnl_independent_of_leverage_and_unrelated_capital) ... ok\ntest_settlement_only_and_sign (test_core.AccountingTests.test_settlement_only_and_sign) ... ok\ntest_information_cutoff_and_matched_training (test_experiment.PipelineTests.test_information_cutoff_and_matched_training) ... ok\ntest_no_trades_on_unscheduled_hours_and_flatten_on_missing (test_experiment.PipelineTests.test_no_trades_on_unscheduled_hours_and_flatten_on_missing) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.047s\n\nOK\n"
+    },
+    {
+      "directory": "equal_robustness",
+      "output": "test_calendar_holes_are_rejected (test_statistics.AlignedStatisticsTests.test_calendar_holes_are_rejected) ... ok\ntest_daily_compounding_and_midnight_assignment (test_statistics.AlignedStatisticsTests.test_daily_compounding_and_midnight_assignment) ... ok\ntest_shared_resampling_preserves_cross_asset_dependence (test_statistics.AlignedStatisticsTests.test_shared_resampling_preserves_cross_asset_dependence) ... ok\ntest_base_asset_units_do_not_change_returns (test_transfer.TransferTests.test_base_asset_units_do_not_change_returns) ... ok\ntest_only_documented_funding_transition_is_allowed (test_transfer.TransferTests.test_only_documented_funding_transition_is_allowed) ... ok\ntest_ridge_matches_frozen_original_algorithm (test_transfer.TransferTests.test_ridge_matches_frozen_original_algorithm) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.029s\n\nOK\n"
+    }
+  ],
+  "ledger_runs": 32,
+  "fixed_quantity_repricings": 3,
+  "max_saved_ledger_reconciliation_dollars": 1.90084392670542e-10,
+  "strictly_matured_labels": true,
+  "annual_subperiods_compound_to_full_return": true,
+  "source_and_protocol_hashes_match": true,
+  "output_sha256": {
+    "sensitivity_data_quality.json": "72af90c38a708e2ec5e89f651ecd21cc312da4d097445c8fce40287c65a0b4f5",
+    "sensitivity_periods_ETHUSDT.csv": "653157695622b20e605aa1f3d288cf9515145201dae41afb27ab975299162979",
+    "sensitivity_periods_BTCUSDT.csv": "31013c40a467bebca65b5a71481d7446178d4d506ec56b82224b64ada8bc8f7d",
+    "sensitivity_full_metrics.csv": "2f0adc0f34cd8b21a12d229630a0e4b14e6ccecb1a27aebb01e417d5f3373b75",
+    "sensitivity_diagnostics.csv": "dad1e8e3ebd2dcbc8e744db1c84b928e4e5ad6ba99d8b29f696ba986bee04f40",
+    "sensitivity_run_manifest.json": "9af966e381adc9b4bf7a5169884b3610b758297760209af97aeccd666719fd06",
+    "sensitivity_periods_SOLUSDT.csv": "618e66fdc4cb782b80d388f928bf6edcf39ea9b821f6a370eb8ed1430ded8b5e",
+    "sensitivity_fit_audit.csv": "b76b25836be83af65faa352d48b9a59bfbf5fa48b230240e8f0d64a44ab1c023"
+  },
+  "provider_spend_usd": 0
+}

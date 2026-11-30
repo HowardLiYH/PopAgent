@@ -23,9 +23,17 @@ def validate(stage):
     for path,digest in manifest['source_hashes'].items():
         assert digest==hashlib.sha256((ROOT.parent/path).read_bytes()).hexdigest(),path
     metrics=pd.read_csv(OUT/f'{stage}_full_metrics.csv')
-    max_error=0.;runs=0
+    max_error=0.;runs=0;repricings=0
     for row in metrics.itertuples():
-        if row.variant=='fixed_quantities_12bp':continue
+        if row.variant=='fixed_quantities_12bp':
+            base=pd.read_parquet(ART/f'{row.symbol}_primary_equal_equity.parquet')
+            priced=10000+(base.price_pnl+base.funding-2*base.cost).cumsum()
+            np.testing.assert_allclose(priced.iloc[-1]/10000-1,row.net_return,rtol=0,atol=1e-10)
+            peak=np.maximum.accumulate(np.r_[10000,priced.to_numpy()])[1:]
+            np.testing.assert_allclose(-np.min(priced/peak-1),row.max_drawdown,rtol=0,atol=1e-10)
+            np.testing.assert_allclose(base.cost.sum()*2,row.cost_dollars,rtol=0,atol=1e-7)
+            repricings+=1
+            continue
         stem=f'{row.symbol}_{row.variant}_{row.model}'
         f=pd.read_parquet(ART/f'{stem}_equity.parquet')
         r=pd.read_parquet(ART/f'{stem}_returns.parquet')['return']
@@ -57,7 +65,7 @@ def validate(stage):
         reference=reference.query("horizon==4 and cost_bps==6 and period=='uninspected_extension' and model=='equal'").iloc[0]
         assert abs(manifest['original_btc_reproduction']['btc_trigger_net_return']-reference.net_return)<1e-10
     files={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in OUT.glob(f'{stage}_*') if p.suffix in ('.json','.csv') and 'validation' not in p.name}
-    result=dict(stage=stage,status='passed',tests_passed=15,suites=suites,ledger_runs=runs,
+    result=dict(stage=stage,status='passed',tests_passed=15,suites=suites,ledger_runs=runs,fixed_quantity_repricings=repricings,
                 max_saved_ledger_reconciliation_dollars=max_error,strictly_matured_labels=True,
                 annual_subperiods_compound_to_full_return=True,source_and_protocol_hashes_match=True,
                 output_sha256=files,provider_spend_usd=0)
