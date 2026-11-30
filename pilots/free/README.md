@@ -4,6 +4,8 @@ This isolated pilot replaces the audited approximate backtest with a signed-quan
 
 **Equal-forecast follow-up:** [BTC/ETH/SOL and period robustness results](equal_robustness/results/FINAL_ROBUSTNESS.md) reproduce the original BTC window but fail broader transfer: full-period equal returns are +15.93%, -31.19%, and -38.47% respectively. [Reproduction and staged commits](equal_robustness/README.md) use free data and unchanged model settings.
 
+**Frozen forward paper test:** [implementation and operating instructions](forward/README.md) define a 180-day fixed-calendar test, append-only predictions and simulated trades, and hourly local runs. [Setup evidence](forward/results/SETUP_REPORT.md) records initialized flat accounts and 28 passing tests. Live collection is currently blocked by the official endpoint's HTTP 451 response; zero forward predictions or fills are claimed.
+
 The protocol is frozen in `protocol.json` before pilot model runs. All dates, feature sets, costs, horizons, comparisons and prior exposure to results are declared there. The extra mark/trade basis feature is a separate ablation; it cannot be mistaken for the contribution of trade flow. Cross-venue OI is omitted pending independent timestamp/data verification.
 
 Stages, each published as a separate commit:

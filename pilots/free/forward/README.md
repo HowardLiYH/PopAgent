@@ -37,3 +37,19 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m unittest discover -s pilots/f
 ```
 
 Fixtures are isolated in temporary directories and are never mixed with the real forward journal. Successful fixture fills establish software behavior, not live API accessibility or trading performance. A real HTTP 451 remains a blocked run with zero generated predictions/fills.
+
+## Initialized status and scheduling
+
+Setup on November 30, 2026 initialized all twelve accounts flat and prepared three November monthly fits from the verified historical seed. **The live test is blocked by HTTP 451; zero forward predictions and zero simulated trades exist at setup.** Read [the setup report](results/SETUP_REPORT.md), [current status](results/status.json) and [operations manifest](results/operations_manifest.json).
+
+The active Codex automation `Frozen PopAgent paper test` runs hourly at minute 1. It publishes compact audit checkpoints once per UTC day and when the first actual prediction is recorded. It keeps the fixed source lock and paper state, records blocked/missed runs, and does not choose a different data source. Runs depend on local computer/Codex availability; missed decisions count against the frozen coverage requirement. Scheduled app runs consume Codex app capacity, but no external paid data or cloud service is provisioned.
+
+This Python installation requires the existing system certificate bundle for HTTPS. Its scheduled command is:
+
+```sh
+SSL_CERT_FILE=/etc/ssl/cert.pem OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /usr/local/bin/python3 pilots/free/forward/paper.py once
+```
+
+TLS verification stays enabled. The initial certificate failure and subsequent verified HTTP 451 response are both preserved in the audit journal. A source-code change was not needed to select the system CA bundle.
+
+Published stages: [frozen protocol](https://github.com/HowardLiYH/PopAgent/commit/2212cb68958e346153745a693397a1466481bc1f), [runner, source lock and 28 passing tests](https://github.com/HowardLiYH/PopAgent/commit/492c8bc1111a8d04df8866499e3e8583b9c0d265), followed by initialization, live-check evidence and scheduling in [draft PR #4](https://github.com/HowardLiYH/PopAgent/pull/4).

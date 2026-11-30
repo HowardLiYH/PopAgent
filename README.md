@@ -4,6 +4,8 @@
 
 **Equal-forecast robustness follow-up:** the original encouraging BTC window reproduces, but [the frozen 2022–2026 BTC/ETH/SOL test](pilots/free/equal_robustness/results/FINAL_ROBUSTNESS.md) fails broader replication. Equal-model cumulative net returns are +15.93% on BTC, -31.19% on ETH and -38.47% on SOL, with cost/delay fragility. All stages use free data; code, full period tables, checksums and sensitivity results are published separately.
 
+**Forward paper test:** [the frozen runner](pilots/free/forward/README.md) is initialized and scheduled with unchanged model settings and auditable prediction/trade logs. [The setup check](pilots/free/forward/results/SETUP_REPORT.md) records HTTP 451 from the live data provider, so live collection is blocked and no forward predictions or simulated fills are reported yet.
+
 ## 🧬 Core Innovation: Agents Learn to SELECT Methods
 
 Unlike fixed-strategy trading systems, **PopAgent** maintains populations of agents that **learn to SELECT** which methods to use from a shared inventory. This creates a meta-learning system where agents discover optimal method combinations through continual learning.
