@@ -14,6 +14,9 @@ if __name__ == "__main__":
     p.add_argument("output", type=Path)
     p.add_argument("--allow-binance-read", action="store_true")
     p.add_argument("--cafile")
+    p.add_argument(
+        "--symbol", choices=("BTCUSDT", "ETHUSDT", "SOLUSDT"), default="BTCUSDT"
+    )
     args = p.parse_args()
     client = PublicDataClient(
         PublicReadPermission(binance_allowed=args.allow_binance_read),
@@ -22,12 +25,12 @@ if __name__ == "__main__":
     )
     result = client.get(
         "/fapi/v1/fundingRate",
-        symbol="BTCUSDT",
+        symbol=args.symbol,
         startTime=1735689600000,
         endTime=1736294399999,
         limit=100,
     )
-    publish(args.output, "btc-2025-01-funding.json", result)
+    publish(args.output, args.symbol[:-4].lower() + "-2025-01-funding.json", result)
     print(
         {
             "rows": len(result["response"]),

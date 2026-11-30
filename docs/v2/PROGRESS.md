@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **50 tasks validated; 76 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
+**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **53 tasks validated; 73 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
 
 ## How to read and maintain this register
 
@@ -448,27 +448,27 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 ## M7 — Joint multi-asset portfolio
 
-**Dependency:** G1 plus stable M2 interfaces; begins independently of M4–M6. **Owner:** Unassigned until execution is assigned.
+**Dependency:** G1 plus stable M2 interfaces; begins independently of M4–M6. **Owner:** Codex; draft PR #7.
 
 - [ ] <a id="p70"></a> **P70** — `IN_PROGRESS` — Generalize instrument keys, metadata, mark/oracle/funding streams, signed quantity and state accounting to ETH/SOL.
-  - **Evidence / decision:** [robustness pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/equal_robustness/results/FINAL_ROBUSTNESS.md). BTC/ETH/SOL tested independently; shared ledger, conversions and point-in-time universe fixtures remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+  - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
+  - **Next:** Full deterministic shared BTC/ETH/SOL replay, then separately frozen longer comparisons.
 
-- [ ] <a id="p71"></a> **P71** — `TODO` — Build joint return scenarios/shrinkage covariance with past-only estimation, PSD tests and missing asset handling.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="p71"></a> **P71** — `VALIDATED` — Build joint return scenarios/shrinkage covariance with past-only estimation, PSD tests and missing asset handling.
+  - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
+  - **Next:** Full deterministic shared BTC/ETH/SOL replay, then separately frozen longer comparisons.
 
-- [ ] <a id="p72"></a> **P72** — `TODO` — Implement signed portfolio optimization (§9) with costs, funding, gross/net/per-asset/turnover limits, conservative liquidity and margin envelope.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="p72"></a> **P72** — `VALIDATED` — Implement signed portfolio optimization (§9) with costs, funding, gross/net/per-asset/turnover limits, conservative liquidity and margin envelope.
+  - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
+  - **Next:** Full deterministic shared BTC/ETH/SOL replay, then separately frozen longer comparisons.
 
-- [ ] <a id="p73"></a> **P73** — `TODO` — Implement exact supported initial/maintenance margin, cross vs isolated scenarios, pending-order accounting, rounding and risk resizes/rejections.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="p73"></a> **P73** — `IMPLEMENTED` — Implement exact supported initial/maintenance margin, cross vs isolated scenarios, pending-order accounting, rounding and risk resizes/rejections.
+  - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
+  - **Next:** Full deterministic shared BTC/ETH/SOL replay, then separately frozen longer comparisons.
 
-- [ ] <a id="p74"></a> **P74** — `TODO` — Extend OMS/simulator with multi-asset partial fills, order expiration, reversals, stale feeds, unknown status and reconciliation; no blind retries.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="p74"></a> **P74** — `IMPLEMENTED` — Extend OMS/simulator with multi-asset partial fills, order expiration, reversals, stale feeds, unknown status and reconciliation; no blind retries.
+  - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
+  - **Next:** Full deterministic shared BTC/ETH/SOL replay, then separately frozen longer comparisons.
 
 - [ ] <a id="p75"></a> **P75** — `TODO` — Compare cash, specified passive long, static risk-scaled portfolio, single model, equal weight, fixed-share, strongest contextual gate and eligible PopAgent mechanisms with risk-matched and natural benchmarks.
   - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
@@ -478,9 +478,9 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
   - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
 
-- [ ] <a id="p77"></a> **P77** — `TODO` — Demonstrate BTC, ETH and SOL targets decided against one reconciled equity/margin state and one global risk budget.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="p77"></a> **P77** — `IMPLEMENTED` — Demonstrate BTC, ETH and SOL targets decided against one reconciled equity/margin state and one global risk budget.
+  - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
+  - **Next:** Full deterministic shared BTC/ETH/SOL replay, then separately frozen longer comparisons.
 
 <a id="gx"></a>
 
@@ -606,9 +606,9 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Evidence / decision:** [hyperliquid pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/SETUP_REPORT.md). SQLite deduplication exists; bounded queues, consumer checkpoints and backpressure fault tests remain.
   - **Next:** Complete the remaining acceptance work described above and in the master.
 
-- [ ] <a id="s04"></a> **S04** — `TODO` — Establish authoritative portfolio state/version, pending-order reserve, atomic risk/OMS transitions and concurrent intent tests; tie to P77 and G7.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="s04"></a> **S04** — `VALIDATED` — Establish authoritative portfolio state/version, pending-order reserve, atomic risk/OMS transitions and concurrent intent tests; tie to P77 and G7.
+  - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
+  - **Next:** Full deterministic shared BTC/ETH/SOL replay, then separately frozen longer comparisons.
 
 - [ ] <a id="s05"></a> **S05** — `IN_PROGRESS` — Add structured metrics and failure logs for ingestion lag, backlog, gaps, memory/CPU, inference/training, risk rejection, fill discrepancy, model version and recovery; define incident ownership.
   - **Evidence / decision:** [coverage pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/status.json). Pilot health/audit files exist; complete resource/latency/failure metrics and incident ownership remain.

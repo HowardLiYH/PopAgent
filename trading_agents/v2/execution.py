@@ -312,6 +312,8 @@ class SimulatedOMS:
                 self.remaining[key] -= qty
                 liquidity -= qty
                 self.status[key] = "filled" if self.remaining[key] == 0 else "partial"
+                if self.remaining[key] == 0:
+                    self.active.discard(key)
             if order.time_in_force == "IOC" and self.remaining[key] > 0:
                 self.cancel(key, "partial_cancelled" if produced else "no_fill")
         self.observations[event.event_id] = identity
