@@ -1,0 +1,29 @@
+{
+  "batch_id": "full-micro-catalog-001",
+  "budget_group": "positioning",
+  "permission": "Binance Vision native crypto archive; noncommercial research CC BY-NC-SA4.0; exact2025-01-02 sample chosen for schema only, not outcomes",
+  "no_retries": true,
+  "redirects": false,
+  "requests": [
+    {
+      "name": "BTCUSDT-bookDepth-catalog.xml",
+      "url": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?list-type=2&prefix=data%2Ffutures%2Fum%2Fdaily%2FbookDepth%2FBTCUSDT%2FBTCUSDT-bookDepth-2025-01-02&max-keys=1000",
+      "max_bytes": 100000
+    },
+    {
+      "name": "ETHUSDT-bookDepth-catalog.xml",
+      "url": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?list-type=2&prefix=data%2Ffutures%2Fum%2Fdaily%2FbookDepth%2FETHUSDT%2FETHUSDT-bookDepth-2025-01-02&max-keys=1000",
+      "max_bytes": 100000
+    },
+    {
+      "name": "BTCUSDT-metrics-catalog.xml",
+      "url": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?list-type=2&prefix=data%2Ffutures%2Fum%2Fdaily%2Fmetrics%2FBTCUSDT%2FBTCUSDT-metrics-2025-01-02&max-keys=1000",
+      "max_bytes": 100000
+    },
+    {
+      "name": "ETHUSDT-metrics-catalog.xml",
+      "url": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?list-type=2&prefix=data%2Ffutures%2Fum%2Fdaily%2Fmetrics%2FETHUSDT%2FETHUSDT-metrics-2025-01-02&max-keys=1000",
+      "max_bytes": 100000
+    }
+  ]
+}

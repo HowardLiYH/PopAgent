@@ -117,10 +117,11 @@
       "disposition": "partial",
       "stage": "C3",
       "evidence": [
-        "docs/v2/PROGRESS.md#d60"
+        "docs/v2/PROGRESS.md#d60",
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [matched pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE2_RESULTS.md). Signed-flow pilot exists; full L2 spread/depth/OFI/impact coverage and V2 A2 remain.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -130,10 +131,11 @@
       "disposition": "partial",
       "stage": "C3",
       "evidence": [
-        "docs/v2/PROGRESS.md#d61"
+        "docs/v2/PROGRESS.md#d61",
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [matched pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE2_RESULTS.md). Regularized pilot return models exist; eligible V2 microstructure comparison remains.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -143,10 +145,11 @@
       "disposition": "partial",
       "stage": "C3",
       "evidence": [
-        "docs/v2/PROGRESS.md#d62"
+        "docs/v2/PROGRESS.md#d62",
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [liquidation pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE3_LIQUIDATION.md). Aggregate-map prototype only; verified point-in-time coverage and cross-margin uncertainty remain.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -156,10 +159,11 @@
       "disposition": "blocked",
       "stage": "C3",
       "evidence": [
-        "docs/v2/PROGRESS.md#d63"
+        "docs/v2/PROGRESS.md#d63",
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Verified time-available zones, mark paths and confirmed event labels are missing. Synthetic scenarios may proceed separately.\n  - **Next:** Resolve the named prerequisite; record a separate synthetic or reduced-scope study if appropriate.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -169,10 +173,11 @@
       "disposition": "blocked",
       "stage": "C3",
       "evidence": [
-        "docs/v2/PROGRESS.md#d64"
+        "docs/v2/PROGRESS.md#d64",
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Matched point-in-time map/event dataset is missing; sparse prototypes do not validate predictions.\n  - **Next:** Resolve the named prerequisite; record a separate synthetic or reduced-scope study if appropriate.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -182,10 +187,11 @@
       "disposition": "blocked",
       "stage": "C3",
       "evidence": [
-        "docs/v2/PROGRESS.md#d65"
+        "docs/v2/PROGRESS.md#d65",
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Integrated risk/optimizer and eligible liquidation scenario evidence are missing.\n  - **Next:** Resolve the named prerequisite; record a separate synthetic or reduced-scope study if appropriate.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -195,10 +201,11 @@
       "disposition": "deferred",
       "stage": "C3",
       "evidence": [
-        "docs/v2/PROGRESS.md#d66"
+        "docs/v2/PROGRESS.md#d66",
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Wait for granular confirmed events and simple point-process baselines.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -250,10 +257,11 @@
       "disposition": "partial",
       "stage": "C3",
       "evidence": [
-        "docs/v2/PROGRESS.md#d70"
+        "docs/v2/PROGRESS.md#d70",
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -263,10 +271,11 @@
       "disposition": "partial",
       "stage": "C3",
       "evidence": [
-        "docs/v2/PROGRESS.md#d71"
+        "docs/v2/PROGRESS.md#d71",
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -276,10 +285,11 @@
       "disposition": "partial",
       "stage": "C3",
       "evidence": [
-        "docs/v2/PROGRESS.md#d72"
+        "docs/v2/PROGRESS.md#d72",
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -289,10 +299,11 @@
       "disposition": "partial",
       "stage": "C1",
       "evidence": [
-        "docs/v2/PROGRESS.md#d73"
+        "docs/v2/PROGRESS.md#d73",
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -302,10 +313,11 @@
       "disposition": "partial",
       "stage": "C1",
       "evidence": [
-        "docs/v2/PROGRESS.md#d74"
+        "docs/v2/PROGRESS.md#d74",
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -315,10 +327,11 @@
       "disposition": "partial",
       "stage": "C3",
       "evidence": [
-        "docs/v2/PROGRESS.md#d75"
+        "docs/v2/PROGRESS.md#d75",
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {

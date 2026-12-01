@@ -1,0 +1,65 @@
+{
+  "batch_id": "full-micro-sample-001",
+  "budget_group": "positioning",
+  "permission": "Binance Vision native BTC/ETH public OI metrics and band-depth research; CC BY-NC-SA4.0; no vendor marks, original publication not proven",
+  "no_retries": true,
+  "redirects": false,
+  "requests": [
+    {
+      "name": "BTCUSDT-bookDepth-2025-01-02.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/bookDepth/BTCUSDT/BTCUSDT-bookDepth-2025-01-02.zip",
+      "max_bytes": 465126,
+      "expected_bytes": 465125,
+      "expected_md5": "8929677d072ad34c2dd51f66da05ab9f"
+    },
+    {
+      "name": "BTCUSDT-bookDepth-2025-01-02.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/daily/bookDepth/BTCUSDT/BTCUSDT-bookDepth-2025-01-02.zip.CHECKSUM",
+      "max_bytes": 100,
+      "expected_bytes": 99,
+      "expected_md5": "9dd84b51e2dfcc9c388baaa4e03176a0"
+    },
+    {
+      "name": "BTCUSDT-metrics-2025-01-02.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2025-01-02.zip",
+      "max_bytes": 11638,
+      "expected_bytes": 11637,
+      "expected_md5": "3e109dcd79a69a7d286a7d94b101fab5"
+    },
+    {
+      "name": "BTCUSDT-metrics-2025-01-02.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/daily/metrics/BTCUSDT/BTCUSDT-metrics-2025-01-02.zip.CHECKSUM",
+      "max_bytes": 98,
+      "expected_bytes": 97,
+      "expected_md5": "4375d2959f865ea79bdaf99947406ee1"
+    },
+    {
+      "name": "ETHUSDT-bookDepth-2025-01-02.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/bookDepth/ETHUSDT/ETHUSDT-bookDepth-2025-01-02.zip",
+      "max_bytes": 496434,
+      "expected_bytes": 496433,
+      "expected_md5": "645c59e5b1cc37fa201883a2e4221063"
+    },
+    {
+      "name": "ETHUSDT-bookDepth-2025-01-02.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/daily/bookDepth/ETHUSDT/ETHUSDT-bookDepth-2025-01-02.zip.CHECKSUM",
+      "max_bytes": 100,
+      "expected_bytes": 99,
+      "expected_md5": "3866bbc7b92e4c25410bd01de3c8ea5e"
+    },
+    {
+      "name": "ETHUSDT-metrics-2025-01-02.zip",
+      "url": "https://data.binance.vision/data/futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2025-01-02.zip",
+      "max_bytes": 12130,
+      "expected_bytes": 12129,
+      "expected_md5": "cbbdb9023cf091e98791babe1cdddd18"
+    },
+    {
+      "name": "ETHUSDT-metrics-2025-01-02.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/daily/metrics/ETHUSDT/ETHUSDT-metrics-2025-01-02.zip.CHECKSUM",
+      "max_bytes": 98,
+      "expected_bytes": 97,
+      "expected_md5": "ef92bf3dad1213332e787b9710d29dd0"
+    }
+  ]
+}
