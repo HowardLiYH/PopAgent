@@ -180,6 +180,13 @@ def run(plan_path):
                 raise RuntimeError(
                     "source stopped; no implicit retry or alternate endpoint"
                 )
+            if "expected_bytes" in spec and len(body) != spec["expected_bytes"]:
+                raise ValueError("catalog size changed")
+            if (
+                "expected_md5" in spec
+                and hashlib.md5(body).hexdigest() != spec["expected_md5"]
+            ):
+                raise ValueError("catalog object digest changed")
             if spec["name"].endswith(".CHECKSUM"):
                 source = output / spec["name"].removesuffix(".CHECKSUM")
                 if not source.exists() or body.decode().split()[0] != sha(

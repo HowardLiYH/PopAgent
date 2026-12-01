@@ -1,0 +1,54 @@
+{
+  "batch_id": "full-options-sample-001",
+  "budget_group": "options",
+  "permission": "Binance Vision native public archive metadata; CC BY-NC-SA4.0 noncommercial research; public non-requester-pays bucket linked by official HTML",
+  "source_document_sha256": "23f61ef363d5b3c13933dab23d776d5f176c873b0504440de5e424c23bcc6413",
+  "requests": [
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-08.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-08.zip",
+      "max_bytes": 422437,
+      "expected_bytes": 422436,
+      "expected_md5": "0274694ceac5c5ad3587bff5a6fa14da"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-08.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-08.zip.CHECKSUM",
+      "max_bytes": 104,
+      "expected_bytes": 103,
+      "expected_md5": "2dd9f435572d396a97a2a4a9b5e18101"
+    },
+    {
+      "name": "BTCUSDT-EOHSummary-2023-10-23.zip",
+      "url": "https://data.binance.vision/data/option/daily/EOHSummary/BTCUSDT/BTCUSDT-EOHSummary-2023-10-23.zip",
+      "max_bytes": 402438,
+      "expected_bytes": 402437,
+      "expected_md5": "982cd0b7bcf0c0900ca9c21b53204bec"
+    },
+    {
+      "name": "BTCUSDT-EOHSummary-2023-10-23.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/option/daily/EOHSummary/BTCUSDT/BTCUSDT-EOHSummary-2023-10-23.zip.CHECKSUM",
+      "max_bytes": 101,
+      "expected_bytes": 100,
+      "expected_md5": "2de639cde0a6629fd864869a3a0bb187"
+    },
+    {
+      "name": "ETHUSDT-EOHSummary-2023-10-23.zip",
+      "url": "https://data.binance.vision/data/option/daily/EOHSummary/ETHUSDT/ETHUSDT-EOHSummary-2023-10-23.zip",
+      "max_bytes": 445632,
+      "expected_bytes": 445631,
+      "expected_md5": "7acbad5ff665caa8d9597277127d5684"
+    },
+    {
+      "name": "ETHUSDT-EOHSummary-2023-10-23.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/option/daily/EOHSummary/ETHUSDT/ETHUSDT-EOHSummary-2023-10-23.zip.CHECKSUM",
+      "max_bytes": 101,
+      "expected_bytes": 100,
+      "expected_md5": "e1b2d184c7098cd67ec59c06e5bb818d"
+    }
+  ],
+  "no_retries": true,
+  "redirects": false,
+  "source_stop_on_denial": true,
+  "next_step": "schema and units only; O1 uses frozen shared BTC BVOL factor, separate from older chain snapshots"
+}
