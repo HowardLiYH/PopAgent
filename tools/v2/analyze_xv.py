@@ -35,14 +35,37 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--input", default=".evidence/xv-model-001")
     parser.add_argument("--artifact", default="artifacts/v2/xv-model-001")
+    parser.add_argument(
+        "--reproduce",
+        action="store_true",
+        help="Verify immutable restored inputs and start a fresh analysis-only time budget",
+    )
     args = parser.parse_args()
     root, artifact = Path(args.input), Path(args.artifact)
+    if args.reproduce and artifact.exists():
+        raise ValueError("reproduction needs a new output directory")
+    artifact.mkdir(parents=True, exist_ok=True)
     offline()
     begin, cpu = time.monotonic(), time.process_time()
     run_start = dt.datetime.fromisoformat(
         json.loads((root / "run_inputs.json").read_text())["start_utc"]
     )
     phase_deadline = run_start + dt.timedelta(minutes=45)
+    if args.reproduce:
+        manifest = json.loads((root / "complete_manifest.json").read_text())
+        for name, record in manifest.items():
+            relative = Path(name)
+            if relative.is_absolute() or ".." in relative.parts:
+                raise ValueError("unsafe restored member path")
+            path = root / relative
+            if (
+                path.stat().st_size != record["bytes"]
+                or file_digest(path) != record["sha256"]
+            ):
+                raise ValueError("restored input hash/size mismatch")
+        # Re-analysis never refits or opens new data. A historical run timestamp
+        # must not make future verification of its frozen forecasts impossible.
+        phase_deadline = dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=45)
     frames = {
         p.stem: pd.read_parquet(p)
         for p in sorted(root.glob("*.parquet"))

@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-01T14:33:42.144486+00:00",
+  "aggregate_json_files_byte_equal_after_restore": 32,
+  "reproduction_cpu_seconds": 23.394488000000003,
+  "reproduction_seconds": 23.704806791996816,
+  "fit_maturity_checks": 4730,
+  "forecast_values": 227651,
+  "scored_forecast_values": 227519,
+  "all_prediction_floor_or_bound_clips": 0,
+  "all_protected_files_unchanged": 1327,
+  "schedule_configs_present": 0,
+  "same_agent_not_independent_replication": true,
+  "non_result_failure": "First restored-analysis command omitted creation of its output directory and failed before aggregate output. Directory created, unchanged code rerun successfully; no model refit or parameter change."
+}

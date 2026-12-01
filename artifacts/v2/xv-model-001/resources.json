@@ -1,0 +1,9 @@
+{
+  "checked_at": "2026-12-01T14:41:25.932488+00:00",
+  "all_xv_local_evidence_bytes_including_archives_and_restores": 149028687,
+  "public_model_run_bytes_at_checkpoint": 1618783,
+  "model_and_main_statistics_cpu_seconds": 204.05866500000002,
+  "source_implementation_first_file_birth_utc": "2026-12-01T14:04:00.560869+00:00",
+  "resource_limits": "45 minutes per phase; 2 GB new evidence per phase; observed total evidence across all phases remains below 2 GB",
+  "external_usd": 0
+}

@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-12-01T14:41:25.932488+00:00",
+  "complete_checkpoint_hashes_verified": 4749,
+  "scientific_jsons_unchanged": 32,
+  "forecast_model_or_statistics_changed": false,
+  "past_run_timestamp_can_be_reproduced_with_fresh_budget": true,
+  "tampered_checkpoint_rejected": true,
+  "verification_elapsed_seconds": 24.393423625006108,
+  "verification_cpu_seconds": 23.630291,
+  "wrapper_sha256": "ebf8771ddb207eb5f02c9ba7508467948f95e09d1d9a888059022aa88bb67822",
+  "note": "Only command-line restore budget/destination handling changed after the original run."
+}
