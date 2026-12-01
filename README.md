@@ -14,9 +14,13 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **78/126 master tasks are validated.** No candidate is promoted.
 
-**Current stage: [RA final archive and verification](docs/v2/FREE_ROADMAP_CONTINUATION.md).** Fee/rule/liquidity audit and fixed-model runtime comparison complete. D05/D06/S00/S10 validated:78/126 complete,48 unchecked. [Runtime results](docs/v2/FIXED_MODEL_RUNTIME_RESULTS.md) match serial/parallel outputs exactly; no useful speed-up justifies worker deployment. Approved3GB reserve and150MB evidence cap; schedules/trading disabled.
+**Current completed stage: [RA0–RA4 execution audit and final archive](docs/v2/RA_FINAL_CHECKPOINT.md).** **78/126 master tasks validated; 48 remain with explicit dependencies.** All fixed-model serial/two-process runtime outputs match exactly; full-cycle p99 is at most 0.211s. The fresh archive restore verifies complete readiness inputs and reproduces all 4 runtime files byte-for-byte. **297 offline tests pass on Python3.11 and3.12.** Models stay fixed; schedules and live trading remain disabled.
 
-**RA2 complete:** [All-case execution audit](docs/v2/FROZEN_EXECUTION_AUDIT_RESULTS.md):12,946 orders, exact fee/inventory reconciliation; material minimum-size/step scenario gaps. Prior-hour volume is small but spread/impact unverified. No model changes or trading promotion; RA3 engineering continues.
+- [x] RA0–RA2: freeze scope and audit historical fees, rules and all 12,946 orders.
+- [x] RA3: complete readiness/collector measurements and serial/parallel comparison.
+- [x] RA4: archive, restore, reproduce and reconcile the final checklist under the approved3GB/150MB envelope.
+
+**RA2 complete:** [All-case execution audit](docs/v2/FROZEN_EXECUTION_AUDIT_RESULTS.md):12,946 orders, exact fee/inventory reconciliation; material minimum-size/step scenario gaps. Prior-hour volume is small but spread/impact unverified. No model changes or trading promotion; RA3/RA4 verification is complete.
 
 [Current remaining task dependencies](docs/v2/RA_REMAINING_TASKS.md) · [Live checklist](docs/v2/PROGRESS.md).
 
@@ -30,7 +34,7 @@ flowchart LR
  H[Verified old pilot lineage] --> D[Readiness register complete]
  C[Read-only collector and host snapshot] --> M[Measured growth, rates and gaps]
  M --> B[Fixed-model serial versus parallel benchmark]
- B --> W[Exact equivalence; final archive and restore]
+ B --> W[Exact equivalence; verified archive and source reproduction]
  L[Historical depth and complete rule history missing] -. blocks certification .-> N
 ```
 

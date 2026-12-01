@@ -927,5 +927,6 @@
     }
   ],
   "current_validated": 78,
-  "remaining_unchecked": 48
+  "remaining_unchecked": 48,
+  "current_checkpoint": "RA4 complete; final archive/source-only reproduction; models fixed and operations disabled"
 }

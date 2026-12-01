@@ -1,0 +1,22 @@
+{
+  "raw_archive_references_reverified": 991,
+  "forecast_tables_recomputed": 17,
+  "hyperliquid_history_hashes": 6,
+  "readiness_groups": 11,
+  "no_original_pilot_directory_needed": true,
+  "archive_members_verified": 246,
+  "decoded_objects_verified": 764,
+  "collector_calculated_fields_exact": 19,
+  "exact_runtime_files": [
+    "1-assets-1-workers.json",
+    "1-assets-2-workers.json",
+    "3-assets-1-workers.json",
+    "3-assets-2-workers.json"
+  ],
+  "runtime_refits": 0,
+  "runtime_measurement": "Latency and RSS are measured anew, not expected byte-identical",
+  "new_network_requests": 0,
+  "original_pilot_reads": 0,
+  "schedules_enabled": false,
+  "live_trading": false
+}

@@ -43,7 +43,14 @@ def main():
     for p, sha in config["inputs"].items():
         if hashlib.sha256(Path(p).read_bytes()).hexdigest() != sha:
             raise ValueError("frozen workload input changed")
-    args.output.mkdir(parents=True, exist_ok=False)
+    report = compare(
+        config, args.output, hashlib.sha256(config_path.read_bytes()).hexdigest()
+    )
+    print(json.dumps(report, indent=2))
+
+
+def compare(config, output, config_sha256):
+    output.mkdir(parents=True, exist_ok=False)
     results = []
     pool_started = time.perf_counter()
     shared_pool = mp.get_context("spawn").Pool(2, initializer=initialize_worker)
@@ -131,7 +138,7 @@ def main():
                         raise ValueError(
                             "serial/parallel deterministic outputs disagree"
                         )
-                    (args.output / f"{n}-assets-{workers}-workers.json").write_text(
+                    (output / f"{n}-assets-{workers}-workers.json").write_text(
                         json.dumps(stable, sort_keys=True) + "\n"
                     )
                     results.append(
@@ -176,7 +183,7 @@ def main():
         shared_pool.close()
         shared_pool.join()
     report = dict(
-        config_sha256=hashlib.sha256(config_path.read_bytes()).hexdigest(),
+        config_sha256=config_sha256,
         inputs=config["inputs"],
         pool_startup_seconds=pool_startup_seconds,
         guard_policy="one per process lifetime; first invalid timing run retained",
@@ -187,13 +194,10 @@ def main():
         usd=0,
         interpretation="Compute-only auxiliary returns remain separate from24h variance; no statistical or strategy promotion",
     )
-    (args.output / "results.json").write_text(json.dumps(report, indent=2) + "\n")
-    if (
-        sum(p.stat().st_size for p in args.output.iterdir())
-        > config["output_bytes_max"]
-    ):
+    (output / "results.json").write_text(json.dumps(report, indent=2) + "\n")
+    if sum(p.stat().st_size for p in output.iterdir()) > config["output_bytes_max"]:
         raise BufferError("output cap exceeded; evidence retained")
-    print(json.dumps(report, indent=2))
+    return report
 
 
 if __name__ == "__main__":

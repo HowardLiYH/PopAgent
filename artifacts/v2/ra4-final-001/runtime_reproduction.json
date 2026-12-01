@@ -1,0 +1,255 @@
+{
+  "config_sha256": "ba5b14ad21baf79a43c32348f03031ceffe308e081942adfa67e0fca1f90c3aa",
+  "inputs": {
+    "artifacts/v2/m2-cached-001/BTCUSDT-models.json": "ab51e460b36d0850ee85645bb6b1ab9e778d379b3c7d21d1070fea289c2dd40f",
+    "artifacts/v2/m2-cached-001/ETHUSDT-models.json": "b02d2b4ff3e76ba6bd94bf1c22250a7f02188ecb423ee91639583d26c0b36e13",
+    "artifacts/v2/m2-cached-001/SOLUSDT-models.json": "327943a6832dcb302b44c161259ccfe5c09a0eedaf910d432a93ae3d95f26861",
+    ".evidence/full-capacity-001-r2/1-assets-5-experts-trace.json": "0b7b66b7bd25016d2493c3dd6033ec5bd0ca8fc53eb1d10668dda6ee3add4ae1",
+    ".evidence/full-capacity-001-r2/3-assets-5-experts-trace.json": "15200e9b593ae53101753d4205d4cfa9148d9caaf35e8d468b0ca5a45cb5613d"
+  },
+  "pool_startup_seconds": 0.3216772919986397,
+  "guard_policy": "one per process lifetime; first invalid timing run retained",
+  "results": [
+    {
+      "assets": 1,
+      "workers": 1,
+      "cycles": 30,
+      "auxiliary_return_forecasts": 120,
+      "risk_forecasts": 30,
+      "model_refits": 0,
+      "deterministic_hash": "3e1da4c14bc25466e26ba354d6eaf6b821a55497ffd4f446e637c1cd5779c58f",
+      "inference_elapsed_seconds": 0.006074457996874116,
+      "pipeline_cycle_seconds": {
+        "n": 30,
+        "p50": 0.041872062494803686,
+        "p95": 0.07667914184567053,
+        "p99": 0.07973828092814074,
+        "max": 0.08063237500027753
+      },
+      "full_cycle_seconds": {
+        "n": 30,
+        "p50": 0.04204904198559234,
+        "p95": 0.07685711234953486,
+        "p99": 0.07991861357193557,
+        "max": 0.08081316700554453
+      },
+      "restore_seconds": 1.310282291000476,
+      "first_cycle_seconds": 0.0006722910038661212,
+      "steady_cycle_seconds": {
+        "n": 29,
+        "p50": 0.00017862499225884676,
+        "p95": 0.00021309979492798445,
+        "p99": 0.000274823234649375,
+        "max": 0.0002973749942611903
+      },
+      "inference_cycle_seconds": {
+        "n": 30,
+        "p50": 0.0001789164962247014,
+        "p95": 0.0002611310948850585,
+        "p99": 0.0005635653610806915,
+        "max": 0.0006722910038661212
+      },
+      "event_seconds": {
+        "n": 234,
+        "p50": 0.0053052080038469285,
+        "p95": 0.009805301855521975,
+        "p99": 0.010225949922169093,
+        "max": 0.017713207998895086
+      },
+      "worker_cpu_seconds": 0.00575000000000081,
+      "max_process_rss_bytes": 166838272,
+      "resource_pass": true,
+      "decision_latency_pass": true,
+      "checkpoint_bytes": 296834,
+      "account_replay_events": 234,
+      "independent_accounting": "Existing joint ledger/cashbook replay guards retained",
+      "ordered_account_commit": true,
+      "live_transport": false,
+      "source": "fixed synthetic computational fixture",
+      "startup_included": false,
+      "output_hash": "cf9eb59cec1df261758a4a8409f13f89dc12c0feedd7b8131154991048deeb35"
+    },
+    {
+      "assets": 1,
+      "workers": 2,
+      "cycles": 30,
+      "auxiliary_return_forecasts": 120,
+      "risk_forecasts": 30,
+      "model_refits": 0,
+      "deterministic_hash": "3e1da4c14bc25466e26ba354d6eaf6b821a55497ffd4f446e637c1cd5779c58f",
+      "inference_elapsed_seconds": 0.008072500000707805,
+      "pipeline_cycle_seconds": {
+        "n": 30,
+        "p50": 0.042050582997035235,
+        "p95": 0.07956539794176933,
+        "p99": 0.08275621467240854,
+        "max": 0.08357624999189284
+      },
+      "full_cycle_seconds": {
+        "n": 30,
+        "p50": 0.0422624789935071,
+        "p95": 0.07981712948967469,
+        "p99": 0.08299500824679854,
+        "max": 0.0838092920021154
+      },
+      "restore_seconds": 1.2900443749967963,
+      "first_cycle_seconds": 0.0006155419978313148,
+      "steady_cycle_seconds": {
+        "n": 29,
+        "p50": 0.0002503340074326843,
+        "p95": 0.00031247519364114846,
+        "p99": 0.0003747915179701521,
+        "max": 0.0003952080005547032
+      },
+      "inference_cycle_seconds": {
+        "n": 30,
+        "p50": 0.0002508750039851293,
+        "p95": 0.0003623957964009603,
+        "p99": 0.0005516451386210976,
+        "max": 0.0006155419978313148
+      },
+      "event_seconds": {
+        "n": 234,
+        "p50": 0.005330645501089748,
+        "p95": 0.010046200109354685,
+        "p99": 0.010634907470375763,
+        "max": 0.02119229201343842
+      },
+      "worker_cpu_seconds": 0.00756099999999954,
+      "max_process_rss_bytes": 102400000,
+      "resource_pass": true,
+      "decision_latency_pass": true,
+      "checkpoint_bytes": 296834,
+      "account_replay_events": 234,
+      "independent_accounting": "Existing joint ledger/cashbook replay guards retained",
+      "ordered_account_commit": true,
+      "live_transport": false,
+      "source": "fixed synthetic computational fixture",
+      "startup_included": false,
+      "output_hash": "cf9eb59cec1df261758a4a8409f13f89dc12c0feedd7b8131154991048deeb35"
+    },
+    {
+      "assets": 3,
+      "workers": 1,
+      "cycles": 30,
+      "auxiliary_return_forecasts": 360,
+      "risk_forecasts": 90,
+      "model_refits": 0,
+      "deterministic_hash": "66a1a75f501ba92fa918ea9c128e3e4a3ff04a2cd847e5b8435ddb8dddb259d8",
+      "inference_elapsed_seconds": 0.016532749999896623,
+      "pipeline_cycle_seconds": {
+        "n": 30,
+        "p50": 0.11636804150475655,
+        "p95": 0.2259953416993085,
+        "p99": 0.24133043861205808,
+        "max": 0.2471599580021575
+      },
+      "full_cycle_seconds": {
+        "n": 30,
+        "p50": 0.11691039550350979,
+        "p95": 0.22654503994999686,
+        "p99": 0.2418859020501259,
+        "max": 0.24771145801059902
+      },
+      "restore_seconds": 3.6502918749902165,
+      "first_cycle_seconds": 0.0007390840037260205,
+      "steady_cycle_seconds": {
+        "n": 29,
+        "p50": 0.0005392909952206537,
+        "p95": 0.000565033798920922,
+        "p99": 0.0005871572444448247,
+        "max": 0.0005957090033916757
+      },
+      "inference_cycle_seconds": {
+        "n": 30,
+        "p50": 0.0005393329993239604,
+        "p95": 0.0005819651050842366,
+        "p99": 0.0006975052536290606,
+        "max": 0.0007390840037260205
+      },
+      "event_seconds": {
+        "n": 385,
+        "p50": 0.009119291993556544,
+        "p95": 0.017194116598693653,
+        "p99": 0.021978041443508053,
+        "max": 0.02705124999920372
+      },
+      "worker_cpu_seconds": 0.01604000000000738,
+      "max_process_rss_bytes": 168656896,
+      "resource_pass": true,
+      "decision_latency_pass": true,
+      "checkpoint_bytes": 491325,
+      "account_replay_events": 385,
+      "independent_accounting": "Existing joint ledger/cashbook replay guards retained",
+      "ordered_account_commit": true,
+      "live_transport": false,
+      "source": "fixed synthetic computational fixture",
+      "startup_included": false,
+      "output_hash": "df20e8c2f3b8c72b72a5bf4f09e42c46330066484d255a7e35ad96b9e2ea3fa6"
+    },
+    {
+      "assets": 3,
+      "workers": 2,
+      "cycles": 30,
+      "auxiliary_return_forecasts": 360,
+      "risk_forecasts": 90,
+      "model_refits": 0,
+      "deterministic_hash": "66a1a75f501ba92fa918ea9c128e3e4a3ff04a2cd847e5b8435ddb8dddb259d8",
+      "inference_elapsed_seconds": 0.016029375008656643,
+      "pipeline_cycle_seconds": {
+        "n": 30,
+        "p50": 0.11791668750811368,
+        "p95": 0.22556625449578854,
+        "p99": 0.2384660643148527,
+        "max": 0.23919520899653435
+      },
+      "full_cycle_seconds": {
+        "n": 30,
+        "p50": 0.11843637500714976,
+        "p95": 0.2261083797871833,
+        "p99": 0.23897588805833947,
+        "max": 0.23969520899117924
+      },
+      "restore_seconds": 3.626382458009175,
+      "first_cycle_seconds": 0.0007607079896843061,
+      "steady_cycle_seconds": {
+        "n": 29,
+        "p50": 0.0005119169945828617,
+        "p95": 0.0005820327991386875,
+        "p99": 0.0006017067184438928,
+        "max": 0.0006080419989302754
+      },
+      "inference_cycle_seconds": {
+        "n": 30,
+        "p50": 0.0005228959926171228,
+        "p95": 0.0005978602981485891,
+        "p99": 0.0007164348523656373,
+        "max": 0.0007607079896843061
+      },
+      "event_seconds": {
+        "n": 385,
+        "p50": 0.009106666999286972,
+        "p95": 0.017096199793741107,
+        "p99": 0.021292052289354556,
+        "max": 0.02857012499589473
+      },
+      "worker_cpu_seconds": 0.019429000000000418,
+      "max_process_rss_bytes": 102400000,
+      "resource_pass": true,
+      "decision_latency_pass": true,
+      "checkpoint_bytes": 491325,
+      "account_replay_events": 385,
+      "independent_accounting": "Existing joint ledger/cashbook replay guards retained",
+      "ordered_account_commit": true,
+      "live_transport": false,
+      "source": "fixed synthetic computational fixture",
+      "startup_included": false,
+      "output_hash": "df20e8c2f3b8c72b72a5bf4f09e42c46330066484d255a7e35ad96b9e2ea3fa6"
+    }
+  ],
+  "serial_parallel_exact": true,
+  "model_refits": 0,
+  "deployment_enabled": false,
+  "usd": 0,
+  "interpretation": "Compute-only auxiliary returns remain separate from24h variance; no statistical or strategy promotion"
+}
