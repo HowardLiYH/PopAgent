@@ -1,0 +1,94 @@
+# ER: frozen rule-aware execution and documentary data access
+
+The owner adopted the post-RA ER0–ER6 package and subsequently instructed resumption
+after freeing disk space. Baseline main is `ac064735c61d2a7e107a337e1bfc08b0361f3418`:
+78/126 canonical acceptances, 48 remaining, 297 passing offline tests. This is an
+additive execution sensitivity study on already inspected 2025 development data.
+It cannot establish new alpha or complete historical venue certification.
+
+## Package checklist
+
+- [x] ER0: reconcile current status, verify cached inputs and archive hashes, freeze
+  the full comparison and resource envelope before outcomes.
+- [ ] ER1: implement and validate additive rule-aware admission and rounding.
+- [ ] ER2: execute all 13 original cases under both frozen B and C scenarios.
+- [ ] ER3: preserve complete journals, restore/reproduce results and pin backup dependencies.
+- [ ] ER4: resolve documentary access choices and prepare unsent clarification requests.
+- [ ] ER5: record the conditional scientific decision, without new model fitting.
+- [ ] ER6: reconcile all 48 remaining canonical tasks and close this bounded package.
+
+## Frozen comparison
+
+[Machine-readable protocol](../../configs/v2/er_frozen.json) and
+[envelope](../../configs/v2/er_envelope.json) must be committed before execution.
+[Preflight](../../artifacts/v2/er0-freeze-001/preflight.json) verifies 17 normalized
+input files, every original EF-config input, and the EF3/RA1/RA2/RA4 archive hashes.
+[Protected inventory](../../artifacts/v2/er0-freeze-001/protected.json) pins 1,790
+existing tracked files; only six named current-status documents are exceptions.
+Do not modify original engines, models, decision tapes, settings or results.
+
+| Scenario | Scope and limitation |
+|---|---|
+| A | Existing EF result and journals, hash-pinned reference; never rewritten. |
+| B | Dated BTC 100 / ETH 20 USDT minimum-notional scenarios; SOL minimum quantity 1, then 0.01 at the scheduled April 9, 2025 09:30 UTC transition. Actual activation is not verified. Unknown step, maxima and other minima inherit explicitly named EF research assumptions: step 0.000001, BTC/ETH minQty 0.000001, SOL minimum notional 1, no maximum. These assumptions are not historical facts. |
+| C | RA1 current metadata applied counterfactually to 2025: BTC/ETH minQty and step 0.001, SOL 0.01; minimum notional 50/20/5; market maxima 120/2000/80000. It is not 2025 metadata. |
+| D | Omitted before outcomes: the original intent contains no explicit reduceOnly flag. No inferred notional exemption for a reduction or reversal. |
+
+All 13 cases are retained: P0 cash and P1/P2 × R0/R1/R2 × base/double costs.
+Duplicate R1/R2 results on mature crypto remain visible. No post-result winner
+selection, model refit, target change, capital adjustment or cost tuning is allowed.
+Fees remain 5/10 bps and adverse slippage 1/2 bps, as research assumptions.
+
+At each existing daily decision, compute desired quantity from that scenario's
+equity, original weights and strictly eligible mark. Round the signed order delta
+toward zero on the applicable quantity grid; reject subminimum/overmaximum orders
+without rounding up, accumulating residuals or adding extra decision times. Record
+desired, rounded, admitted, filled and residual exposures, with every reason.
+Independent risk evaluates rounded targets and pending exposure. Original later
+native trade-open fills, fill drift checks, funding events, pre-effective inventory,
+mark valuation and independent cashbook remain in force. The hourly admission mark
+is a modeled proxy; no future bar or fictitious instantaneous mark is substituted.
+Do not apply a limit-price tick test to an average simulated market fill price.
+
+Unsupported rule versions are `UNKNOWN` and unassessable. Missing eligible prices
+cannot become zero or silent trade-price fallbacks. Historical notional, lot and
+price-rule uncertainty must remain visible in every result. Full journals and
+restart checks must reconcile to the independent cashbook within 1e-18.
+
+## Resources, publication and operations
+
+The new ER envelope restores the 6 GB free-disk reserve. The earlier RA 3 GB
+exception does not apply. The owner freed space; the new preflight records more
+than the required 6.15 GB available. Total ER evidence is capped at 150 MB including
+failed attempts, scratch retained, archives, extraction and reproduction copies.
+Each compute phase is capped at 45 minutes. Reserve four copies of compressed case
+evidence plus an 8 MB closing allowance before writes. Measure actual peak RSS and
+storage; stop the affected work if the envelope fails, without deleting evidence.
+
+Use cached data only: $0 and zero new market-data requests. ER4 permits ordinary
+official documentation reads, recorded separately. No payload download or HEAD,
+requester-pays operation, account/login/credential access, WRDS query, provider
+contact, purchase, collector read/change, new service or scheduled task. Read only
+the dated RA collector snapshot if needed. All paper/live/test order transports
+remain disabled, as do schedules and optional loggers.
+
+Push reviewable stages and merge after scoped checks under the owner's standing
+authorization. Large evidence stays local with public hashes/manifests. A local
+restore is not an independent backup; no external copy is authorized. Protect the
+Jan–Mar 2027 and MPP 9400–9411 reservations. Stop after ER6; documentary decisions
+and proposed studies do not authorize their execution.
+
+```mermaid
+flowchart LR
+ W[Frozen weights: all 13 cases] --> Q[Scenario equity and eligible marks]
+ R[B: dated scenarios and named assumptions] --> O[Round delta and validate quantity]
+ C[C: current metadata counterfactual] --> O
+ Q --> O
+ O --> I[Independent risk and pending reserves]
+ I --> T[Later native trade fills]
+ T --> L[Fees, funding and mark ledger]
+ L --> J[Independent cashbook and complete journal]
+ J --> V[Fresh restore and source reproduction]
+ A[Original EF reference unchanged] --> X[All-case comparison; no promotion]
+ V --> X
+```

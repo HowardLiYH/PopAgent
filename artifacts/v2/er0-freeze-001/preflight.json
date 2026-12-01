@@ -1,0 +1,42 @@
+{
+  "base_commit": "ac064735c61d2a7e107a337e1bfc08b0361f3418",
+  "free_disk_bytes": 14005309440,
+  "new_evidence_cap_bytes": 150000000,
+  "protected_file_count": 1790,
+  "normalized_input_count": 17,
+  "original_input_hashes_verified": 45,
+  "archives": [
+    {
+      "manifest": "artifacts/v2/ef3-replay-001/archive.json",
+      "manifest_sha256": "69b1fd2cf6f4c910f6cc0173cef89cee8db22c57eef03017a5cbbbec72a4dda8",
+      "archive": ".evidence/archives/ef3-replay-001.tar.gz",
+      "sha256": "723956f12f69f4b6ac9c5fe93b29117631b888b6c81dfd79f6f2194ee3f67fa1",
+      "bytes": 86217338
+    },
+    {
+      "manifest": "artifacts/v2/ra1-sources-001/archive.json",
+      "manifest_sha256": "fcb3542c705f08ceb64573fb0ded733a4f0daa0c5111377cb07f03b84458cbc0",
+      "archive": ".evidence/archives/ra1-sources-001.tar.gz",
+      "sha256": "fd594a12f817b8ee1c3298e4a8613bb4e0fddca38cc23fcad70a724033115b5e",
+      "bytes": 315631
+    },
+    {
+      "manifest": "artifacts/v2/ra2-audit-001/archive.json",
+      "manifest_sha256": "460d7c1429730027f3f15651ef53c72fbd94bef3bd790dd5f1437188f0fdf334",
+      "archive": ".evidence/archives/ra2-audit-001.tar.gz",
+      "sha256": "9183c76177ae3835afea56276351658bc587b23b2d4c082fca0268d4c8bf2b19",
+      "bytes": 32205497
+    },
+    {
+      "manifest": "artifacts/v2/ra4-final-001/archive.json",
+      "manifest_sha256": "fc9684e8c8a668412d5efdd74b2d7f77798ac472af98061b1d51cc1c52aa7ee3",
+      "archive": ".evidence/archives/ra4-final-001.tar.gz",
+      "sha256": "42ca77c96d70068c68cb5d7c33c85dcc81dcd0b76bf6cce25c4940e3ee672bd9",
+      "bytes": 21891230
+    }
+  ],
+  "peak_process_rss_bytes": 33898496,
+  "market_requests": 0,
+  "model_fits": 0,
+  "usd": 0
+}

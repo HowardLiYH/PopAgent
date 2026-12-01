@@ -1,0 +1,12 @@
+{
+  "minimum_free_disk_bytes": 6000000000,
+  "maximum_new_stored_bytes": 150000000,
+  "phase_seconds_max": 2700,
+  "maximum_market_requests": 0,
+  "usd_max": 0,
+  "case_copy_reserve": 4,
+  "closing_allowance_bytes": 8000000,
+  "failed_attempts_count": true,
+  "deletion_allowed": false,
+  "scope": "ER only; RA waiver not inherited"
+}

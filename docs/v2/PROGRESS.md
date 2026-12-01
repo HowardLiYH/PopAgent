@@ -1,6 +1,12 @@
 # V2.2 task progress
 
-**Current completed checkpoint — RA4:** [Final archive/source reproduction](RA_FINAL_CHECKPOINT.md); RA0–RA4 complete.78/126 validated,48 with explicit remaining dependencies.3GB reserve and150MB cap honored; no model, schedule, collector or trading changes. Earlier dated checkpoints below are historical.
+**Current ER0 checkpoint:** [Frozen execution package](ER_EXECUTION_PLAN.md), 78/126 canonical tasks validated and 48 remaining. Cached inputs/archives verified; B/C all-case protocol frozen before outcomes. Models fixed; schedules/loggers/live and test trading disabled. ER uses a 6 GB reserve and 150 MB total evidence cap. Latest completed full CI: 297 offline tests on Python 3.11/3.12 at RA4.
+
+<details>
+<summary>Historical checkpoint summaries; earlier counts and next steps are superseded</summary>
+
+
+**Historical completed checkpoint — RA4:** [Final archive/source reproduction](RA_FINAL_CHECKPOINT.md); RA0–RA4 complete.78/126 validated,48 with explicit remaining dependencies.3GB reserve and150MB cap honored; no model, schedule, collector or trading changes. Earlier dated checkpoints below are historical.
 
 **RA3 complete:** [Fixed-model runtime comparison](FIXED_MODEL_RUNTIME_RESULTS.md); S10 validated,78/126 complete,48unchecked. Approved3GB reserve/150MB evidence cap; final archive/restore next.
 
@@ -10,23 +16,23 @@
 
 **RA1 source checkpoint:** [Historical execution source audit](FREE_EXECUTION_SOURCE_AUDIT.md),286 tests,7requests/$0closed. Fee/filter histories remain partial; SOL postponed schedule retained; three2025bookTicker catalogs empty. RA2 and eligible roadmap engineering continue.
 
-**Current RA continuation:** [Free historical execution audit and roadmap work](FREE_ROADMAP_CONTINUATION.md) authorized. RA0 scope/source manifest frozen; model/results preserved;74/126 unchanged. Schedules and trading disabled.
+**Historical RA continuation:** [Free historical execution audit and roadmap work](FREE_ROADMAP_CONTINUATION.md) authorized. RA0 scope/source manifest frozen; model/results preserved;74/126 unchanged. Schedules and trading disabled.
 
-**Current EF3 completed checkpoint:** [Frozen 2025 mark-valued results](EXECUTION_FIDELITY_RESULTS.md): 13 cases,178,698 reconciled states, exact source-driven reproduction of all results from a 579-file restore,283 tests/$0. EF0–EF3 complete; D05/P70/P86 gain partial evidence. Canonical74/126 remains unchanged; schedules/loggers/live trading disabled. Earlier dated checkpoints below are historical.
+**Historical EF3 completed checkpoint:** [Frozen 2025 mark-valued results](EXECUTION_FIDELITY_RESULTS.md): 13 cases,178,698 reconciled states, exact source-driven reproduction of all results from a 579-file restore,283 tests/$0. EF0–EF3 complete; D05/P70/P86 gain partial evidence. Canonical74/126 remains unchanged; schedules/loggers/live trading disabled. Earlier dated checkpoints below are historical.
 
 **EF2 engineering checkpoint:** [Additive mark accounting and offline replay](EXECUTION_FIDELITY_ENGINEERING.md),283 tests, no model changes. EF3 actual comparisons next; canonical 74/126 unchanged.
 
 **EF1 source checkpoint:** [Crypto mark-history audit](EXECUTION_FIDELITY_DATA.md),275 tests,28,512 hourly marks, no required gaps.78requests/$0 closed;74/126 unchanged.
 
-**Current EF0 stage:** [Crypto execution-fidelity plan](EXECUTION_FIDELITY_PLAN.md), fixed2025 models/all13 cases, exact free mark-source manifest and protected inventory.74/126 unchanged; schedules/live trading disabled.
+**Historical EF0 stage:** [Crypto execution-fidelity plan](EXECUTION_FIDELITY_PLAN.md), fixed2025 models/all13 cases, exact free mark-source manifest and protected inventory.74/126 unchanged; schedules/live trading disabled.
 
-**Current SF3 checkpoint:** [Free follow-up completed](FREE_READINESS_CHECKPOINT.md),271 V2 tests,74/126 validated. P94 manuscript preparation complete; D05 remains partial. [Remaining52 conditions](FREE_REMAINING_TASKS.md). All8 market requests closed/$0; schedules/loggers/live trading disabled.
+**Historical SF3 checkpoint:** [Free follow-up completed](FREE_READINESS_CHECKPOINT.md),271 V2 tests,74/126 validated. P94 manuscript preparation complete; D05 remains partial. [Remaining52 conditions](FREE_REMAINING_TASKS.md). All8 market requests closed/$0; schedules/loggers/live trading disabled.
 
 **SF2 free follow-up:** [Settlement clarification](FREE_SETTLEMENT_CLARIFICATION.md),267 tests; refreshed archives unchanged, published rules conflict, exact TradFi gate remains blocked.73/126 unchanged.
 
 **SF1 free follow-up:** [Options metadata audit](FREE_OPTIONS_CLARIFICATION.md),261 tests; dated2026 facts cannot certify2023chains.73/126 unchanged; settlement clarification continues.
 
-**Current C0–C7 final checkpoint:** [Completed bounded package](FULL_PIPELINE_CHECKPOINT.md),257 V2 tests,73/126 canonical tasks validated. Five synthetic readiness scenarios pass; actual logging remains disabled and schedules cancelled. G8 partial, G9 blocked; no model promotion.
+**Historical C0–C7 final checkpoint:** [Completed bounded package](FULL_PIPELINE_CHECKPOINT.md),257 V2 tests,73/126 canonical tasks validated. Five synthetic readiness scenarios pass; actual logging remains disabled and schedules cancelled. G8 partial, G9 blocked; no model promotion.
 
 **C6 checkpoint:** [Integrated offline release](M8_INTEGRATED_EVALUATION.md):17 synthetic cases,252 V2 tests, exact accounting/restore;7 scoped tasks newly validated,73/126 total. G8 remains partial; scientific R11 and confirmation deferred. [Every remaining task](FULL_REMAINING_TASKS.md).
 
@@ -40,11 +46,14 @@
 
 **C1 checkpoint:** [Actual options/O1 result](OPTIONS_INTELLIGENCE_RESULTS.md): 231V2 tests, 176 requests/$0, 98 evaluation dates; candidate closed without promotion. Chain history/metadata/OI clocks remain partial. Canonical66/126 unchanged.
 
-**Current authorization:** [Full-pipeline C0–C7](FULL_PIPELINE_EXECUTION.md) adopted by
+**Historical authorization:** [Full-pipeline C0–C7](FULL_PIPELINE_EXECUTION.md) adopted by
 owner; [all remaining task IDs](task_crosswalk.json) reconciled. C0–C7 complete within limits. Canonical73/126; no data gate, model or prospective promotion.
 
 
-**Updated December 1, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **74 tasks validated; 52 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.
+
+</details>
+
+**Updated December 1, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **78 tasks validated; 48 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.
 
 **Earlier bounded package:** [XP-R checkpoint](XPR_CHECKPOINT.md) is complete: actual N-asset offline integration and eligible exploratory results, with exact TradFi accounting and independent confirmation still blocked/deferred. All schedules remain cancelled. No automatic continuation.
 

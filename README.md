@@ -5,6 +5,21 @@ can improve financial forecasts and risk decisions. The long-term target remains
 six-domain, multi-asset research system with a coordinated portfolio view, separate
 collateral ledgers, independent risk controls and causal execution. Only supported components should earn inclusion.
 
+**Current status — December 1, 2026:** [ER0–ER6 rule-aware execution package](docs/v2/ER_EXECUTION_PLAN.md) is in progress. **78/126 canonical tasks validated; 48 remain.** ER0 has verified the frozen inputs and archive hashes and fixed the complete B/C comparison before outcomes. The 6 GB reserve is satisfied after the owner freed space; the ER evidence cap is 150 MB. Models remain fixed; schedules and live trading remain disabled. No candidate is promoted.
+
+- [x] ER0: reconcile status, verify inputs and freeze protocol.
+- [ ] ER1: validate the additive rule-aware execution adapter.
+- [ ] ER2: run all 13 cases for both frozen scenarios.
+- [ ] ER3: archive, restore, reproduce and document backup dependencies.
+- [ ] ER4: clarify free/academic data access using documentation only.
+- [ ] ER5: record the conditional scientific next step.
+- [ ] ER6: reconcile the remaining tasks and close the package.
+
+[Live checklist](docs/v2/PROGRESS.md) · [ER protocol and limits](docs/v2/ER_EXECUTION_PLAN.md) · [RA remaining dependencies](docs/v2/RA_REMAINING_TASKS.md)
+
+<details>
+<summary>Historical checkpoints and results (counts below describe those earlier stages)</summary>
+
 **Status: December 1, 2026, New York; repository checkpoints use UTC.**
 The V2 offline foundation is integrated into `main`. The examined ensemble,
 hierarchy and memory candidates have **not established a robust trading advantage**.
@@ -14,7 +29,7 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **78/126 master tasks are validated.** No candidate is promoted.
 
-**Current completed stage: [RA0–RA4 execution audit and final archive](docs/v2/RA_FINAL_CHECKPOINT.md).** **78/126 master tasks validated; 48 remain with explicit dependencies.** All fixed-model serial/two-process runtime outputs match exactly; full-cycle p99 is at most 0.211s. The fresh archive restore verifies complete readiness inputs and reproduces all 4 runtime files byte-for-byte. **297 offline tests pass on Python3.11 and3.12.** Models stay fixed; schedules and live trading remain disabled.
+**Historical completed stage: [RA0–RA4 execution audit and final archive](docs/v2/RA_FINAL_CHECKPOINT.md).** **78/126 master tasks validated; 48 remain with explicit dependencies.** All fixed-model serial/two-process runtime outputs match exactly; full-cycle p99 is at most 0.211s. The fresh archive restore verifies complete readiness inputs and reproduces all 4 runtime files byte-for-byte. **297 offline tests pass on Python3.11 and3.12.** Models stay fixed; schedules and live trading remain disabled.
 
 - [x] RA0–RA2: freeze scope and audit historical fees, rules and all 12,946 orders.
 - [x] RA3: complete readiness/collector measurements and serial/parallel comparison.
@@ -22,7 +37,7 @@ implementation deferred. **78/126 master tasks are validated.** No candidate is 
 
 **RA2 complete:** [All-case execution audit](docs/v2/FROZEN_EXECUTION_AUDIT_RESULTS.md):12,946 orders, exact fee/inventory reconciliation; material minimum-size/step scenario gaps. Prior-hour volume is small but spread/impact unverified. No model changes or trading promotion; RA3/RA4 verification is complete.
 
-[Current remaining task dependencies](docs/v2/RA_REMAINING_TASKS.md) · [Live checklist](docs/v2/PROGRESS.md).
+[RA remaining task dependencies](docs/v2/RA_REMAINING_TASKS.md) · [Live checklist](docs/v2/PROGRESS.md).
 
 ```mermaid
 flowchart LR
@@ -110,6 +125,9 @@ The completed execution package is separate from the 126-task master checklist:
 - [x] C5: record conditional learning deferral after the information tests.
 - [x] C6: validate the bounded offline release and reconcile canonical tasks.
 - [x] C7: verify synthetic prospective readiness; keep activation disabled.
+
+
+</details>
 
 ### Implemented route and target architecture
 
