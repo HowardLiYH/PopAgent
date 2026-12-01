@@ -1,5 +1,7 @@
 # V2.2 task progress
 
+**Current SF3 checkpoint:** [Free follow-up completed](FREE_READINESS_CHECKPOINT.md),271 V2 tests,74/126 validated. P94 manuscript preparation complete; D05 remains partial. [Remaining52 conditions](FREE_REMAINING_TASKS.md). All8 market requests closed/$0; schedules/loggers/live trading disabled.
+
 **SF2 free follow-up:** [Settlement clarification](FREE_SETTLEMENT_CLARIFICATION.md),267 tests; refreshed archives unchanged, published rules conflict, exact TradFi gate remains blocked.73/126 unchanged.
 
 **SF1 free follow-up:** [Options metadata audit](FREE_OPTIONS_CLARIFICATION.md),261 tests; dated2026 facts cannot certify2023chains.73/126 unchanged; settlement clarification continues.
@@ -22,7 +24,7 @@
 owner; [all remaining task IDs](task_crosswalk.json) reconciled. C0–C7 complete within limits. Canonical73/126; no data gate, model or prospective promotion.
 
 
-**Updated December 1, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **73 tasks validated; 53 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.
+**Updated December 1, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **74 tasks validated; 52 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.
 
 **Earlier bounded package:** [XP-R checkpoint](XPR_CHECKPOINT.md) is complete: actual N-asset offline integration and eligible exploratory results, with exact TradFi accounting and independent confirmation still blocked/deferred. All schedules remain cancelled. No automatic continuation.
 
@@ -396,8 +398,8 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Next:** Actual crypto sample obtained; complete historical release metadata and eligible US/cross-market sample permissions still missing; no provider contact authorized.
 
 - [ ] <a id="d05"></a> **D05** — `IN_PROGRESS` — Maintain dataset-specific readiness matrix: raw rows, usable rows after warmup/masks, common window, mature labels, effective sample count, units, gaps, source version, observed/estimated timestamps, license and cost.
-  - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). Dataset matrix now records rows/windows/blocks/unknowns; exact effective sample sizes, older usable lineage and unavailable-source clocks remain unresolved.
-  - **Next:** Dataset matrix now records rows/windows/blocks/unknowns; exact effective sample sizes, older usable lineage and unavailable-source clocks remain unresolved.
+  - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). [SF3 readiness audit](FREE_READINESS_CHECKPOINT.md) supplies current per-asset usable lineage and contrast-specific dependence estimates; earlier pilot lineage and unavailable-source clocks/rights remain incomplete. No exact IID count is asserted.
+  - **Next:** [SF3 readiness audit](FREE_READINESS_CHECKPOINT.md) supplies current per-asset usable lineage and contrast-specific dependence estimates; earlier pilot lineage and unavailable-source clocks/rights remain incomplete. No exact IID count is asserted.
 
 - [ ] <a id="d06"></a> **D06** — `IN_PROGRESS` — Measure bytes/day, peak event rate and host uptime on actual collector; plan capped retention, checksum-verified archival, recovery and capacity review (§17).
   - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Local archive/restore measured; actual collector bytes/day, peak rates and uptime need an authorized observation window without modifying it.
@@ -625,9 +627,9 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Evidence / decision:** [C0–C7 evidence](FULL_PROSPECTIVE_PROPOSAL.md). No prospective mature data or approved scientific rules; do not score/open reserved outcomes or extend retrospectively.
   - **Next:** No prospective mature data or approved scientific rules; do not score/open reserved outcomes or extend retrospectively.
 
-- [ ] <a id="p94"></a> **P94** — `IN_PROGRESS` — Prepare research paper: describe task, theory assumptions, mechanism, literature positioning, synthetic and market results, data provenance, ablations, constraints, limitations, artifacts and negative findings.
-  - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). Local reproducible manuscript scaffold prepared with negative findings/prior art; final claims, independent human reproduction and publication decision remain open.
-  - **Next:** Local reproducible manuscript scaffold prepared with negative findings/prior art; final claims, independent human reproduction and publication decision remain open.
+- [x] <a id="p94"></a> **P94** — `VALIDATED` — Prepare research paper: describe task, theory assumptions, mechanism, literature positioning, synthetic and market results, data provenance, ablations, constraints, limitations, artifacts and negative findings.
+  - **Evidence / decision:** [Complete research manuscript draft](RESEARCH_MANUSCRIPT_DRAFT.md), [SF3 acceptance](../../artifacts/v2/free-readiness-001/manuscript_acceptance.json). Task, theory, mechanism, prior art, synthetic/market results, provenance, ablations, limits, artifacts and negative findings prepared; primary sources checked. Preparation is complete; no scientific gate promotion.
+  - **Next:** Independent external reproduction, authorship and submission decisions remain separate from this completed preparation task.
 
 - [ ] <a id="p95"></a> **P95** — `DEFERRED` — Optional, only after independent current eligibility/venue terms/compliance and risk review: implement restricted authorized test adapter, isolated credentials and test reconciliation/guard suite.
   - **Evidence / decision:** [C0–C7 evidence](FULL_PROSPECTIVE_PROPOSAL.md). Optional signed test adapter requires separate current eligibility/risk/credential approval; no transport implemented or enabled.

@@ -1,5 +1,7 @@
 # PopAgent evidence register
 
+**Current SF3 checkpoint:** [Free follow-up completed](FREE_READINESS_CHECKPOINT.md),271 V2 tests,74/126 validated. P94 manuscript preparation complete; D05 remains partial. [Remaining52 conditions](FREE_REMAINING_TASKS.md). All8 market requests closed/$0; schedules/loggers/live trading disabled.
+
 **SF2 free follow-up:** [Settlement clarification](FREE_SETTLEMENT_CLARIFICATION.md),267 tests; refreshed archives unchanged, published rules conflict, exact TradFi gate remains blocked.73/126 unchanged.
 
 **SF1 free follow-up:** [Options metadata audit](FREE_OPTIONS_CLARIFICATION.md),261 tests; dated2026 facts cannot certify2023chains.73/126 unchanged; settlement clarification continues.

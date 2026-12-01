@@ -12,12 +12,29 @@ The [reconciled bounded package](docs/v2/WORK_PACKAGE_20261201.md) has reached i
 [final checkpoint](docs/v2/WORK_PACKAGE_CHECKPOINT_20261201.md): governance and expert
 diagnostics complete; MPP primary stopped as underpowered; liquidation acquisition
 stopped on source/timing feasibility; operations reported; MoE design complete with
-implementation deferred. **73/126 master tasks are validated.** No candidate is promoted.
+implementation deferred. **74/126 master tasks are validated.** No candidate is promoted.
 
-**Current stage: [free follow-up SF1–SF3 in progress](docs/v2/FREE_FOLLOWUP_EXECUTION.md), starting with options metadata and TradFi settlement clarification.**
-SF1 [options audit](docs/v2/FREE_OPTIONS_CLARIFICATION.md) is complete: 261 tests pass; current specifications cannot fill historical chain/OI gaps. No new market requests or spending.
+**Current stage: [SF1–SF3 free follow-up completed](docs/v2/FREE_READINESS_CHECKPOINT.md).**
+**271 V2 tests pass; $0 spent.** Historical options metadata remains incomplete; refreshed funding archives retain four gaps and published settlement rules disagree. Exact TradFi backtesting remains blocked. Cached readiness now includes usable counts and dependence diagnostics; [research manuscript draft](docs/v2/RESEARCH_MANUSCRIPT_DRAFT.md) preparation (P94) is complete. No scientific or trading promotion.
 
-SF2 [settlement clarification](docs/v2/FREE_SETTLEMENT_CLARIFICATION.md) is complete: 267 tests; eight free archive requests confirm unchanged gaps and unresolved published-rule discrepancies. SF3 readiness reconciliation continues.
+- [x] SF1: [audit cached options metadata and quality](docs/v2/FREE_OPTIONS_CLARIFICATION.md).
+- [x] SF2: [reconcile settlement rules and refresh four funding archives](docs/v2/FREE_SETTLEMENT_CLARIFICATION.md).
+- [x] SF3: [audit readiness, prepare the manuscript and archive the checkpoint](docs/v2/FREE_READINESS_CHECKPOINT.md).
+
+[Remaining52 task conditions](docs/v2/FREE_REMAINING_TASKS.md) · [Live master checklist](docs/v2/PROGRESS.md). Schedules/loggers and live trading remain disabled.
+
+```mermaid
+flowchart LR
+ A[Free cached sources] --> B[Source date and units]
+ B --> C[Rights and historical timing]
+ C --> D[Matched usable observations]
+ D --> E[Fixed comparison and uncertainty]
+ E --> F[Independent risk and accounting]
+ B -. missing metadata .-> G[Blocked source fields]
+ C -. unresolved rights or rules .-> G
+ G --> H[Preserve narrower exploratory results]
+ F --> I[Confirmation remains locked]
+```
 
 **Completed baseline: [C0–C7](docs/v2/FULL_PIPELINE_CHECKPOINT.md).**
 C0 reconciled all 60 remaining canonical tasks and froze the free-data envelope.

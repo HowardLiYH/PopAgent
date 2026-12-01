@@ -1,0 +1,14 @@
+{
+  "task": "P94",
+  "acceptance": "prepared complete research draft; no submission or efficacy acceptance",
+  "criteria": {
+    "task and application boundaries": "sections1,3",
+    "theory assumptions and mechanism": "section2; LEARNING_SPEC.md",
+    "prior art": "section1: Herbster/Warmuth, Bousquet/Warmuth, Corsi, Patton",
+    "synthetic and market results": "section5 with exact immutable source-report links",
+    "provenance, ablations and negative findings": "sections3\u20136",
+    "constraints, artifacts and limits": "sections4,6,7",
+    "learning vs application engineering": "abstract and sections1,3,5,7",
+    "not asserted": "independent external replication, novelty, peer review, profitability, operational activation"
+  }
+}

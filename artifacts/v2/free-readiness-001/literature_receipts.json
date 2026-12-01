@@ -1,0 +1,28 @@
+{
+  "checked_at_utc": "2026-12-01T19:47:12.056788+00:00",
+  "sources": [
+    {
+      "url": "https://mwarmuth.bitbucket.io/pubs/J39.pdf",
+      "result": "primary PDF text: expert tracking assumptions"
+    },
+    {
+      "url": "https://www.jmlr.org/papers/v3/bousquet02b.html",
+      "result": "publisher abstract and bibliographic record"
+    },
+    {
+      "url": "https://academic.oup.com/jfec/article-abstract/7/2/174/856522?login=false",
+      "result": "indexed publisher abstract; first direct open inaccessible"
+    },
+    {
+      "url": "https://public.econ.duke.edu/~ap172/Patton_vol_proxies_JoE_2011.pdf",
+      "result": "primary author-hosted PDF text; conditional proxy assumptions"
+    },
+    {
+      "url": "https://www.statsmodels.org/stable/generated/statsmodels.stats.sandwich_covariance.cov_hac.html",
+      "result": "official HAC documentation"
+    }
+  ],
+  "received_bytes": null,
+  "bytes_reason": "web reader does not expose transfer sizes",
+  "market_requests": 0
+}
