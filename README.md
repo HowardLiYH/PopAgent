@@ -2,23 +2,23 @@
 
 PopAgent tests whether combining predictive experts, adapting their weights, and preserving specialist knowledge improves decisions in perpetual-futures markets. The target is a modular research system with causal evaluation, a reconciled derivatives ledger, joint portfolio allocation and independent risk controls.
 
-**Status: November 30, 2026.** Free-data pilots and an independent Hyperliquid collector exist. The V2 contracts, learning controls and single/joint-asset offline simulator pass 101 tests, deterministic replay and accounting checks. M3 synthetic controls include 240 cases; cached BTC/ETH/SOL four-expert comparisons also completed without a robust equal-weight gain. The frozen M4 hierarchy failed its promotion rule. M5 completed 192 synthetic cases: some memory/transfer error gains, but no component passed all resource/protected-data criteria. Joint portfolio and longer financial-utility gates remain open. Pilot results have **not established a robust trading advantage** and do not test the full PopAgent learning mechanism.
+**Status: December 1, 2026.** Free-data pilots and an independent Hyperliquid collector exist. The V2 contracts, learning controls and single/joint-asset offline simulator pass 103 tests, deterministic replay and accounting checks. M3 synthetic controls include 240 cases; cached BTC/ETH/SOL four-expert comparisons also completed without a robust equal-weight gain. The frozen M4 hierarchy failed its promotion rule. M5 completed 192 synthetic cases: some memory/transfer error gains, but no component passed all resource/protected-data criteria. Joint portfolio and longer financial-utility gates remain open. Pilot results have **not established a robust trading advantage** and do not test the full PopAgent learning mechanism.
 
 **Canonical plan:** [V2.2 master roadmap](docs/v2/MASTER_ROADMAP.md) · [All task checkboxes and evidence](docs/v2/PROGRESS.md) · [Acceptance gates and data readiness](docs/v2/GATES.md). V2.2 supersedes the earlier phase ordering. Historical reports and frozen protocols remain intact.
 
 ## Where we are now
 
-**Publication Stage 16 — longer portfolio runner validated; 54-trial evaluation next.**
+**Publication Stage 17 — integration candidate prepared; full portfolio study and audit running.**
 **Roadmap focus: D0 data readiness and M7 longer portfolio evaluation.** These stage
 numbers describe incremental GitHub deliveries; they are separate from roadmap
 milestones M0–M9.
 
-- **Latest completed delivery:** [Stage 16 runner validation](docs/v2/M7_LONG_RUNNER_VALIDATION.md): 101 offline tests, 21 unchanged reference replays and nine repeated/restored development policies. Earlier: [historical settlement cache](docs/v2/FUNDING_HISTORY_VALIDATION.md): 6,021 verified records, 66 public requests, $0. [Stage 13 M5 results](docs/v2/M5_CONTINUAL_LEARNING_REPORT.md): 192 cases, no component promoted.
-- **Current work:** [longer joint utility protocol](docs/v2/M7_LONG_UTILITY_PROTOCOL.md), two chronological periods, nine policies and three cost/latency profiles. Inputs and runner are ready; all 54 trials must complete before comparative conclusions.
+- **Latest completed delivery:** [Stage 17 integration/audit checks](docs/v2/INTEGRATION_REVIEW.md): frozen pilot preservation, 103 V2 tests, 44 pilot tests and 21 migration tests. Earlier: [Stage 16 runner validation](docs/v2/M7_LONG_RUNNER_VALIDATION.md): 101 offline tests, 21 unchanged reference replays and nine repeated/restored development policies. Earlier: [historical settlement cache](docs/v2/FUNDING_HISTORY_VALIDATION.md): 6,021 verified records, 66 public requests, $0. [Stage 13 M5 results](docs/v2/M5_CONTINUAL_LEARNING_REPORT.md): 192 cases, no component promoted.
+- **Current work:** [longer joint utility protocol](docs/v2/M7_LONG_UTILITY_PROTOCOL.md), two chronological periods, nine policies and three cost/latency profiles. The frozen 54-trial run is in progress; all trials and audits must complete before comparative conclusions.
 - **Next:** run all 54 declared trials offline, audit every result, then address the [review priorities](docs/v2/REVIEW_FOLLOWUP_20261130.md): integration, memory profiling, expert quality and measured scale.
 - **Task register:** **63 of 126 tasks validated**, 63 unchecked. This counts documented deliverables; it is not a percentage of production readiness.
-- **Validation:** **101 V2 offline tests pass.** G0–G3 have scoped engineering/control acceptance; M4/M5 candidates earn no scientific promotion. No capacity tier is certified.
-- **Branch boundary:** PRs #7 and #6 merged V2 into the Hyperliquid development branch. PR #5 merged an earlier revision, so the open [PR #4](https://github.com/HowardLiYH/PopAgent/pull/4) still lacks V2. Stage 16 continues on `codex/v2-long-utility-2026-11-30`. See the [verified integration map](docs/v2/REVIEW_FOLLOWUP_20261130.md#integration-snapshot). Main documentation does not imply code integration.
+- **Validation:** **103 V2 offline tests pass.** G0–G3 have scoped engineering/control acceptance; M4/M5 candidates earn no scientific promotion. No capacity tier is certified.
+- **Branch boundary:** PRs #7 and #6 merged V2 into the Hyperliquid development branch. PR #5 merged an earlier revision, so the open [PR #4](https://github.com/HowardLiYH/PopAgent/pull/4) still lacks V2. [PR #9](https://github.com/HowardLiYH/PopAgent/pull/9) prepares consolidated integration into main; [PR #8](https://github.com/HowardLiYH/PopAgent/pull/8) carries the ongoing study. See the [verified integration map](docs/v2/REVIEW_FOLLOWUP_20261130.md#integration-snapshot). Main documentation does not imply code integration.
 
 | Delivery stages | Completed evidence | Remaining boundary |
 |---|---|---|
@@ -29,7 +29,8 @@ milestones M0–M9.
 | 10–13 | Preregistered M5 memory, archive, parameter-retention and transfer studies | No promotion; real recurrence confirmation open |
 | 14 | Bounded historical downloader validated; eight architecture diagrams published | Completed |
 | 15 | Complete funding cache verified; longer utility protocol frozen | Completed |
-| **16 — active** | Longer runner validated; compact records and reversible checkpoints | Execute/audit 54 frozen offline trials |
+| 16 | Longer runner validated; compact records and reversible checkpoints | Completed |
+| **17 — active** | Integration candidate and financial auditor validated | Finish 54 trials/audit; main integration review |
 
 ```mermaid
 flowchart LR
@@ -60,9 +61,9 @@ flowchart LR
 |---|---|
 | Historical pilots | Matched price/funding/flow comparison, BTC/ETH/SOL replication and liquidation feasibility reports published; evidence and limitations below. |
 | Hyperliquid | Public collection active at the **21:20 UTC operational checkpoint**. Last published checkpoint: **15:39 UTC**, zero usable complete flow hours, zero forward predictions and zero simulated trades. Raw incoming trades do not establish usable training coverage. |
-| Binance | Frozen runner exists; access returned HTTP 451 earlier. The user explicitly authorized access on November 30; time/BTC mark/book probes returned HTTP 200. Source/state integrity passed; manual refresh at 21:20 UTC recorded 4,572 observations and four missed decisions. Original hourly schedule configured ACTIVE; automatic execution after resumption not yet verified. No predictions/fills yet; no orders or credentials. |
-| V2 implementation | Isolated `trading_agents/v2/` foundation implemented through `codex/v2-long-utility-2026-11-30`: 101 V2 tests pass; G1/G2/G3 scoped engineering/control gates pass. Four-expert BTC integration, matched forecasting and 21 shared BTC/ETH/SOL replays complete; no alpha promotion. No scientific or scale promotion is claimed. |
-| Integration | PRs #5–#7 merged into their development bases; #4 remains open into main. Its head predates the V2 merges. Integration review and reconciliation remain open. |
+| Binance | Frozen runner exists; access returned HTTP 451 earlier. The user explicitly authorized access on November 30; time/BTC mark/book probes returned HTTP 200. Source/state integrity passed; manual refresh on December 1 at 02:03 UTC recorded 4,605 observations and five missed decisions. Original hourly schedule configured ACTIVE; automatic execution after resumption not yet verified. No predictions/fills yet; no orders or credentials. |
+| V2 implementation | Isolated `trading_agents/v2/` foundation implemented through `codex/v2-long-utility-2026-11-30`: 103 V2 tests pass; G1/G2/G3 scoped engineering/control gates pass. Four-expert BTC integration, matched forecasting and 21 shared BTC/ETH/SOL replays complete; no alpha promotion. No scientific or scale promotion is claimed. |
+| Integration | PRs #5–#7 merged into development bases; #4 remains open with an earlier tree. [PR #9](https://github.com/HowardLiYH/PopAgent/pull/9) prepares the full integration, preserving all 115 pilot files and both frozen locks. Main merge and independent review remain open. |
 | Cost and operation | Pilot external data/API/cloud spend: $0. Local compute/storage and existing Codex capacity are still resources. Preserve the existing 5 GB collection cap; the health-check schedule was cancelled at the user’s request; no new paid source or order execution is enabled. |
 
 The [dated evidence snapshot](docs/v2/status/2026-11-30.json) records pre-documentation branch heads and local observations. [Published Hyperliquid status](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/status.json) may lag the local collector. This README is a checkpoint, not a live dashboard.

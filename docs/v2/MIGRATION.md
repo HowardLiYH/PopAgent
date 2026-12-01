@@ -1,5 +1,7 @@
 # M0 component migration map — PR-00 stage 2
 
+**Stage 17 integration addendum:** PRs #5–#7 merged into intermediate development branches; their order left V2 outside the remaining main boundary. [Integration review](INTEGRATION_REVIEW.md) and [draft PR #9](https://github.com/HowardLiYH/PopAgent/pull/9) preserve all 115 pilot files and both frozen source locks. The original component map below remains unchanged; main integration and independent review remain open.
+
 **Date:** November 30, 2026. **Branch/PR:** `codex/m0-source-audit-2026-11-30`, [draft PR #6](https://github.com/HowardLiYH/PopAgent/pull/6), stacked on the Hyperliquid pilot. **Baseline:** [stage 1 audit](AUDIT.md), commit [`44c01ac04b59`](https://github.com/HowardLiYH/PopAgent/commit/44c01ac04b5978ba88967a4907ffadeafb508622). Current change implements legacy default isolation and experiment identity reservations; it does not implement V2 contracts or migrate the runtime.
 
 The map contains **32 decisions**, covers all **28 pilot Python modules**, and includes frozen protocol/result families and the legacy components relevant to the audit. The [machine-readable map](migration_map.json) records source symbols, destination contracts, existing evidence and required new checks. Destination names describe planned V2 modules, not files already implemented.
