@@ -178,3 +178,7 @@ Catalog/current schema: PASS for the inspected identifiers. Five native trade-ba
 ## XV authorized exploratory continuation
 
 [XV work package](XV_WORK_PACKAGE.md) authorizes bounded free native-price acquisition, additive causal panel/models and exploratory forecast comparisons. XV00–XV01 complete; separate from 66/126 master tasks. Main/CI reconciled; reviewer reference script absent. Frozen financial/confirmatory boundaries and cancelled schedules remain.
+
+### XV1 core batch
+
+Frozen manifest acquired 31 core monthly native-price ZIPs and checksums: 62 requests, 1,016,636 bytes, $0. With caches, 197,843 raw hourly bars / seven IDs; no time gaps. Three crypto no-trade bars and gold pre-public-launch rows require explicit exclusion in the target engine. Additional cohort remains pending. No forecast outcomes inspected. [Coverage](../../artifacts/v2/xv-data-001/coverage.json).
