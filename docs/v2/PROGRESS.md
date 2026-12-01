@@ -1,5 +1,7 @@
 # V2.2 task progress
 
+**C1 checkpoint:** [Actual options/O1 result](OPTIONS_INTELLIGENCE_RESULTS.md): 231V2 tests, 176 requests/$0, 98 evaluation dates; candidate closed without promotion. Chain history/metadata/OI clocks remain partial. Canonical66/126 unchanged.
+
 **Current authorization:** [Full-pipeline C0–C7](FULL_PIPELINE_EXECUTION.md) adopted by
 owner; [all remaining task IDs](task_crosswalk.json) reconciled. C0 complete; C1–C7
 pending. Canonical66/126 unchanged; no data gate, model or prospective promotion.

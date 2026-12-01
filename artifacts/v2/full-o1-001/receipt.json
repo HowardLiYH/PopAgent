@@ -1,0 +1,1012 @@
+{
+  "source_commit": "1525f65e7ace512642c1e744427c035bfad741ba",
+  "protocol_sha256": "7faaf28c6f17cc4bed1ae38dd8e0e57078030fe3153647baedfd444500f6f067",
+  "price_input_sha256": "f170b270ba68600e97a3b1fb00e400667016ae1d4d70a924456e91b0c9ed3d68",
+  "sources": [
+    {
+      "path": ".evidence/full-market-001/full-options-sample-001/BTCBVOLUSDT-BVOLIndex-2025-07-08.zip",
+      "sha256": "4e5c2b55d0f80f4f1fab234ee8a131d9c1c81e661b015c858c3acf5e954f4923",
+      "received_at": "2026-12-01T17:35:57.053004+00:00",
+      "bytes": 422436
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-sample-001/BTCUSDT-EOHSummary-2023-10-23.zip",
+      "sha256": "6698f267c180be81c778ee3acc98686171b96874c88871503ac67ef67fb8b022",
+      "received_at": "2026-12-01T17:35:58.998746+00:00",
+      "bytes": 402437
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-sample-001/ETHUSDT-EOHSummary-2023-10-23.zip",
+      "sha256": "873ea4a14a33df1853eaec330d8f2990945324217b3ccdae57915fa2d8a8e0a6",
+      "received_at": "2026-12-01T17:36:00.934514+00:00",
+      "bytes": 445631
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-09.zip",
+      "sha256": "759b94f6376b1fab4a5760e0fd89fa37ffca772dc197dad4df5c2c08b41a874d",
+      "received_at": "2026-12-01T17:37:07.568834+00:00",
+      "bytes": 434001
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-10.zip",
+      "sha256": "1f575ee8106f79c187a52548c0382d2bcb2e8f6296065369e945fa0d96c569df",
+      "received_at": "2026-12-01T17:37:08.973133+00:00",
+      "bytes": 461826
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-11.zip",
+      "sha256": "bc01aff6e2d1a716ab50b976c3f8517475aeedbd25dcea5001f38b4168834f51",
+      "received_at": "2026-12-01T17:37:10.375057+00:00",
+      "bytes": 461361
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-12.zip",
+      "sha256": "194670fd25b9d664c06cb2cb5462355dce8cadd87221a07b6eaef4311d8da2c6",
+      "received_at": "2026-12-01T17:37:11.682657+00:00",
+      "bytes": 414477
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-13.zip",
+      "sha256": "ba31faa9ed4d450919d35292b0f35ab776791d6085787c5cd4dab72d29f8bca8",
+      "received_at": "2026-12-01T17:37:13.075565+00:00",
+      "bytes": 425976
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-14.zip",
+      "sha256": "8b1b643333c25ba0e18a58d99660ff36ddcb28b590ba4cd689875e94a0e7ff21",
+      "received_at": "2026-12-01T17:37:14.612214+00:00",
+      "bytes": 453513
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-15.zip",
+      "sha256": "6238512e58994cf4651b1a8b46aa3af3da7b0f5822aeed0bcd63287575fb8ceb",
+      "received_at": "2026-12-01T17:37:15.991513+00:00",
+      "bytes": 464379
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-16.zip",
+      "sha256": "01843936e46fa549ee6d9719de0c30da18823782ab97a90eccc203fd21ae6ab4",
+      "received_at": "2026-12-01T17:37:17.374177+00:00",
+      "bytes": 451435
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-17.zip",
+      "sha256": "3ad2a43558e6f42403fbe85e9b3a13b26a6fd2ded5d856cb9de79e13135170e6",
+      "received_at": "2026-12-01T17:37:18.743096+00:00",
+      "bytes": 455469
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-18.zip",
+      "sha256": "c70d1b260576e235f6299befb5ba7f33f16945128240e4420755c129b8945995",
+      "received_at": "2026-12-01T17:37:20.108975+00:00",
+      "bytes": 461075
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-19.zip",
+      "sha256": "032623bc62705f5b658d9586bdaac009ddf1ea35fd51d2c6c838faa048182282",
+      "received_at": "2026-12-01T17:37:21.457352+00:00",
+      "bytes": 407724
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-20.zip",
+      "sha256": "cc8446682429ac337701d5bfe32ed0b8d6c3f3733982eaa3f368f740351fe23c",
+      "received_at": "2026-12-01T17:37:22.839562+00:00",
+      "bytes": 428098
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-21.zip",
+      "sha256": "d4495f9b8d791ea9e9188ff7394333ce33fae70f219ff3f6f76f8b91571a150a",
+      "received_at": "2026-12-01T17:37:24.222286+00:00",
+      "bytes": 451634
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-22.zip",
+      "sha256": "d705f730a8e13b630ea5f478378f56675dd2d8b992fbfec62c5597bfe848788c",
+      "received_at": "2026-12-01T17:37:25.611710+00:00",
+      "bytes": 447654
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-23.zip",
+      "sha256": "ded60f252d41380bc047152cb548096023553652d5890c0f376dfb7ede61938b",
+      "received_at": "2026-12-01T17:37:26.945863+00:00",
+      "bytes": 425967
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-24.zip",
+      "sha256": "870b583bd9827788acb66fe1eab4aa6813cf0680514b5be776ead37ac82901f4",
+      "received_at": "2026-12-01T17:37:28.312919+00:00",
+      "bytes": 443265
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-25.zip",
+      "sha256": "58fe5e2516053cb8928da56c63a618a1dd55721850673a4468c71edd3ca4e0e6",
+      "received_at": "2026-12-01T17:37:29.692794+00:00",
+      "bytes": 475265
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-26.zip",
+      "sha256": "2b53f7cc5a3c9be0e4935376fc035e46f35a4b074c610fd559a6e655122efb04",
+      "received_at": "2026-12-01T17:37:31.014764+00:00",
+      "bytes": 427553
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-27.zip",
+      "sha256": "4ac7c0cea4195233b940c99770984f5038ca2f3f05066438cc3b75e56dbb7edd",
+      "received_at": "2026-12-01T17:37:32.402770+00:00",
+      "bytes": 432901
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-28.zip",
+      "sha256": "1805682c334d37ba8d91367d7da2205d7263b58a47f0d395dfe3b10bbaf760d3",
+      "received_at": "2026-12-01T17:37:33.863885+00:00",
+      "bytes": 451071
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-29.zip",
+      "sha256": "3f7fa90ef8a2781aa185f2cf9adaa84def4e631059889340cfb765f255eaf2ba",
+      "received_at": "2026-12-01T17:37:35.257097+00:00",
+      "bytes": 450600
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-30.zip",
+      "sha256": "2b4a188309e01714dd401ff260a7f207ecca1e826248b10053d8e3d9faa2091b",
+      "received_at": "2026-12-01T17:37:36.654643+00:00",
+      "bytes": 476616
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-31.zip",
+      "sha256": "a2ad3746659cf48dd3cf6733aa69a3a68782d90d2c2019b3b059f3197a473180",
+      "received_at": "2026-12-01T17:37:38.026674+00:00",
+      "bytes": 461976
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-01.zip",
+      "sha256": "376f31e7c22be6224cc27ebf26dbb982b74fdbc88caf59e05070176dcc890980",
+      "received_at": "2026-12-01T17:37:39.478099+00:00",
+      "bytes": 469601
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-02.zip",
+      "sha256": "6e6d8fecf25cb2b9d2b47e8e6ef665181d4db752290226dc9ea5f24b099777e9",
+      "received_at": "2026-12-01T17:37:40.843895+00:00",
+      "bytes": 449798
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-03.zip",
+      "sha256": "f1418c7d5e103d2bf86fd4f86e5777c70e90c6931c3c1341bd8f7357c1112efc",
+      "received_at": "2026-12-01T17:37:42.184748+00:00",
+      "bytes": 442662
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-04.zip",
+      "sha256": "40ad4fca67b0cb84dda2b0b5f71b4d66f9c3cd7aef49b1c7d2b5a2a84d4493ed",
+      "received_at": "2026-12-01T17:37:43.560180+00:00",
+      "bytes": 437927
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-05.zip",
+      "sha256": "5991afeea6f839ec60030466f21ec25d1f37f1aded31fa19eb82c83087f56ae6",
+      "received_at": "2026-12-01T17:37:44.964564+00:00",
+      "bytes": 451420
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-06.zip",
+      "sha256": "fa09cc243d3eea75dd4dac5f799cceeaa01f5fc4cbcb11d14bcd2061f634566a",
+      "received_at": "2026-12-01T17:37:46.346165+00:00",
+      "bytes": 437471
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-07.zip",
+      "sha256": "3426fa4ebb93874054786cbd9af5016171feb9835a57c6a6dce628514c2a7941",
+      "received_at": "2026-12-01T17:37:47.701875+00:00",
+      "bytes": 432314
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-08.zip",
+      "sha256": "3c90a3a4c6f4b0509d3059b9dc75bbc295e85b854e49168d39bcab9ba3571915",
+      "received_at": "2026-12-01T17:37:49.134932+00:00",
+      "bytes": 437403
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-09.zip",
+      "sha256": "d8f0fd310ccb0645f633f169cd251bd3476a88830f93ef33a92033711b835aef",
+      "received_at": "2026-12-01T17:37:50.501718+00:00",
+      "bytes": 423479
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-10.zip",
+      "sha256": "bdf21ab16a89ef481ecb1a7691cbe64654a64f196024fa056035b6d7f44357a2",
+      "received_at": "2026-12-01T17:37:51.898809+00:00",
+      "bytes": 443435
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-11.zip",
+      "sha256": "2bb51e170d1b81b88842559983109e4511c05556aa9ec99dc221f880a45a2666",
+      "received_at": "2026-12-01T17:37:53.320065+00:00",
+      "bytes": 467711
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-12.zip",
+      "sha256": "275ab95514f12f3737b412fb9734e24cf709b89c2f0200254e2b08baec594cf6",
+      "received_at": "2026-12-01T17:37:54.752950+00:00",
+      "bytes": 449565
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-13.zip",
+      "sha256": "e84e503a408f430d5abc4d0ca4754e6df312044c7a7ba87379e9c0c2f3cf9b5d",
+      "received_at": "2026-12-01T17:37:56.120567+00:00",
+      "bytes": 460853
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-14.zip",
+      "sha256": "9b03175d684f6276ff1715a0416b3d46aa244f5a865185470cb5934aa831bc05",
+      "received_at": "2026-12-01T17:37:57.499941+00:00",
+      "bytes": 494451
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-15.zip",
+      "sha256": "f205f44a78435a1011cce59a5645d0eedde1f7beb44bd343f293019c79d738af",
+      "received_at": "2026-12-01T17:37:58.954715+00:00",
+      "bytes": 491602
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-16.zip",
+      "sha256": "bd653c6510d13c99007712ee3be1b9f8cf4a1a07ef1e1876844d83b675e8c935",
+      "received_at": "2026-12-01T17:38:00.419156+00:00",
+      "bytes": 447798
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-17.zip",
+      "sha256": "3d37cfc5943bd0edf2ac4aad86184758cf683835679803a598d9a20da23e0b9c",
+      "received_at": "2026-12-01T17:38:01.768334+00:00",
+      "bytes": 432166
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-18.zip",
+      "sha256": "f3a64d5c6d71e18e8404b0427eca46d70f2dead9037b53359b35c99c32d9d1a4",
+      "received_at": "2026-12-01T17:38:03.165659+00:00",
+      "bytes": 463130
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-19.zip",
+      "sha256": "3f42eb5e4b24211430aa070d303076dee8f61c02a0b071b9f83b9f89bfc7a5dd",
+      "received_at": "2026-12-01T17:38:04.555156+00:00",
+      "bytes": 458982
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-20.zip",
+      "sha256": "6af345a84c75464446e3bb112584f074db31d8ddeec0cfd32e806c094c16358e",
+      "received_at": "2026-12-01T17:38:05.956285+00:00",
+      "bytes": 454793
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-21.zip",
+      "sha256": "8587820cd3d2a03cbae77f16214381a267dfdeb2be6ca9dd88e534a3e55bd435",
+      "received_at": "2026-12-01T17:38:07.299946+00:00",
+      "bytes": 477674
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-22.zip",
+      "sha256": "dec2aad39060c7ac84d67511f5207a8c88cbb9373029272dd6db1a92fe486681",
+      "received_at": "2026-12-01T17:38:08.657395+00:00",
+      "bytes": 473813
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-23.zip",
+      "sha256": "2f162e565efb9ea8b98b430b322e293c60f50487ab61d5914d105f2711f8ab24",
+      "received_at": "2026-12-01T17:38:10.063893+00:00",
+      "bytes": 481739
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-24.zip",
+      "sha256": "9d6d3a7e31c5a83ec1c1df4ccbb1f068786f5a87f81f89f3d798a49366f599bf",
+      "received_at": "2026-12-01T17:38:11.406626+00:00",
+      "bytes": 448244
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-25.zip",
+      "sha256": "ead83cca9eb63415f2b14790133c97472adb01aea91f203171a13b2fa4d66c24",
+      "received_at": "2026-12-01T17:38:12.777548+00:00",
+      "bytes": 474820
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-26.zip",
+      "sha256": "9fb22464d28510d65e005512b54a7a90eabc05b9191466b9dd11a46836007bca",
+      "received_at": "2026-12-01T17:38:14.339598+00:00",
+      "bytes": 492069
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-27.zip",
+      "sha256": "3e75740b2c273e2705750c62c589ff67b5ce672a0c0608f40d89f96c952e1395",
+      "received_at": "2026-12-01T17:38:15.706053+00:00",
+      "bytes": 461617
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-28.zip",
+      "sha256": "a4631b94127704847e6beff5acc01f1b97be8225c0e7512eaa41f16ec340c199",
+      "received_at": "2026-12-01T17:38:17.230470+00:00",
+      "bytes": 449615
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-29.zip",
+      "sha256": "51437ed09dff380c03b6401c541a4cfa28bab58c32501357efc692aaabf9e2d1",
+      "received_at": "2026-12-01T17:38:18.786559+00:00",
+      "bytes": 471927
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-30.zip",
+      "sha256": "61dab258c255812b1e20e90f10b2fe946268f1b948e228a42f52737da7080981",
+      "received_at": "2026-12-01T17:38:20.160945+00:00",
+      "bytes": 444712
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-31.zip",
+      "sha256": "e902607212dbf551417b980732418c2bc66f60b10f4f1503065aa2cb50e5853f",
+      "received_at": "2026-12-01T17:38:21.584495+00:00",
+      "bytes": 442022
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-01.zip",
+      "sha256": "66fb23f82d84a3a64f81b5136f245ee3333a7156d5a73c3f4f2e3dc914d47ea7",
+      "received_at": "2026-12-01T17:38:22.956847+00:00",
+      "bytes": 453916
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-02.zip",
+      "sha256": "24c7cd747fcb74eafb960b74241654051ddc0b9bed69baf0fa669df1e1c16574",
+      "received_at": "2026-12-01T17:38:24.410083+00:00",
+      "bytes": 451026
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-03.zip",
+      "sha256": "7719391f1e026e9ad2c064da44b2ea17f3db06ea2a31b284e370198fda0ec479",
+      "received_at": "2026-12-01T17:38:25.797010+00:00",
+      "bytes": 442257
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-04.zip",
+      "sha256": "133995d9454104f0c8b98c5db60405eabed4dacf8db39f1ef1ef37435be95605",
+      "received_at": "2026-12-01T17:38:27.164110+00:00",
+      "bytes": 443161
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-05.zip",
+      "sha256": "ac544e39c307b3543c75b3f3129222a7c495f3e3223dcdaf539c21d503f23df9",
+      "received_at": "2026-12-01T17:38:28.582020+00:00",
+      "bytes": 452722
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-06.zip",
+      "sha256": "996d7fbcdad42cd41fbbca2383c915cc66076f29f674d078d7dab93199fe8477",
+      "received_at": "2026-12-01T17:38:29.944616+00:00",
+      "bytes": 416815
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-07.zip",
+      "sha256": "a0cef992368b320d998a5e36ab70a5cee6226a6351f3235004777ad0be163f8a",
+      "received_at": "2026-12-01T17:38:31.280472+00:00",
+      "bytes": 407193
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-08.zip",
+      "sha256": "bbbb090531cd6e22cc7d4edafffdbad72a02a00083607307d6a79079be07218e",
+      "received_at": "2026-12-01T17:38:32.877266+00:00",
+      "bytes": 422449
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-09.zip",
+      "sha256": "51a2032df7e2850173060744518fbdfb5939d0a42bb365746d8c43cae54147fe",
+      "received_at": "2026-12-01T17:38:34.255452+00:00",
+      "bytes": 423416
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-10.zip",
+      "sha256": "d7a10107b8dd9e3195319226819d53d63fec6e2308a6f153446cf72bdfa6fd2c",
+      "received_at": "2026-12-01T17:38:35.618179+00:00",
+      "bytes": 431456
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-11.zip",
+      "sha256": "207f3cdcee4a3a4fcb9aa424c80ab0a17694177325f2eb5e3ae76be081398811",
+      "received_at": "2026-12-01T17:38:37.038843+00:00",
+      "bytes": 483143
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-12.zip",
+      "sha256": "b2bf984007f1d520db9107648d2cd26340e540b5543c1c9b4e6db8241264426b",
+      "received_at": "2026-12-01T17:38:38.457709+00:00",
+      "bytes": 515096
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-13.zip",
+      "sha256": "7dbdb64924610c3d89f81264975589de50d1dd4463f69302a15ef57a6eb0db8e",
+      "received_at": "2026-12-01T17:38:39.913266+00:00",
+      "bytes": 478974
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-14.zip",
+      "sha256": "b3b1f067bc0e5c0d6242921cbfbaa573313b8ea2be1be719e6c4602fce40a80a",
+      "received_at": "2026-12-01T17:38:41.320089+00:00",
+      "bytes": 495335
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-15.zip",
+      "sha256": "b71a1b71e0175d3bb2bae04a071bd323ad9a469bed7634c515374d8179271f8d",
+      "received_at": "2026-12-01T17:38:42.758553+00:00",
+      "bytes": 504726
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-16.zip",
+      "sha256": "1f5d62a33926349f7aff92eec78802acc745906907f2ee7eaeea4c33f9e6feac",
+      "received_at": "2026-12-01T17:38:44.127740+00:00",
+      "bytes": 500853
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-17.zip",
+      "sha256": "d2a12bff2745a3282fc684fff9e7332027464a46ed00a647790643d77fff18e3",
+      "received_at": "2026-12-01T17:38:45.467236+00:00",
+      "bytes": 453497
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-18.zip",
+      "sha256": "e764a6ef75b593463591f2b1f59146003897dc32740b1fd4126030d7cf79da50",
+      "received_at": "2026-12-01T17:38:46.806471+00:00",
+      "bytes": 478963
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-19.zip",
+      "sha256": "b815627ce8d89c10476e90260c57b41aaad14879b5f86062109b2714ad1e99f9",
+      "received_at": "2026-12-01T17:38:48.166576+00:00",
+      "bytes": 461341
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-20.zip",
+      "sha256": "4df110793b948339da32310f11cf686027e273d4f2cd0b5a1b4c18e61f6d8173",
+      "received_at": "2026-12-01T17:38:49.545251+00:00",
+      "bytes": 388990
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-21.zip",
+      "sha256": "4ca9f6856d60f9ff735c749de59f49d72b6fd45643890ed59e157d4d425ac4b2",
+      "received_at": "2026-12-01T17:38:50.842348+00:00",
+      "bytes": 392659
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-22.zip",
+      "sha256": "d5145986f8cb0ee49ccc9a0c488ce894975f0a97779f34b4961e6a39cc6ac119",
+      "received_at": "2026-12-01T17:38:52.267702+00:00",
+      "bytes": 464985
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-23.zip",
+      "sha256": "333bd3411b7e33227ad9f8c1d9acb3cc43b5d7ce13e60856e22383813e81c4b0",
+      "received_at": "2026-12-01T17:38:53.625184+00:00",
+      "bytes": 443920
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-24.zip",
+      "sha256": "3c8b6147e1855163d1c004748601805d6aae6ba79cf250fc1d0e1473d0056040",
+      "received_at": "2026-12-01T17:38:54.987763+00:00",
+      "bytes": 450232
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-25.zip",
+      "sha256": "96515a7a7bb212e9c549ca6ba0da99b022dc1237f5d523ed9a273c9ee9f06cba",
+      "received_at": "2026-12-01T17:38:56.341518+00:00",
+      "bytes": 485277
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-26.zip",
+      "sha256": "54e1855274e91d58e0aff7de55add2656926df7ba9afa4a4ac9b481355912bfa",
+      "received_at": "2026-12-01T17:38:57.698946+00:00",
+      "bytes": 484286
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-27.zip",
+      "sha256": "256b8a69981b0f73e2efee2e486c21b397be833cdb291b5db0c0d1dfe7aceda1",
+      "received_at": "2026-12-01T17:38:59.045666+00:00",
+      "bytes": 411525
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-28.zip",
+      "sha256": "068800d1225042d001b5cb7241315184768ecfb86b1869e0102555b679596c9f",
+      "received_at": "2026-12-01T17:39:00.389315+00:00",
+      "bytes": 409973
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-29.zip",
+      "sha256": "684de6f764e017281a0f4b87372caa0e576c66de59784652c52a6c729c8f9ee6",
+      "received_at": "2026-12-01T17:39:01.758520+00:00",
+      "bytes": 439217
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-30.zip",
+      "sha256": "7b26774fb314debb0ac083ef976ae8b76759768ae0d18a42e413cff92097c837",
+      "received_at": "2026-12-01T17:39:03.109787+00:00",
+      "bytes": 446816
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-01.zip",
+      "sha256": "6b7b548a5a7a21ae7ce7f1883373c0ff3aeb374941bd7650967e5c8241d06038",
+      "received_at": "2026-12-01T17:39:04.447672+00:00",
+      "bytes": 450233
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-02.zip",
+      "sha256": "05d573f050904cb131658b311f8980ce479c78c191fee82ac2acf0ccf764cd8d",
+      "received_at": "2026-12-01T17:39:05.771827+00:00",
+      "bytes": 452458
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-03.zip",
+      "sha256": "208e49d52d164ed7c6399262c1214b1c6c0eb3c2afcc21fd0a1e0119e40904b3",
+      "received_at": "2026-12-01T17:39:07.560726+00:00",
+      "bytes": 442428
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-04.zip",
+      "sha256": "72966172e66ff24b579963072d4084f6c84c35c0590d679817892363a5a5787f",
+      "received_at": "2026-12-01T17:39:08.944852+00:00",
+      "bytes": 424896
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-05.zip",
+      "sha256": "250a4edb0183fc06b9d6aeeac1dcbfb67a7dbcabb1a2def99d0ba8deadcf58b7",
+      "received_at": "2026-12-01T17:39:10.310899+00:00",
+      "bytes": 445179
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-06.zip",
+      "sha256": "b3c662929104f3f5b25c9d238c195fdec32f63b0be01cebc2c27a8f020c56d15",
+      "received_at": "2026-12-01T17:39:11.746147+00:00",
+      "bytes": 443454
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-07.zip",
+      "sha256": "a627c452b6091a95e6e4d14265d18233465b59a66665dbe8ac9a5573eb6afeaa",
+      "received_at": "2026-12-01T17:39:13.231815+00:00",
+      "bytes": 443644
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-08.zip",
+      "sha256": "3787213b06abd87c521f5658c63d8a8fba6b6d4dc38d1557419deda3b8362594",
+      "received_at": "2026-12-01T17:39:14.623920+00:00",
+      "bytes": 438030
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-09.zip",
+      "sha256": "caab653d0dd75d639213fc622027aac33f45cb17015acb30edcd1249c9737188",
+      "received_at": "2026-12-01T17:39:16.048145+00:00",
+      "bytes": 435640
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-10.zip",
+      "sha256": "5a0f919d1579a4d4940d255fc32872c0370b1124474245643233a54ad254cf70",
+      "received_at": "2026-12-01T17:39:17.404930+00:00",
+      "bytes": 430076
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-11.zip",
+      "sha256": "ef380505ec496fc8793a0b6447abf328895c0fefd8616f8da8bc641dfe510102",
+      "received_at": "2026-12-01T17:39:18.820653+00:00",
+      "bytes": 483555
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-12.zip",
+      "sha256": "d7cbfbf4f24cbb4ba73fba35f1214cfce1e5495ee2948d1a7fe62ba84df6c6dd",
+      "received_at": "2026-12-01T17:39:20.429354+00:00",
+      "bytes": 481857
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-13.zip",
+      "sha256": "631070e3f37ea260b7c8e3244de29b747052cf1628b264042467baa0f1d84808",
+      "received_at": "2026-12-01T17:39:21.757478+00:00",
+      "bytes": 449214
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-14.zip",
+      "sha256": "18072171aaf5344f72280f57c0eb63b018b2f4a590defd1a2037871c79770b10",
+      "received_at": "2026-12-01T17:39:23.198840+00:00",
+      "bytes": 477802
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-15.zip",
+      "sha256": "1a67a535353dde0bce1c265c8dd28aa46dfcdc30edbcae06c95e3aa226b24832",
+      "received_at": "2026-12-01T17:39:24.573840+00:00",
+      "bytes": 459439
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-16.zip",
+      "sha256": "978518f44f829ca7de5c6559cf390b7724a01f448223df4f1a5ad911733c5513",
+      "received_at": "2026-12-01T17:39:25.977423+00:00",
+      "bytes": 496354
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-17.zip",
+      "sha256": "ffd1cc2871e8f65afae1ed581b6adfd6237a356d91bbe52b616a916f5b2e7aae",
+      "received_at": "2026-12-01T17:39:27.378928+00:00",
+      "bytes": 499655
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-18.zip",
+      "sha256": "607058037a51d81179c1015a4c6709f074a867917aaf273d445dad3462974546",
+      "received_at": "2026-12-01T17:39:28.782801+00:00",
+      "bytes": 444148
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-19.zip",
+      "sha256": "165950ff6d08b58d1156f99caeac851e949893088bb60299f73d741f53d50e42",
+      "received_at": "2026-12-01T17:39:30.196528+00:00",
+      "bytes": 443126
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-20.zip",
+      "sha256": "e833227f7b960188dec5934d6d88a962d7a67d1ba0f3528db741d56ab3cc7aa8",
+      "received_at": "2026-12-01T17:39:31.547272+00:00",
+      "bytes": 457381
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-21.zip",
+      "sha256": "6322c3fce1685989c06df592d6c3ee6852a6166153e72d9d7c69af00f73e8c44",
+      "received_at": "2026-12-01T17:39:32.909212+00:00",
+      "bytes": 472332
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-22.zip",
+      "sha256": "fe83817c83aea567cdbd4882fa9946b2d995663c43374f88cffa4b46243d40a1",
+      "received_at": "2026-12-01T17:39:34.255298+00:00",
+      "bytes": 472471
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-23.zip",
+      "sha256": "d2acb42b7304774959e5e237d5a0a29d8ece70f69fa7c1c82ce4ab38ca4fabd3",
+      "received_at": "2026-12-01T17:39:35.686479+00:00",
+      "bytes": 487370
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-24.zip",
+      "sha256": "3ba415d67207239fbeb2c5f44e6b8f3a97deb4eab703fa17d42cb8d6cce05b5d",
+      "received_at": "2026-12-01T17:39:37.122706+00:00",
+      "bytes": 497939
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-25.zip",
+      "sha256": "580c6dde3b957787f01d28b71d0ef6c5f04fcfa4413e008783eb3d2e84a29a1b",
+      "received_at": "2026-12-01T17:39:38.478721+00:00",
+      "bytes": 482185
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-26.zip",
+      "sha256": "516513f6b651cd4b18892b0b82b4b3f66ba22fcac66596663db7acdce621d303",
+      "received_at": "2026-12-01T17:39:39.828644+00:00",
+      "bytes": 478268
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-27.zip",
+      "sha256": "128af117aed87b236366fb33bc1ee3351137f1b786cf63de74068de248dd093f",
+      "received_at": "2026-12-01T17:39:41.176944+00:00",
+      "bytes": 450419
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-28.zip",
+      "sha256": "64778b73d40a44b2d1c5c478d8a026944e1cc13835bd7e4fcbe32f74182ea815",
+      "received_at": "2026-12-01T17:39:42.609841+00:00",
+      "bytes": 448825
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-29.zip",
+      "sha256": "a4069850ab62af95182125fd2ef1a395a84998dd4ca9a096c316b08f6f2257b5",
+      "received_at": "2026-12-01T17:39:43.995168+00:00",
+      "bytes": 450926
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-30.zip",
+      "sha256": "509b98f2ba7c65954ce2d063d1bdb4d7d950d1a1ed51b8e772a92b8ad6427126",
+      "received_at": "2026-12-01T17:39:45.361184+00:00",
+      "bytes": 479353
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-31.zip",
+      "sha256": "71637b8ec9e4f2a1bfb1ec153f7778ad2a5be2498269291c90c3505d80702c7d",
+      "received_at": "2026-12-01T17:39:46.713075+00:00",
+      "bytes": 460995
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-01.zip",
+      "sha256": "d8922d23cd566cf10a0b2cbdc75c6bed4d403303abf76f5b9851c5e1d484cbaf",
+      "received_at": "2026-12-01T17:39:48.023493+00:00",
+      "bytes": 423232
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-02.zip",
+      "sha256": "62e13cab94c1a8a59ab38a6b48611f4ddefff95ac5e84f4028944b46143fe5f4",
+      "received_at": "2026-12-01T17:39:49.315980+00:00",
+      "bytes": 422392
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-03.zip",
+      "sha256": "e5ea8a9dea16a3ae20fbfa4e72ad5ca8be38747b716672135ccc11f6f667bf30",
+      "received_at": "2026-12-01T17:39:50.867839+00:00",
+      "bytes": 467824
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-04.zip",
+      "sha256": "946b390a0703004dbef9479b32c123659777487cbc2fafdf710d5ce587ffc2a8",
+      "received_at": "2026-12-01T17:39:52.237434+00:00",
+      "bytes": 482876
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-05.zip",
+      "sha256": "f8dfa5025bec7f1d0aa0621e06f71a14f84f7aa88979ded673652f4a63b65644",
+      "received_at": "2026-12-01T17:39:53.637626+00:00",
+      "bytes": 470157
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-06.zip",
+      "sha256": "2ed28510ace4b8cc12d97ff4a3cd4827940b02738fded7e192dbdcbe2666f4a6",
+      "received_at": "2026-12-01T17:39:55.062884+00:00",
+      "bytes": 475172
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-07.zip",
+      "sha256": "38f3cea44f3ea870b820c10fcd375efc8947c9e39e90fc7bc5f3bf97e59205d9",
+      "received_at": "2026-12-01T17:39:56.461798+00:00",
+      "bytes": 471387
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-08.zip",
+      "sha256": "328b40c0df6b9b0f6c7413dfd92e8d9f34d85656a0f7e39e15e0d793ae4edb10",
+      "received_at": "2026-12-01T17:39:57.831542+00:00",
+      "bytes": 440212
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-09.zip",
+      "sha256": "a53c91b96e765275a84a2c17a64cff46d018f1ba42103b106798eded7601f53b",
+      "received_at": "2026-12-01T17:39:59.193908+00:00",
+      "bytes": 454829
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-10.zip",
+      "sha256": "6d370f868dc173487c5eb38b266edd676b6967ee7f1aa2f5cf355f3f32c936b1",
+      "received_at": "2026-12-01T17:40:00.801198+00:00",
+      "bytes": 443765
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-11.zip",
+      "sha256": "4ca9144617e50e141930f6cc4e14a201a5d663d845ccc9842f4adcde2b92ab9d",
+      "received_at": "2026-12-01T17:40:02.221917+00:00",
+      "bytes": 462004
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-12.zip",
+      "sha256": "4d761ded1b194ff780b5fa6e33d1122d7bbd9e2c8685bd844c7003c2eb0c850e",
+      "received_at": "2026-12-01T17:40:03.578153+00:00",
+      "bytes": 452115
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-13.zip",
+      "sha256": "9fd61a06e998291e07c555baa70d030909c47d4ea7ea7c8816aa9f4da9dd49d3",
+      "received_at": "2026-12-01T17:40:05.006003+00:00",
+      "bytes": 498160
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-14.zip",
+      "sha256": "40e6048df85deb0c4abc2a2ff04f0b4bf091e76e99fcf38b428c3c18349d7c5c",
+      "received_at": "2026-12-01T17:40:06.410612+00:00",
+      "bytes": 493639
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-15.zip",
+      "sha256": "4f3b52b275a139fe75cf8d1b073b4fbc375e8c97f8eda88428928e249a87813f",
+      "received_at": "2026-12-01T17:40:07.831513+00:00",
+      "bytes": 449270
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-16.zip",
+      "sha256": "a62fe063dbc66599428c8c3f36219f5b01940a5c360f2e108e415eb54748414a",
+      "received_at": "2026-12-01T17:40:09.205055+00:00",
+      "bytes": 466024
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-17.zip",
+      "sha256": "634ed60c9cc3c5940a29ad402ebb2640edcda9a2daae85b91a1d46cc57bb84a6",
+      "received_at": "2026-12-01T17:40:10.809685+00:00",
+      "bytes": 481423
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-18.zip",
+      "sha256": "2756310a667dbe5a963908cf916d015cdd8391402b0d6e2d47a515d4e1b7ec9f",
+      "received_at": "2026-12-01T17:40:12.245632+00:00",
+      "bytes": 490596
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-19.zip",
+      "sha256": "2c5e892fe8b497d1562885acc3fb64a01bfb4ae4ae25f6c7bafb5eb6ce2a14d2",
+      "received_at": "2026-12-01T17:40:13.591263+00:00",
+      "bytes": 477205
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-20.zip",
+      "sha256": "6f63fbf6b28b027aea6449fa40ec8c5b593bcbe0a3d54c39e343535b0d4adb26",
+      "received_at": "2026-12-01T17:40:14.986722+00:00",
+      "bytes": 492717
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-21.zip",
+      "sha256": "40c9ed4e38471f69fcd69210860b631ad4f6bcc2ca9dd92a2cc9fec2488be107",
+      "received_at": "2026-12-01T17:40:16.409695+00:00",
+      "bytes": 513266
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-22.zip",
+      "sha256": "60622846d7dfdb11ba2004b111ebc4d32e22fe75d6f13899bb3abc66cb403881",
+      "received_at": "2026-12-01T17:40:17.806425+00:00",
+      "bytes": 502785
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-23.zip",
+      "sha256": "df590189926eecdfee834ec1a714789f1bd718354baff16201bfb803c029bc67",
+      "received_at": "2026-12-01T17:40:19.168614+00:00",
+      "bytes": 472143
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-24.zip",
+      "sha256": "1fb552e71dc372d0d52e0dc57c79a0e9637a5ca98ad0a5dee33240babace5d69",
+      "received_at": "2026-12-01T17:40:20.517469+00:00",
+      "bytes": 477995
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-25.zip",
+      "sha256": "fd29dfa038e786d9ee54b712623fce7a91094153abfcd5a10bfa358ab002de43",
+      "received_at": "2026-12-01T17:40:21.848311+00:00",
+      "bytes": 469811
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-26.zip",
+      "sha256": "15a7388f91c53831a2bf832f490f2f364d015e8cab4e3825a8daec93a6a3769c",
+      "received_at": "2026-12-01T17:40:23.206879+00:00",
+      "bytes": 479348
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-27.zip",
+      "sha256": "d39cc93aba9bd0973a2eb29eb988065a14c92e2d45ed148e55c67d9a1610eb9b",
+      "received_at": "2026-12-01T17:40:24.607592+00:00",
+      "bytes": 447661
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-28.zip",
+      "sha256": "9ed8df9e96a451b7d26e9546f6b893c0155c16bb197896be0d888229e2866cc6",
+      "received_at": "2026-12-01T17:40:25.955452+00:00",
+      "bytes": 463481
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-29.zip",
+      "sha256": "f5b6d59ebc31ae955420ec1448bd39dde62303d9c929b12190a8d7c20489beb4",
+      "received_at": "2026-12-01T17:40:27.281287+00:00",
+      "bytes": 422225
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-30.zip",
+      "sha256": "7247ae0df64fa52708d5e5a20e127388c926061b61e7a5b0d7c2f7ca5eebefdb",
+      "received_at": "2026-12-01T17:40:28.615010+00:00",
+      "bytes": 425307
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-01.zip",
+      "sha256": "22484376e5887065fef44ec5c040b3c02e69882362cf19a2e9ad8ebcfec681c2",
+      "received_at": "2026-12-01T17:40:30.019615+00:00",
+      "bytes": 484022
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-02.zip",
+      "sha256": "79d73e83115db36b550132c74eba256f8a026bdd1b4f00fee4c56ace5aff6830",
+      "received_at": "2026-12-01T17:40:31.384247+00:00",
+      "bytes": 462623
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-03.zip",
+      "sha256": "6c41136c5760c2210640f2ca4a6c3e2d9c1b68a46ffa154fefedb26fe907203f",
+      "received_at": "2026-12-01T17:40:32.735643+00:00",
+      "bytes": 466786
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-04.zip",
+      "sha256": "edeb0948d27aa12e6d07910600cca785a7d3efb9816b864a0189a5d915c86368",
+      "received_at": "2026-12-01T17:40:34.105541+00:00",
+      "bytes": 455348
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-05.zip",
+      "sha256": "3e484780d57f319c0bd3a7b0e478ac92083f69a42e9c27e029e6b16b557233ed",
+      "received_at": "2026-12-01T17:40:35.560411+00:00",
+      "bytes": 462985
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-06.zip",
+      "sha256": "5c8cbc573cd24db8505365df4c69fa30fb03ed789f8c771c140bee04021c8668",
+      "received_at": "2026-12-01T17:40:36.904025+00:00",
+      "bytes": 424739
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-07.zip",
+      "sha256": "e6b35b5b37655eb2c1102d92209b2e82aa879bf9c4e826e782f069e3e1f4b3e7",
+      "received_at": "2026-12-01T17:40:38.284256+00:00",
+      "bytes": 448815
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-08.zip",
+      "sha256": "cd4e13b1d62f140179ae6b0d428e5d695235a298cc17bdfe3b02a9b80a55cd99",
+      "received_at": "2026-12-01T17:40:39.642857+00:00",
+      "bytes": 454192
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-09.zip",
+      "sha256": "74d8d8d5c0373f7c9ae2721cb81327cd7ded91bd77fc3efc44d03f59146ce82c",
+      "received_at": "2026-12-01T17:40:41.003043+00:00",
+      "bytes": 442876
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-10.zip",
+      "sha256": "a58472cf0f1a187156f84ccc047170c1d481942d1d77fe20714f0562bea469cb",
+      "received_at": "2026-12-01T17:40:42.497274+00:00",
+      "bytes": 444012
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-11.zip",
+      "sha256": "5031a75dfcbbb4af6f2c8e5699ae52233a1ecee19247787e5c486f326e23beeb",
+      "received_at": "2026-12-01T17:40:43.931912+00:00",
+      "bytes": 504594
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-12.zip",
+      "sha256": "7f8e0b90d78250c35194266338973d113b5ad7c0bbcf0e1e834cadc427f5908c",
+      "received_at": "2026-12-01T17:40:45.315445+00:00",
+      "bytes": 491009
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-13.zip",
+      "sha256": "fa7349f1dc424ef794f60b16acb9a7e2c5f5dcba5132011459dbb297e80bcf5a",
+      "received_at": "2026-12-01T17:40:46.630616+00:00",
+      "bytes": 396900
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-14.zip",
+      "sha256": "0f49e38d4b054ef4963643fcb0326eac1a7a8e57d4edf7e8f22a2122d022dab8",
+      "received_at": "2026-12-01T17:40:47.682110+00:00",
+      "bytes": 104037
+    }
+  ],
+  "seconds": 18.28274887498992,
+  "files": [
+    {
+      "path": ".evidence/full-o1-001/chains.parquet",
+      "bytes": 1025126,
+      "sha256": "6f746b2350b93ba0dbdba58d4f6a53bdd9215217755949eb7fa1cbbb320fa73c"
+    },
+    {
+      "path": ".evidence/full-o1-001/exclusions.json",
+      "bytes": 6275,
+      "sha256": "9b2d72c969c1d84e1faf6fa29b27301c936178edcf045deb25f9b5c918a7cc50"
+    },
+    {
+      "path": ".evidence/full-o1-001/fits.jsonl",
+      "bytes": 699799,
+      "sha256": "06b5e365cc8f2afdb45bb491c4b9d2e3f3ffd27aa46ca2c0d24870fd03afee2b"
+    },
+    {
+      "path": ".evidence/full-o1-001/index.parquet",
+      "bytes": 28587,
+      "sha256": "0c9b02c1056a467c4f0fa0eb5217035205ae2387b9cf2bc477fd88d923d93c0e"
+    },
+    {
+      "path": ".evidence/full-o1-001/panel.parquet",
+      "bytes": 49935,
+      "sha256": "2a11492136eed667a66480f3841a7342600d2bf831c00a8f643a3ebfa693e03d"
+    },
+    {
+      "path": ".evidence/full-o1-001/predictions.parquet",
+      "bytes": 102796,
+      "sha256": "4c9ee5ade4cd304ebd2e7e18038690075908b7acd698d62025424e99e8c9d2bd"
+    }
+  ]
+}

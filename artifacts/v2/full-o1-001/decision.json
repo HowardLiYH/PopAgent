@@ -1,0 +1,24 @@
+{
+  "candidate": "O1 BTC options index risk context",
+  "disposition": "rejected candidate / study completed",
+  "research_enabled": false,
+  "promotion": false,
+  "reason": "All four primary incremental loss point estimates worsen; all14-day intervals include zero. Close this fixed candidate this cycle. No options-field rejection.",
+  "new_v2_tests": 13,
+  "total_v2_tests": 231,
+  "repeat_exact_files": [
+    "index.parquet",
+    "chains.parquet",
+    "panel.parquet",
+    "predictions.parquet",
+    "fits.jsonl",
+    "exclusions.json"
+  ],
+  "repeat_score_tables_identical": true,
+  "independent_scalar_Q_max_error": 1.6653345369377348e-16,
+  "strict_clocks": true,
+  "market_requests": 176,
+  "received_bytes": 74199703,
+  "external_usd": 0,
+  "source_commit": "c9699758ee211aac99cfd24adfb789f14444f4bf"
+}

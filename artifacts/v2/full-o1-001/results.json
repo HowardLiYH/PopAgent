@@ -1,0 +1,336 @@
+{
+  "summary": [
+    {
+      "scope": "local",
+      "variant": "information",
+      "rows": 196,
+      "dates": 98,
+      "assets": [
+        "BTCUSDT",
+        "ETHUSDT"
+      ],
+      "L": -6.12389604188227,
+      "Q_positive": 0.43729798906722195,
+      "calibration_realized_over_predicted": 1.114364502962029,
+      "per_asset_Q": {
+        "BTCUSDT": 0.4961739648601492,
+        "ETHUSDT": 0.3784220132742946
+      }
+    },
+    {
+      "scope": "local",
+      "variant": "own_lag",
+      "rows": 196,
+      "dates": 98,
+      "assets": [
+        "BTCUSDT",
+        "ETHUSDT"
+      ],
+      "L": -6.1470056989203155,
+      "Q_positive": 0.41418833202917604,
+      "calibration_realized_over_predicted": 1.1391866079036668,
+      "per_asset_Q": {
+        "BTCUSDT": 0.4473759897802237,
+        "ETHUSDT": 0.3810006742781283
+      }
+    },
+    {
+      "scope": "local",
+      "variant": "price",
+      "rows": 196,
+      "dates": 98,
+      "assets": [
+        "BTCUSDT",
+        "ETHUSDT"
+      ],
+      "L": -6.153192232243838,
+      "Q_positive": 0.4080017987056543,
+      "calibration_realized_over_predicted": 1.130582722681674,
+      "per_asset_Q": {
+        "BTCUSDT": 0.4423121102420013,
+        "ETHUSDT": 0.3736914871693074
+      }
+    },
+    {
+      "scope": "pooled",
+      "variant": "information",
+      "rows": 196,
+      "dates": 98,
+      "assets": [
+        "BTCUSDT",
+        "ETHUSDT"
+      ],
+      "L": -6.169587549029123,
+      "Q_positive": 0.3916064819203684,
+      "calibration_realized_over_predicted": 1.0420752197582557,
+      "per_asset_Q": {
+        "BTCUSDT": 0.3908169192174151,
+        "ETHUSDT": 0.3923960446233217
+      }
+    },
+    {
+      "scope": "pooled",
+      "variant": "own_lag",
+      "rows": 196,
+      "dates": 98,
+      "assets": [
+        "BTCUSDT",
+        "ETHUSDT"
+      ],
+      "L": -6.181225442956573,
+      "Q_positive": 0.3799685879929192,
+      "calibration_realized_over_predicted": 1.0661909542840264,
+      "per_asset_Q": {
+        "BTCUSDT": 0.3747113547309534,
+        "ETHUSDT": 0.38522582125488497
+      }
+    },
+    {
+      "scope": "pooled",
+      "variant": "price",
+      "rows": 196,
+      "dates": 98,
+      "assets": [
+        "BTCUSDT",
+        "ETHUSDT"
+      ],
+      "L": -6.187037334801665,
+      "Q_positive": 0.3741566961478271,
+      "calibration_realized_over_predicted": 1.0676807034619504,
+      "per_asset_Q": {
+        "BTCUSDT": 0.3715889752698918,
+        "ETHUSDT": 0.3767244170257622
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "scope": "local",
+      "candidate": "information",
+      "control": "price",
+      "rows": 196,
+      "dates": 98,
+      "absolute_difference": 0.029296190361567553,
+      "intervals": {
+        "7": {
+          "calendar_days": 98,
+          "observed_dates": 98,
+          "blocks": 14,
+          "interval": [
+            -0.06690353662249282,
+            0.1847270560837695
+          ],
+          "observed_blocks": 14
+        },
+        "14": {
+          "calendar_days": 98,
+          "observed_dates": 98,
+          "blocks": 7,
+          "interval": [
+            -0.06310958857526161,
+            0.18792970860479502
+          ],
+          "observed_blocks": 7
+        },
+        "28": {
+          "calendar_days": 98,
+          "observed_dates": 98,
+          "blocks": 3,
+          "interval": null
+        }
+      },
+      "per_asset_difference": {
+        "BTCUSDT": 0.05386185461814788,
+        "ETHUSDT": 0.004730526104987231
+      }
+    },
+    {
+      "scope": "local",
+      "candidate": "information",
+      "control": "own_lag",
+      "rows": 196,
+      "dates": 98,
+      "absolute_difference": 0.023109657038045954,
+      "intervals": {
+        "7": {
+          "calendar_days": 98,
+          "observed_dates": 98,
+          "blocks": 14,
+          "interval": [
+            -0.07385217163756241,
+            0.17653709150316813
+          ],
+          "observed_blocks": 14
+        },
+        "14": {
+          "calendar_days": 98,
+          "observed_dates": 98,
+          "blocks": 7,
+          "interval": [
+            -0.07141403795087585,
+            0.18039612361198945
+          ],
+          "observed_blocks": 7
+        },
+        "28": {
+          "calendar_days": 98,
+          "observed_dates": 98,
+          "blocks": 3,
+          "interval": null
+        }
+      },
+      "per_asset_difference": {
+        "BTCUSDT": 0.048797975079925546,
+        "ETHUSDT": -0.002578661003833656
+      }
+    },
+    {
+      "scope": "pooled",
+      "candidate": "information",
+      "control": "price",
+      "rows": 196,
+      "dates": 98,
+      "absolute_difference": 0.017449785772541405,
+      "intervals": {
+        "7": {
+          "calendar_days": 98,
+          "observed_dates": 98,
+          "blocks": 14,
+          "interval": [
+            -0.01720822076862413,
+            0.06714493833729643
+          ],
+          "observed_blocks": 14
+        },
+        "14": {
+          "calendar_days": 98,
+          "observed_dates": 98,
+          "blocks": 7,
+          "interval": [
+            -0.017902913407168156,
+            0.0678097436159812
+          ],
+          "observed_blocks": 7
+        },
+        "28": {
+          "calendar_days": 98,
+          "observed_dates": 98,
+          "blocks": 3,
+          "interval": null
+        }
+      },
+      "per_asset_difference": {
+        "BTCUSDT": 0.01922794394752333,
+        "ETHUSDT": 0.01567162759755947
+      }
+    },
+    {
+      "scope": "pooled",
+      "candidate": "information",
+      "control": "own_lag",
+      "rows": 196,
+      "dates": 98,
+      "absolute_difference": 0.011637893927449277,
+      "intervals": {
+        "7": {
+          "calendar_days": 98,
+          "observed_dates": 98,
+          "blocks": 14,
+          "interval": [
+            -0.032491000239339186,
+            0.05853201133572159
+          ],
+          "observed_blocks": 14
+        },
+        "14": {
+          "calendar_days": 98,
+          "observed_dates": 98,
+          "blocks": 7,
+          "interval": [
+            -0.033721961631915334,
+            0.06344126930365097
+          ],
+          "observed_blocks": 7
+        },
+        "28": {
+          "calendar_days": 98,
+          "observed_dates": 98,
+          "blocks": 3,
+          "interval": null
+        }
+      },
+      "per_asset_difference": {
+        "BTCUSDT": 0.016105564486461717,
+        "ETHUSDT": 0.0071702233684368295
+      }
+    }
+  ],
+  "run_id": "full-o1-001",
+  "fits": 882,
+  "source_days": 160,
+  "source_events": 13751226,
+  "eligible_index_days": 159,
+  "chain_audit": [
+    {
+      "underlying": "BTCUSDT",
+      "rows": 5498,
+      "instruments": 232,
+      "expiries": [
+        "2023-10-27",
+        "2023-11-03",
+        "2023-11-24",
+        "2023-12-29",
+        "2024-03-29",
+        "2024-06-28",
+        "2024-09-27"
+      ],
+      "strikes": 38,
+      "hours": 24,
+      "missing_OI": 146,
+      "missing_mark_iv": 0,
+      "flags": {
+        "crossed_quote_ineligible": 114,
+        "strike_field_contains_expiry;parsed_native_id": 5498,
+        "volume_usdt_duplicates_contracts;unit_unverified": 2748
+      },
+      "historical_multiplier_verified": false,
+      "historical_OI_availability_verified": false,
+      "GEX_eligible": false,
+      "not_O1_history": true
+    },
+    {
+      "underlying": "ETHUSDT",
+      "rows": 6240,
+      "instruments": 260,
+      "expiries": [
+        "2023-10-27",
+        "2023-11-03",
+        "2023-11-24",
+        "2023-12-29",
+        "2024-03-29",
+        "2024-06-28",
+        "2024-09-27"
+      ],
+      "strikes": 39,
+      "hours": 24,
+      "missing_OI": 96,
+      "missing_mark_iv": 0,
+      "flags": {
+        "crossed_quote_ineligible": 110,
+        "strike_field_contains_expiry;parsed_native_id": 6240,
+        "volume_usdt_duplicates_contracts;unit_unverified": 3012
+      },
+      "historical_multiplier_verified": false,
+      "historical_OI_availability_verified": false,
+      "GEX_eligible": false,
+      "not_O1_history": true
+    }
+  ],
+  "heldout": "chronological development only, already inspected native outcomes",
+  "information": "sharedBTCoption-index factor forBTC/ETH; notETHIV orchain/OI",
+  "first_origin": 1757289600000,
+  "last_origin": 1765670400000,
+  "new_market_requests_in_runner": 0,
+  "external_usd": 0,
+  "model_promotion": false
+}

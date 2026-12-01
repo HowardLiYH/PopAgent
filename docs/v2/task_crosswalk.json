@@ -206,10 +206,11 @@
       "disposition": "partial",
       "stage": "C1",
       "evidence": [
-        "docs/v2/PROGRESS.md#d67"
+        "docs/v2/PROGRESS.md#d67",
+        "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Resolve historical multiplier/Greek/OI publication and chain-history eligibility; current one-day chains do not pass D67.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -219,10 +220,11 @@
       "disposition": "partial",
       "stage": "C1",
       "evidence": [
-        "docs/v2/PROGRESS.md#d68"
+        "docs/v2/PROGRESS.md#d68",
+        "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Unit-safe feature arithmetic passes; full-source exposure validation awaits D67.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -232,10 +234,11 @@
       "disposition": "partial",
       "stage": "C1",
       "evidence": [
-        "docs/v2/PROGRESS.md#d69"
+        "docs/v2/PROGRESS.md#d69",
+        "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "O1 candidate closed:98 dates, all four mean loss differences worse, intervals cross zero; no tuning or promotion.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
