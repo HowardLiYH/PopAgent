@@ -14,7 +14,7 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **74/126 master tasks are validated.** No candidate is promoted.
 
-**Current stage: [EF0–EF3 crypto execution-fidelity upgrade](docs/v2/EXECUTION_FIDELITY_PLAN.md).** EF1 free mark-history audit passes:28,512 hourly marks, no required valuation gaps,275 tests. All13 frozen2025 cases remain pinned; additive accounting verification follows. Models remain fixed; schedules/loggers/live trading disabled. Canonical74/126 unchanged.
+**Current stage: [EF0–EF3 crypto execution-fidelity upgrade](docs/v2/EXECUTION_FIDELITY_PLAN.md).** EF2 additive mark-valued accounting and replay verification pass: **283 offline tests**. The free history audit is complete (28,512 hourly marks, no required gaps); all 13 frozen 2025 cases are ready for EF3 execution. Models remain fixed; schedules/loggers/live trading disabled. Canonical 74/126 unchanged.
 
 **Previous completed stage: [SF1–SF3 free follow-up completed](docs/v2/FREE_READINESS_CHECKPOINT.md).**
 **271 V2 tests pass; $0 spent.** Historical options metadata remains incomplete; refreshed funding archives retain four gaps and published settlement rules disagree. Exact TradFi backtesting remains blocked. Cached readiness now includes usable counts and dependence diagnostics; [research manuscript draft](docs/v2/RESEARCH_MANUSCRIPT_DRAFT.md) preparation (P94) is complete. No scientific or trading promotion.

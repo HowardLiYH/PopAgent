@@ -4,7 +4,7 @@ The owner authorized a free execution-fidelity upgrade of the frozen2025 benchma
 
 - [x] EF0: inventory and hash-lock original2025 inputs, all13 benchmark rows, scope and exact free acquisition manifest.
 - [x] EF1: acquire/audit permitted native crypto hourly mark history; retain checksums, clocks, gaps and failed requests.
-- [ ] EF2: implement additive mark-valued accounting/admission with separate trade execution and actual funding references; independent synthetic tests and causal guards.
+- [x] EF2: implement additive mark-valued accounting/admission with separate trade execution and actual funding references; independent synthetic tests and causal guards.
 - [ ] EF3: execute all frozen comparisons, isolate fixed-fill valuation from adaptive sizing, report results/trades/equity/limits, reproduce from archive, update canonical acceptance and merge.
 
 ## Frozen research comparison
@@ -32,3 +32,5 @@ Require unchanged baseline hashes and exact daily weight tapes, strict decision/
 [Baseline inventory](../../artifacts/v2/ef0-scope-001/baseline.json) and [protected files](../../artifacts/v2/ef0-scope-001/protected.json) preserve1,687 pre-EF files except current-status documents. D05/P70/P86 may gain scoped evidence; no canonical checkbox changes until the full original acceptance is actually met. Schedules and live/test trading remain disabled throughout.
 
 EF1 [source audit](EXECUTION_FIDELITY_DATA.md):78requests/780,188bytes/$0,28,512 marks and all required boundaries complete;275 tests. Acquisition closed.
+
+EF2 [engineering acceptance](EXECUTION_FIDELITY_ENGINEERING.md):283 offline tests pass, including eight new accounting/replay cases. Frozen benchmark execution follows in EF3.
