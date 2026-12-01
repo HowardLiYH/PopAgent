@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **63 tasks validated; 63 remain unchecked.** Existing pilot accomplishments are listed in the [README](../../README.md#completed-pilot-work-and-what-it-established); they do not complete V2 acceptance milestones.
+**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **66 tasks validated; 60 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.
 
 ## How to read and maintain this register
 
@@ -27,18 +27,31 @@ At the initial documentation snapshot, PRs were unmerged. Subsequent merges and 
 
 ## Current priority and handoff
 
-1. **PR-00 audit/migration preparation completed within scope:** F00/F01/F09 validated; [component map](MIGRATION.md) complete. F07 main integration now passes [preservation and ancestry checks](INTEGRATION_REVIEW.md); F08 runtime separation passes foundation tests. [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6) has merged through the development stack into main via PR #9. Existing legacy test failure remains explicit.
-2. **PR-01 / F02–F06 complete:** immutable contracts, offline run-mode guards, timing rules, manifests and ADRs validated. M3 synthetic work is now enabled.
-3. **M1 / F10–F18:** fixture → ledger/golden tests → causal replay → risk/OMS → two-run tiny BTC acceptance. Reach G0 then G1; no profitability requirement.
-4. **Parallel when prerequisites hold:** D0 source/retention planning and GS measurement, M3 synthetic controls, then M2 four-expert slice. Begin M7 on stable M2 interfaces; do not delay M4 for liquidation/options or multi-asset completion.
+[Scope decision](SCOPE_DECISION_20261201.md) · [evidence](EVIDENCE.md) · [bounded package checklist](WORK_PACKAGE_20261201.md).
 
-**Active publication stage: 21 — all 384 memory follow-up cases audited and reported.** [Report](M5_MEMORY_RESOURCE_REPORT.md): 7,680 original episodes, 1,536 additional identity/metric reproductions; exact original/fast semantics. CPU −17.14% versus original, but 2.1865× discounted and remapped-context protection fail. No promotion. The [54-trial portfolio report](M7_LONG_UTILITY_REPORT.md) remains complete. **66/126 tasks** are checked; L56/P76 remain open.
+The user authorized the reconciled package: A governance first; E existing-expert diagnosis, one bounded C MPP comparator, B−1 public liquidation feasibility and D status; F0 design only. Tested M4/M7 candidates and the original M5 variants are closed for this cycle; GS/scalable optimizers/M8/M9/options/cross-market efficacy are deferred. Historical task statuses below remain acceptance records, not permission to start their old “Next” suggestions. No task is checked merely by deferral.
 
-**Active continuation:** Foundation, local fixture and scoped G1 engineering validation complete on [PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). M2/G2 and M3/G3 now have scoped acceptance. M4 forecast and longer utility comparisons are complete with no hierarchy promotion. M5 synthetic comparisons are complete without promotion; real confirmation remains open. Main integration and longer utility are complete. Continue the memory follow-up and data/systems tasks; Binance remains authorized.
+Stage 21 evidence is complete: 384 memory cases, exact semantics, 17.14% CPU reduction but resource/context failure; 54 longer portfolio trials, hierarchy 0/8. Main `0e3cd3442ccf834b3b59e5d73fdf72df2676f189` additionally publishes the unchanged forward experiment's 03:03 UTC checkpoint. PRs #4–#9 are merged, no open PRs at reconciliation. Baseline 129 V2 and 44 pilot tests pass. Migration's initial live-export immutability failure is corrected with append-only integrity checks (24 tests pass); the known legacy transfer-frequency failure remains separate.
 
-**Named blockers:** BINANCE_PERMISSION resolved for current work: explicit user permission and HTTP 200 public probes; frozen source/state verified, successful 4,605-observation manual refresh on December 1 at 02:03 UTC; existing hourly schedule configured ACTIVE but automatic execution after resumption not yet verified; five missed decisions retained; HL_MARK_SAMPLE (insufficient Hyperliquid marks; separate cached Binance marks found locally and eligible only for exploratory work); FULL_FLOW_SAMPLE (frozen 5,000 usable-row rule unmet); SETTLEMENT_REFERENCE (historical mark/oracle/funding evidence incomplete); LIQUIDATION_TIMING (sparse maps and unverified availability/events); UNREGISTERED_STUDIES (new protocols/thresholds required before scientific tests). These block the affected experiments only.
+**Named blockers:** liquidation economic/availability timestamps and mark/OI labels; no requester-pays authorization; MPP planning precision not yet established; untouched financial holdout locked; independent human replication open. Existing source locks, 5,000-row HL gate, calendar and separate authorized operations remain unchanged.
 
-**Earlier documentation handoff (before this audit):** root README replaces the old phases with V2.2 milestones, five tracks and capacity targets; this register and GATES add evidence/decisions; MASTER_ROADMAP preserves the supplied plan; the dated JSON preserves inspected state; AGENTS records checklist and Binance rules. This is a separate documentation commit. The next implementation PR is PR-00, not an automatic continuation into a new mechanism or collector.
+### Delivery history (not a production-readiness percentage)
+
+| Delivery stages | Completed evidence | Remaining boundary |
+|---|---|---|
+| 1–3 | Contracts, replay/accounting, baseline and synthetic infrastructure | Integrated into main |
+| 4–5 | Binance access restored; corrected cached comparisons and full four-expert BTC loop | Historical availability/execution are modeled |
+| 6–7 | Frozen hierarchy controls and M4 results | Candidate rejected; longer utility completed in Stage 20 |
+| 8–9 | Shared BTC/ETH/SOL account, risk admission and 21 joint engineering replays | Longer comparison completed in Stage 20; generalization open |
+| 10–13 | Preregistered M5 memory, archive, parameter-retention and transfer studies | No promotion; real recurrence confirmation open |
+| 14 | Bounded historical downloader validated; eight architecture diagrams published | Completed |
+| 15 | Complete funding cache verified; longer utility protocol frozen | Completed |
+| 16 | Longer runner validated; compact records and reversible checkpoints | Completed |
+| 17 | Integration candidate and financial auditor validated | Integrated in Stage 19 |
+| 18 | Equivalent memory implementation and fresh protocol validated | Fresh resource result published in Stage 21 |
+| 19 | All implementation/pilot PRs integrated into main | Completed |
+| 20 | All 54 longer trials audited and reported | No hierarchy promotion |
+| **21 — latest** | All 384 memory/context cases audited and reported | Faster implementation; resource/context criteria fail |
 
 ## Documentation validation
 

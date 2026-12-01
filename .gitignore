@@ -33,3 +33,6 @@ dashboard/.next/
 
 # Large reproducibility checkpoints: public manifests retain their hashes.
 artifacts/v2/m7-long-utility-*/checkpoints/
+
+# Complete local evidence bundles; manifests and summaries remain in Git.
+.evidence/

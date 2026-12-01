@@ -1,0 +1,17 @@
+{
+  "baseline_commit": "0e3cd3442ccf834b3b59e5d73fdf72df2676f189",
+  "units": "decimal bytes; apparent regular-file sizes; not filesystem allocated blocks",
+  "tracked_files": 1199,
+  "tracked_research_artifacts_bytes": 349975478,
+  "tracked_long_utility_bytes": 212295440,
+  "working_tree_bytes_including_local_untracked_evidence": 1112262945,
+  "worktree_git_pointer_bytes": 108,
+  "shared_git_directory_bytes": 341411362,
+  "clean_clone_source": "local git transport --no-local; independent object store, full branch history; no exchange request",
+  "clean_clone_bytes_including_git": 684019311,
+  "clean_clone_git_bytes": 329528856,
+  "free_disk_bytes_at_measurement": 32736706560,
+  "clean_clone_path": "/tmp/popagent-clean-package-a",
+  "tracked_worktree_bytes_at_measurement": 354491133,
+  "tracked_reference_commit_bytes": 354490455
+}

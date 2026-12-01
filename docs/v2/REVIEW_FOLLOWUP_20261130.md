@@ -1,5 +1,7 @@
 # November 30 progress review: evidence check and execution priorities
 
+**Current ordering:** [reconciled scope decision](SCOPE_DECISION_20261201.md) and [bounded package](WORK_PACKAGE_20261201.md) supersede earlier next-work suggestions. [Evidence index](EVIDENCE.md). Historical results and gate decisions below are preserved.
+
 The supplied review's central conclusion is supported: engineering progress exceeds the evidence for algorithmic or financial superiority. Its numerical M2/M4/M5 summaries agree with the published reports. The qualitative scores are the reviewer's judgments, not measured readiness probabilities. The master roadmap and old promotion decisions remain unchanged.
 
 The slow hierarchy stays a rejected candidate. The faster ablations diagnose a possible schedule bottleneck within those controlled settings; they do not prove a generally superior hierarchy. Competence memory warrants a bounded profiling study: its 2.013× fixed-share CPU ratio is close to one ceiling, but 2.516× discounted CPU also fails. A fresh evaluation must retain end-to-end cost, report timing variability, preserve prediction/learning semantics and address noisy, irrelevant and changing contexts. Separating logging overhead cannot erase the original result. Real-data frozen-expert studies do not establish continual parameter adaptation.
