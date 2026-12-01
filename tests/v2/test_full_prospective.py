@@ -120,3 +120,26 @@ def test_invalid_and_out_of_order_processing_and_partial_journal(tmp_path):
         f.write("{")
     with pytest.raises(ValueError, match="incomplete"):
         log.log.records()
+
+
+def test_late_processing_is_recorded_and_duplicate_target_rejected(tmp_path):
+    s = sample()
+    s["process_start_ms"] = 2 * H + 1
+    s["process_end_ms"] = 2 * H + 2
+    s["now_ms"] = 2 * H + 3
+    log = ReadinessLog(tmp_path / "late", enabled=True, synthetic=True)
+    assert log.slot(**s)
+    assert log.log.records()[0]["record"]["kind"] == "missed_slot"
+    assert any(
+        "late_forecast" in reason
+        for reason in log.log.records()[0]["record"]["reasons"]
+    )
+    s = sample()
+    s["packets"].append(deepcopy(s["packets"][0]))
+    with pytest.raises(ValueError, match="duplicate forecast"):
+        ReadinessLog(tmp_path / "duplicate", enabled=True, synthetic=True).slot(**s)
+    s = sample()
+    s["source_clocks"][0]["permission"] = "x" * 100001
+    with pytest.raises(BufferError, match="cap"):
+        ReadinessLog(tmp_path / "oversized", enabled=True, synthetic=True).slot(**s)
+    assert not (tmp_path / "oversized").exists()

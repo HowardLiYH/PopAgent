@@ -9,7 +9,7 @@ from pathlib import Path
 
 from ..cross_asset.xpr.forward import ForecastLog, DisabledLogger
 from ..cross_asset.xpr.risk import RiskForecast
-from ..provenance import digest
+from ..provenance import digest, canonical
 from .capabilities import ForecastPacket, default_registry
 
 
@@ -30,6 +30,14 @@ class ReadinessLog:
             and Path(self.log.path).stat().st_size > 1000000
         ):
             raise BufferError("readiness fixture journal cap")
+
+    def _append(self, record):
+        # Bound each supplied record as well as the resulting fixture journal.
+        size = len(canonical(record).encode())
+        existing = self.log.path.stat().st_size if self.log.path.exists() else 0
+        if size > 100000 or existing + size + 1000 > 1000000:
+            raise BufferError("readiness fixture journal cap")
+        return self.log.append(record)
 
     def slot(
         self,
@@ -73,11 +81,25 @@ class ReadinessLog:
             else:
                 hashes.add(clock["source_hash"])
         validated = []
+        seen = set()
         for value in packets:
             packet = ForecastPacket(
                 **{**value, "forecast": RiskForecast(**value["forecast"])}
             )
-            f = packet.validate(self.registry, process_end_ms, ["BTCUSDT"], True)
+            key = (
+                packet.capability,
+                packet.forecast.instrument_id,
+                packet.forecast.target,
+                packet.forecast.horizon_ms,
+            )
+            if key in seen:
+                raise ValueError("duplicate forecast target")
+            seen.add(key)
+            try:
+                f = packet.validate(self.registry, process_end_ms, ["BTCUSDT"], True)
+            except ValueError as exc:
+                reasons.append("invalid_or_late_forecast:" + str(exc))
+                continue
             if (
                 f.origin_ms != origin_ms
                 or f.source_hash not in hashes
@@ -94,6 +116,7 @@ class ReadinessLog:
             recorded_ms=now_ms,
             origin_ms=origin_ms,
             packets=validated,
+            supplied_packets_hash=digest(packets),
             source_clocks=source_clocks,
             process_start_ms=process_start_ms,
             process_end_ms=process_end_ms,
@@ -120,7 +143,7 @@ class ReadinessLog:
         rows = self.log.records()
         if rows and now_ms < rows[-1]["record"]["recorded_ms"]:
             raise ValueError("out-of-order arrival")
-        return self.log.append(body)
+        return self._append(body)
 
     def outcome(self, identifier, value, available_ms, now_ms, source_hash):
         self._guard()
@@ -158,4 +181,9 @@ class ReadinessLog:
                 for p in slot["packets"]
             ],
         )
-        return self.log.append(record)
+        if (
+            not any(r["record"]["id"] == record["id"] for r in rows)
+            and now_ms < rows[-1]["record"]["recorded_ms"]
+        ):
+            raise ValueError("out-of-order outcome arrival")
+        return self._append(record)
