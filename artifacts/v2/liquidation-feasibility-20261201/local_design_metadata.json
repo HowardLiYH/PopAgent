@@ -1,0 +1,87 @@
+{
+  "verified_utc": "2026-12-01T04:15:35.340501+00:00",
+  "revision": "6b40203b4363771c26d4b1ecfda7dca92263e3d4",
+  "design_cutoff": "2026-06-30",
+  "files": [
+    {
+      "file": "positions_2025-12-15.parquet",
+      "sha256": "4ebae7fb740d8d9edb4bd0dfea817d1390689a6225c1b0564505ccf610b9c757",
+      "bytes": 8202834,
+      "rows": 198684,
+      "schema": "user: string not null\nmarket: string not null\nsize: double not null\nnotional: double not null\nentry_price: double not null\nliquidation_price: double\nleverage_type: string not null\nleverage: uint32 not null\nfunding_pnl: double not null\naccount_value: double not null\naccount_mode: string not null",
+      "metadata_keys": [],
+      "mode": "local SHA-256 and footer/schema only; no outcome rows loaded"
+    },
+    {
+      "file": "positions_2026-01-01.parquet",
+      "sha256": "aade2739ae077b1a8030c88bb47f7c16511b702a08bd705fc697cc95170327a2",
+      "bytes": 8455312,
+      "rows": 202493,
+      "schema": "user: string not null\nmarket: string not null\nsize: double not null\nnotional: double not null\nentry_price: double not null\nliquidation_price: double\nleverage_type: string not null\nleverage: uint32 not null\nfunding_pnl: double not null\naccount_value: double not null\naccount_mode: string not null",
+      "metadata_keys": [],
+      "mode": "local SHA-256 and footer/schema only; no outcome rows loaded"
+    },
+    {
+      "file": "positions_2026-02-01.parquet",
+      "sha256": "d15270f53b4ed8c86009cb31a9789404543b4da66b0bb172325b9f5f000dc5f5",
+      "bytes": 8225913,
+      "rows": 198295,
+      "schema": "user: string not null\nmarket: string not null\nsize: double not null\nnotional: double not null\nentry_price: double not null\nliquidation_price: double\nleverage_type: string not null\nleverage: uint32 not null\nfunding_pnl: double not null\naccount_value: double not null\naccount_mode: string not null",
+      "metadata_keys": [],
+      "mode": "local SHA-256 and footer/schema only; no outcome rows loaded"
+    },
+    {
+      "file": "positions_2026-03-01.parquet",
+      "sha256": "06340b62a51fa97532f7ead21117fb23b3118bae07a04368ba3883f239a1d868",
+      "bytes": 8935416,
+      "rows": 210244,
+      "schema": "user: string not null\nmarket: string not null\nsize: double not null\nnotional: double not null\nentry_price: double not null\nliquidation_price: double\nleverage_type: string not null\nleverage: uint32 not null\nfunding_pnl: double not null\naccount_value: double not null\naccount_mode: string not null",
+      "metadata_keys": [],
+      "mode": "local SHA-256 and footer/schema only; no outcome rows loaded"
+    },
+    {
+      "file": "positions_2026-04-01.parquet",
+      "sha256": "baf6244d47f3369154026b75e10e57ddc65f84dca07705b7828cae9c8e67dca7",
+      "bytes": 10077026,
+      "rows": 235542,
+      "schema": "user: string not null\nmarket: string not null\nsize: double not null\nnotional: double not null\nentry_price: double not null\nliquidation_price: double\nleverage_type: string not null\nleverage: uint32 not null\nfunding_pnl: double not null\naccount_value: double not null\naccount_mode: string not null",
+      "metadata_keys": [],
+      "mode": "local SHA-256 and footer/schema only; no outcome rows loaded"
+    },
+    {
+      "file": "positions_2026-05-01.parquet",
+      "sha256": "b7774f0100cf65b18122e6ab5495358e3dc037f02735f8efbc18f92f61c89443",
+      "bytes": 11482685,
+      "rows": 263255,
+      "schema": "user: string not null\nmarket: string not null\nsize: double not null\nnotional: double not null\nentry_price: double not null\nliquidation_price: double\nleverage_type: string not null\nleverage: uint32 not null\nfunding_pnl: double not null\naccount_value: double not null\naccount_mode: string not null",
+      "metadata_keys": [],
+      "mode": "local SHA-256 and footer/schema only; no outcome rows loaded"
+    },
+    {
+      "file": "positions_2026-06-01.parquet",
+      "sha256": "9506c7192b51c3fe0efb19aaf144246c2553e4001d90f5d48a2d5b337d81cbce",
+      "bytes": 13100931,
+      "rows": 292651,
+      "schema": "user: string not null\nmarket: string not null\nsize: double not null\nnotional: double not null\nentry_price: double not null\nliquidation_price: double\nleverage_type: string not null\nleverage: uint32 not null\nfunding_pnl: double not null\naccount_value: double not null\naccount_mode: string not null",
+      "metadata_keys": [],
+      "mode": "local SHA-256 and footer/schema only; no outcome rows loaded"
+    },
+    {
+      "file": "liquidations_2025-12.parquet",
+      "sha256": "e57cebb596dc1c38fc8b188150df434fc3ee765c2e467d732fb0d7ce96328df8",
+      "bytes": 12606128,
+      "rows": 328719,
+      "schema": "coin: string not null\ndex: string not null\nasset_class: string not null\nbase_symbol: string not null\nquote_symbol: string not null\nprice: decimal128(20, 10) not null\nsize: decimal128(20, 10) not null\nside: string not null\ntimestamp: timestamp[us, tz=UTC] not null\ndirection: string not null\nrealized_pnl: decimal128(20, 10) not null\ntx_hash: string not null\norder_id: uint64 not null\ntrade_id: uint64 not null\nfee: decimal128(20, 10) not null\nfee_token: string not null\naddress: string not null\ncrossed: bool not null\nstart_position: decimal128(20, 10) not null\nclient_order_id: string\nbuilder: string\nbuilder_fee: decimal128(20, 10)\ntwap_id: uint64\nis_liquidation: bool not null\nliquidation_mark_px: decimal128(20, 10) not null\nliquidation_method: string not null",
+      "metadata_keys": [],
+      "mode": "local SHA-256 and footer/schema only; no outcome rows loaded"
+    }
+  ],
+  "local_bytes_hashed": 81086245,
+  "new_dataset_bytes_downloaded": 0,
+  "s3_list_head_get_requests": 0,
+  "free_disk_bytes": 32240812032,
+  "notices": [
+    "Earlier Stage 3 inspected all 13 snapshots and Dec2025/Nov2026 labels; July-Nov2026 is not automatically an untouched new holdout.",
+    "This audit loaded only design-period file footers; no new market outcomes, labels, marks or OI were downloaded."
+  ]
+}

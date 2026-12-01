@@ -33,7 +33,9 @@ The user authorized the reconciled package: A governance first; E existing-exper
 
 Stage 21 evidence is complete: 384 memory cases, exact semantics, 17.14% CPU reduction but resource/context failure; 54 longer portfolio trials, hierarchy 0/8. Main `0e3cd3442ccf834b3b59e5d73fdf72df2676f189` additionally publishes the unchanged forward experiment's 03:03 UTC checkpoint. PRs #4–#9 are merged, no open PRs at reconciliation. Baseline 129 V2 and 44 pilot tests pass. Migration's initial live-export immutability failure is corrected with append-only integrity checks (24 tests pass); the known legacy transfer-frequency failure remains separate.
 
-**Named blockers:** liquidation economic/availability timestamps and mark/OI labels; no requester-pays authorization; MPP planning precision not yet established; untouched financial holdout locked; independent human replication open. Existing source locks, 5,000-row HL gate, calendar and separate authorized operations remain unchanged.
+**Named blockers:** liquidation economic/availability timestamps and mark/OI labels; no requester-pays authorization; MPP primary stopped as underpowered on its frozen design check; untouched financial holdout locked; independent human replication open. Existing source locks, 5,000-row HL gate, calendar and separate authorized operations remain unchanged.
+
+**Bounded-package update (December 1 UTC):** A/E/C merged in PRs #10–#12. C's primary was not run because its planning gate failed. B−1 now documents the free-source timing/version/mark-data stop and a conditional acquisition plan; no paid request, financial holdout or new pilot activation. [Package checklist](WORK_PACKAGE_20261201.md) tracks publication and remaining D/F0; the master stays **66/126**.
 
 ### Delivery history (not a production-readiness percentage)
 

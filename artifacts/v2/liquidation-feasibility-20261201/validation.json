@@ -1,0 +1,39 @@
+{
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "0aa011fcdb441535fb23e5c157d15ab4abcdb7851f49b516620164632c99a455",
+      "local_links_checked": 19
+    },
+    {
+      "path": "docs/v2/RESERVOIR_ACQUISITION_PLAN.md",
+      "sha256": "707c5533664a39716501d38a075693217eca521c63857a872872bd6ab603a99b",
+      "local_links_checked": 5
+    },
+    {
+      "path": "docs/v2/L_LIQUIDATION_FEASIBILITY_FULL.md",
+      "sha256": "f3f3122920706126f96fe69bfe8d46e24df50d123a607aea5d6bc8d7c9faeec6",
+      "local_links_checked": 1
+    },
+    {
+      "path": "docs/v2/WORK_PACKAGE_20261201.md",
+      "sha256": "d44985ece6082c594e6820b16c38713a1a9aec090289b257e76498daf36a718a",
+      "local_links_checked": 5
+    },
+    {
+      "path": "docs/v2/EVIDENCE.md",
+      "sha256": "733f1afa2c6a4452fa3b0e8b7c82d0f421f5aaac963eb07eb38a5d7f096db56c",
+      "local_links_checked": 23
+    },
+    {
+      "path": "docs/v2/PROGRESS.md",
+      "sha256": "940f5e9f636013bd000d5ddecd81de014b031b8366f62bd76ab9e5e8ee3b74ad",
+      "local_links_checked": 89
+    }
+  ],
+  "protected_original_files_unchanged": 964,
+  "canonical_tasks": 126,
+  "canonical_complete": 66,
+  "new_source_tests_required": false,
+  "scope": "Documentation/local evidence verification only; no new efficacy test, market API, paid request, collector or holdout read"
+}
