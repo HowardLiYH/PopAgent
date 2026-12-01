@@ -5,14 +5,14 @@ The owner authorized the free historical fee, execution-rule and liquidity audit
 - [x] RA0: freeze the starting inventory, audit definitions, exact bounded source manifest and roadmap disposition procedure.
 - [x] RA1: check primary fee/rule/history sources and free catalog availability; distinguish dated facts, current settings, unknown intervals and assumptions.
 - [x] RA2: implement/test source-aware rule diagnostics and audit every frozen 2025 case against available liquidity evidence; preserve original results.
-- [ ] RA3: complete further eligible fixed-model/free roadmap engineering: full readiness inventory, read-only collector/capacity evidence, and miniature serial/parallel comparison if its frozen scope fits available resources. Do not enable workers or learning merely to check a box.
+- [x] RA3: complete further eligible fixed-model/free roadmap engineering: full readiness inventory, read-only collector/capacity evidence, and miniature serial/parallel comparison if its frozen scope fits available resources. Do not enable workers or learning merely to check a box.
 - [ ] RA4: verify all completed acceptance evidence, reconcile every remaining canonical task, archive/restore, publish and merge. Continue independent feasible work until all remaining items have a concrete external/evidence/constraint dependency.
 
 ## Scope, ordering and limits
 
 Start at main ca0cb82,283 tests,74/126 tasks. All previously tracked source, model/config and result files are protected except the six live status/register files. [Protected inventory](../../artifacts/v2/ra0-scope-001/protected.json). New implementation is additive; old studies and failed candidates remain unchanged. No refit, threshold/feature search, new efficacy claim or reserved outcome opening. The instruction to finish does not certify profitability or authorize tuning around failed research gates.
 
-[Envelope](../../configs/v2/ra_envelope.json):$0;7 exact metadata/catalog requests,5 MB received market bytes;150 MB complete new evidence including archives/restores;6 GB free reserve;45 minutes per execution phase. Primary documentation is recorded separately. No account/credentials, paid/requester-pays access, provider messages, collector changes, service installation, schedules or live/test orders. Access denial or resource limits stop the affected branch; independent permitted work continues. Preserve all failures and existing files.
+[Envelope](../../configs/v2/ra_envelope.json):$0;7 exact metadata/catalog requests,5 MB received market bytes;150 MB complete new evidence including archives/restores;3 GB free reserve (owner-approved December1; original6GB stop retained in earlier receipts);45 minutes per execution phase. Primary documentation is recorded separately. No account/credentials, paid/requester-pays access, provider messages, collector changes, service installation, schedules or live/test orders. Access denial or resource limits stop the affected branch; independent permitted work continues. Preserve all failures and existing files.
 
 [Source manifest](../../configs/v2/ra_source_manifest.json) is committed before payload:one current exchangeInfo snapshot and six small free archive catalogs. Current metadata is explicitly not historical evidence. Catalogs check BTC/ETH/SOL 2025 bookTicker and a fixed January2 aggregate-trade sample's existence/size, without acquiring bulky trade payloads. Existing hourly native archives and frozen fills supply the bounded liquidity audit. Any justified further acquisition must first get its own exact committed manifest within the owner's free scope, not silently reuse old closed batches.
 
@@ -27,3 +27,7 @@ The first concrete deliverable is a fee/rule timeline with provenance and uncert
 RA1 [source audit](FREE_EXECUTION_SOURCE_AUDIT.md) complete:7requests/1,195,609bytes/$0,286tests; no2025bookTicker and no full historical rule/fee ledger. SOL postponement retained. RA2diagnostics and further roadmap work continue.
 
 RA3a: D05/D06/S00 validated with [actual read-only measurements](FREE_CAPACITY_READINESS.md). S10 corrected benchmark and final archive remain pending unchanged6GB free reserve; no resource limit lowered or evidence deleted.77/126,49unchecked.
+
+The owner explicitly approved the3GB reserve and unchanged150MB total new-evidence cap for finishing the runtime comparison and final archive on December1. The corrected workload, models, scientific thresholds and no-operation constraints remain unchanged. Earlier disk-stop receipts are historical; this is the active resource envelope.
+
+RA3b completed: [exact serial/parallel comparison](FIXED_MODEL_RUNTIME_RESULTS.md),S10validated;78/126,48unchecked. All models fixed; serial deployment retained. RA4 archive/restore is the remaining package stage.

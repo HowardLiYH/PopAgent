@@ -1,5 +1,7 @@
 # V2.2 acceptance gates and research decisions
 
+**RA3b:** [Fixed-model runtime comparison](FIXED_MODEL_RUNTIME_RESULTS.md) completes S10;78/126. Exact deterministic outputs, all frozen latency checks pass; no worker deployment, model change or scientific promotion.
+
 **RA3a:** [Readiness/collector measurements](FREE_CAPACITY_READINESS.md) validate D05/D06/S00;77/126. [49 remaining conditions](RA_REMAINING_TASKS.md). Corrected S10 run and final archive wait on unchanged6GB resource guard. No scientific/operational promotion.
 
 **RA2 complete:** [All-case execution audit](FROZEN_EXECUTION_AUDIT_RESULTS.md):12,946 orders, exact fee/inventory reconciliation; material minimum-size/step scenario gaps. Prior-hour volume is small but spread/impact unverified. No model changes or trading promotion; RA3 engineering continues.

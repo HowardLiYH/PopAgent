@@ -1,0 +1,1 @@
+Fixed synthetic engineering workload using unchanged archived research model parameters. No new market data, fitting or trading; no profitability inference. Public summaries/hashes only; full deterministic outputs stay in the local final archive.

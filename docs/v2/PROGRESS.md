@@ -1,5 +1,7 @@
 # V2.2 task progress
 
+**RA3 complete:** [Fixed-model runtime comparison](FIXED_MODEL_RUNTIME_RESULTS.md); S10 validated,78/126 complete,48unchecked. Approved3GB reserve/150MB evidence cap; final archive/restore next.
+
 **RA3a checkpoint:** D05/D06/S00 complete;77/126 validated,49 unchecked. [Readiness and capacity](FREE_CAPACITY_READINESS.md). S10 corrected benchmark and final archive await the unchanged6GB resource guard; no model/operation change.
 
 **RA2 complete:** [All-case execution audit](FROZEN_EXECUTION_AUDIT_RESULTS.md):12,946 orders, exact fee/inventory reconciliation; material minimum-size/step scenario gaps. Prior-hour volume is small but spread/impact unverified. No model changes or trading promotion; RA3 engineering continues.
@@ -681,9 +683,9 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Structured runtime/cost/latency/backlog/recovery metrics exist; actual feed gaps/lag/fill discrepancy and operational incident owner unresolved.
   - **Next:** Structured runtime/cost/latency/backlog/recovery metrics exist; actual feed gaps/lag/fill discrepancy and operational incident owner unresolved.
 
-- [ ] <a id="s10"></a> **S10** — `IN_PROGRESS` — Run miniature C1 benchmark with eligible four-expert workload and then joint three-asset portfolio once G7 passes.
-  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Frozen one/three-asset five-implementation serial workloads pass; no serial/parallel equivalence or operational worker workload, so full C1 remains partial.
-  - **Next:** Frozen one/three-asset five-implementation serial workloads pass; no serial/parallel equivalence or operational worker workload, so full C1 remains partial.
+- [x] <a id="s10"></a> **S10** — `VALIDATED` — Run miniature C1 benchmark with eligible four-expert workload and then joint three-asset portfolio once G7 passes.
+  - **Evidence / decision:** [RA3b fixed-model comparison](FIXED_MODEL_RUNTIME_RESULTS.md). All four30-clock one/three-asset serial/two-process cells match forecast and restored checkpoint hashes exactly; full-cycle p99<=0.211s. Zero fits; no deployment.
+  - **Next:** Retain serial operation; no speed-up justifies production workers. Higher capacity and scientific gates remain separate.
 
 - [ ] <a id="s11"></a> **S11** — `DEFERRED` — Introduce bounded local process workers only if profiling justifies; separate training and inference budgets, cache features by snapshot ID and pin model versions.
   - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). No measured bottleneck warrants workers; timeout/caching controls become relevant only after justified scope, not automatic process expansion.
