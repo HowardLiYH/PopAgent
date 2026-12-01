@@ -1,0 +1,17 @@
+{
+  "candidate": "absolute24h native taker imbalance for next-day risk",
+  "disposition": "inconclusive effect; candidate closed this cycle",
+  "enabled_for_research_policy": false,
+  "promotion": false,
+  "reason": "Small improvements but all four primary14-day intervals cross zero; no established complementary information. No learning expansion.",
+  "scalar_Q_max_error": 3.3306690738754696e-16,
+  "strict_chronology": true,
+  "static_control_max_forecast_error": 3.937822290467352e-16,
+  "v2_tests": 235,
+  "new_tests": 2,
+  "C3_market_requests": 12,
+  "C3_received_bytes": 989494,
+  "total_market_requests": 188,
+  "total_received_bytes": 75189197,
+  "external_usd": 0
+}

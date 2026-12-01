@@ -18,7 +18,8 @@ implementation deferred. **66/126 master tasks are validated.** No candidate is 
 C0 reconciled all 60 remaining canonical tasks and froze the free-data envelope.
 C1 acquired actual options data and completed a [frozen comparison](docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md):
 98 dates, no incremental risk information; tested candidate disabled. [Settlement clarification](docs/v2/FULL_SETTLEMENT_READINESS.md) preserves exact-data blockers.
-Cached flow-risk comparison and modular offline integration are next.
+[C3 flow-risk comparison](docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md) is inconclusive across365 dates;
+no learning expansion. C4 modular offline integration and recovery are next.
 [Task crosswalk](docs/v2/task_crosswalk.json). No schedules, orders or holdout opening.
 
 **Completed baseline: [XP-R bounded offline integration](docs/v2/XPR_CHECKPOINT.md).**

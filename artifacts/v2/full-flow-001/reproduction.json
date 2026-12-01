@@ -1,0 +1,13 @@
+{
+  "exact_full_files": [
+    "panel.parquet",
+    "all_predictions.parquet",
+    "predictions.parquet",
+    "fits.jsonl",
+    "sources.json",
+    "exclusions.json"
+  ],
+  "score_tables_identical": true,
+  "purpose": "engineering repeat only; nochanged protocol/search",
+  "repeat_seconds": 27.24669487500796
+}
