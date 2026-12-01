@@ -1,0 +1,61 @@
+{
+  "version": "xpr-replay-source-001",
+  "frozen_before_portfolio_scores": "2026-12-01T15:57:45.670847+00:00",
+  "coverage_sha256": "bd3cbeec87f8699175910b43e4a18c3ebe582fc7854ad76c9ac4d09de24e8006",
+  "eligibility_rule": "each asset uses maximal complete suffix after its last missing nominal settlement day; no zero imputation, no book reset; other assets retain full frozen window",
+  "sample_modes": [
+    [
+      "cross",
+      "native_trade_proxy"
+    ],
+    [
+      "crypto2025",
+      "native_trade_proxy"
+    ],
+    [
+      "crypto2025",
+      "verified_funding_trade_valuation"
+    ]
+  ],
+  "runs_per_sample_mode": 13,
+  "policies": [
+    "P1_R0",
+    "P1_R1",
+    "P1_R2",
+    "P2_R0",
+    "P2_R1",
+    "P2_R2"
+  ],
+  "cost_multipliers": [
+    1,
+    2
+  ],
+  "cash_once_per_sample_mode": true,
+  "last_valuation": "at final target boundary Nov1/Jan1 using publication+5min; settlement effective times strictly before boundary; terminal inventory remains marked, no invented terminal liquidation",
+  "full_13_cross_entire_window": "blocked by four missing Jun24 04:00 rate records",
+  "eligibility_start_ms": {
+    "cross": {
+      "BTCUSDT": 1775520000000,
+      "ETHUSDT": 1775520000000,
+      "SOLUSDT": 1775520000000,
+      "XAUUSDT": 1782345600000,
+      "XAGUSDT": 1782345600000,
+      "NVDAUSDT": 1775520000000,
+      "SPYUSDT": 1775520000000,
+      "QQQUSDT": 1775520000000,
+      "AAPLUSDT": 1775520000000,
+      "TSMUSDT": 1775520000000,
+      "TSLAUSDT": 1775520000000,
+      "CLUSDT": 1782345600000,
+      "BZUSDT": 1782345600000
+    },
+    "crypto2025": {
+      "BTCUSDT": 1735689600000,
+      "ETHUSDT": 1735689600000,
+      "SOLUSDT": 1735689600000
+    }
+  },
+  "funding_failure": "fail affected exposed run; never impute zero; zero-position records still retain audit identity",
+  "snapshot_risk": "proposals strictly before any t+1h open lookup; costs cannot influence forecast or direction",
+  "base_and_doubled": "all rows retained; fixed-intent arithmetic sensitivities separate from adaptive sizing runs"
+}

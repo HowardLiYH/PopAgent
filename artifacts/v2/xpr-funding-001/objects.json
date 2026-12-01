@@ -1,0 +1,954 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-01.json",
+    "sha256": "939e39e7aed84e9a0cb2f9141b566c3eb97bf25d20d1d1dd1b8adaaafee95d40",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-02.json",
+    "sha256": "adb58ae9c1071537be9ec89fa1cd705a6ac1885d46c72494888bfd1476073c7b",
+    "rows": 84,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-03.json",
+    "sha256": "d1a747af415d32299786646187a72cc2d84c9f17260a4eabcc908735dbdd7d48",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-04.json",
+    "sha256": "b08adfd4a0d110b417ce7d46a2a2d0c6e957b55457a1e5e20a64bb39d2cfe566",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-05.json",
+    "sha256": "d62ef21e376cfb1f3c42d832d4bc3ab43697fc01947c62c531751e4f73844ad0",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-06.json",
+    "sha256": "775f408b7470a8297e743ab52c805d0c083edf46d731559d77a9cd282376cb83",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-07.json",
+    "sha256": "25da2bf84f21dd86f1061246cd659ac24684afabdc826369c3836c4402f913f6",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-08.json",
+    "sha256": "f711f82a5909fe07efa268e53af2e7ab4a9627d5f77610e10d656f519f4072f8",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-09.json",
+    "sha256": "92b309d2b78272716f6e9d9c0a3aa66c959f6767728f89d2bc134c631beebed3",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-10.json",
+    "sha256": "ab0eb68b9b97b76cd4d1b618e5f79ac7f76ef1a967b36ca21c9bbab1132020a2",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-11.json",
+    "sha256": "cfa2938dd6735fbd50d2352969e459d66bce6ee1453b863c9c2b33475f6a29e9",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-12.json",
+    "sha256": "d5c68e546fbc447801e307037d2fdfd83ef61962a3fd3c0ccce7349299433318",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-01.json",
+    "sha256": "b1d4720d5f61914e4af2bf94a7513e44f5caa738676fe42b08fe90aa72d7f458",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-02.json",
+    "sha256": "a96b2bdefa1bee32cbd46f5fd27fe599507dc5676ba419001777e2320bbc30bf",
+    "rows": 84,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-03.json",
+    "sha256": "dbf1370b45191de436331348e9a59e3c5df9a2b2165d3ec719b012bef295a506",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-04.json",
+    "sha256": "fb8c088cd10cbbfcaaa2a5ea83d5418168960d26f1fbb02699be121ebc60a557",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-05.json",
+    "sha256": "0b8545aae019a0a270315aea6d3bb0e5587a9871695796d50a5c2b298d2f5256",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-06.json",
+    "sha256": "2ee0a2458df53a24cfdeb720d17a9a6e1706b30998c2b12cc1685ca9de87a61a",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-07.json",
+    "sha256": "57c307180be139742f2f1cd155bcba0c78d5f8cff8eeccdc3d7df69e7312bdeb",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-08.json",
+    "sha256": "350de41fc3f74325af5e27b2ef8ca5e4807f4f22494da23a667ba83cbfeaf23c",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-09.json",
+    "sha256": "83bbc90ad0d62616ae382517280129052af323878cf7410f6bb9d8f9f9b101c5",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-10.json",
+    "sha256": "a4c6b94fc145793206a260d9a79ffe548380d5e25505e1e2bb19ae8266b85d68",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-01.json",
+    "sha256": "e69dc99075e7c4d1e4289971d1420af5b919e9b440524d93ba0351ff9e215d7f",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-02.json",
+    "sha256": "09f9176d0ea7d7eb4b4384c53d03842de69d50e78801fe4df01cf2b389be0e17",
+    "rows": 84,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-03.json",
+    "sha256": "983105e9b41edecb1c21134cc6d807484715e0469d55203840ed3587ed8438c0",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-04.json",
+    "sha256": "6cfa587ecb1fe366216a5123bc6229cf633ffb5aa116e4c65bc6974496df5af6",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-05.json",
+    "sha256": "ea57dcc09f1488675f31308ce9abdde25550b2d50fb9d4e6c350503a8504841f",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-06.json",
+    "sha256": "395cc1e58aaa04e3b52b9855e992fa129bf0f65c3600f2ccb0bec856e791afe3",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-07.json",
+    "sha256": "8c0b29f417fd518591732d8771509f3f3f427675b8166ef42cfe8f6c5fbea1cc",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-08.json",
+    "sha256": "34bbcb32e6e24a079b7d2cf08d31536ac1617de9463d2d0ae45a0032e0cdfc79",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-09.json",
+    "sha256": "789caec61094491e3515df523f7adb41ece2d278f06218b15806029d63888114",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-10.json",
+    "sha256": "6199f72b0149155c62260cbc2184e5943e320c479df6aaf59a2143b93d59cb5b",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-11.json",
+    "sha256": "c6b049f5924ada11c4d737d1411e445eb402855d064bb38c12a3e0d9265cf153",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-12.json",
+    "sha256": "13ed5c4fbc2163005cf0bda04bea0fcdec68da4fcd4cabd4c8e58b1bbd5ffd08",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-01.json",
+    "sha256": "78e59e2a86d4ba80ea1c3ac9e3ea22df595097a274377c56c21306429c5aaf33",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-02.json",
+    "sha256": "98fb303db7c5db4140e4d1c03d52c958c13afb04b08fd775d8e98c6b6c5b0f3e",
+    "rows": 84,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-03.json",
+    "sha256": "88ed23a61773a3f07939830da55e458c44303687336fbeb9ed4db0bdbadea3fe",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-04.json",
+    "sha256": "6d580eef444d53499035a6d193689ddcabeb313a423f82a64627de3284d3270e",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-05.json",
+    "sha256": "d88aa2983c51c7c0204dbd7585d0601feb6289de2c6b81e3100280afaf143184",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-06.json",
+    "sha256": "fef4061f73946666695290fdfd9ec9e57e40edc721c87dbf0b4ecb89cfe8b61c",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-07.json",
+    "sha256": "2ed631d69475f30758dc85f86cd1294d9054bc03e72b83f33988eb1a3ea0f6f9",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-08.json",
+    "sha256": "60ac0335b077aca56570181e13f1a5d2f749c4fd42fb6f9b2df9b246d89b3df9",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-09.json",
+    "sha256": "f4bb8f3c77a7d4b4e32be02ff984231f55dd1661997ffbf2ef7a9234f57d755c",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-10.json",
+    "sha256": "c083aea86fdeba5110706feae0b29bd040c33b1f82e009fb2a9338eb679a8948",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-01.json",
+    "sha256": "aa9472f194e28e989acbf2726cc5b8f28a758868468019095eeef261e7b6d7f3",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-02.json",
+    "sha256": "249c039e5739f5440841828fed9cc15b0c467b9ebce78939f82c66cbc8f716e3",
+    "rows": 84,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-03.json",
+    "sha256": "3461bb9b1e656feec43174f6a7e321cd1f2e3bec264e85fb22f9054339945b27",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-04.json",
+    "sha256": "aaa75c0b83d3beacf5b9f1b7d7ad558950f4de9c703fa9639f91f0f7ea47b013",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-05.json",
+    "sha256": "d17bdcc07e4aa54b32b16d8263e354f3e602f82ef7fe1eab4deb8e779f4cd03e",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-06.json",
+    "sha256": "5f2b196ff9528dd0aff018dd4be3e36854106bc5d5fabf99ea0343f23f264d49",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-07.json",
+    "sha256": "fdb2d6831988bd5544889863fe16ff3495c4f57f48bc2ad3f253ea002ba89dd7",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-08.json",
+    "sha256": "7db7b29032f1870c6d9944bc884fa2103ad32934cb511bd6f5536fe896ffe1b8",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-09.json",
+    "sha256": "323bbd6c8ece1886cf4cb4880a373859f9ee9869777761c7f5cc444bd547a9ca",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-10.json",
+    "sha256": "a00d0883d08171fe36caf5cce072cb768ed21e93f66586d00e2e11393b2561a1",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-11.json",
+    "sha256": "088adbd9cbe237373faebccc58694cf9a1d16b65a2223d034379ea0a94a04433",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-12.json",
+    "sha256": "60ce57e9ae4637ace1feb664f1a7f19a1de1ba6dcff243b8f8f09b2deb027125",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-01.json",
+    "sha256": "eedc27341f036c06c73edb956f49a1390dc7e3bac66e2a234014107c5f9e230a",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-02.json",
+    "sha256": "267efd8d65c1dbf1859177596913703c4ab4369302c24f9484bfcb7aa33260aa",
+    "rows": 84,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-03.json",
+    "sha256": "957382ff269510d29988522e13850ab51a60b1c0f837e927517aacb258c95e13",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-04.json",
+    "sha256": "a74d6a4af151fa04f2652f8c747c028044ea9b8ead60db612a79c764ad8a09ab",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-05.json",
+    "sha256": "8e9f01df87f5df0ca49dc5502e433097a6fcffbed3a686ea35a30a18b9fe0141",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-06.json",
+    "sha256": "fa19362d028dff66266e8673cb2a0598c744ae5b7d6ff31d3933420d42824a5c",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-07.json",
+    "sha256": "8c05d58ba63733cb4f34ba237da4969612ed10135bcda0d97f170f08b02681d8",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-08.json",
+    "sha256": "d1ef44db6dd3e9301582553e3cf50e43a6c567166d2739174d4b1b71863a87b9",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-09.json",
+    "sha256": "3c18d7cb976b72d93c1c978e24f11867745da2d9fbb33e61ef85c95f352a7512",
+    "rows": 90,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-10.json",
+    "sha256": "a0224efce9230aa4cc2992498a4eecc4ebe91e78cd46c70c3d12440e1d32b5c3",
+    "rows": 93,
+    "kind": "existing_API_receipt"
+  },
+  {
+    "symbol": "XAUUSDT",
+    "path": ".evidence/xc-20261201/market/XAUUSDT_fundingRate.body",
+    "sha256": "d445025c0749d0428afc07c1f8251c5c66da65ec53cc2f982fa79b82ca2ffc5c",
+    "rows": 180,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "XAGUSDT",
+    "path": ".evidence/xc-20261201/market/XAGUSDT_fundingRate.body",
+    "sha256": "0942591614195343872ad921ff2c163b416f5429774e10233be025be40256558",
+    "rows": 180,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "NVDAUSDT",
+    "path": ".evidence/xc-20261201/market/NVDAUSDT_fundingRate.body",
+    "sha256": "1b328cd097923f9cd1051aed71e938261ee1158289f62e213f2c93109b247ba2",
+    "rows": 95,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "SPYUSDT",
+    "path": ".evidence/xc-20261201/market/SPYUSDT_fundingRate.body",
+    "sha256": "bee729f942eb412ee6f7c3f2908b37dc11b42622310162d71dcae6059f417b2c",
+    "rows": 95,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "XAUUSDT",
+    "path": ".evidence/xpr-funding-001/XAUUSDT-fundingRate-2026-04.zip",
+    "sha256": "5de19d9e92015cb56d0d1f54435a5c8dbc0232c6e28d31ca9941bbc2a7be9c44",
+    "rows": 180,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "XAUUSDT",
+    "path": ".evidence/xpr-funding-001/XAUUSDT-fundingRate-2026-05.zip",
+    "sha256": "2522e1c74286e7248ca09d428531ef7ea76e13e5df3a2d1188be6d87fc18526d",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "XAUUSDT",
+    "path": ".evidence/xpr-funding-001/XAUUSDT-fundingRate-2026-06.zip",
+    "sha256": "29467081b6ab8c784fd8da6dd775958af61b27a093c877c1f8ccb765061b5b14",
+    "rows": 179,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "XAUUSDT",
+    "path": ".evidence/xpr-funding-001/XAUUSDT-fundingRate-2026-07.zip",
+    "sha256": "f7ca02a0919b146ff64a8ae0d1337b83f4f0560cd8ddcbcbed4bf291f449a0e5",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "XAUUSDT",
+    "path": ".evidence/xpr-funding-001/XAUUSDT-fundingRate-2026-08.zip",
+    "sha256": "dd267d6081d7cbafce8672fd9cfe476aac79203e607f755ab2486f0fd121bece",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "XAUUSDT",
+    "path": ".evidence/xpr-funding-001/XAUUSDT-fundingRate-2026-10.zip",
+    "sha256": "c5481228451ff43cd9dc746fe920f5d437e33c8ab020d8cff79dc4cc512549cd",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "XAGUSDT",
+    "path": ".evidence/xpr-funding-001/XAGUSDT-fundingRate-2026-04.zip",
+    "sha256": "0057abec75d2e9bd0963da76c48f6b0b1d0a6e22b2417d527ebfc1a55f4dff14",
+    "rows": 180,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "XAGUSDT",
+    "path": ".evidence/xpr-funding-001/XAGUSDT-fundingRate-2026-05.zip",
+    "sha256": "9f86b2aa5fc22ec7a29de3cef1aec1bf153b81e4410f0ca13dbf11ab54f5a12e",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "XAGUSDT",
+    "path": ".evidence/xpr-funding-001/XAGUSDT-fundingRate-2026-06.zip",
+    "sha256": "1484c82dfc3a3de5a2d6ec5319061548aafbba4d929b4b921a20a38c20dedc0f",
+    "rows": 179,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "XAGUSDT",
+    "path": ".evidence/xpr-funding-001/XAGUSDT-fundingRate-2026-07.zip",
+    "sha256": "c23168219df82d32f72244138b590c487c4f9249eb4970f578d9f0fd97b4279a",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "XAGUSDT",
+    "path": ".evidence/xpr-funding-001/XAGUSDT-fundingRate-2026-08.zip",
+    "sha256": "2ce1148001797403d44285c461bbb58ed23e13234ba286072c893e300806ecb5",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "XAGUSDT",
+    "path": ".evidence/xpr-funding-001/XAGUSDT-fundingRate-2026-10.zip",
+    "sha256": "0ec21625169eea24c5f00818ec3d348fed9673896245ee08fa6c4befbc760e2c",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "NVDAUSDT",
+    "path": ".evidence/xpr-funding-001/NVDAUSDT-fundingRate-2026-04.zip",
+    "sha256": "4b0a4505807be258c2feea1cd3c286d7bd134713094959a55ee0a9d14fcb107a",
+    "rows": 90,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "NVDAUSDT",
+    "path": ".evidence/xpr-funding-001/NVDAUSDT-fundingRate-2026-05.zip",
+    "sha256": "4fb8db195400bae0a2dd62b366c7c856e548231971df38861654bd9931e9d2df",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "NVDAUSDT",
+    "path": ".evidence/xpr-funding-001/NVDAUSDT-fundingRate-2026-06.zip",
+    "sha256": "f777d98b896d8915a85d993215c6421a59999ccf4d7312d3751b97a4550a3074",
+    "rows": 99,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "NVDAUSDT",
+    "path": ".evidence/xpr-funding-001/NVDAUSDT-fundingRate-2026-07.zip",
+    "sha256": "d4436682a45b3db9db7e265ba6f33d292508aa63f01fe9d1d899419c581ff356",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "NVDAUSDT",
+    "path": ".evidence/xpr-funding-001/NVDAUSDT-fundingRate-2026-08.zip",
+    "sha256": "9083f3b17a7301e9864bc147c7e3301636ee59b350f71d2c433d82ff0f5da697",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "NVDAUSDT",
+    "path": ".evidence/xpr-funding-001/NVDAUSDT-fundingRate-2026-10.zip",
+    "sha256": "64c6fe60a4c6bad3c0548fea7b0a36f6546cd98e6079ff67c1ee1ec5bdaa21c3",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "SPYUSDT",
+    "path": ".evidence/xpr-funding-001/SPYUSDT-fundingRate-2026-04.zip",
+    "sha256": "601c4d6841721721db98c90e3bf5b2b34c73dc26ec4df3777ddfa2ae2508af22",
+    "rows": 83,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "SPYUSDT",
+    "path": ".evidence/xpr-funding-001/SPYUSDT-fundingRate-2026-05.zip",
+    "sha256": "e308e50988498d2a342b38a0d1949ebae241a67bdd63f5427c1e01af00c2e071",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "SPYUSDT",
+    "path": ".evidence/xpr-funding-001/SPYUSDT-fundingRate-2026-06.zip",
+    "sha256": "eaf79cc15335d1f599aa2ece6769c41e908b250f02d1288ac12068fc1ec2ce7e",
+    "rows": 99,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "SPYUSDT",
+    "path": ".evidence/xpr-funding-001/SPYUSDT-fundingRate-2026-07.zip",
+    "sha256": "0da66d6ec13c7d4ea324bb92222fbee1b56ec3687a48717e15460a4afffdb7e7",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "SPYUSDT",
+    "path": ".evidence/xpr-funding-001/SPYUSDT-fundingRate-2026-08.zip",
+    "sha256": "8144eb56f92af88dd3b7cede2d654d161cbce94284f73862ce8e73498d3a3983",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "SPYUSDT",
+    "path": ".evidence/xpr-funding-001/SPYUSDT-fundingRate-2026-10.zip",
+    "sha256": "f20a37dc65d0ce4f79919f703a2fd2d3396363881430395a41fa56064b67b449",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "QQQUSDT",
+    "path": ".evidence/xpr-funding-001/QQQUSDT-fundingRate-2026-04.zip",
+    "sha256": "3a48111b7549ac1729ef1457b7cc3f0d7a2a19bfb5834d6ef397f7b26d3c8608",
+    "rows": 83,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "QQQUSDT",
+    "path": ".evidence/xpr-funding-001/QQQUSDT-fundingRate-2026-05.zip",
+    "sha256": "73d10677888ebec6aea846459a49773d03f0d16508ee84a886598591853ab64e",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "QQQUSDT",
+    "path": ".evidence/xpr-funding-001/QQQUSDT-fundingRate-2026-06.zip",
+    "sha256": "0f2190b888bec93fd61de77b015d9999130c85323f9d6ca9454247cb46b9f57f",
+    "rows": 99,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "QQQUSDT",
+    "path": ".evidence/xpr-funding-001/QQQUSDT-fundingRate-2026-07.zip",
+    "sha256": "9fd00dd63ccddbd855acd4d6c20b98bbe63b35126f2ba024955c1cebe64ae847",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "QQQUSDT",
+    "path": ".evidence/xpr-funding-001/QQQUSDT-fundingRate-2026-08.zip",
+    "sha256": "e6fa8877dc4d88eb227cb990d1dddd75afb274ae1773c0ea8f98f94ce252a5ed",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "QQQUSDT",
+    "path": ".evidence/xpr-funding-001/QQQUSDT-fundingRate-2026-09.zip",
+    "sha256": "75df5f0dc1544c108d6b9375521a52caa55e9b4a537b7ad2b93825ecd445c0a1",
+    "rows": 95,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "QQQUSDT",
+    "path": ".evidence/xpr-funding-001/QQQUSDT-fundingRate-2026-10.zip",
+    "sha256": "39c54b6c964466b3a4d4682766da07823bb0a8066763f374b401e913f6f0ecee",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "AAPLUSDT",
+    "path": ".evidence/xpr-funding-001/AAPLUSDT-fundingRate-2026-04.zip",
+    "sha256": "2652ef916c3ecf7ad95d11e2fdfd605bb5f46c4305870fc5616d3aa8d2a34da3",
+    "rows": 83,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "AAPLUSDT",
+    "path": ".evidence/xpr-funding-001/AAPLUSDT-fundingRate-2026-05.zip",
+    "sha256": "5b4307e24a204ce9b1441ad68fdd12715bfb9727d0e802c477f938bc0642d935",
+    "rows": 115,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "AAPLUSDT",
+    "path": ".evidence/xpr-funding-001/AAPLUSDT-fundingRate-2026-06.zip",
+    "sha256": "f8b0aa56aee909916d121ef16cc7c840596c6dff946a70dda35c3d1a8e13fe48",
+    "rows": 90,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "AAPLUSDT",
+    "path": ".evidence/xpr-funding-001/AAPLUSDT-fundingRate-2026-07.zip",
+    "sha256": "20512eb9f8153994af16d190810bd150a68add203f337f0d94fc3ad8f9a88087",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "AAPLUSDT",
+    "path": ".evidence/xpr-funding-001/AAPLUSDT-fundingRate-2026-08.zip",
+    "sha256": "742a3e62d76f07177941fc0e16042eeb50ab570cb486e789f57eaecb05fa7c27",
+    "rows": 98,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "AAPLUSDT",
+    "path": ".evidence/xpr-funding-001/AAPLUSDT-fundingRate-2026-09.zip",
+    "sha256": "0bc351d6f7cc79ef0ff7dd8a2d8d2f0ee055d2e7de18fc899c8985d3b775549b",
+    "rows": 90,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "AAPLUSDT",
+    "path": ".evidence/xpr-funding-001/AAPLUSDT-fundingRate-2026-10.zip",
+    "sha256": "e278cba4d3faf8c202b965bb3f4371cc39f26dd2bc3c6971eb4226cce1cc04a2",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "TSMUSDT",
+    "path": ".evidence/xpr-funding-001/TSMUSDT-fundingRate-2026-04.zip",
+    "sha256": "08236608a6826e59121655dc54581fc751eb26436c794f401ad0d84db9d74e82",
+    "rows": 83,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "TSMUSDT",
+    "path": ".evidence/xpr-funding-001/TSMUSDT-fundingRate-2026-05.zip",
+    "sha256": "d6032ff69f5ef2b76e25ee3b72febdd45fa987a308077c04e347a2d0c100edd9",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "TSMUSDT",
+    "path": ".evidence/xpr-funding-001/TSMUSDT-fundingRate-2026-06.zip",
+    "sha256": "f55ac0c1494e9aa57779ea1042bf5e1c1726f4e564bd6eab597bdb1418a8b6ff",
+    "rows": 99,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "TSMUSDT",
+    "path": ".evidence/xpr-funding-001/TSMUSDT-fundingRate-2026-07.zip",
+    "sha256": "c8f034b1127c2788040272ab8aaacb6b22d9acfdf33daf1bd67bd02d32e403c7",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "TSMUSDT",
+    "path": ".evidence/xpr-funding-001/TSMUSDT-fundingRate-2026-08.zip",
+    "sha256": "2f86c9190ee9d1694e43d694a695276827d89d24ccae42447ce776ffcb8cafcf",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "TSMUSDT",
+    "path": ".evidence/xpr-funding-001/TSMUSDT-fundingRate-2026-09.zip",
+    "sha256": "9f8fe487ff0769f29fea3db9b555ecbe4792eedfa597d84dcf0a16e37e8c2335",
+    "rows": 95,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "TSMUSDT",
+    "path": ".evidence/xpr-funding-001/TSMUSDT-fundingRate-2026-10.zip",
+    "sha256": "2f07a762964eb3cde09f125434ee9aa5f7ff76e41d1b1b4f44c456c47f9b133e",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "TSLAUSDT",
+    "path": ".evidence/xpr-funding-001/TSLAUSDT-fundingRate-2026-04.zip",
+    "sha256": "6a6afa8251a8a8d8c53b0c8e316ca256bcd94254202ac2eb88a34db2d883e470",
+    "rows": 90,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "TSLAUSDT",
+    "path": ".evidence/xpr-funding-001/TSLAUSDT-fundingRate-2026-05.zip",
+    "sha256": "80faaf7a53e8059599d283d92f24161614f3d74a6aeaa216606eeeef9459d291",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "TSLAUSDT",
+    "path": ".evidence/xpr-funding-001/TSLAUSDT-fundingRate-2026-06.zip",
+    "sha256": "ab98e6eaae07844c6950e9329cdab9952397dbc739af1be37b0bb14c52764821",
+    "rows": 90,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "TSLAUSDT",
+    "path": ".evidence/xpr-funding-001/TSLAUSDT-fundingRate-2026-07.zip",
+    "sha256": "0b77e7327520141fe55baeeed6f4d023e8545f6ed9f41bfdba721792fb45839a",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "TSLAUSDT",
+    "path": ".evidence/xpr-funding-001/TSLAUSDT-fundingRate-2026-08.zip",
+    "sha256": "7cfc1206395f917baae5784a7def0779568f8ff383e99a5f659e827957b4387c",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "TSLAUSDT",
+    "path": ".evidence/xpr-funding-001/TSLAUSDT-fundingRate-2026-09.zip",
+    "sha256": "1049e56d7f764a7f2a31da6166b55c2b6e145d3e29091efc1887107f91784218",
+    "rows": 90,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "TSLAUSDT",
+    "path": ".evidence/xpr-funding-001/TSLAUSDT-fundingRate-2026-10.zip",
+    "sha256": "937305bb8db5468f8199765d97e3f8559e4988df05a1048e0101ddfe51af7bc7",
+    "rows": 93,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "CLUSDT",
+    "path": ".evidence/xpr-funding-001/CLUSDT-fundingRate-2026-04.zip",
+    "sha256": "9aef204172cc3997aed839ce223ad125c820a32053329c7395b8803f5a89ea4d",
+    "rows": 180,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "CLUSDT",
+    "path": ".evidence/xpr-funding-001/CLUSDT-fundingRate-2026-05.zip",
+    "sha256": "70d6f4a21c64309709dc3b2d4bb206977354d86f4a0fe8f8663aa921f62938a8",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "CLUSDT",
+    "path": ".evidence/xpr-funding-001/CLUSDT-fundingRate-2026-06.zip",
+    "sha256": "66803d4557057c662bb36327e63ad9e4c0a7728a43f989908fac3a1dc7baf607",
+    "rows": 179,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "CLUSDT",
+    "path": ".evidence/xpr-funding-001/CLUSDT-fundingRate-2026-07.zip",
+    "sha256": "e8262aacb6d1d1577c3b8f69e1bc1a2655447b9bd49d3b9b69e7d89c5c8ae9e5",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "CLUSDT",
+    "path": ".evidence/xpr-funding-001/CLUSDT-fundingRate-2026-08.zip",
+    "sha256": "440f94a7d4a84e17c272d72f7712131ce1ead5b88fa0169818af1c618aa54b72",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "CLUSDT",
+    "path": ".evidence/xpr-funding-001/CLUSDT-fundingRate-2026-09.zip",
+    "sha256": "ece5a5cd7b3cc71d05810f97470c124007bd2a5b0358a01f8b249ee56b6d99d9",
+    "rows": 180,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "CLUSDT",
+    "path": ".evidence/xpr-funding-001/CLUSDT-fundingRate-2026-10.zip",
+    "sha256": "5dd9e4c12e9a0d0b20c7342e5174e48a14b1d815c10cee7e441fbe0e3d4dd5ed",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "BZUSDT",
+    "path": ".evidence/xpr-funding-001/BZUSDT-fundingRate-2026-04.zip",
+    "sha256": "2f09a63234aca560cf5ce3db564091a3035040770bee131606997a41196c3112",
+    "rows": 180,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "BZUSDT",
+    "path": ".evidence/xpr-funding-001/BZUSDT-fundingRate-2026-05.zip",
+    "sha256": "bb5da888f39bda23dabea2ba6212122d07cba618237d32443ec658039e3f1e04",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "BZUSDT",
+    "path": ".evidence/xpr-funding-001/BZUSDT-fundingRate-2026-06.zip",
+    "sha256": "7f21d857a1c7c5ca1e0713ec11600e9c65d5cbdb7375daa43ff2f5ce5dcbbb89",
+    "rows": 179,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "BZUSDT",
+    "path": ".evidence/xpr-funding-001/BZUSDT-fundingRate-2026-07.zip",
+    "sha256": "b7a9c5baa70563488d13495dd9c23b99f9dfd829c35485fb330227fd662b337b",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "BZUSDT",
+    "path": ".evidence/xpr-funding-001/BZUSDT-fundingRate-2026-08.zip",
+    "sha256": "344f443f5d2e9a57e44e0b36ed04e2685256b21b96cc8d87834b64987181ae86",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "BZUSDT",
+    "path": ".evidence/xpr-funding-001/BZUSDT-fundingRate-2026-09.zip",
+    "sha256": "652ee4b32f7bf45661adbddc7669b9cc184b2e74763b38eb98f903b3e5a135f7",
+    "rows": 180,
+    "kind": "native_archive_checksum"
+  },
+  {
+    "symbol": "BZUSDT",
+    "path": ".evidence/xpr-funding-001/BZUSDT-fundingRate-2026-10.zip",
+    "sha256": "1ab64fdbd009668e87e3c7cccf795ec629fadbcccce53ef38430424ee85cb092",
+    "rows": 186,
+    "kind": "native_archive_checksum"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "run_id": "xpr-funding-001",
+  "source_commit": "a17adf7bbbc39525c4c0afce18837e5621700100",
+  "requests": 132,
+  "received_bytes": 71877,
+  "usd": 0,
+  "records": 15060,
+  "objects": 136,
+  "audit_seconds": 1.0575094590021763,
+  "events_sha256": "07e6fddc655d3d4f1d2cebdd574a3050a07825421354174098fe05170af012aa"
+}
