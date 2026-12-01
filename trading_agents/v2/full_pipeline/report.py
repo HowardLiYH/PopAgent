@@ -25,6 +25,10 @@ def evidence_view(runtime):
         coverage=runtime.masks(max(0, runtime.last_ms)),
         forecasts=forecasts,
         features=runtime.features,
+        aggregate_fragility={"status": "unavailable", "reason": "no eligible contemporaneous liquidation zones/depth"},
+        expert_competence={"status": "no learned router enabled", "risk_scores": list(runtime.outcomes.values()), "note": "synthetic outcomes are engineering checks, not market competence"},
+        expert_weights={"price_ewma": 1.0, "scope": "single risk control; no directional aggregate"},
+        margin={"basis": "modeled XP account and full pending-order reserves", "venue_accurate": False},
         risk_decisions=[
             row for row in runtime.events if row["event"]["kind"] == "decision"
         ],

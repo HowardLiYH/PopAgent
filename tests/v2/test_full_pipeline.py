@@ -305,3 +305,14 @@ def test_committed_but_unacknowledged_write_recovers_once(tmp_path, monkeypatch)
     recovered = Pipeline.from_store(store)
     assert len(recovered.events) == 2 and recovered.apply(second) is False
     assert not recovered.engine.orders
+
+
+def test_synthetic_variance_stress_reduces_exposure_and_rejects_bad_scale():
+    from trading_agents.v2.full_pipeline.fixtures import integrated_fixture
+    _, base = integrated_fixture(3)
+    _, high = integrated_fixture(3, variance_scale=4)
+    assert sum(abs(x) for x in high['decision']['weights'].values()) <= sum(abs(x) for x in base['decision']['weights'].values())
+    assert float(high['independent_equity_error']) == 0
+    for scale in (0, -1, float('nan'), float('inf')):
+        with pytest.raises(ValueError, match='scale'):
+            integrated_fixture(3, variance_scale=scale)
