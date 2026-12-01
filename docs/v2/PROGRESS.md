@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Updated November 30, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **66 tasks validated; 60 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.
+**Updated December 1, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **66 tasks validated; 60 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.
 
 ## How to read and maintain this register
 
@@ -36,6 +36,12 @@ Stage 21 evidence is complete: 384 memory cases, exact semantics, 17.14% CPU red
 **Named blockers:** liquidation economic/availability timestamps and mark/OI labels; no requester-pays authorization; MPP primary stopped as underpowered on its frozen design check; untouched financial holdout locked; independent human replication open. Existing source locks, 5,000-row HL gate, calendar and separate authorized operations remain unchanged.
 
 **Bounded-package checkpoint (December 1 UTC):** A/E/C/B−1/D are merged in PRs #10–#14. F0 design and [final checkpoint](WORK_PACKAGE_CHECKPOINT_20261201.md) complete the authorized outputs. C's primary was not run because its power gate failed. Liquidation acquisition stops on version/availability and mark/OI gaps; F1 is deferred. No paid request, financial holdout, new collector or scientific promotion. Existing pilots retain their configuration and authorization. [Package checklist](WORK_PACKAGE_20261201.md) is complete within its scope; the master remains **66/126**, with all 60 unchecked tasks preserved.
+
+**New current scope — XA:** [Cross-asset package](CROSS_ASSET_WORK_PACKAGE.md) and
+[versioned extension](CROSS_ASSET_ROADMAP.md) now supersede the prior immediate order.
+Execute XA0–XA2 bounded public feasibility and source clarification; XA3–XA6 design
+only, XA7 locked. All schedules remain cancelled per the latest explicit instruction.
+No old results/gates or the 66/126 master count change.
 
 ### Delivery history (not a production-readiness percentage)
 

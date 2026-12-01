@@ -1,0 +1,35 @@
+{
+  "results": [
+    {
+      "file": "README.md",
+      "index": 1,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "file": "README.md",
+      "markdown_rendered_to_html": true,
+      "tables": 1,
+      "links": 28
+    },
+    {
+      "file": "docs/v2/CROSS_ASSET_WORK_PACKAGE.md",
+      "markdown_rendered_to_html": true,
+      "tables": 0,
+      "links": 4
+    },
+    {
+      "file": "docs/v2/CROSS_ASSET_ROADMAP.md",
+      "index": 1,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "file": "docs/v2/CROSS_ASSET_ROADMAP.md",
+      "markdown_rendered_to_html": true,
+      "tables": 1,
+      "links": 2
+    }
+  ],
+  "scope": "Markdown-to-HTML DOM and Mermaid syntax; no pixel-level or native GitHub rendering claim"
+}

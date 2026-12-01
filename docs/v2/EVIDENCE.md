@@ -63,3 +63,7 @@ without relabeling prior inspected windows as untouched.
 ## Separately authorized Binance continuation
 
 After the D checkpoint the user explicitly requested continuing the existing paper experiment and checking access. [Readiness report](BINANCE_PAPER_READINESS_20261201.md): December 1 04:41 UTC, all 17 public requests HTTP 200, 144,707 bytes, 4,617 observations and intact source/journal checks. The run was outside the decision window: six missed decisions, zero predictions/fills. Existing backtests came first and remain unchanged; no account/key, tuning, new study or real order. The existing hourly schedule is retained.
+
+## XA0: cross-asset scope and later schedule cancellation
+
+[XA package](CROSS_ASSET_WORK_PACKAGE.md), baseline `8b82dcba7389be78bfe9849480891fbe72503ea5`: no intervening main changes/open PRs; 163 V2, 24 migration and 44 pilot checks pass, legacy remains 40 pass/one known transfer-frequency failure. [Baseline receipt](../../artifacts/v2/xa0-reconcile-001/baseline_tests.json). All app automations were subsequently cancelled by the user; the December 1 04:49 UTC local paper export is dated evidence only. XA invokes no paper run or schedule. New scope is bounded public catalog/data feasibility and design, not efficacy or promotion.
