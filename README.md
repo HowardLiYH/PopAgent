@@ -15,6 +15,7 @@ stopped on source/timing feasibility; operations reported; MoE design complete w
 implementation deferred. **73/126 master tasks are validated.** No candidate is promoted.
 
 **Current stage: [free follow-up SF1–SF3 in progress](docs/v2/FREE_FOLLOWUP_EXECUTION.md), starting with options metadata and TradFi settlement clarification.**
+SF1 [options audit](docs/v2/FREE_OPTIONS_CLARIFICATION.md) is complete: 261 tests pass; current specifications cannot fill historical chain/OI gaps. No new market requests or spending.
 
 **Completed baseline: [C0–C7](docs/v2/FULL_PIPELINE_CHECKPOINT.md).**
 C0 reconciled all 60 remaining canonical tasks and froze the free-data envelope.
