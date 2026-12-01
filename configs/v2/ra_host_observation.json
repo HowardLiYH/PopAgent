@@ -1,0 +1,6 @@
+{
+  "memory_bytes": 17179869184,
+  "boot_epoch_seconds": 1796051970,
+  "hardware_model": "Mac14,7",
+  "source": "Read-only sysctl hw.memsize kern.boottime hw.model; sandbox denied first request, separately permitted read succeeded"
+}

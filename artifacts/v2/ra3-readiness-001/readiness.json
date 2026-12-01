@@ -1,0 +1,1195 @@
+{
+  "previous_seven_groups": [
+    {
+      "dataset": "options_index",
+      "raw_rows": 13751226,
+      "panel_rows": 318,
+      "usable_mature_asset_dates": 196,
+      "forecast_rows": 1176,
+      "common_dates": 98,
+      "first_origin_ms": 1757289600000,
+      "last_origin_ms": 1765670400000,
+      "effective_iid_sample_count": null,
+      "effective_count_reason": "contrast-specific HAC diagnostics supplied; no universal exact IID count",
+      "full_14day_date_blocks": 7,
+      "units": "index points rescaled as declared, not chain IV/OI",
+      "clocks": "source event observed; historical availability modeled +5min, actual receipt2026 separately retained",
+      "gaps": "one IV-index day excluded",
+      "version_manifest": "artifacts/v2/full-o1-001/receipt.json",
+      "manifest_sha256": "076972bcedd4cf181353e3d164405e613671902c36e61ed9a4f37e4e40761d6c",
+      "license": "Binance Vision CC BY-NC-SA4.0, local research; no raw redistribution here",
+      "new_source_cost_usd": 0,
+      "status": "fixed exploratory candidate closed; no promotion",
+      "readiness_as_of": "2026-12-01; SF3 descriptive audit",
+      "dependence_diagnostics": [
+        {
+          "observed_dates": 98,
+          "lag": 13,
+          "gamma0": 0.5481503542391087,
+          "long_run_variance": 0.5048686357024655,
+          "variance_of_mean": 0.005151720772474138,
+          "effective_dates_diagnostic": 106.40141002359817,
+          "exact_independent_sample_count": null,
+          "status": "assumption_dependent_estimate",
+          "exceeds_observed": true,
+          "study": "options",
+          "scope": "local",
+          "variant": "information",
+          "baseline": "price",
+          "loss": "Q",
+          "first_origin_ms": 1757289600000,
+          "last_origin_ms": 1765670400000,
+          "paired_asset_dates": 196,
+          "full_14day_blocks": 7
+        },
+        {
+          "observed_dates": 98,
+          "lag": 13,
+          "gamma0": 0.018660332217699558,
+          "long_run_variance": 0.00637534086544372,
+          "variance_of_mean": 6.505449862697674e-05,
+          "effective_dates_diagnostic": 286.84153458315194,
+          "exact_independent_sample_count": null,
+          "status": "assumption_dependent_estimate",
+          "exceeds_observed": true,
+          "study": "options",
+          "scope": "local",
+          "variant": "own_lag",
+          "baseline": "price",
+          "loss": "Q",
+          "first_origin_ms": 1757289600000,
+          "last_origin_ms": 1765670400000,
+          "paired_asset_dates": 196,
+          "full_14day_blocks": 7
+        },
+        {
+          "observed_dates": 98,
+          "lag": 13,
+          "gamma0": 0.06514723593568898,
+          "long_run_variance": 0.05124602520339981,
+          "variance_of_mean": 0.0005229186245244878,
+          "effective_dates_diagnostic": 124.5838891183693,
+          "exact_independent_sample_count": null,
+          "status": "assumption_dependent_estimate",
+          "exceeds_observed": true,
+          "study": "options",
+          "scope": "pooled",
+          "variant": "information",
+          "baseline": "price",
+          "loss": "Q",
+          "first_origin_ms": 1757289600000,
+          "last_origin_ms": 1765670400000,
+          "paired_asset_dates": 196,
+          "full_14day_blocks": 7
+        },
+        {
+          "observed_dates": 98,
+          "lag": 13,
+          "gamma0": 0.010757280341989002,
+          "long_run_variance": 0.011406784512267926,
+          "variance_of_mean": 0.00011639576032926454,
+          "effective_dates_diagnostic": 92.41986401874448,
+          "exact_independent_sample_count": null,
+          "status": "assumption_dependent_estimate",
+          "exceeds_observed": false,
+          "study": "options",
+          "scope": "pooled",
+          "variant": "own_lag",
+          "baseline": "price",
+          "loss": "Q",
+          "first_origin_ms": 1757289600000,
+          "last_origin_ms": 1765670400000,
+          "paired_asset_dates": 196,
+          "full_14day_blocks": 7
+        }
+      ]
+    },
+    {
+      "dataset": "native_taker_flow",
+      "raw_rows": 35088,
+      "panel_rows": 1456,
+      "usable_mature_asset_dates": 730,
+      "forecast_rows": 5840,
+      "common_dates": 365,
+      "first_origin_ms": 1735689600000,
+      "last_origin_ms": 1767139200000,
+      "effective_iid_sample_count": null,
+      "effective_count_reason": "contrast-specific HAC diagnostics supplied; no universal exact IID count",
+      "full_14day_date_blocks": 26,
+      "units": "dimensionless absolute native base-volume imbalance, not OFI",
+      "clocks": "source event observed; historical availability modeled +5min, actual receipt2026 separately retained",
+      "gaps": "complete24hour feature windows required; see exclusions.json",
+      "version_manifest": "artifacts/v2/full-flow-001/receipt.json",
+      "manifest_sha256": "85abe144f4002639f18186c28dd233f6c27a49332b4e9d134f19a71989e9e455",
+      "license": "Binance Vision CC BY-NC-SA4.0, local research; no raw redistribution here",
+      "new_source_cost_usd": 0,
+      "status": "fixed exploratory candidate closed; no promotion",
+      "readiness_as_of": "2026-12-01; SF3 descriptive audit",
+      "dependence_diagnostics": [
+        {
+          "observed_dates": 365,
+          "lag": 13,
+          "gamma0": 0.04882435925002933,
+          "long_run_variance": 0.05177354674782057,
+          "variance_of_mean": 0.0001418453335556728,
+          "effective_dates_diagnostic": 344.20842777225573,
+          "exact_independent_sample_count": null,
+          "status": "assumption_dependent_estimate",
+          "exceeds_observed": false,
+          "study": "flow",
+          "scope": "local",
+          "variant": "information",
+          "baseline": "price",
+          "loss": "Q",
+          "first_origin_ms": 1735689600000,
+          "last_origin_ms": 1767139200000,
+          "paired_asset_dates": 730,
+          "full_14day_blocks": 26
+        },
+        {
+          "observed_dates": 365,
+          "lag": 13,
+          "gamma0": 0.009304279261353219,
+          "long_run_variance": 0.005069616882412133,
+          "variance_of_mean": 1.3889361321677077e-05,
+          "effective_dates_diagnostic": 669.8853205605692,
+          "exact_independent_sample_count": null,
+          "status": "assumption_dependent_estimate",
+          "exceeds_observed": true,
+          "study": "flow",
+          "scope": "local",
+          "variant": "own_lag",
+          "baseline": "price",
+          "loss": "Q",
+          "first_origin_ms": 1735689600000,
+          "last_origin_ms": 1767139200000,
+          "paired_asset_dates": 730,
+          "full_14day_blocks": 26
+        },
+        {
+          "observed_dates": 365,
+          "lag": 13,
+          "gamma0": 2.3450441039704733e-32,
+          "long_run_variance": 1.9371982427456794e-32,
+          "variance_of_mean": 5.307392445878574e-35,
+          "effective_dates_diagnostic": null,
+          "exact_independent_sample_count": null,
+          "status": "undefined_degenerate",
+          "exceeds_observed": false,
+          "study": "flow",
+          "scope": "local",
+          "variant": "static",
+          "baseline": "price",
+          "loss": "Q",
+          "first_origin_ms": 1735689600000,
+          "last_origin_ms": 1767139200000,
+          "paired_asset_dates": 730,
+          "full_14day_blocks": 26
+        },
+        {
+          "observed_dates": 365,
+          "lag": 13,
+          "gamma0": 0.04019133840648133,
+          "long_run_variance": 0.044650752173758294,
+          "variance_of_mean": 0.0001223308278733104,
+          "effective_dates_diagnostic": 328.54627983148066,
+          "exact_independent_sample_count": null,
+          "status": "assumption_dependent_estimate",
+          "exceeds_observed": false,
+          "study": "flow",
+          "scope": "pooled",
+          "variant": "information",
+          "baseline": "price",
+          "loss": "Q",
+          "first_origin_ms": 1735689600000,
+          "last_origin_ms": 1767139200000,
+          "paired_asset_dates": 730,
+          "full_14day_blocks": 26
+        },
+        {
+          "observed_dates": 365,
+          "lag": 13,
+          "gamma0": 0.009786188202219877,
+          "long_run_variance": 0.005275228556879124,
+          "variance_of_mean": 1.4452680977751026e-05,
+          "effective_dates_diagnostic": 677.1192291094702,
+          "exact_independent_sample_count": null,
+          "status": "assumption_dependent_estimate",
+          "exceeds_observed": true,
+          "study": "flow",
+          "scope": "pooled",
+          "variant": "own_lag",
+          "baseline": "price",
+          "loss": "Q",
+          "first_origin_ms": 1735689600000,
+          "last_origin_ms": 1767139200000,
+          "paired_asset_dates": 730,
+          "full_14day_blocks": 26
+        },
+        {
+          "observed_dates": 365,
+          "lag": 13,
+          "gamma0": 6.840047779815085e-29,
+          "long_run_variance": 5.03216383762639e-29,
+          "variance_of_mean": 1.3786750240072302e-31,
+          "effective_dates_diagnostic": null,
+          "exact_independent_sample_count": null,
+          "status": "undefined_degenerate",
+          "exceeds_observed": false,
+          "study": "flow",
+          "scope": "pooled",
+          "variant": "static",
+          "baseline": "price",
+          "loss": "Q",
+          "first_origin_ms": 1735689600000,
+          "last_origin_ms": 1767139200000,
+          "paired_asset_dates": 730,
+          "full_14day_blocks": 26
+        }
+      ]
+    },
+    {
+      "dataset": "BTC_ETH_option_chains_20231023",
+      "raw_rows": 11738,
+      "usable_rows_for_exposure": 0,
+      "common_dates": 1,
+      "mature_labels": 0,
+      "effective_iid_sample_count": null,
+      "units": "native OI and Greeks: historical scale/multiplier/derivative basis unresolved",
+      "gaps": "492contracts/7expiries; hourly snapshot incompleteness; missing OI/crossed quotes retained",
+      "clocks": "hour summaries observed; expiry/public/OI-asof clocks unknown; actual2026receipt retained",
+      "version_manifest": "artifacts/v2/full-o1-001/receipt.json",
+      "license": "Vision CC BY-NC-SA4.0",
+      "cost_usd": 0,
+      "status": "descriptive/parser only; no GEX",
+      "readiness_as_of": "2026-12-01; SF3 descriptive audit",
+      "quality_flags": {
+        "missing_or_nonfinite:openinterest_contracts": 242,
+        "crossed_quote": 224
+      },
+      "union_rectangles": {
+        "BTCUSDT": {
+          "rows": 5498,
+          "distinct_contracts": 232,
+          "hours": 24,
+          "union_contract_hour_rectangle": 5568,
+          "absent_union_cells": 70,
+          "actual_universe_complete": false,
+          "note": "union rectangle is a diagnostic, not contemporaneous listing inventory",
+          "expiries": [
+            "2023-10-27",
+            "2023-11-03",
+            "2023-11-24",
+            "2023-12-29",
+            "2024-03-29",
+            "2024-06-28",
+            "2024-09-27"
+          ]
+        },
+        "ETHUSDT": {
+          "rows": 6240,
+          "distinct_contracts": 260,
+          "hours": 24,
+          "union_contract_hour_rectangle": 6240,
+          "absent_union_cells": 0,
+          "actual_universe_complete": false,
+          "note": "union rectangle is a diagnostic, not contemporaneous listing inventory",
+          "expiries": [
+            "2023-10-27",
+            "2023-11-03",
+            "2023-11-24",
+            "2023-12-29",
+            "2024-03-29",
+            "2024-06-28",
+            "2024-09-27"
+          ]
+        }
+      },
+      "effective_count_reason": "one descriptive day, zero eligible exposure labels"
+    },
+    {
+      "dataset": "BTC_ETH_depth_OI_20250102",
+      "raw_depth_rows": 57600,
+      "raw_metrics_rows": 576,
+      "usable_predictive_rows": 0,
+      "common_dates": 1,
+      "mature_labels": 0,
+      "effective_iid_sample_count": null,
+      "units": "mid-relative band depth/coin/notional; OI amount/value reference conversion unresolved",
+      "gaps": "no L2 price levels; no historical publication/sequence guarantees",
+      "clocks": "timestamp strings observed; timezone and original publication unverified",
+      "version_manifest": "artifacts/v2/full-flow-001/microstructure_sample.json",
+      "license": "Vision CC BY-NC-SA4.0",
+      "cost_usd": 0,
+      "status": "descriptive sample only",
+      "readiness_as_of": "2026-12-01; SF3 descriptive audit",
+      "effective_count_reason": "not applicable without eligible matched predictive labels"
+    },
+    {
+      "dataset": "XP_funding_existing",
+      "raw_rows": 15060,
+      "usable_exact_tradfi_rows": 0,
+      "common_window": "four June24gaps require retained June25suffix",
+      "mature_labels": null,
+      "effective_iid_sample_count": null,
+      "units": "native funding rate; exact TradFi reference/type incomplete",
+      "gaps": "four gaps,10same-hourpairs across5assets; retain original inventory",
+      "clocks": "event timestamp observed, public availability modeled, actual receipt retained",
+      "version_manifest": "artifacts/v2/full-c2-001/readiness.json",
+      "license": "prior authorized funding-only research; TradFi mark rights unresolved",
+      "cost_usd": 0,
+      "status": "native-close proxy separated from exact accounting",
+      "readiness_as_of": "2026-12-01; SF3 descriptive audit",
+      "fresh_archive_check": [
+        {
+          "symbol": "XAUUSDT",
+          "sha256": "29467081b6ab8c784fd8da6dd775958af61b27a093c877c1f8ccb765061b5b14",
+          "old_sha256": "29467081b6ab8c784fd8da6dd775958af61b27a093c877c1f8ccb765061b5b14",
+          "identical_bytes": true,
+          "rows": 179,
+          "schema": [
+            "calc_time",
+            "funding_interval_hours",
+            "last_funding_rate"
+          ],
+          "target_ms": 1782273600000,
+          "target_records": 0,
+          "reference_field_present": false,
+          "classification_field_present": false
+        },
+        {
+          "symbol": "XAGUSDT",
+          "sha256": "1484c82dfc3a3de5a2d6ec5319061548aafbba4d929b4b921a20a38c20dedc0f",
+          "old_sha256": "1484c82dfc3a3de5a2d6ec5319061548aafbba4d929b4b921a20a38c20dedc0f",
+          "identical_bytes": true,
+          "rows": 179,
+          "schema": [
+            "calc_time",
+            "funding_interval_hours",
+            "last_funding_rate"
+          ],
+          "target_ms": 1782273600000,
+          "target_records": 0,
+          "reference_field_present": false,
+          "classification_field_present": false
+        },
+        {
+          "symbol": "CLUSDT",
+          "sha256": "66803d4557057c662bb36327e63ad9e4c0a7728a43f989908fac3a1dc7baf607",
+          "old_sha256": "66803d4557057c662bb36327e63ad9e4c0a7728a43f989908fac3a1dc7baf607",
+          "identical_bytes": true,
+          "rows": 179,
+          "schema": [
+            "calc_time",
+            "funding_interval_hours",
+            "last_funding_rate"
+          ],
+          "target_ms": 1782273600000,
+          "target_records": 0,
+          "reference_field_present": false,
+          "classification_field_present": false
+        },
+        {
+          "symbol": "BZUSDT",
+          "sha256": "7f21d857a1c7c5ca1e0713ec11600e9c65d5cbdb7375daa43ff2f5ce5dcbbb89",
+          "old_sha256": "7f21d857a1c7c5ca1e0713ec11600e9c65d5cbdb7375daa43ff2f5ce5dcbbb89",
+          "identical_bytes": true,
+          "rows": 179,
+          "schema": [
+            "calc_time",
+            "funding_interval_hours",
+            "last_funding_rate"
+          ],
+          "target_ms": 1782273600000,
+          "target_records": 0,
+          "reference_field_present": false,
+          "classification_field_present": false
+        }
+      ],
+      "unresolved_rule_conflicts": true,
+      "effective_count_reason": "accounting events have no forecast-loss ESS; exact TradFi rows remain0"
+    },
+    {
+      "dataset": "XV_native_prices_existing",
+      "raw_rows": 229739,
+      "usable_rows": 9076,
+      "common_window": {
+        "assets": 13,
+        "dates": 178,
+        "first_ms": 1778112000000,
+        "last_ms": 1793404800000
+      },
+      "mature_labels": 9556,
+      "effective_iid_sample_count": null,
+      "units": "native USDT trade-close log-return squared variance",
+      "gaps": "young-contract listing lengths; cash sessions not substituted",
+      "clocks": "source close observed; availability+5min modeled; actual receipt retained",
+      "version_manifest": "artifacts/v2/xv-model-001/archive.json",
+      "license": "prior source-specific Vision/public-fapi research checks; no blanket TradFi data license",
+      "cost_usd": 0,
+      "status": "development price-risk evidence; no alpha",
+      "readiness_as_of": "2026-12-01; SF3 descriptive audit",
+      "per_asset": {
+        "AAPLUSDT": {
+          "raw_hourly_rows": 5003,
+          "daily_candidate_rows": 209,
+          "feature_valid_rows": 179,
+          "target_valid_rows": 208,
+          "mature_target_rows": 208,
+          "usable_feature_and_mature_target_rows": 178,
+          "excluded_rows": 31,
+          "first_usable_origin_ms": 1778112000000,
+          "last_usable_origin_ms": 1793404800000,
+          "source_versions": 7,
+          "earliest_actual_receipt": "2026-12-01T14:10:46.149032+00:00",
+          "latest_actual_receipt": "2026-12-01T14:10:53.731582+00:00",
+          "observed_event_clock": true,
+          "historical_available_clock": "modeled +5min; not actual observed receipt",
+          "price_unit": "USDT per Apple share",
+          "forecast_target": "sum of squared native hourly log returns; not direction or mark variance"
+        },
+        "BTCUSDT": {
+          "raw_hourly_rows": 59904,
+          "daily_candidate_rows": 2496,
+          "feature_valid_rows": 2436,
+          "target_valid_rows": 2494,
+          "mature_target_rows": 2494,
+          "usable_feature_and_mature_target_rows": 2434,
+          "excluded_rows": 62,
+          "first_usable_origin_ms": 1580515200000,
+          "last_usable_origin_ms": 1793404800000,
+          "source_versions": 82,
+          "earliest_actual_receipt": "2026-11-30T04:40:56.061484+00:00",
+          "latest_actual_receipt": "2026-11-30T04:40:56.061484+00:00",
+          "observed_event_clock": true,
+          "historical_available_clock": "modeled +5min; not actual observed receipt",
+          "price_unit": "USDT per BTC",
+          "forecast_target": "sum of squared native hourly log returns; not direction or mark variance"
+        },
+        "BZUSDT": {
+          "raw_hourly_rows": 5127,
+          "daily_candidate_rows": 214,
+          "feature_valid_rows": 184,
+          "target_valid_rows": 213,
+          "mature_target_rows": 213,
+          "usable_feature_and_mature_target_rows": 183,
+          "excluded_rows": 31,
+          "first_usable_origin_ms": 1777680000000,
+          "last_usable_origin_ms": 1793404800000,
+          "source_versions": 7,
+          "earliest_actual_receipt": "2026-12-01T14:10:37.294885+00:00",
+          "latest_actual_receipt": "2026-12-01T14:10:44.912253+00:00",
+          "observed_event_clock": true,
+          "historical_available_clock": "modeled +5min; not actual observed receipt",
+          "price_unit": "USDT per barrel Brent",
+          "forecast_target": "sum of squared native hourly log returns; not direction or mark variance"
+        },
+        "CLUSDT": {
+          "raw_hourly_rows": 5127,
+          "daily_candidate_rows": 214,
+          "feature_valid_rows": 184,
+          "target_valid_rows": 213,
+          "mature_target_rows": 213,
+          "usable_feature_and_mature_target_rows": 183,
+          "excluded_rows": 31,
+          "first_usable_origin_ms": 1777680000000,
+          "last_usable_origin_ms": 1793404800000,
+          "source_versions": 7,
+          "earliest_actual_receipt": "2026-12-01T14:10:54.990535+00:00",
+          "latest_actual_receipt": "2026-12-01T14:11:02.603208+00:00",
+          "observed_event_clock": true,
+          "historical_available_clock": "modeled +5min; not actual observed receipt",
+          "price_unit": "USDT per barrel WTI",
+          "forecast_target": "sum of squared native hourly log returns; not direction or mark variance"
+        },
+        "ETHUSDT": {
+          "raw_hourly_rows": 59904,
+          "daily_candidate_rows": 2496,
+          "feature_valid_rows": 2436,
+          "target_valid_rows": 2494,
+          "mature_target_rows": 2494,
+          "usable_feature_and_mature_target_rows": 2434,
+          "excluded_rows": 62,
+          "first_usable_origin_ms": 1580515200000,
+          "last_usable_origin_ms": 1793404800000,
+          "source_versions": 82,
+          "earliest_actual_receipt": "2026-11-30T04:40:56.061484+00:00",
+          "latest_actual_receipt": "2026-11-30T04:40:56.061484+00:00",
+          "observed_event_clock": true,
+          "historical_available_clock": "modeled +5min; not actual observed receipt",
+          "price_unit": "USDT per ETH",
+          "forecast_target": "sum of squared native hourly log returns; not direction or mark variance"
+        },
+        "NVDAUSDT": {
+          "raw_hourly_rows": 5266,
+          "daily_candidate_rows": 220,
+          "feature_valid_rows": 190,
+          "target_valid_rows": 219,
+          "mature_target_rows": 219,
+          "usable_feature_and_mature_target_rows": 189,
+          "excluded_rows": 31,
+          "first_usable_origin_ms": 1777161600000,
+          "last_usable_origin_ms": 1793404800000,
+          "source_versions": 8,
+          "earliest_actual_receipt": "2026-12-01T12:38:16.674203+00:00",
+          "latest_actual_receipt": "2026-12-01T14:00:24.957723+00:00",
+          "observed_event_clock": true,
+          "historical_available_clock": "modeled +5min; not actual observed receipt",
+          "price_unit": "USDT per NVIDIA share",
+          "forecast_target": "sum of squared native hourly log returns; not direction or mark variance"
+        },
+        "QQQUSDT": {
+          "raw_hourly_rows": 5003,
+          "daily_candidate_rows": 209,
+          "feature_valid_rows": 179,
+          "target_valid_rows": 208,
+          "mature_target_rows": 208,
+          "usable_feature_and_mature_target_rows": 178,
+          "excluded_rows": 31,
+          "first_usable_origin_ms": 1778112000000,
+          "last_usable_origin_ms": 1793404800000,
+          "source_versions": 7,
+          "earliest_actual_receipt": "2026-12-01T14:10:28.320454+00:00",
+          "latest_actual_receipt": "2026-12-01T14:10:36.028380+00:00",
+          "observed_event_clock": true,
+          "historical_available_clock": "modeled +5min; not actual observed receipt",
+          "price_unit": "USDT per QQQ share",
+          "forecast_target": "sum of squared native hourly log returns; not direction or mark variance"
+        },
+        "SOLUSDT": {
+          "raw_hourly_rows": 53328,
+          "daily_candidate_rows": 2222,
+          "feature_valid_rows": 2162,
+          "target_valid_rows": 2220,
+          "mature_target_rows": 2220,
+          "usable_feature_and_mature_target_rows": 2160,
+          "excluded_rows": 62,
+          "first_usable_origin_ms": 1604188800000,
+          "last_usable_origin_ms": 1793404800000,
+          "source_versions": 78,
+          "earliest_actual_receipt": "2026-11-30T04:40:56.061484+00:00",
+          "latest_actual_receipt": "2026-11-30T04:40:56.061484+00:00",
+          "observed_event_clock": true,
+          "historical_available_clock": "modeled +5min; not actual observed receipt",
+          "price_unit": "USDT per SOL",
+          "forecast_target": "sum of squared native hourly log returns; not direction or mark variance"
+        },
+        "SPYUSDT": {
+          "raw_hourly_rows": 5003,
+          "daily_candidate_rows": 209,
+          "feature_valid_rows": 179,
+          "target_valid_rows": 208,
+          "mature_target_rows": 208,
+          "usable_feature_and_mature_target_rows": 178,
+          "excluded_rows": 31,
+          "first_usable_origin_ms": 1778112000000,
+          "last_usable_origin_ms": 1793404800000,
+          "source_versions": 7,
+          "earliest_actual_receipt": "2026-12-01T12:38:19.167501+00:00",
+          "latest_actual_receipt": "2026-12-01T14:00:32.488166+00:00",
+          "observed_event_clock": true,
+          "historical_available_clock": "modeled +5min; not actual observed receipt",
+          "price_unit": "USDT per SPY share",
+          "forecast_target": "sum of squared native hourly log returns; not direction or mark variance"
+        },
+        "TSLAUSDT": {
+          "raw_hourly_rows": 6634,
+          "daily_candidate_rows": 277,
+          "feature_valid_rows": 247,
+          "target_valid_rows": 276,
+          "mature_target_rows": 276,
+          "usable_feature_and_mature_target_rows": 246,
+          "excluded_rows": 31,
+          "first_usable_origin_ms": 1772236800000,
+          "last_usable_origin_ms": 1793404800000,
+          "source_versions": 10,
+          "earliest_actual_receipt": "2026-12-01T14:11:12.768647+00:00",
+          "latest_actual_receipt": "2026-12-01T14:11:24.392979+00:00",
+          "observed_event_clock": true,
+          "historical_available_clock": "modeled +5min; not actual observed receipt",
+          "price_unit": "USDT per Tesla share",
+          "forecast_target": "sum of squared native hourly log returns; not direction or mark variance"
+        },
+        "TSMUSDT": {
+          "raw_hourly_rows": 5002,
+          "daily_candidate_rows": 209,
+          "feature_valid_rows": 179,
+          "target_valid_rows": 208,
+          "mature_target_rows": 208,
+          "usable_feature_and_mature_target_rows": 178,
+          "excluded_rows": 31,
+          "first_usable_origin_ms": 1778112000000,
+          "last_usable_origin_ms": 1793404800000,
+          "source_versions": 7,
+          "earliest_actual_receipt": "2026-12-01T14:11:03.870109+00:00",
+          "latest_actual_receipt": "2026-12-01T14:11:11.680038+00:00",
+          "observed_event_clock": true,
+          "historical_available_clock": "modeled +5min; not actual observed receipt",
+          "price_unit": "USDT per TSMC ADR",
+          "forecast_target": "sum of squared native hourly log returns; not direction or mark variance"
+        },
+        "XAGUSDT": {
+          "raw_hourly_rows": 7142,
+          "daily_candidate_rows": 298,
+          "feature_valid_rows": 268,
+          "target_valid_rows": 297,
+          "mature_target_rows": 297,
+          "usable_feature_and_mature_target_rows": 267,
+          "excluded_rows": 31,
+          "first_usable_origin_ms": 1770422400000,
+          "last_usable_origin_ms": 1793404800000,
+          "source_versions": 10,
+          "earliest_actual_receipt": "2026-12-01T12:38:14.264524+00:00",
+          "latest_actual_receipt": "2026-12-01T14:00:16.244229+00:00",
+          "observed_event_clock": true,
+          "historical_available_clock": "modeled +5min; not actual observed receipt",
+          "price_unit": "USDT per troy ounce silver",
+          "forecast_target": "sum of squared native hourly log returns; not direction or mark variance"
+        },
+        "XAUUSDT": {
+          "raw_hourly_rows": 7296,
+          "daily_candidate_rows": 304,
+          "feature_valid_rows": 269,
+          "target_valid_rows": 298,
+          "mature_target_rows": 298,
+          "usable_feature_and_mature_target_rows": 268,
+          "excluded_rows": 36,
+          "first_usable_origin_ms": 1770336000000,
+          "last_usable_origin_ms": 1793404800000,
+          "source_versions": 10,
+          "earliest_actual_receipt": "2026-12-01T12:38:11.717160+00:00",
+          "latest_actual_receipt": "2026-12-01T14:00:04.680165+00:00",
+          "observed_event_clock": true,
+          "historical_available_clock": "modeled +5min; not actual observed receipt",
+          "price_unit": "USDT per troy ounce gold",
+          "forecast_target": "sum of squared native hourly log returns; not direction or mark variance"
+        }
+      },
+      "effective_count_reason": "no new XV loss contrast selected; shared dates and date blocks, not asset-row IID count"
+    },
+    {
+      "dataset": "liquidation_US_crossmarket_unavailable",
+      "raw_rows": "prior Reservoir8designfiles hash-checked only; no newrows",
+      "usable_predictive_rows": 0,
+      "common_window": null,
+      "mature_labels": 0,
+      "effective_iid_sample_count": null,
+      "units": "unknown until source-specific validation",
+      "gaps": "original Reservoir capture/version publication/mark paths; US OPRA/other research entitlements missing",
+      "clocks": "unverified; not backfilled",
+      "version_manifest": "docs/v2/RESERVOIR_ACQUISITION_PLAN.md; docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md",
+      "license": "Reservoir CC BY4.0 copy not sufficient chronology; no paid/requesterpays/OPRA access",
+      "cost_usd": 0,
+      "status": "blocked/deferred",
+      "readiness_as_of": "2026-12-01; SF3 descriptive audit",
+      "effective_count_reason": "not applicable without eligible matched predictive labels"
+    }
+  ],
+  "supplemental_groups": [
+    {
+      "dataset": "free",
+      "raw_archive_files_verified": 255,
+      "archive_bytes": 5011075,
+      "archive_manifest_sha256": "ac48c2ce39b2bf0948fc9f18ec2d06797d8a5599325ff9e3f9efb048aa1f1fdc",
+      "raw_rows_and_gaps": {
+        "price": {
+          "hours": 59904,
+          "missing_hours": 0,
+          "duplicate_hours": 0
+        },
+        "mark": {
+          "hours": 59904,
+          "missing_hours": 0,
+          "duplicate_hours": 0
+        },
+        "funding": {
+          "settlements": 7488,
+          "max_jitter_seconds": 0.047,
+          "intervals_hours": [
+            8
+          ],
+          "gaps_match_intervals": true
+        },
+        "first": "2020-01-01 00:00:00+00:00",
+        "last": "2026-10-31 23:00:00+00:00"
+      },
+      "usable_saved_forecasts": [
+        {
+          "file": "predictions_1h.parquet",
+          "rows": 59904,
+          "complete_forecast_target_rows": 33598,
+          "first": "2023-01-01 00:00:00+00:00",
+          "last": "2026-10-31 22:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "A2_flow_basis",
+            "equal",
+            "fixed_share",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 26306
+        },
+        {
+          "file": "predictions_24h.parquet",
+          "rows": 2496,
+          "complete_forecast_target_rows": 1399,
+          "first": "2023-01-01 00:00:00+00:00",
+          "last": "2026-10-30 00:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "A2_flow_basis",
+            "equal",
+            "fixed_share",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 1097
+        },
+        {
+          "file": "predictions_4h.parquet",
+          "rows": 14976,
+          "complete_forecast_target_rows": 8399,
+          "first": "2023-01-01 00:00:00+00:00",
+          "last": "2026-10-31 16:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "A2_flow_basis",
+            "equal",
+            "fixed_share",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 6577
+        },
+        {
+          "file": "predictions_8h.parquet",
+          "rows": 7488,
+          "complete_forecast_target_rows": 4199,
+          "first": "2023-01-01 00:00:00+00:00",
+          "last": "2026-10-31 08:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "A2_flow_basis",
+            "equal",
+            "fixed_share",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 3289
+        }
+      ],
+      "mature_labels": "Saved historical target rows through Oct2026; all predate audit; not a fresh sample",
+      "effective_iid_sample_count": null,
+      "dependence": "Correlated/overlapping horizons and assets; retain original block inference, no new independent-count claim",
+      "units": "Native USDT prices; base-asset volume; funding rate per stated interval; fractional return forecasts",
+      "clocks": "Retrospective modeled feature/label availability; actual archive acquisition2026 in source manifest, no historical receipt proof",
+      "license": "Retained Binance personal noncommercial historical research scope; no operational rights inferred",
+      "cost_usd": 0,
+      "status": "Preserved exploratory results; no execution certification"
+    },
+    {
+      "dataset": "free/equal_robustness",
+      "raw_archive_files_verified": 736,
+      "archive_bytes": 13798334,
+      "archive_manifest_sha256": "08926cb316d055c7195436b792be7e741456f6579b3140d547ad314a4110ee13",
+      "raw_rows_and_gaps": [
+        {
+          "symbol": "BTCUSDT",
+          "hours": 59904,
+          "first": "2020-01-01 00:00:00+00:00",
+          "last": "2026-10-31 23:00:00+00:00",
+          "missing_hours": 0,
+          "funding_events": 7488,
+          "funding_max_jitter_seconds": 0.047,
+          "funding_interval_hours": [
+            8
+          ],
+          "funding_interval_exceptions": [],
+          "daily_repair_files": 9,
+          "max_mark_trade_basis": 0.02462594020902409
+        },
+        {
+          "symbol": "ETHUSDT",
+          "hours": 59904,
+          "first": "2020-01-01 00:00:00+00:00",
+          "last": "2026-10-31 23:00:00+00:00",
+          "missing_hours": 0,
+          "funding_events": 7488,
+          "funding_max_jitter_seconds": 0.047,
+          "funding_interval_hours": [
+            8
+          ],
+          "funding_interval_exceptions": [],
+          "daily_repair_files": 3,
+          "max_mark_trade_basis": 0.03266831610668408
+        },
+        {
+          "symbol": "SOLUSDT",
+          "hours": 53328,
+          "first": "2020-10-01 00:00:00+00:00",
+          "last": "2026-10-31 23:00:00+00:00",
+          "missing_hours": 0,
+          "funding_events": 6741,
+          "funding_max_jitter_seconds": 0.047,
+          "funding_interval_hours": [
+            2,
+            4,
+            8
+          ],
+          "funding_interval_exceptions": [
+            {
+              "timestamp": "2022-11-10 04:00:00+00:00",
+              "elapsed_hours": 4,
+              "reported_interval_hours": 2,
+              "note": "Documented 4h-to-2h transition; preserve actual events and archive values"
+            }
+          ],
+          "daily_repair_files": 13,
+          "max_mark_trade_basis": 0.05216958825251239
+        }
+      ],
+      "usable_saved_forecasts": [
+        {
+          "file": "BTCUSDT_cost_12bp_forecasts.parquet",
+          "rows": 14976,
+          "complete_forecast_target_rows": 10589,
+          "first": "2022-01-01 00:00:00+00:00",
+          "last": "2026-10-31 16:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "equal",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 4387
+        },
+        {
+          "file": "BTCUSDT_delay_plus_1h_forecasts.parquet",
+          "rows": 14976,
+          "complete_forecast_target_rows": 10589,
+          "first": "2022-01-01 00:00:00+00:00",
+          "last": "2026-10-31 16:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "equal",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 4387
+        },
+        {
+          "file": "BTCUSDT_primary_forecasts.parquet",
+          "rows": 14976,
+          "complete_forecast_target_rows": 10589,
+          "first": "2022-01-01 00:00:00+00:00",
+          "last": "2026-10-31 16:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "equal",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 4387
+        },
+        {
+          "file": "BTCUSDT_shared_history_2021_forecasts.parquet",
+          "rows": 14976,
+          "complete_forecast_target_rows": 10589,
+          "first": "2022-01-01 00:00:00+00:00",
+          "last": "2026-10-31 16:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "equal",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 4387
+        },
+        {
+          "file": "ETHUSDT_cost_12bp_forecasts.parquet",
+          "rows": 14976,
+          "complete_forecast_target_rows": 10589,
+          "first": "2022-01-01 00:00:00+00:00",
+          "last": "2026-10-31 16:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "equal",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 4387
+        },
+        {
+          "file": "ETHUSDT_delay_plus_1h_forecasts.parquet",
+          "rows": 14976,
+          "complete_forecast_target_rows": 10589,
+          "first": "2022-01-01 00:00:00+00:00",
+          "last": "2026-10-31 16:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "equal",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 4387
+        },
+        {
+          "file": "ETHUSDT_primary_forecasts.parquet",
+          "rows": 14976,
+          "complete_forecast_target_rows": 10589,
+          "first": "2022-01-01 00:00:00+00:00",
+          "last": "2026-10-31 16:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "equal",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 4387
+        },
+        {
+          "file": "ETHUSDT_shared_history_2021_forecasts.parquet",
+          "rows": 14976,
+          "complete_forecast_target_rows": 10589,
+          "first": "2022-01-01 00:00:00+00:00",
+          "last": "2026-10-31 16:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "equal",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 4387
+        },
+        {
+          "file": "SOLUSDT_cost_12bp_forecasts.parquet",
+          "rows": 13332,
+          "complete_forecast_target_rows": 10589,
+          "first": "2022-01-01 00:00:00+00:00",
+          "last": "2026-10-31 16:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "equal",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 2743
+        },
+        {
+          "file": "SOLUSDT_delay_plus_1h_forecasts.parquet",
+          "rows": 13332,
+          "complete_forecast_target_rows": 10589,
+          "first": "2022-01-01 00:00:00+00:00",
+          "last": "2026-10-31 16:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "equal",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 2743
+        },
+        {
+          "file": "SOLUSDT_primary_forecasts.parquet",
+          "rows": 13332,
+          "complete_forecast_target_rows": 10589,
+          "first": "2022-01-01 00:00:00+00:00",
+          "last": "2026-10-31 16:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "equal",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 2743
+        },
+        {
+          "file": "SOLUSDT_shared_history_2021_forecasts.parquet",
+          "rows": 13332,
+          "complete_forecast_target_rows": 10589,
+          "first": "2022-01-01 00:00:00+00:00",
+          "last": "2026-10-31 16:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "equal",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 2743
+        },
+        {
+          "file": "SOLUSDT_transition_elapsed_interval_forecasts.parquet",
+          "rows": 13332,
+          "complete_forecast_target_rows": 10589,
+          "first": "2022-01-01 00:00:00+00:00",
+          "last": "2026-10-31 16:00:00+00:00",
+          "columns": [
+            "A0_price",
+            "A1_funding",
+            "A2_flow",
+            "equal",
+            "target"
+          ],
+          "unique_clocks": true,
+          "excluded_rows": 2743
+        }
+      ],
+      "mature_labels": "Saved historical target rows through Oct2026; all predate audit; not a fresh sample",
+      "effective_iid_sample_count": null,
+      "dependence": "Correlated/overlapping horizons and assets; retain original block inference, no new independent-count claim",
+      "units": "Native USDT prices; base-asset volume; funding rate per stated interval; fractional return forecasts",
+      "clocks": "Retrospective modeled feature/label availability; actual archive acquisition2026 in source manifest, no historical receipt proof",
+      "license": "Retained Binance personal noncommercial historical research scope; no operational rights inferred",
+      "cost_usd": 0,
+      "status": "Preserved exploratory results; no execution certification"
+    },
+    {
+      "dataset": "hyperliquid_frozen_history",
+      "raw": {
+        "BTC": {
+          "candles": {
+            "rows": 4987,
+            "sha256": "a312b5d2ce871758faca80c8929d250dc9b9ab0e88de3935d20d2798a71980dc"
+          },
+          "funding": {
+            "rows": 4989,
+            "sha256": "f27ae0b8a9eae213e10e3532581b417958490d2486087f81666a20fe2a21158b"
+          }
+        },
+        "ETH": {
+          "candles": {
+            "rows": 4987,
+            "sha256": "6936181bfd441814a1d3863eca6d484f30aa30b5f81a2d4e956ea4540daae4ff"
+          },
+          "funding": {
+            "rows": 4989,
+            "sha256": "47fc326ef395831bba0d875a6a84d01722b05e68062914b7972a58a10bf40003"
+          }
+        },
+        "SOL": {
+          "candles": {
+            "rows": 4987,
+            "sha256": "d1bd6556a26866804e7125965bb1c38157501892ef27fb94c288b91d278df844"
+          },
+          "funding": {
+            "rows": 4989,
+            "sha256": "5171c1b78e30145514b12d76a04b628bb0de40b5f01f7926f868264ebd94b048"
+          }
+        }
+      },
+      "usable": {
+        "BTC": {
+          "rows": 359,
+          "complete_rows": 359,
+          "first": "2026-10-01 00:00:00+00:00",
+          "last": "2026-11-29 16:00:00+00:00"
+        },
+        "ETH": {
+          "rows": 359,
+          "complete_rows": 359,
+          "first": "2026-10-01 00:00:00+00:00",
+          "last": "2026-11-29 16:00:00+00:00"
+        },
+        "SOL": {
+          "rows": 359,
+          "complete_rows": 359,
+          "first": "2026-10-01 00:00:00+00:00",
+          "last": "2026-11-29 16:00:00+00:00"
+        }
+      },
+      "effective_iid_sample_count": null,
+      "dependence": "359 shared four-hour decisions per asset; correlated assets/dates, original7dayblock inference retained",
+      "units": "Native quote prices, hourly funding fractions, four-hour fractional trade-open return",
+      "clocks": "Frozen historical cutoff checked against read-only database; original actual receipts differ from modeled historical availability",
+      "gaps": "Original full three-component flow/oracle gate remains missing; current collector totals are not matched usable hours",
+      "license": "Existing frozen pilot read-only scope; new source rights unverified",
+      "cost_usd": 0,
+      "mature_labels": "All saved targets predate cutoff; no prospective outcomes opened",
+      "status": "Two-component forecast diagnostic only"
+    },
+    {
+      "dataset": "cancelled_binance_forward",
+      "observations": 4617,
+      "prediction_batches": 0,
+      "simulated_fills": 0,
+      "completed_decisions": 0,
+      "missed_decisions": 6,
+      "asof": "2026-12-01T04:49:26.412862+00:00",
+      "effective_iid_sample_count": 0,
+      "mature_prediction_labels": 0,
+      "units": "Public source observations and simulated USDT accounts",
+      "clocks": "Actual receipt/event journal; cancelled, no new invocation",
+      "license": "Original public personal research scope only",
+      "cost_usd": 0,
+      "status": "Disabled; zero scientific forecast sample"
+    }
+  ],
+  "input_hashes": {
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/results/data_manifest.json": "ac48c2ce39b2bf0948fc9f18ec2d06797d8a5599325ff9e3f9efb048aa1f1fdc",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/results/data_quality.json": "22c711846b291a96f7de3dd724642e73ec14bc928db48e8a04d41be44692a9da",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/artifacts/predictions_1h.parquet": "9bc3e84d813fbb9117f45808d7e3d646e165e96addfca5fe3f1bc4fcf2556fbe",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/artifacts/predictions_24h.parquet": "3caa92bf063abdaf82d25c3b956c52a99a162051b18aa65120391932da82ad25",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/artifacts/predictions_4h.parquet": "6d77120260b4bb90ff9be16c2fa758f34670c74cf708d3696f8e2378cb3be4f3",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/artifacts/predictions_8h.parquet": "ae732fbdb9ac7ceb3aa4c1ecb3417bbc0a436f3f55e824b6898166d61b5fbbea",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/equal_robustness/results/data_manifest.json": "08926cb316d055c7195436b792be7e741456f6579b3140d547ad314a4110ee13",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/equal_robustness/results/primary_data_quality.json": "72af90c38a708e2ec5e89f651ecd21cc312da4d097445c8fce40287c65a0b4f5",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/equal_robustness/artifacts/BTCUSDT_cost_12bp_forecasts.parquet": "b801e2c63b5bf7f5a65b4fa31dc7f7c88d091a7bf6140c321437446f121b003e",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/equal_robustness/artifacts/BTCUSDT_delay_plus_1h_forecasts.parquet": "8936511b05f4c731c46b156dfefb97c0b837a258f20ca1c3a7ceb7a6a9d45340",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/equal_robustness/artifacts/BTCUSDT_primary_forecasts.parquet": "b801e2c63b5bf7f5a65b4fa31dc7f7c88d091a7bf6140c321437446f121b003e",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/equal_robustness/artifacts/BTCUSDT_shared_history_2021_forecasts.parquet": "16c23fddf9cf11fd65885494aecdfccbbfef33eb21c2445b1d34c6d48870c897",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/equal_robustness/artifacts/ETHUSDT_cost_12bp_forecasts.parquet": "9b2e74411a7af38f6633f835bd1688cc2b0217c2101358fb8d296fc496bde1d9",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/equal_robustness/artifacts/ETHUSDT_delay_plus_1h_forecasts.parquet": "9322d3f5ed74682a15fc8bc494f5b4de1bfe13436d0991dc097c4a18b530c776",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/equal_robustness/artifacts/ETHUSDT_primary_forecasts.parquet": "9b2e74411a7af38f6633f835bd1688cc2b0217c2101358fb8d296fc496bde1d9",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/equal_robustness/artifacts/ETHUSDT_shared_history_2021_forecasts.parquet": "ebac3ce5105da50e8ff1dd6607521e833531752225ef4bbc75f0c54f9c2c80ad",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/equal_robustness/artifacts/SOLUSDT_cost_12bp_forecasts.parquet": "c93f6025f590485cb831d53adede56dba61c5f004c011e3a32433cd30fe7a019",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/equal_robustness/artifacts/SOLUSDT_delay_plus_1h_forecasts.parquet": "44345984134bffbc77315f19abc44dc1c4c9d3d1ee6fd24baade006d66e5daf5",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/equal_robustness/artifacts/SOLUSDT_primary_forecasts.parquet": "c93f6025f590485cb831d53adede56dba61c5f004c011e3a32433cd30fe7a019",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/equal_robustness/artifacts/SOLUSDT_shared_history_2021_forecasts.parquet": "4ae02aba2f21a841d3dfd642793c798d35659a017fa3eb5538b91fe5581fccc0",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/equal_robustness/artifacts/SOLUSDT_transition_elapsed_interval_forecasts.parquet": "0692e7f0e1134335c0ee3e2c824cc94e70d99736b37ba351b5532a48a12c1289",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/hyperliquid/results/history_manifest.json": "ada5b5a68d18bbdc59d0569b1c1947c8e04e14b783fad2d45e333440ac1a4e29",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/hyperliquid/results/historical_diagnostic_forecasts.csv": "1fb33c55c5f21e42534bc28f65138ab5f5321fe36a20b9c1e455dfad6f01272f",
+    "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-free-pilot/pilots/free/forward/results/status.json": "ddfb6160f09a622ec33d1413377edd55d2fd5b7844a8158172e065bf5a222ebc",
+    "artifacts/v2/free-readiness-001/readiness.json": "73f53247363c6cb14a047b7b6937279d95d9d054c11b3288548e7815237af772"
+  },
+  "original_HL_history_verified": true,
+  "new_fits": 0,
+  "new_backtests": 0,
+  "new_requests": 0,
+  "usd": 0,
+  "scope": "Readiness register maintenance; unknown clocks/rights/effective counts remain unknown, not admitted sources",
+  "later_crypto_execution": "RA2 exact-input archive/results cover matched2025 trades/marks/funding and fee/rule/liquidity unknowns",
+  "prospective_collector": "RA3 aggregate snapshot; not5000matchedflowhours"
+}

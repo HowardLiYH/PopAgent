@@ -12,11 +12,27 @@ The [reconciled bounded package](docs/v2/WORK_PACKAGE_20261201.md) has reached i
 [final checkpoint](docs/v2/WORK_PACKAGE_CHECKPOINT_20261201.md): governance and expert
 diagnostics complete; MPP primary stopped as underpowered; liquidation acquisition
 stopped on source/timing feasibility; operations reported; MoE design complete with
-implementation deferred. **74/126 master tasks are validated.** No candidate is promoted.
+implementation deferred. **77/126 master tasks are validated.** No candidate is promoted.
 
-**Current stage: [RA free execution audit and roadmap continuation](docs/v2/FREE_ROADMAP_CONTINUATION.md).** Fee/rule history and liquidity first; then remaining feasible fixed-model engineering. No spending, schedules or live trading. RA2 all-case diagnostics complete; dated minimum-size scenarios flag many orders. Historical execution remains uncertified. 7 source requests/$0; further engineering continues. Canonical74/126 unchanged.
+**Current stage: [RA free execution audit and roadmap continuation](docs/v2/FREE_ROADMAP_CONTINUATION.md).** Fee/rule history and liquidity first; then remaining feasible fixed-model engineering. No spending, schedules or live trading. RA2 all-case diagnostics complete; dated minimum-size scenarios flag many orders. Historical execution remains uncertified. 7 source requests/$0; further engineering continues. D05/D06/S00 now validated:77/126 complete,49 unchecked. [Collector/readiness checkpoint](docs/v2/FREE_CAPACITY_READINESS.md); corrected runtime comparison/final archive wait for disk headroom.
 
 **RA2 complete:** [All-case execution audit](docs/v2/FROZEN_EXECUTION_AUDIT_RESULTS.md):12,946 orders, exact fee/inventory reconciliation; material minimum-size/step scenario gaps. Prior-hour volume is small but spread/impact unverified. No model changes or trading promotion; RA3 engineering continues.
+
+[Current49 remaining task dependencies](docs/v2/RA_REMAINING_TASKS.md) · [Live checklist](docs/v2/PROGRESS.md).
+
+```mermaid
+flowchart LR
+ F[Frozen2025 models and all13 cases] --> A[Fee and complete-order audit]
+ S[Dated notices and current snapshot] --> A
+ V[Strictly available native hourly volume] --> A
+ A --> R[Rule-scenario flags and explicit unknowns]
+ R --> N[Future frozen rule-aware replay]
+ H[Verified old pilot lineage] --> D[Readiness register complete]
+ C[Read-only collector and host snapshot] --> M[Measured growth, rates and gaps]
+ M --> B[Fixed-model serial versus parallel benchmark]
+ B -. resource preflight stopped .-> W[Disk headroom or pending reserve decision]
+ L[Historical depth and complete rule history missing] -. blocks certification .-> N
+```
 
 **Previous completed stage: [EF0–EF3 crypto execution-fidelity upgrade completed](docs/v2/EXECUTION_FIDELITY_RESULTS.md).** All 13 frozen 2025 BTC/ETH/SOL cases ran and reproduced exactly from restored source evidence. **283 offline tests pass; $0 spent; no model refits.** Native marks now value inventory and size orders; native trades supply fills; actual event references supply funding. The master remains **74/126 validated, 52 unchecked**. Schedules/loggers/live trading remain disabled.
 

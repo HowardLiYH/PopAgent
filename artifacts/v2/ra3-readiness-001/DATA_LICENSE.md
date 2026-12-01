@@ -1,0 +1,1 @@
+Numerical aggregate measurements and existing pilot readiness metadata only; no account or wallet-level records. Binance source rights remain personal noncommercial historical research; Hyperliquid scope remains the prior pilot permission, with wider rights unresolved. Source-lock and raw hashes verified read-only. Complete raw evidence stays local.

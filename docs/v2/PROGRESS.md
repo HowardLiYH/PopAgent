@@ -1,5 +1,7 @@
 # V2.2 task progress
 
+**RA3a checkpoint:** D05/D06/S00 complete;77/126 validated,49 unchecked. [Readiness and capacity](FREE_CAPACITY_READINESS.md). S10 corrected benchmark and final archive await the unchanged6GB resource guard; no model/operation change.
+
 **RA2 complete:** [All-case execution audit](FROZEN_EXECUTION_AUDIT_RESULTS.md):12,946 orders, exact fee/inventory reconciliation; material minimum-size/step scenario gaps. Prior-hour volume is small but spread/impact unverified. No model changes or trading promotion; RA3 engineering continues.
 
 **RA1 source checkpoint:** [Historical execution source audit](FREE_EXECUTION_SOURCE_AUDIT.md),286 tests,7requests/$0closed. Fee/filter histories remain partial; SOL postponed schedule retained; three2025bookTicker catalogs empty. RA2 and eligible roadmap engineering continue.
@@ -411,13 +413,13 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Evidence / decision:** [C0–C7 evidence](OPTIONS_INTELLIGENCE_RESULTS.md). Actual crypto sample obtained; complete historical release metadata and eligible US/cross-market sample permissions still missing; no provider contact authorized.
   - **Next:** Actual crypto sample obtained; complete historical release metadata and eligible US/cross-market sample permissions still missing; no provider contact authorized.
 
-- [ ] <a id="d05"></a> **D05** — `IN_PROGRESS` — Maintain dataset-specific readiness matrix: raw rows, usable rows after warmup/masks, common window, mature labels, effective sample count, units, gaps, source version, observed/estimated timestamps, license and cost.
-  - **Evidence / decision:** [EF3 scoped evidence](EXECUTION_FIDELITY_RESULTS.md). The EF source audit adds complete matched 2025 native crypto trade/mark/funding lineage and modeled-versus-observed clocks. Wider source readiness and earlier pilot lineage remain incomplete.
-  - **Next:** Complete missing wider-source readiness/clock/rights evidence; do not treat hourly observations as independent samples.
+- [x] <a id="d05"></a> **D05** — `VALIDATED` — Maintain dataset-specific readiness matrix: raw rows, usable rows after warmup/masks, common window, mature labels, effective sample count, units, gaps, source version, observed/estimated timestamps, license and cost.
+  - **Evidence / decision:** [RA3a measurements](FREE_CAPACITY_READINESS.md). Maintained eleven-group readiness register;991 raw archive references and six frozen Hyperliquid history hashes verified;17 saved forecast tables inspected. Unknown clocks, rights and effective sample counts remain explicit, not cleared.
+  - **Next:** Maintain the register as new lawful sources arrive; source admission still requires the separate blocked conditions.
 
-- [ ] <a id="d06"></a> **D06** — `IN_PROGRESS` — Measure bytes/day, peak event rate and host uptime on actual collector; plan capped retention, checksum-verified archival, recovery and capacity review (§17).
-  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Local archive/restore measured; actual collector bytes/day, peak rates and uptime need an authorized observation window without modifying it.
-  - **Next:** Local archive/restore measured; actual collector bytes/day, peak rates and uptime need an authorized observation window without modifying it.
+- [x] <a id="d06"></a> **D06** — `VALIDATED` — Measure bytes/day, peak event rate and host uptime on actual collector; plan capped retention, checksum-verified archival, recovery and capacity review (§17).
+  - **Evidence / decision:** [RA3a measurements](FREE_CAPACITY_READINESS.md). Read-only actual collector:30.558hour window,346.36MB/day endpoint growth,2,332 stored trades/event-second peak, host boot/heartbeat gaps recorded. Original5GB cap and stop-before-delete retention/recovery plan retained.
+  - **Next:** No collector or retention changes. Independent failure-domain backup remains S02; do not treat observed rates as loss-free capacity.
 
 - [x] <a id="d07"></a> **D07** — `VALIDATED` — Prepare bounded sampling plans for L2, aggregate liquidation positions and crypto options now, even before their predictors are implemented.
   - **Evidence / decision:** [C0–C7 evidence](FULL_SAMPLING_PLANS.md). Planning acceptance complete for bounded options, aggregate positions and L2 with explicit rights/storage/activation stops; collection is not authorized by this checkbox.
@@ -655,9 +657,9 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 **Dependency:** Start measurement at M0; advance C tiers only with their correctness and workload gates. **Owner:** Unassigned until execution is assigned.
 
-- [ ] <a id="s00"></a> **S00** — `IN_PROGRESS` — Record actual machine specs, existing collector limits/health, observed event rates, storage growth and data license; keep documented operational constraints intact.
-  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Host specs/caps recorded; current actual collector rates/growth/uptime unmeasured and no collector changes authorized.
-  - **Next:** Host specs/caps recorded; current actual collector rates/growth/uptime unmeasured and no collector changes authorized.
+- [x] <a id="s00"></a> **S00** — `VALIDATED` — Record actual machine specs, existing collector limits/health, observed event rates, storage growth and data license; keep documented operational constraints intact.
+  - **Evidence / decision:** [RA3a measurements](FREE_CAPACITY_READINESS.md). Actual8CPU/16GiB host, original collector limit/source lock, rates/growth/gaps and scope-specific rights recorded without operational changes.
+  - **Next:** Continue measured review only under authorized scope; no schedule or deployment activated.
 
 - [x] <a id="s01"></a> **S01** — `VALIDATED` — Establish manifest-based capacity benchmark config, serial reference runner, instrumentation and per-clock deadlines, resource budgets and measured baselines for C0.
   - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Frozen C0 serial workload/profile/deadlines/resources/instrumentation pass with retained traces and exact replay; no operational tier extrapolation.
