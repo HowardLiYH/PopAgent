@@ -1,5 +1,7 @@
 # Free readiness and collector capacity checkpoint — RA3a
 
+**Historical RA3a checkpoint, now superseded by [completed runtime comparison](FIXED_MODEL_RUNTIME_RESULTS.md) and [verified final archive](RA_FINAL_CHECKPOINT.md).** The earlier disk stops below are retained history. The owner approved3GB reserve/150MB cap and RA0–RA4 is complete;78/126 tasks are validated.
+
 Three scoped master acceptances are complete: **D05** (maintained dataset readiness register), **D06** (actual collector/storage measurements and retention/recovery plan), and **S00** (host and collector inventory). The master reaches **77/126 validated,49 unchecked**. This completes inventory/measurement tasks, not source admission, operational deployment or financial validation. S10 is still pending its corrected benchmark and S02 still lacks an independent backup.
 
 ## Source lineage and readiness

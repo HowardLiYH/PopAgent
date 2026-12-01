@@ -1,0 +1,23 @@
+{
+  "compressed_bytes": 21891230,
+  "existing_ra_bytes": 95054644,
+  "files": 246,
+  "final_allowance_bytes": 2000000,
+  "free_disk_before": 5903208448,
+  "maximum_total_bytes": 143705910,
+  "prior_complete_bundles": [
+    {
+      "archive_bytes": 315631,
+      "archive_file": "ra1-sources-001.tar.gz",
+      "archive_sha256": "fd594a12f817b8ee1c3298e4a8613bb4e0fddca38cc23fcad70a724033115b5e",
+      "uncompressed_bytes": 2101971
+    },
+    {
+      "archive_bytes": 32205497,
+      "archive_file": "ra2-audit-001.tar.gz",
+      "archive_sha256": "9183c76177ae3835afea56276351658bc587b23b2d4c082fca0268d4c8bf2b19",
+      "uncompressed_bytes": 41219294
+    }
+  ],
+  "restored_bytes": 24760036
+}

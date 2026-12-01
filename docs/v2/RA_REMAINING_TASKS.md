@@ -2,7 +2,7 @@
 
 The complete126-task checklist has78 validated items. D05/D06/S00/S10 are newly validated for readiness inventory, actual measurements and the fixed-model miniature runtime comparison. All original models and results remain unchanged. The prior local resource block is resolved by the owner's explicit3GB reserve approval; the total new-evidence cap remains150MB, including archives/restores and failed runs.
 
-The remaining items below have concrete data, scientific, future-time, infrastructure or fixed-model/disabled-operation dependencies. No unchecked task is relabelled complete merely because it is deferred. The completed S10 comparison does not justify production workers or higher capacity tiers. RA4 verifies the archive and final checklist; it does not open another model search or financial study.
+The remaining items below have concrete data, scientific, future-time, infrastructure or fixed-model/disabled-operation dependencies. No unchecked task is relabelled complete merely because it is deferred. The completed S10 comparison does not justify production workers or higher capacity tiers. RA4 has verified the complete archive/source reproduction and final checklist; no new model search or financial study was opened.
 
 | Task | Disposition | Exact next dependency |
 |---|---|---|

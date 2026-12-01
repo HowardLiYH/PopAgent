@@ -1,5 +1,7 @@
 # V2.2 task progress
 
+**Current completed checkpoint — RA4:** [Final archive/source reproduction](RA_FINAL_CHECKPOINT.md); RA0–RA4 complete.78/126 validated,48 with explicit remaining dependencies.3GB reserve and150MB cap honored; no model, schedule, collector or trading changes. Earlier dated checkpoints below are historical.
+
 **RA3 complete:** [Fixed-model runtime comparison](FIXED_MODEL_RUNTIME_RESULTS.md); S10 validated,78/126 complete,48unchecked. Approved3GB reserve/150MB evidence cap; final archive/restore next.
 
 **RA3a checkpoint:** D05/D06/S00 complete;77/126 validated,49 unchecked. [Readiness and capacity](FREE_CAPACITY_READINESS.md). S10 corrected benchmark and final archive await the unchanged6GB resource guard; no model/operation change.

@@ -1,5 +1,7 @@
 # PopAgent evidence register
 
+**Current RA4 completion:** [Verified archive and reproduction](RA_FINAL_CHECKPOINT.md),78/126 master tasks.246 outer members/764 decoded objects; full991-reference/17-table readiness and all4 runtime files reproduce. Approved3GB reserve/150MB cap; all1,729 protected files unchanged. No scientific or operational promotion. Earlier checkpoints below are historical.
+
 **RA3b:** [Fixed-model runtime comparison](FIXED_MODEL_RUNTIME_RESULTS.md) completes S10;78/126. Exact deterministic outputs, all frozen latency checks pass; no worker deployment, model change or scientific promotion.
 
 **RA3a:** [Readiness/collector measurements](FREE_CAPACITY_READINESS.md) validate D05/D06/S00;77/126. [49 remaining conditions](RA_REMAINING_TASKS.md). Corrected S10 run and final archive wait on unchanged6GB resource guard. No scientific/operational promotion.
