@@ -11,10 +11,11 @@
       "disposition": "blocked",
       "stage": "C5",
       "evidence": [
-        "docs/v2/PROGRESS.md#l56"
+        "docs/v2/PROGRESS.md#l56",
+        "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [M5 report](M5_CONTINUAL_LEARNING_REPORT.md): primary synthetic studies complete, real BTC recurrence confirmation unavailable. [Stage 21 follow-up](M5_MEMORY_RESOURCE_REPORT.md) adds 384 fresh synthetic cases: faster equivalent implementation, but resource/context criteria fail. Examined historical windows are not untouched evidence.\n  - **Next:** Freeze a separate eligible confirmation protocol/sample; do not infer market recurrence from synthetic gains.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -24,10 +25,11 @@
       "disposition": "deferred",
       "stage": "C5",
       "evidence": [
-        "docs/v2/PROGRESS.md#l57"
+        "docs/v2/PROGRESS.md#l57",
+        "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional dynamic candidates deferred after fixed-library comparisons; no M5 component is promoted.\n  - **Next:** Revisit only under a separate bounded protocol with evidence justifying added complexity.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -355,10 +357,11 @@
       "disposition": "blocked",
       "stage": "C5",
       "evidence": [
-        "docs/v2/PROGRESS.md#p76"
+        "docs/v2/PROGRESS.md#p76",
+        "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -368,10 +371,11 @@
       "disposition": "deferred",
       "stage": "C5",
       "evidence": [
-        "docs/v2/PROGRESS.md#l59"
+        "docs/v2/PROGRESS.md#l59",
+        "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional GX study after fixed-library controls; not a core integration prerequisite.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -381,10 +385,11 @@
       "disposition": "deferred",
       "stage": "C5",
       "evidence": [
-        "docs/v2/PROGRESS.md#l60"
+        "docs/v2/PROGRESS.md#l60",
+        "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional GX study after fixed-library controls; not a core integration prerequisite.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -394,10 +399,11 @@
       "disposition": "deferred",
       "stage": "C5",
       "evidence": [
-        "docs/v2/PROGRESS.md#l61"
+        "docs/v2/PROGRESS.md#l61",
+        "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional GX study after fixed-library controls; not a core integration prerequisite.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -407,10 +413,11 @@
       "disposition": "deferred",
       "stage": "C5",
       "evidence": [
-        "docs/v2/PROGRESS.md#l62"
+        "docs/v2/PROGRESS.md#l62",
+        "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional GX study after fixed-library controls; not a core integration prerequisite.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -420,10 +427,11 @@
       "disposition": "deferred",
       "stage": "C5",
       "evidence": [
-        "docs/v2/PROGRESS.md#l63"
+        "docs/v2/PROGRESS.md#l63",
+        "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional separate LLM feature experiment; no LLM/API budget enabled.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -472,10 +480,11 @@
       "disposition": "partial",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#p83"
+        "docs/v2/PROGRESS.md#p83",
+        "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
@@ -537,10 +546,11 @@
       "disposition": "deferred",
       "stage": "C5",
       "evidence": [
-        "docs/v2/PROGRESS.md#p88"
+        "docs/v2/PROGRESS.md#p88",
+        "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional extensions require an observed failure mode and independent registered experiment.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
+      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
       "owner": "Codex within C0-C7; future operations unassigned"
     },
     {
