@@ -755,3 +755,5 @@ Master **66/126** unchanged; schedules cancelled and reservations untouched.
 - [x] XP3/XP4 bounded replay: [39 fixed combinations and585,232 reconciled states](XPR_PORTFOLIO_RESULTS.md). Restricted13-instrument proxy path plus separate2025 crypto funding modes; full-period13 and exact TradFi claims remain blocked. XP5–XP7 pending.
 
 - [x] XP5: [single weekend study](XPR_WEEKEND_RESULTS.md),150 opportunities/25 weekends/53 trades, negative base/double-cost means and imprecise slopes; candidate closed. Exact rerun complete. XP6–XP7 pending.
+
+- [x] XP6: [disabled durable logger](XPR_LOGGER_READINESS.md), synthetic forecast/missed-slot/outcome records, duplicate-safe scoring and reserved-interval refusal. No activation or schedules; XP7 remains.

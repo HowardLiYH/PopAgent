@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "run_id": "xpr-logger-001-r2",
+  "source_commit": "489ffe126b90e2c7fc3284409cc28d1b35f0a2b7",
+  "dataset_permission": "synthetic only; no provider data",
+  "archive_file": "xpr-logger-001.tar.gz",
+  "archive_sha256": "3c77996f6d033a4c2111e573feadb77f160a3074acd8b2a07aedf8458bf6afc6",
+  "archive_bytes": 9882,
+  "uncompressed_bytes": 41903,
+  "files": [
+    {
+      "path": ".evidence/xpr-logger-001-r2/forecasts.jsonl",
+      "bytes": 5031,
+      "sha256": "e8c821d368510a622fd0c139b9930e0ae4637ed4480c0e93699a007bfaca66df"
+    },
+    {
+      "path": ".evidence/xpr-logger-001-r2/repeated.jsonl",
+      "bytes": 5031,
+      "sha256": "e8c821d368510a622fd0c139b9930e0ae4637ed4480c0e93699a007bfaca66df"
+    },
+    {
+      "path": ".evidence/xpr-logger-001/forecasts.jsonl",
+      "bytes": 5003,
+      "sha256": "79a5c7582d1d246e341ec0ea78c75ec2527405b481faaa056b4fa71666285f20"
+    },
+    {
+      "path": "artifacts/v2/xpr-logger-001-r2/demo.json",
+      "bytes": 394,
+      "sha256": "bc610d8ac89eba389e62ac1f4bd53aaac709824668d5141eccfb4dfb958053ca"
+    },
+    {
+      "path": "artifacts/v2/xpr-logger-001-r2/receipt.json",
+      "bytes": 469,
+      "sha256": "65e0fceab9ca88c0244be05686bf83a96120fb36304e62a87bcfe634c00c8708"
+    },
+    {
+      "path": "artifacts/v2/xpr-logger-001/demo.json",
+      "bytes": 394,
+      "sha256": "5f54c33439f8f5d916775ffd63d29177e46aa00f213151ea4cb92beece90dd5b"
+    },
+    {
+      "path": "configs/v2/xpr_frozen.json",
+      "bytes": 6292,
+      "sha256": "7d4d9d7ff5c07e34a263f7ad39815d89293758047025b385ed8c171636b33f4f"
+    },
+    {
+      "path": "docs/v2/XPR_LOGGER_READINESS.md",
+      "bytes": 5154,
+      "sha256": "c9ee9aeb545595a1f109b73d0d82d8a6471f2b888d2e18883a8b854ff4939ff7"
+    },
+    {
+      "path": "tools/v2/xpr_forward_log.py",
+      "bytes": 3385,
+      "sha256": "515014dddd23e2978859d1f0e404c0876a33b25c686b396cc8b69615b6b3fe3f"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/forward.py",
+      "bytes": 10750,
+      "sha256": "951d23254b6ce64591087d4f947976f9f5efd80f072039f92c41d5ef176e2224"
+    }
+  ],
+  "publication": "local only; no upload authorization implied"
+}

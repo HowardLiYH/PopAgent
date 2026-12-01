@@ -1,0 +1,11 @@
+{
+  "source_commit": "489ffe126b90e2c7fc3284409cc28d1b35f0a2b7",
+  "journal_sha256": "e8c821d368510a622fd0c139b9930e0ae4637ed4480c0e93699a007bfaca66df",
+  "repeat": "exact",
+  "source_files": {
+    "trading_agents/v2/cross_asset/xpr/forward.py": "951d23254b6ce64591087d4f947976f9f5efd80f072039f92c41d5ef176e2224",
+    "tools/v2/xpr_forward_log.py": "515014dddd23e2978859d1f0e404c0876a33b25c686b396cc8b69615b6b3fe3f"
+  },
+  "actual_calls": 0,
+  "schedules_created": 0
+}
