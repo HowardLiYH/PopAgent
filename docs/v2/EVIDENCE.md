@@ -2,7 +2,7 @@
 
 Historical baseline: main `0e3cd3442ccf834b3b59e5d73fdf72df2676f189`.
 The completed bounded-package additions and [publication receipts](WORK_PACKAGE_CHECKPOINT_20261201.md) appear below.
-[Current scope](SCOPE_DECISION_20261201.md) controls further work. Original reports,
+[Current XP-R checkpoint](XPR_CHECKPOINT.md) closes the authorized work. No next study is automatically authorized. Original reports,
 parameters, results and promotion decisions are preserved. An effect is conditional
 on its target, controls, sample and assumptions; none below establishes live alpha.
 
@@ -131,25 +131,20 @@ XV30–XV32 complete: independent three-crypto legacy check, 13-contract native 
 
 [XV results and decision](XV_VOLATILITY_RESULTS.md): V4 vs local HAR normalized Q reduction 22.50%, absolute paired difference −0.196286 (14-day CI [−0.454687, −0.008811]) on 383 genuine young rows / 10 instruments / six listing dates. V4 vs V3 improves only 0.46%, CI crosses zero; 28-day local comparison also crosses zero. Favor simpler pooling as the research baseline; retain local HAR on mature crypto. All 29 cells × 36 model pairs and 32 byte-identical restored aggregate files preserved. XV00–XV40 completed; master stays 66/126. [Future confirmation draft](XV_CONFIRMATION_DRAFT.md) remains deferred on design precision; no untouched sample, source-lock change, schedule or financial gate. Model evidence PR #29 merged after both CI runs passed. STOP.
 
-## XP-R current checkpoint — December 1, 2026
+## XP-R completed checkpoint — December 1, 2026
 
-- [x] XP0: [scope and frozen specification](XPR_WORK_PACKAGE.md), protected hashes,
-  canonical archive integrity and source budget reconciled.
-- [ ] XP1–XP7: implementation and results pending.
+- [x] XP0: [frozen scope](XPR_WORK_PACKAGE.md), protected hashes and source/budget reconciliation.
+- [x] XP1: [archived risk adapter and matched scores](XPR_RISK_RESULTS.md); zero refits.
+- [x] XP2: [N-asset integration](XPR_ENGINEERING.md); 16 synthetic cases across 1/3/5/13 assets.
+- [x] XP3/XP4: [39 historical combinations](XPR_PORTFOLIO_RESULTS.md), 585,232 independently reconciled states; all saved commands restore exactly.
+- [x] XP4 sources: [funding audit](XPR_FUNDING_AUDIT.md); closed 132-request / 71,877-byte / $0 batch.
+- [x] XP5: [weekend study](XPR_WEEKEND_RESULTS.md); 25 weekends, negative cost-bearing means, candidate closed.
+- [x] XP6: [disabled logger](XPR_LOGGER_READINESS.md); synthetic fixtures only, no activation.
+- [x] XP7: [planning sensitivity](XPR_CONFIRMATION_PLANNING.md), [restoration](XPR_REPRODUCE.md) and [final checkpoint](XPR_CHECKPOINT.md).
 
-Current authorized priority is XP-R, superseding older next-step notes. Native panel
-implementation is complete in XV; exact TradFi financial accounting still blocked.
-Master **66/126** unchanged; schedules cancelled and reservations untouched.
-[Reconciliation receipt](../../artifacts/v2/xpr-scope-001/reconciliation.json).
-
-- [x] XP1: [risk adapter and matched empirical results](XPR_RISK_RESULTS.md); archived forecasts, no refits. XP2–XP7 pending; no scientific promotion.
-
-- [x] XP2: [N-asset synthetic integration](XPR_ENGINEERING.md);16 complete/cash cases,1/3/5/13 assets, independent accounting and exact restart. XP3–XP7 pending.
-
-- [x] XP4 source acquisition/audit: [funding coverage](XPR_FUNDING_AUDIT.md),132 requests /71,877 bytes/$0. Four missing4-hour rates restrict the historical slice; exact TradFi settlement remains blocked. XP3 replay and XP5–XP7 pending.
-
-- [x] XP3/XP4 bounded replay: [39 fixed combinations and585,232 reconciled states](XPR_PORTFOLIO_RESULTS.md). Restricted13-instrument proxy path plus separate2025 crypto funding modes; full-period13 and exact TradFi claims remain blocked. XP5–XP7 pending.
-
-- [x] XP5: [single weekend study](XPR_WEEKEND_RESULTS.md),150 opportunities/25 weekends/53 trades, negative base/double-cost means and imprecise slopes; candidate closed. Exact rerun complete. XP6–XP7 pending.
-
-- [x] XP6: [disabled durable logger](XPR_LOGGER_READINESS.md), synthetic forecast/missed-slot/outcome records, duplicate-safe scoring and reserved-interval refusal. No activation or schedules; XP7 remains.
+**Stop and review.** 218 V2, 24 migration and 44 pilot tests pass; one unchanged legacy
+transfer-timing failure remains. Complete source-input reproduction matches the accepted
+ledger. Restricted 13-instrument proxy integration passes engineering; full-original-
+period 13-contract accounting and exact TradFi settlement remain blocked. Confirmation,
+M8/M9 activation and broader implementation remain deferred. Schedules stay cancelled,
+reserves stay locked, no candidate is promoted, and the master remains **66/126**.

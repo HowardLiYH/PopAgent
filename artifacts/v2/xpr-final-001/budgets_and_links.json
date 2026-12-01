@@ -1,0 +1,126 @@
+{
+  "local_evidence_inventory": [
+    {
+      "path": ".evidence/xpr-documentation-terms.md",
+      "bytes": 9808
+    },
+    {
+      "path": ".evidence/xpr-engineering-001",
+      "bytes": 482542
+    },
+    {
+      "path": ".evidence/xpr-engineering-001.tar.gz",
+      "bytes": 75856
+    },
+    {
+      "path": ".evidence/xpr-engineering-restored-001",
+      "bytes": 550898
+    },
+    {
+      "path": ".evidence/xpr-funding-001",
+      "bytes": 1408101
+    },
+    {
+      "path": ".evidence/xpr-funding-001.tar.gz",
+      "bytes": 970175
+    },
+    {
+      "path": ".evidence/xpr-funding-restored-001",
+      "bytes": 1740812
+    },
+    {
+      "path": ".evidence/xpr-input-install-staging-001",
+      "bytes": 385282400
+    },
+    {
+      "path": ".evidence/xpr-input-install-staging-002",
+      "bytes": 385282400
+    },
+    {
+      "path": ".evidence/xpr-logger-001",
+      "bytes": 5003
+    },
+    {
+      "path": ".evidence/xpr-logger-001-r2",
+      "bytes": 10062
+    },
+    {
+      "path": ".evidence/xpr-logger-001.tar.gz",
+      "bytes": 9882
+    },
+    {
+      "path": ".evidence/xpr-logger-restored-001",
+      "bytes": 41903
+    },
+    {
+      "path": ".evidence/xpr-planning-001.tar.gz",
+      "bytes": 907619
+    },
+    {
+      "path": ".evidence/xpr-planning-restored-001",
+      "bytes": 1335258
+    },
+    {
+      "path": ".evidence/xpr-replay-001",
+      "bytes": 162125555
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2",
+      "bytes": 162117556
+    },
+    {
+      "path": ".evidence/xpr-replay-complete-001.tar.gz",
+      "bytes": 309764197
+    },
+    {
+      "path": ".evidence/xpr-replay-complete-restored-001",
+      "bytes": 351422388
+    },
+    {
+      "path": ".evidence/xpr-risk-001",
+      "bytes": 744958
+    },
+    {
+      "path": ".evidence/xpr-risk-001-r2",
+      "bytes": 900108
+    },
+    {
+      "path": ".evidence/xpr-risk-bundle-001.tar.gz",
+      "bytes": 1163820
+    },
+    {
+      "path": ".evidence/xpr-risk-restored-001",
+      "bytes": 1676498
+    },
+    {
+      "path": ".evidence/xpr-source-reproduction",
+      "bytes": 406783518
+    },
+    {
+      "path": ".evidence/xpr-weekend-001",
+      "bytes": 53210
+    },
+    {
+      "path": ".evidence/xpr-weekend-001.tar.gz",
+      "bytes": 61407
+    },
+    {
+      "path": ".evidence/xpr-weekend-repeat-001",
+      "bytes": 53210
+    },
+    {
+      "path": ".evidence/xpr-weekend-restored-001",
+      "bytes": 175179
+    }
+  ],
+  "fresh_restore_phase_bytes": 1177348318,
+  "phase_cap_bytes": 2000000000,
+  "documentation_local_links_checked": 336,
+  "missing_links": [],
+  "master_task_count": 126,
+  "master_checked": 66,
+  "market_requests": 132,
+  "market_received_bytes": 71877,
+  "external_data_api_usd": 0,
+  "local_archives_are_remote_backups": false
+}

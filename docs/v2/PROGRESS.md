@@ -2,7 +2,7 @@
 
 **Updated December 1, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **66 tasks validated; 60 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.
 
-**Latest bounded package:** [XA checkpoint](CROSS_ASSET_CHECKPOINT.md) is complete at its audit/design boundary. Free native-bar schema checks passed; new financial replay remains blocked, designs are not implementations, and its scope is closed. The newly authorized [XC clarification](CONTRACT_HISTORY_WORK_PACKAGE.md) is now active.
+**Latest bounded package:** [XP-R checkpoint](XPR_CHECKPOINT.md) is complete: actual N-asset offline integration and eligible exploratory results, with exact TradFi accounting and independent confirmation still blocked/deferred. All schedules remain cancelled. No automatic continuation.
 
 ## How to read and maintain this register
 
@@ -27,9 +27,11 @@ The master file is an exact copy of the supplied V2.2 document, SHA-256 `8da4a5b
 
 At the initial documentation snapshot, PRs were unmerged. Subsequent merges and the remaining propagation gap are recorded in the [Stage 16 integration snapshot](REVIEW_FOLLOWUP_20261130.md#integration-snapshot). Frozen pilot sources, protocols and calendars remain unchanged.
 
-## Current priority and handoff
+## Current stopping point and historical handoffs
 
-[Scope decision](SCOPE_DECISION_20261201.md) · [evidence](EVIDENCE.md) · [bounded package checklist](WORK_PACKAGE_20261201.md).
+[Current XP-R checkpoint](XPR_CHECKPOINT.md) · [evidence](EVIDENCE.md) · [completed XP checklist](XPR_WORK_PACKAGE.md).
+
+Earlier dated handoffs below are historical. They do not reopen completed scopes.
 
 The user authorized the reconciled package: A governance first; E existing-expert diagnosis, one bounded C MPP comparator, B−1 public liquidation feasibility and D status; F0 design only. Tested M4/M7 candidates and the original M5 variants are closed for this cycle; GS/scalable optimizers/M8/M9/options/cross-market efficacy are deferred. Historical task statuses below remain acceptance records, not permission to start their old “Next” suggestions. No task is checked merely by deferral.
 
@@ -39,7 +41,7 @@ Stage 21 evidence is complete: 384 memory cases, exact semantics, 17.14% CPU red
 
 **Bounded-package checkpoint (December 1 UTC):** A/E/C/B−1/D are merged in PRs #10–#14. F0 design and [final checkpoint](WORK_PACKAGE_CHECKPOINT_20261201.md) complete the authorized outputs. C's primary was not run because its power gate failed. Liquidation acquisition stops on version/availability and mark/OI gaps; F1 is deferred. No paid request, financial holdout, new collector or scientific promotion. Existing pilots retain their configuration and authorization. [Package checklist](WORK_PACKAGE_20261201.md) is complete within its scope; the master remains **66/126**, with all 60 unchecked tasks preserved.
 
-**New current scope — XA:** [Cross-asset package](CROSS_ASSET_WORK_PACKAGE.md) and
+**Historical scope — XA:** [Cross-asset package](CROSS_ASSET_WORK_PACKAGE.md) and
 [versioned extension](CROSS_ASSET_ROADMAP.md) now supersede the prior immediate order.
 Execute XA0–XA2 bounded public feasibility and source clarification; XA3–XA6 design
 only, XA7 locked. All schedules remain cancelled per the latest explicit instruction.
@@ -735,25 +737,20 @@ XV30–XV32 complete: independent three-crypto legacy check, 13-contract native 
 
 [XV results and decision](XV_VOLATILITY_RESULTS.md): V4 vs local HAR normalized Q reduction 22.50%, absolute paired difference −0.196286 (14-day CI [−0.454687, −0.008811]) on 383 genuine young rows / 10 instruments / six listing dates. V4 vs V3 improves only 0.46%, CI crosses zero; 28-day local comparison also crosses zero. Favor simpler pooling as the research baseline; retain local HAR on mature crypto. All 29 cells × 36 model pairs and 32 byte-identical restored aggregate files preserved. XV00–XV40 completed; master stays 66/126. [Future confirmation draft](XV_CONFIRMATION_DRAFT.md) remains deferred on design precision; no untouched sample, source-lock change, schedule or financial gate. Model evidence PR #29 merged after both CI runs passed. STOP.
 
-## XP-R current checkpoint — December 1, 2026
+## XP-R completed checkpoint — December 1, 2026
 
-- [x] XP0: [scope and frozen specification](XPR_WORK_PACKAGE.md), protected hashes,
-  canonical archive integrity and source budget reconciled.
-- [ ] XP1–XP7: implementation and results pending.
+- [x] XP0: [frozen scope](XPR_WORK_PACKAGE.md), protected hashes and source/budget reconciliation.
+- [x] XP1: [archived risk adapter and matched scores](XPR_RISK_RESULTS.md); zero refits.
+- [x] XP2: [N-asset integration](XPR_ENGINEERING.md); 16 synthetic cases across 1/3/5/13 assets.
+- [x] XP3/XP4: [39 historical combinations](XPR_PORTFOLIO_RESULTS.md), 585,232 independently reconciled states; all saved commands restore exactly.
+- [x] XP4 sources: [funding audit](XPR_FUNDING_AUDIT.md); closed 132-request / 71,877-byte / $0 batch.
+- [x] XP5: [weekend study](XPR_WEEKEND_RESULTS.md); 25 weekends, negative cost-bearing means, candidate closed.
+- [x] XP6: [disabled logger](XPR_LOGGER_READINESS.md); synthetic fixtures only, no activation.
+- [x] XP7: [planning sensitivity](XPR_CONFIRMATION_PLANNING.md), [restoration](XPR_REPRODUCE.md) and [final checkpoint](XPR_CHECKPOINT.md).
 
-Current authorized priority is XP-R, superseding older next-step notes. Native panel
-implementation is complete in XV; exact TradFi financial accounting still blocked.
-Master **66/126** unchanged; schedules cancelled and reservations untouched.
-[Reconciliation receipt](../../artifacts/v2/xpr-scope-001/reconciliation.json).
-
-- [x] XP1: [risk adapter and matched empirical results](XPR_RISK_RESULTS.md); archived forecasts, no refits. XP2–XP7 pending; no scientific promotion.
-
-- [x] XP2: [N-asset synthetic integration](XPR_ENGINEERING.md);16 complete/cash cases,1/3/5/13 assets, independent accounting and exact restart. XP3–XP7 pending.
-
-- [x] XP4 source acquisition/audit: [funding coverage](XPR_FUNDING_AUDIT.md),132 requests /71,877 bytes/$0. Four missing4-hour rates restrict the historical slice; exact TradFi settlement remains blocked. XP3 replay and XP5–XP7 pending.
-
-- [x] XP3/XP4 bounded replay: [39 fixed combinations and585,232 reconciled states](XPR_PORTFOLIO_RESULTS.md). Restricted13-instrument proxy path plus separate2025 crypto funding modes; full-period13 and exact TradFi claims remain blocked. XP5–XP7 pending.
-
-- [x] XP5: [single weekend study](XPR_WEEKEND_RESULTS.md),150 opportunities/25 weekends/53 trades, negative base/double-cost means and imprecise slopes; candidate closed. Exact rerun complete. XP6–XP7 pending.
-
-- [x] XP6: [disabled durable logger](XPR_LOGGER_READINESS.md), synthetic forecast/missed-slot/outcome records, duplicate-safe scoring and reserved-interval refusal. No activation or schedules; XP7 remains.
+**Stop and review.** 218 V2, 24 migration and 44 pilot tests pass; one unchanged legacy
+transfer-timing failure remains. Complete source-input reproduction matches the accepted
+ledger. Restricted 13-instrument proxy integration passes engineering; full-original-
+period 13-contract accounting and exact TradFi settlement remain blocked. Confirmation,
+M8/M9 activation and broader implementation remain deferred. Schedules stay cancelled,
+reserves stay locked, no candidate is promoted, and the master remains **66/126**.

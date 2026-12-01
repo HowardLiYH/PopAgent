@@ -1,0 +1,14 @@
+test_against_independent_cash_plus_inventory_account (test_core.AccountingTests.test_against_independent_cash_plus_inventory_account) ... ok
+test_basis_costs_reversal_and_post_cost_cap (test_core.AccountingTests.test_basis_costs_reversal_and_post_cost_cap) ... ok
+test_drift_requires_trade_even_with_constant_target (test_core.AccountingTests.test_drift_requires_trade_even_with_constant_target) ... ok
+test_future_labels_cannot_change_past_weights (test_core.AccountingTests.test_future_labels_cannot_change_past_weights) ... ok
+test_initial_loss_and_final_exit_in_metrics (test_core.AccountingTests.test_initial_loss_and_final_exit_in_metrics) ... ok
+test_quantity_pnl_independent_of_leverage_and_unrelated_capital (test_core.AccountingTests.test_quantity_pnl_independent_of_leverage_and_unrelated_capital) ... ok
+test_settlement_only_and_sign (test_core.AccountingTests.test_settlement_only_and_sign) ... ok
+test_information_cutoff_and_matched_training (test_experiment.PipelineTests.test_information_cutoff_and_matched_training) ... ok
+test_no_trades_on_unscheduled_hours_and_flatten_on_missing (test_experiment.PipelineTests.test_no_trades_on_unscheduled_hours_and_flatten_on_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.064s
+
+OK

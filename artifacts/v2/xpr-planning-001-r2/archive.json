@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "run_id": "xpr-planning-001-r2",
+  "source_commit": "c01c1404a04ab00e5de07b308c97911c3ecfb967",
+  "dataset_permission": "Noncommercial native-data-derived research; Binance attribution and CC BY-NC-SA4.0; full inputs local only",
+  "archive_file": "xpr-planning-001.tar.gz",
+  "archive_sha256": "bb588cfac98d1762b0d20c6bf20c02b46f03227e53d6b95f0b876fb889593496",
+  "archive_bytes": 907619,
+  "uncompressed_bytes": 1335258,
+  "files": [
+    {
+      "path": ".evidence/xpr-documentation-terms.md",
+      "bytes": 9808,
+      "sha256": "e0e663011b5aca448b0076fd09724491352a5dec6bcd50d8059c9cc1bf0cdedd"
+    },
+    {
+      "path": ".evidence/xv-model-001/losses_cross.parquet",
+      "bytes": 1232728,
+      "sha256": "6e86501b22b6cdeafda9cf151da56375c793a3f73282325b0b31c2bf8f7855b2"
+    },
+    {
+      "path": "artifacts/v2/xpr-planning-001-r2/planning.json",
+      "bytes": 35964,
+      "sha256": "76251b75828b6e12400322416d4a370db37df7710b92f152c442a846f3ebfec4"
+    },
+    {
+      "path": "artifacts/v2/xpr-planning-001/planning.json",
+      "bytes": 39331,
+      "sha256": "66fbef65f24b4f5774e18290545cc7801e6f714a596de717e0e3df68b0b8c889"
+    },
+    {
+      "path": "artifacts/v2/xv-data-001/instruments.json",
+      "bytes": 3966,
+      "sha256": "34d778afae5db16727585675b997f72625bcab755c461915ee5c24cb29be06a6"
+    },
+    {
+      "path": "docs/v2/XPR_CONFIRMATION_PLANNING.md",
+      "bytes": 4714,
+      "sha256": "feaa0cb95aeae85309328b2b9307b9624f46d2ebc0a9b0a345b35bc96f55455c"
+    },
+    {
+      "path": "tests/v2/test_xpr_planning.py",
+      "bytes": 1222,
+      "sha256": "54351a06a9835d5788f4c583f2f7265018e249e0b2017b0fcc566ae513630e83"
+    },
+    {
+      "path": "tools/v2/plan_xpr_confirmation.py",
+      "bytes": 7525,
+      "sha256": "7c7b50822e03a0b24636cbc11645a495fdfc00fffe13d353f56cf0fbfc319609"
+    }
+  ],
+  "publication": "local only; no upload authorization implied"
+}

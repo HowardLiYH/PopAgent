@@ -1,0 +1,18 @@
+test_blocked_live_feed_makes_no_prediction_or_fill (test_forward.ForwardTests.test_blocked_live_feed_makes_no_prediction_or_fill) ... ok
+test_complete_tick_fits_commits_and_fills_with_public_schema_fixture (test_forward.ForwardTests.test_complete_tick_fits_commits_and_fills_with_public_schema_fixture) ... ok
+test_error_keeps_existing_inventory_without_fake_flatten (test_forward.ForwardTests.test_error_keeps_existing_inventory_without_fake_flatten) ... ok
+test_hash_chain_and_conflicting_duplicate_detect_corruption (test_forward.ForwardTests.test_hash_chain_and_conflicting_duplicate_detect_corruption) ... ok
+test_missed_slot_is_never_backfilled (test_forward.ForwardTests.test_missed_slot_is_never_backfilled) ... ok
+test_prediction_is_durable_before_fill_and_restart_is_idempotent (test_forward.ForwardTests.test_prediction_is_durable_before_fill_and_restart_is_idempotent) ... ok
+test_private_endpoint_never_reaches_network (test_forward.ForwardTests.test_private_endpoint_never_reaches_network) ... ok
+test_realized_funding_uses_held_quantity_once (test_forward.ForwardTests.test_realized_funding_uses_held_quantity_once) ... ok
+test_saved_fit_matches_historical_ridge_exactly (test_forward.ForwardTests.test_saved_fit_matches_historical_ridge_exactly) ... ok
+test_source_lock_refuses_model_changes (test_forward.ForwardTests.test_source_lock_refuses_model_changes) ... ok
+test_sql_transaction_rolls_back_partial_events (test_forward.ForwardTests.test_sql_transaction_rolls_back_partial_events) ... ok
+test_stale_pre_prediction_and_expired_quotes_cannot_fill (test_forward.ForwardTests.test_stale_pre_prediction_and_expired_quotes_cannot_fill) ... ok
+test_unclosed_candle_and_missing_hour_are_rejected (test_forward.ForwardTests.test_unclosed_candle_and_missing_hour_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.471s
+
+OK

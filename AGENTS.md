@@ -50,3 +50,5 @@ Funding-only acquisition has its own fixed request manifest; no retries/redirect
 Proxy contracts must not weaken old mark/oracle guards. Merge each stage after scoped
 CI. Close tested V4 increment this cycle. Canonical 66/126 stays unchanged unless an
 original gate truly passes. Stop after the XP-R result checkpoint.
+
+- **XP-R closed checkpoint:** [Results and stopping decision](docs/v2/XPR_CHECKPOINT.md) complete XP0–XP7 within their bounded scope. No new acquisition, forecast activation, schedule, confirmation, specialist search or production claim follows automatically. Exact TradFi/full-period funding constraints remain; all original gates and frozen reservations persist.

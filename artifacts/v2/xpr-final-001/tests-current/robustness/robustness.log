@@ -1,0 +1,11 @@
+test_calendar_holes_are_rejected (test_statistics.AlignedStatisticsTests.test_calendar_holes_are_rejected) ... ok
+test_daily_compounding_and_midnight_assignment (test_statistics.AlignedStatisticsTests.test_daily_compounding_and_midnight_assignment) ... ok
+test_shared_resampling_preserves_cross_asset_dependence (test_statistics.AlignedStatisticsTests.test_shared_resampling_preserves_cross_asset_dependence) ... ok
+test_base_asset_units_do_not_change_returns (test_transfer.TransferTests.test_base_asset_units_do_not_change_returns) ... ok
+test_only_documented_funding_transition_is_allowed (test_transfer.TransferTests.test_only_documented_funding_transition_is_allowed) ... ok
+test_ridge_matches_frozen_original_algorithm (test_transfer.TransferTests.test_ridge_matches_frozen_original_algorithm) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.066s
+
+OK

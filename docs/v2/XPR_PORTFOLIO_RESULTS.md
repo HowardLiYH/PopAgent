@@ -142,8 +142,9 @@ PYTHONPATH=. python tools/v2/restore_xpr_replay.py .evidence/xpr-replay-001-r2 -
 This recomputes every risk admission, fill and funding state. Native input reproduction
 additionally needs the canonical XV archive and the pinned funding objects. The complete
 XP replay bundle includes those dependencies, source modules and accepted/full prior
-rows. Extract with tools/v2/evidence_archive.py verify to a new directory; restore the
-nested XV archive to the same new root before rerunning from its pinned source commit.
+rows. Use the [final input-restore helper and commands](XPR_REPRODUCE.md): each nested
+archive is verified into its own new directory before hash-checked inputs are installed
+without overwriting files in a pinned checkout.
 Use new run/output IDs; never overwrite an old result. Old run001 reexecution requires
 its original c79c227 source; do not expect updated guards to reproduce that obsolete run.
 
