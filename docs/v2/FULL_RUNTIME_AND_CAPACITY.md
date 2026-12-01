@@ -75,8 +75,11 @@ At least6GB disk headroom is enforced. This local copy is not a remote disaster-
 | Commit succeeds but acknowledgement is lost | Restart recognizes committed event; duplicate retry does not apply twice |
 | Config rollback/corrupt journal | Disable-only rollback retains account; tampered/unsupported state fails closed |
 
-The new suite adds16 tests to235, for251 V2 tests after CI (local full250 plus final
-lost-acknowledgement regression). All pre-C protected files remain unchanged except the
+The new suite adds16 tests to235: **251 V2 tests pass locally**. An earlier full-suite
+run correctly denied subprocess creation under the offline guard (249passed/1failed).
+The guard stays intact: its test now asserts that denial, and the bounded outer process
+drill self-kills only its own synthetic writer, with the child network guard active.
+That separate drill restored committed state exactly in0.403seconds. All pre-C protected files remain unchanged except the
 five authorized status documents. No existing collector, schedule, source lock or old
 scientific result changes. Production process supervision and general schema migration
 remain partial; a killed local writer drill is not a daemon deployment.
@@ -134,7 +137,7 @@ owns incidents: stop new risk, preserve logs and pending upstream input, restore
 then replay idempotently. Do not restart operational services or collectors from this CLI.
 
 Complete development, failed and accepted traces, source/config/test logs and local
-reports are archived in `.evidence/archives/full-c4-001.tar.gz`. Manifest and fresh
+reports are archived in `.evidence/archives/full-c4-001-r2.tar.gz`. Corrected complete manifest `archive_r2.json` and fresh
 restore evidence are in `artifacts/v2/full-c4-001/`. Generated raw/normalized/derived
 files are retained without deletion; no collector retention change replaces its existing
 5GB guard. Local restore success does not establish an off-host backup or human replication.
