@@ -1,0 +1,37 @@
+{
+  "version": "ra-audit-v1",
+  "inputs": {
+    "configs/v2/ef_benchmark_frozen.json": "2c8325ba3c4cede9571704ea93a377f58a5ee1e308643407cd21f79da6a9e3c1",
+    "artifacts/v2/ef3-replay-001/results.json": "069f975528e4ea378eb629c4720133a5345d11cd97089ff5fafeb3a559e00fa5",
+    "artifacts/v2/ef3-replay-001/receipt.json": "43744cc2e4bb40f68a664dadfc1767bec790bebf34d0af1ff32653f919964489",
+    ".evidence/ef-inputs-001/marks.parquet": "e4c7d7b778f8afcb95470278d963820cc07a2ffea1f3088e7894d511e64b5a31",
+    ".evidence/ef-inputs-001/trade_sources.json": "5f4d6d408c594488641b8d9bfc24944efe839a7c63696c5b5e0d4d5d866046ba",
+    ".evidence/xa-20261201/binance_exchange_info.body": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P1-R0-c1-fills.parquet": "877b0874eb3fc25c4be3895e2b396a46ec40b244533e00e89ea566ba0b5e72bf",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P2-R0-c1-fills.parquet": "949b42d60e88af7c7ebe87be183a154e2cf235d858309945a864cedd844f55a3",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P2-R0-c2-fills.parquet": "3a674b03cc8e5eb25ab954cbfb1cda9f6b0197f58875d834958d50c7445bdf65",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P1-R0-c2-fills.parquet": "7eb93d273f9535486e2fc781884df55f1dab6dfee7805f08bcaef547584af45d",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P1-R1-c1-fills.parquet": "f17ce87e1588d2a9c631867ce689180621ca94c7eb9527e27d191f0daf2d40ab",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P2-R1-c1-fills.parquet": "4ee264140035367fe59e43660b2c20d6428fd4a966fa8ec8456d75362e4b559b",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P2-R1-c2-fills.parquet": "e7d1e5f69e99c41328a997a79851d0a88d7f1fd517909d8c15d9c1df3f83ba2d",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P1-R1-c2-fills.parquet": "9ba33854fc509676521bb6cdf6630c8ccdc0210ce524372f8b838b73b39a2135",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P2-R2-c1-fills.parquet": "4ee264140035367fe59e43660b2c20d6428fd4a966fa8ec8456d75362e4b559b",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P1-R2-c1-fills.parquet": "f17ce87e1588d2a9c631867ce689180621ca94c7eb9527e27d191f0daf2d40ab",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P0-cash-c1-fills.parquet": "ae1da3d8d89507030185fb8fd670025822f2b7dffaace5a80674bab1bae2860e",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P1-R2-c2-fills.parquet": "9ba33854fc509676521bb6cdf6630c8ccdc0210ce524372f8b838b73b39a2135",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P2-R2-c2-fills.parquet": "e7d1e5f69e99c41328a997a79851d0a88d7f1fd517909d8c15d9c1df3f83ba2d"
+  },
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT"
+  ],
+  "period": "2025-01-01T00:00:00Z through 2026-01-01T00:00:00Z",
+  "all_frozen_cases": 13,
+  "model_changes": false,
+  "new_backtest": false,
+  "fee_audit": "Verify fee-basis formula and current-vs-dated evidence; no guessed VIP/BNB/promo history or maker discount for market-style fills",
+  "rules": "Typed partial dated facts, scheduled vs actual effect, grandfathered orders/reduce-only, current-only metadata cannot certify 2025; historical scenario flags must not become authoritative violations",
+  "liquidity": "Audit all frozen fills against cached native hourly volume/range/trade count, causal prior-hour and ex-post fill-hour ratios kept distinct. Catalog availability/size only for Jan2 aggregate trades and 2025 bookTicker; no automatic payload expansion. Neither hourly volume nor band depth proves spread/impact/capacity.",
+  "report": "Every case and asset retained, including zero/unknown/negative results; no selected winner or reconstructed profitability claim"
+}
