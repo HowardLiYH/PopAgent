@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "file": "README.md",
+      "index": 1,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "file": "README.md",
+      "markdown_rendered_to_html": true,
+      "tables": 1,
+      "links": 24
+    },
+    {
+      "file": "docs/v2/OPERATIONS_CHECKPOINT_20261201.md",
+      "markdown_rendered_to_html": true,
+      "tables": 0,
+      "links": 2
+    }
+  ],
+  "scope": "Markdown-to-HTML DOM and Mermaid syntax; no pixel-level or native GitHub rendering claim"
+}

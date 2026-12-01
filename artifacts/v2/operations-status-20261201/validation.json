@@ -1,0 +1,29 @@
+{
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "09bc402b9df7a7d76544551d9c228af56b79ce4d13f01326a53e8d9da70dc70f",
+      "local_links_checked": 21
+    },
+    {
+      "path": "docs/v2/OPERATIONS_CHECKPOINT_20261201.md",
+      "sha256": "295e33860310c5755b0075affdcc5d68446bdc4e0ccecd1b14d2f099836d8d94",
+      "local_links_checked": 2
+    },
+    {
+      "path": "docs/v2/WORK_PACKAGE_20261201.md",
+      "sha256": "9f84790b6c287ac54bd570f45dea0af686d15594ff00e9545bdb984afed560e8",
+      "local_links_checked": 6
+    },
+    {
+      "path": "docs/v2/EVIDENCE.md",
+      "sha256": "f4ee0966b02585af8f8350f3337ae908814b6df04a63993f369ec25782ecc3b2",
+      "local_links_checked": 24
+    }
+  ],
+  "protected_original_files_unchanged": 964,
+  "canonical_tasks": 126,
+  "canonical_complete": 66,
+  "new_source_tests_required": false,
+  "scope": "Documentation/local evidence verification only; no new efficacy test, market API, paid request, collector or holdout read"
+}
