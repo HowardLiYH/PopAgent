@@ -143,3 +143,5 @@ Master **66/126** unchanged; schedules cancelled and reservations untouched.
 [Reconciliation receipt](../../artifacts/v2/xpr-scope-001/reconciliation.json).
 
 - [x] XP1: [risk adapter and matched empirical results](XPR_RISK_RESULTS.md); archived forecasts, no refits. XP2–XP7 pending; no scientific promotion.
+
+- [x] XP2: [N-asset synthetic integration](XPR_ENGINEERING.md);16 complete/cash cases,1/3/5/13 assets, independent accounting and exact restart. XP3–XP7 pending.
