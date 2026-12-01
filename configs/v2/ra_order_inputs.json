@@ -1,0 +1,18 @@
+{
+  "inputs": {
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P2-R0-c1.json.gz": "8a9adca46a1989a60ddfd289a79d41b70c4e5b1a6ea0d754b62d0115bf0f6cce",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P2-R2-c2.json.gz": "d53529e12db763aaa99859d54de6bd6f08cee583b977f9ffb58580ab1831d4ca",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P1-R2-c2.json.gz": "577192b9d1c1af2d832c22892701fa78fd551af3dccfb14d9f6d12dabe0b73cb",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P1-R0-c1.json.gz": "95d8667470a4bf8a1ed68e3e7505c728980819cfd3c39f0dc387983de2034cdd",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P2-R2-c1.json.gz": "dcbbe6b015202c971b25642f913ce5ca53397342b6dc1854ecd3b28abe096f65",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P2-R0-c2.json.gz": "3e4fd24cb9d6a757b5dccb38bd56ecdbf58bd5ebc28c7eac9976198a88854983",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P1-R0-c2.json.gz": "d1ac2eee99b48f1827449da6754a13babb0f140908279b9321497826be32800f",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P1-R2-c1.json.gz": "bbb7b5db6306a6904e6bef04cda064b52304a816e0b9aba21eb8dc5bd9613912",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P0-cash-c1.json.gz": "eb9306dc64fa05643c6128373d82540b779e690a020176eeca8e02f0d5c79b1c",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P1-R1-c1.json.gz": "964f6a4264c24d3a24289b3e7ca2e54a2a463485a7d02b207f4a0593d8458ded",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P2-R1-c1.json.gz": "2182e75d5218875972cecc0161befb6d2f58fffda25fa73eac6390dbd82e8d34",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P1-R1-c2.json.gz": "33825051b17114c24a75ce36a2db9eed54e6de5c7583a44d3191982f24b4f150",
+    ".evidence/ef-replay-001/crypto2025-crypto_mark_research_v1-P2-R1-c2.json.gz": "6f42f26f570e27338419b6ee32c92bb3a0ad04720013b2f8cb241ffc7941e314"
+  },
+  "reason": "Full original simulated order quantities/flags, needed to avoid mistaking small partial fills for invalid submitted orders; no new scoring"
+}

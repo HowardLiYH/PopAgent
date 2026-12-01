@@ -1,0 +1,20 @@
+{
+  "tests": 286,
+  "lint": "pass",
+  "format": "pass",
+  "protected_files": 1729,
+  "changed_protected_files": 0,
+  "requests": 7,
+  "received_bytes": 1195609,
+  "usd": 0,
+  "schedules_changed": 0,
+  "live_or_test_orders": 0,
+  "collector_changes": 0,
+  "new_fits": 0,
+  "source_document_hashes": {
+    ".evidence/ra-documents-001/issue334-comments.json": "b1310cdcf77c28d1044fe7952644f3c65c6f740ca048b3f5175a23703ae8c05b",
+    ".evidence/ra-documents-001/issue539.json": "e4376e5237c4dec27d13565342c4d73b7a0697c6200205281d3a4d6c6a636f63",
+    ".evidence/ra-documents-001/issue539-comments.json": "f35da3cc6a9a1d16203e321fd5e4e876d975e4964b0d97190ec3853ed610fef7",
+    ".evidence/ra-documents-001/vision-terms.md": "e0e663011b5aca448b0076fd09724491352a5dec6bcd50d8059c9cc1bf0cdedd"
+  }
+}

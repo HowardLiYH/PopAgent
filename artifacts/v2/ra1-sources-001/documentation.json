@@ -1,0 +1,129 @@
+[
+  {
+    "id": "fee-faq",
+    "url": "https://www.binance.com/en/support/faq/detail/360033544231",
+    "published_display": "2019-09-09 13:39",
+    "updated_display": "2026-05-01 11:51",
+    "basis": "current primary FAQ; historical 2025 version unavailable",
+    "finding": "Illustrates maker0.02%/taker0.05% of executed notional and BNB discount; warns rates are hypothetical/changeable. Five-bp benchmark is an assumption, not a verified full-year VIP history.",
+    "reviewed_at_utc": "2026-12-01T21:46:49.211738+00:00",
+    "retrospective_document_audit": true
+  },
+  {
+    "id": "fee-table",
+    "url": "https://www.binance.com/en/fee/futureFee",
+    "basis": "current public dynamic table",
+    "finding": "Public browser extraction returned no rate rows; no account opened. No complete historical fee schedule established.",
+    "reviewed_at_utc": "2026-12-01T21:46:49.212105+00:00",
+    "retrospective_document_audit": true
+  },
+  {
+    "id": "btc-eth-notional-2023",
+    "url": "https://www.binance.com/en/support/announcement/detail/e4384cba297a4bd2a154be644d5d76f9",
+    "official_syndication": "https://www.binance.com/en/square/post/1522577",
+    "published_display": "2023-10-27 12:40",
+    "updated_date": "2023-10-30",
+    "scheduled_by_utc": "2023-11-02T10:00:00Z",
+    "before": {
+      "BTCUSDT": "5",
+      "ETHUSDT": "5"
+    },
+    "after": {
+      "BTCUSDT": "100",
+      "ETHUSDT": "20"
+    },
+    "units": "USDT minimum order notional",
+    "finding": "Applies to new orders; existing orders unaffected. Exact actual effect and continuous later version history unavailable. English support URL currently redirected; official account syndication corroborates indexed primary notice.",
+    "reviewed_at_utc": "2026-12-01T21:46:49.212107+00:00",
+    "retrospective_document_audit": true
+  },
+  {
+    "id": "btc-notional-2026",
+    "url": "https://www.binance.com/en/support/announcement/detail/10999fd17dc045de801c0c78ab29e6fc",
+    "published_display": "2026-04-09 06:14",
+    "scheduled_utc": "2026-04-14T06:30:00Z",
+    "scheduled_duration_hours": 4,
+    "before": {
+      "BTCUSDT": "100"
+    },
+    "after": {
+      "BTCUSDT": "50"
+    },
+    "units": "USDT minimum order notional",
+    "finding": "Later notice supports the prior100 assumption but is not a continuous2025 filter archive; current50 must not be backdated.",
+    "reviewed_at_utc": "2026-12-01T21:46:49.212109+00:00",
+    "retrospective_document_audit": true
+  },
+  {
+    "id": "sol-minimum-v1",
+    "url": "https://www.binance.com/en/support/announcement/detail/62e7f20e3f2d4313ab7b2147f51065c6",
+    "official_syndication": "https://www.binance.com/en/square/post/22162302172841",
+    "published_display": "2025-03-28 15:48",
+    "scheduled_utc": "2025-04-02T09:30:00Z",
+    "before": "1",
+    "after": "0.01",
+    "units": "SOL minimum order quantity, not proven step size",
+    "superseded_by": "sol-minimum-v2",
+    "finding": "Original one-minute trading suspension and minimum change notice; numeric tick/step fields absent. Original scheduled date was postponed; English support URL currently redirects, official English syndication retained as corroboration.",
+    "reviewed_at_utc": "2026-12-01T21:46:49.212110+00:00",
+    "retrospective_document_audit": true
+  },
+  {
+    "id": "sol-minimum-v2",
+    "url": "https://www.binance.com/en/support/announcement/detail/b2cecfd1006947e18bf029c11d19c351",
+    "published_display": "2025-04-01 03:30",
+    "supersedes": "sol-minimum-v1",
+    "scheduled_utc": "2025-04-09T09:30:00Z",
+    "finding": "Postpones the originally scheduled April2 change to April9. This is the revised scheduled boundary, not independently observed activation or proof of all prior/subsequent versions.",
+    "reviewed_at_utc": "2026-12-01T21:46:49.212111+00:00",
+    "retrospective_document_audit": true
+  },
+  {
+    "id": "filters-api",
+    "url": "https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/common-definition",
+    "finding": "LOT_SIZE and MARKET_LOT_SIZE test quantity bounds and quantity-minus-minQty modulo stepSize. Market minimum notional uses mark price. Price ticks constrain submitted limit prices; simulated execution averages need not lie on a single tick.",
+    "reviewed_at_utc": "2026-12-01T21:46:49.212112+00:00",
+    "retrospective_document_audit": true
+  },
+  {
+    "id": "metadata-api",
+    "url": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+    "finding": "exchangeInfo describes current rules; precision fields are not tick/step. Current maintMarginPercent and requiredMarginPercent examples are marked ignore; they do not provide dated maintenance tiers.",
+    "reviewed_at_utc": "2026-12-01T21:46:49.212113+00:00",
+    "retrospective_document_audit": true
+  },
+  {
+    "id": "reduce-only",
+    "url": "https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/error-code",
+    "finding": "MIN_NOTIONAL error documents a reduce-only exception. Risk-reducing simulated quantity does not prove a submitted reduceOnly flag; report ordinary-order and explicitly assumed exemption cases separately.",
+    "reviewed_at_utc": "2026-12-01T21:46:49.212114+00:00",
+    "retrospective_document_audit": true
+  },
+  {
+    "id": "history-issue",
+    "url": "https://github.com/binance/binance-public-data/issues/539",
+    "local_receipt": ".evidence/ra-documents-001/issue539-comments.json",
+    "authority": "repository contributor; not a regulatory rule",
+    "finding": "Contributor reports no exchangeInfo snapshot or filter-change archive; trade granularity is only an approximation, not exact rule history.",
+    "reviewed_at_utc": "2026-12-01T21:46:49.212115+00:00",
+    "retrospective_document_audit": true
+  },
+  {
+    "id": "bookticker-issue",
+    "url": "https://github.com/binance/binance-public-data/issues/334",
+    "local_receipt": ".evidence/ra-documents-001/issue334-comments.json",
+    "authority": "repository contributor; independently checked named public catalogs",
+    "finding": "Contributor reports historical bookTicker delivery stopped in2024; 2025 daily prefixes for all three audited symbols are now empty.",
+    "reviewed_at_utc": "2026-12-01T21:46:49.212117+00:00",
+    "retrospective_document_audit": true
+  },
+  {
+    "id": "vision-terms",
+    "url": "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md",
+    "local_receipt": ".evidence/ra-documents-001/vision-terms.md",
+    "version": "1.0; dated2026-08-26",
+    "finding": "Native crypto archives remain free for the specified noncommercial personal research with attribution/share-alike. No production or vendor-data entitlement inferred.",
+    "reviewed_at_utc": "2026-12-01T21:46:49.212118+00:00",
+    "retrospective_document_audit": true
+  }
+]

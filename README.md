@@ -14,7 +14,7 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **74/126 master tasks are validated.** No candidate is promoted.
 
-**Current stage: [RA free execution audit and roadmap continuation](docs/v2/FREE_ROADMAP_CONTINUATION.md).** Fee/rule history and liquidity first; then remaining feasible fixed-model engineering. No spending, schedules or live trading. RA0 scope frozen; canonical74/126 unchanged.
+**Current stage: [RA free execution audit and roadmap continuation](docs/v2/FREE_ROADMAP_CONTINUATION.md).** Fee/rule history and liquidity first; then remaining feasible fixed-model engineering. No spending, schedules or live trading. RA1 source audit complete:286 tests,7 requests/$0. SOL rule postponement and missing2025bookTicker verified; all-case order/liquidity diagnostics follow. Canonical74/126 unchanged.
 
 **Previous completed stage: [EF0–EF3 crypto execution-fidelity upgrade completed](docs/v2/EXECUTION_FIDELITY_RESULTS.md).** All 13 frozen 2025 BTC/ETH/SOL cases ran and reproduced exactly from restored source evidence. **283 offline tests pass; $0 spent; no model refits.** Native marks now value inventory and size orders; native trades supply fills; actual event references supply funding. The master remains **74/126 validated, 52 unchecked**. Schedules/loggers/live trading remain disabled.
 
