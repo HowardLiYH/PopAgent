@@ -1,0 +1,17 @@
+{
+  "run_id": "xpr-funding-001-r2",
+  "source_commit": "a17adf7bbbc39525c4c0afce18837e5621700100",
+  "requests": 132,
+  "received_bytes": 71877,
+  "usd": 0,
+  "records": 15060,
+  "objects": 136,
+  "audit_seconds": 1.1339540000044508,
+  "events_sha256": "07e6fddc655d3d4f1d2cebdd574a3050a07825421354174098fe05170af012aa",
+  "source_commit_note": "base commit; interval-aware correction captured by following exact source hashes",
+  "source_files": {
+    "trading_agents/v2/cross_asset/xpr/data.py": "7e6d74a6b16491bceee7e811806664cb8a60f4eb1d2c1e8d4c0c0dc35bff180f",
+    "tools/v2/audit_xpr_funding.py": "625e9149c79c359ec10c0100fec0cc6284eda28ec95e9dbd7468b9a7c225d0f6",
+    "tools/v2/fetch_xpr_funding.py": "c1bd5a1d22635317a110c80244fa8163395da62cb462c2b8b174bc1278b0190a"
+  }
+}

@@ -14,7 +14,7 @@ from trading_agents.v2.cross_asset.xpr.risk import file_hash
 
 def main():
     started = time.monotonic()
-    root = Path("artifacts/v2/xpr-funding-001")
+    root = Path("artifacts/v2/xpr-funding-001-r2")
     root.mkdir(parents=True, exist_ok=False)
     plan = json.loads(Path("artifacts/v2/xpr-scope-001/funding_plan.json").read_text())
     ledger = json.loads(Path(".evidence/xpr-funding-001/requests.json").read_text())
@@ -33,14 +33,17 @@ def main():
             int(pd.Timestamp(s, tz="UTC").timestamp() * 1000) for s in (lo, hi)
         ]
         coverage[sample] = funding_coverage(records, universe, start, end)
-    pd.DataFrame([asdict(r) for r in records]).to_parquet(
-        ".evidence/xpr-funding-001/events.parquet", index=False
-    )
+    frame = pd.DataFrame([asdict(r) for r in records])
+    event_path = Path(".evidence/xpr-funding-001/events.parquet")
+    if event_path.exists():
+        pd.testing.assert_frame_equal(frame, pd.read_parquet(event_path))
+    else:
+        frame.to_parquet(event_path, index=False)
     (root / "request_receipts.json").write_text(json.dumps(ledger, indent=2) + "\n")
     (root / "objects.json").write_text(json.dumps(objects, indent=2) + "\n")
     (root / "coverage.json").write_text(json.dumps(coverage, indent=2) + "\n")
     receipt = {
-        "run_id": "xpr-funding-001",
+        "run_id": "xpr-funding-001-r2",
         "source_commit": subprocess.check_output(
             ["git", "rev-parse", "HEAD"], text=True
         ).strip(),
@@ -61,7 +64,7 @@ def main():
                 (
                     s,
                     g["records"],
-                    len(g["missing_nominal_8h"]),
+                    len(g["missing_nominal"]),
                     g["same_hour_extra_records"],
                     g["verified_funding_eligible"],
                 )

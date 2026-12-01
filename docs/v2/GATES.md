@@ -213,3 +213,5 @@ Master **66/126** unchanged; schedules cancelled and reservations untouched.
 - [x] XP1: [risk adapter and matched empirical results](XPR_RISK_RESULTS.md); archived forecasts, no refits. XP2–XP7 pending; no scientific promotion.
 
 - [x] XP2: [N-asset synthetic integration](XPR_ENGINEERING.md);16 complete/cash cases,1/3/5/13 assets, independent accounting and exact restart. XP3–XP7 pending.
+
+- [x] XP4 source acquisition/audit: [funding coverage](XPR_FUNDING_AUDIT.md),132 requests /71,877 bytes/$0. Four missing4-hour rates restrict the historical slice; exact TradFi settlement remains blocked. XP3 replay and XP5–XP7 pending.

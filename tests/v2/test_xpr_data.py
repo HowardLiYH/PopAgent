@@ -1,4 +1,3 @@
-
 import numpy as np
 import pytest
 
@@ -45,3 +44,13 @@ def test_funding_proxy_strict_availability_and_missing_hour():
     assert p.funding_proxy("A", 5 * HOUR) is None
     # A future same-hour close is never used for a settlement immediately after open.
     assert p.funding_proxy("A", 3 * HOUR + 1) == (2 * HOUR, "102")
+
+
+def test_four_hour_gap_is_not_zero_or_eight_hour_complete():
+    from dataclasses import replace
+
+    rows = [replace(record(h * HOUR + 1), interval_hours=4) for h in (0, 8, 12, 16, 20)]
+    coverage = funding_coverage(rows, ["A"], 0, 24 * HOUR)["A"]
+    assert coverage["missing_nominal"] == [4 * HOUR]
+    assert not coverage["eligible_nominal_proxy"]
+    assert coverage["eligible_suffix_start_ms"] == 24 * HOUR

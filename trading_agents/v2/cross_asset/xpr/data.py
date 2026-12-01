@@ -269,13 +269,34 @@ def funding_coverage(records, symbols, start, end):
             r for r in records if r.symbol == symbol and start <= r.effective_ms < end
         ]
         hours = {r.effective_ms // HOUR * HOUR for r in rows}
-        missing = [t for t in range(start, end, 8 * HOUR) if t not in hours]
+        intervals = sorted(
+            {r.interval_hours for r in rows if r.interval_hours is not None}
+        )
+        ordinary_hours = intervals[0] if len(intervals) == 1 else 8
+        missing = [
+            t for t in range(start, end, ordinary_hours * HOUR) if t not in hours
+        ]
+        ordered = sorted(rows, key=lambda r: r.effective_ms)
+        stable_gaps = []
+        for left, right in zip(ordered, ordered[1:]):
+            interval = left.interval_hours
+            if interval and interval == right.interval_hours:
+                a, b = (
+                    left.effective_ms // HOUR * HOUR,
+                    right.effective_ms // HOUR * HOUR,
+                )
+                stable_gaps.extend(range(a + interval * HOUR, b, interval * HOUR))
+        missing = sorted(set(missing + stable_gaps))
         counts = {
             t: sum(r.effective_ms // HOUR * HOUR == t for r in rows) for t in hours
         }
         result[symbol] = {
             "records": len(rows),
-            "missing_nominal_8h": missing,
+            "nominal_regular_interval_hours": ordinary_hours,
+            "missing_nominal": missing,
+            "eligible_suffix_start_ms": (
+                (max(missing) // (24 * HOUR) + 1) * 24 * HOUR if missing else start
+            ),
             "same_hour_extra_records": sum(v - 1 for v in counts.values()),
             "unknown_classification": sum(r.classification == "UNKNOWN" for r in rows),
             "missing_actual_reference": sum(r.reference is None for r in rows),

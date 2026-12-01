@@ -1,0 +1,219 @@
+{
+  "cross": {
+    "BTCUSDT": {
+      "records": 624,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 0,
+      "unknown_classification": 0,
+      "missing_actual_reference": 0,
+      "interval_hours": [
+        8
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": true,
+      "exceptional_completeness": "ordinary records only; no blanket venue claim"
+    },
+    "ETHUSDT": {
+      "records": 624,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 0,
+      "unknown_classification": 0,
+      "missing_actual_reference": 0,
+      "interval_hours": [
+        8
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": true,
+      "exceptional_completeness": "ordinary records only; no blanket venue claim"
+    },
+    "SOLUSDT": {
+      "records": 624,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 0,
+      "unknown_classification": 0,
+      "missing_actual_reference": 0,
+      "interval_hours": [
+        8
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": true,
+      "exceptional_completeness": "ordinary records only; no blanket venue claim"
+    },
+    "XAUUSDT": {
+      "records": 1247,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 0,
+      "unknown_classification": 1247,
+      "missing_actual_reference": 1247,
+      "interval_hours": [
+        4
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": false,
+      "exceptional_completeness": "unverified"
+    },
+    "XAGUSDT": {
+      "records": 1247,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 0,
+      "unknown_classification": 1247,
+      "missing_actual_reference": 1247,
+      "interval_hours": [
+        4
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": false,
+      "exceptional_completeness": "unverified"
+    },
+    "NVDAUSDT": {
+      "records": 638,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 2,
+      "unknown_classification": 638,
+      "missing_actual_reference": 638,
+      "interval_hours": [
+        1,
+        8
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": false,
+      "exceptional_completeness": "unverified"
+    },
+    "SPYUSDT": {
+      "records": 638,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 2,
+      "unknown_classification": 638,
+      "missing_actual_reference": 638,
+      "interval_hours": [
+        1,
+        8
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": false,
+      "exceptional_completeness": "unverified"
+    },
+    "QQQUSDT": {
+      "records": 638,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 2,
+      "unknown_classification": 638,
+      "missing_actual_reference": 638,
+      "interval_hours": [
+        1,
+        8
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": false,
+      "exceptional_completeness": "unverified"
+    },
+    "AAPLUSDT": {
+      "records": 651,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 2,
+      "unknown_classification": 651,
+      "missing_actual_reference": 651,
+      "interval_hours": [
+        1,
+        8
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": false,
+      "exceptional_completeness": "unverified"
+    },
+    "TSMUSDT": {
+      "records": 638,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 2,
+      "unknown_classification": 638,
+      "missing_actual_reference": 638,
+      "interval_hours": [
+        1,
+        8
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": false,
+      "exceptional_completeness": "unverified"
+    },
+    "TSLAUSDT": {
+      "records": 624,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 0,
+      "unknown_classification": 624,
+      "missing_actual_reference": 624,
+      "interval_hours": [
+        8
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": false,
+      "exceptional_completeness": "unverified"
+    },
+    "CLUSDT": {
+      "records": 1247,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 0,
+      "unknown_classification": 1247,
+      "missing_actual_reference": 1247,
+      "interval_hours": [
+        4
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": false,
+      "exceptional_completeness": "unverified"
+    },
+    "BZUSDT": {
+      "records": 1247,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 0,
+      "unknown_classification": 1247,
+      "missing_actual_reference": 1247,
+      "interval_hours": [
+        4
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": false,
+      "exceptional_completeness": "unverified"
+    }
+  },
+  "crypto2025": {
+    "BTCUSDT": {
+      "records": 1095,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 0,
+      "unknown_classification": 0,
+      "missing_actual_reference": 0,
+      "interval_hours": [
+        8
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": true,
+      "exceptional_completeness": "ordinary records only; no blanket venue claim"
+    },
+    "ETHUSDT": {
+      "records": 1095,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 0,
+      "unknown_classification": 0,
+      "missing_actual_reference": 0,
+      "interval_hours": [
+        8
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": true,
+      "exceptional_completeness": "ordinary records only; no blanket venue claim"
+    },
+    "SOLUSDT": {
+      "records": 1095,
+      "missing_nominal_8h": [],
+      "same_hour_extra_records": 0,
+      "unknown_classification": 0,
+      "missing_actual_reference": 0,
+      "interval_hours": [
+        8
+      ],
+      "eligible_nominal_proxy": true,
+      "verified_funding_eligible": true,
+      "exceptional_completeness": "ordinary records only; no blanket venue claim"
+    }
+  }
+}
