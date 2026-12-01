@@ -1,5 +1,7 @@
 # PopAgent evidence register
 
+**RA1 source checkpoint:** [Historical execution source audit](FREE_EXECUTION_SOURCE_AUDIT.md),286 tests,7requests/$0closed. Fee/filter histories remain partial; SOL postponed schedule retained; three2025bookTicker catalogs empty. RA2 and eligible roadmap engineering continue.
+
 **Current RA continuation:** [Free historical execution audit and roadmap work](FREE_ROADMAP_CONTINUATION.md) authorized. RA0 scope/source manifest frozen; model/results preserved;74/126 unchanged. Schedules and trading disabled.
 
 **Current EF3 completed checkpoint:** [Frozen 2025 mark-valued results](EXECUTION_FIDELITY_RESULTS.md): 13 cases,178,698 reconciled states, exact source-driven reproduction of all results from a 579-file restore,283 tests/$0. EF0–EF3 complete; D05/P70/P86 gain partial evidence. Canonical74/126 remains unchanged; schedules/loggers/live trading disabled. Earlier dated checkpoints below are historical.

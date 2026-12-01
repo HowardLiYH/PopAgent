@@ -1,0 +1,31 @@
+{
+  "version": "ra-historical-diagnostic-scenarios-v1",
+  "status": "assumptions anchored to dated notices; not full historical execution certification",
+  "history_complete": false,
+  "do_not_rewrite_old_results": true,
+  "min_notional": {
+    "BTCUSDT": "100",
+    "ETHUSDT": "20",
+    "SOLUSDT": null
+  },
+  "sol_minimum_quantity": {
+    "scheduled_change_utc": "2025-04-09T09:30:00Z",
+    "scheduled_change_ms": 1744191000000,
+    "before": "1",
+    "after": "0.01",
+    "obsolete_scheduled_utc": "2025-04-02T09:30:00Z",
+    "actual_change_verified": false,
+    "quantity_step": null
+  },
+  "historical_quantity_steps": null,
+  "historical_fee_schedule": null,
+  "missing_fields": [
+    "complete effective filter intervals",
+    "historical LOT_SIZE/MARKET_LOT_SIZE step/max",
+    "2025 VIP/BNB/promo fee state",
+    "maintenance/liquidation tiers",
+    "actual spread, depth and queue history"
+  ],
+  "current_snapshot": "artifacts/v2/ra1-sources-001/sources.json; counterfactual only",
+  "reduce_only": "No reduceOnly flag exists in frozen simulated OMS; ordinary-order flags and physically reduction-compatible hypothetical exemption reported separately"
+}
