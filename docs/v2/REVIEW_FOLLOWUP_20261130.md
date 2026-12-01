@@ -42,10 +42,10 @@ These 26 review actions are a working priority list, not 26 additional master ta
 
 ### P1: competence memory
 
-- [ ] Profile memory's computational overhead — L50/L56/GS.
+- [x] Profile memory's computational overhead — L50/L56/GS; [Stage 18 diagnosis](M5_MEMORY_IMPLEMENTATION_VALIDATION.md), instrumented development only.
 - [ ] Measure learning, validation, hashing and logging separately, retaining full cost — L56/GS.
-- [ ] Optimize implementation with exact semantic equivalence checks — L50/L56.
-- [ ] Freeze fresh resource/accuracy comparisons with fixed-share and discounted controls — L56.
+- [x] Implement the equivalent candidate with exact semantic checks — L50/L56; [Stage 18](M5_MEMORY_IMPLEMENTATION_VALIDATION.md). Speedup still requires fresh timing.
+- [x] Freeze fresh resource/accuracy comparisons with fixed-share and discounted controls — L56; [384-case protocol](M5_MEMORY_RESOURCE_PROTOCOL.md).
 - [ ] Test irrelevant, noisy and changing contexts under that new protocol — L56.
 
 ### P1: financial expert quality
