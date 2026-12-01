@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "run_id": "xpr-risk-001-r2",
+  "source_commit": "456674afa8a8e15eddd0d3319db9f8a5fee7c9f3",
+  "dataset_permission": "Binance native derived research CC BY-NC-SA4.0; local full rows only",
+  "archive_file": "xpr-risk-bundle-001.tar.gz",
+  "archive_sha256": "f2294808037627ba3b1be8b5922ddbe8fd155163adf93f8862c5a20f50530777",
+  "archive_bytes": 1163820,
+  "uncompressed_bytes": 1676498,
+  "files": [
+    {
+      "path": ".evidence/xpr-risk-001-r2/exclusions.parquet",
+      "bytes": 3760,
+      "sha256": "82d7ce0ab2860354312f343c6a8271754e957b0dcdcbddb8eed8bf37249db8eb"
+    },
+    {
+      "path": ".evidence/xpr-risk-001-r2/forecasts.parquet",
+      "bytes": 677153,
+      "sha256": "4e95c453528840ac998d37436fc98b518e5abe1b32c9401f1a831321eb936b4c"
+    },
+    {
+      "path": ".evidence/xpr-risk-001-r2/risk_rows.parquet",
+      "bytes": 219195,
+      "sha256": "ab609ee6e7ad88c805ac07e59aad3abdabd75c483ad8e8337064384af71ada90"
+    },
+    {
+      "path": ".evidence/xpr-risk-001/exclusions.parquet",
+      "bytes": 3760,
+      "sha256": "82d7ce0ab2860354312f343c6a8271754e957b0dcdcbddb8eed8bf37249db8eb"
+    },
+    {
+      "path": ".evidence/xpr-risk-001/forecasts.parquet",
+      "bytes": 613660,
+      "sha256": "89836e29c9cbdd679de3094dbb1ac75355eb271c7ca84fd1672055ab01f695cc"
+    },
+    {
+      "path": ".evidence/xpr-risk-001/risk_rows.parquet",
+      "bytes": 127538,
+      "sha256": "ca28a65fd17b18ed361bb692209bbee9d49aa8f64732d3305c1b6d594d3e0fa9"
+    },
+    {
+      "path": "configs/v2/xpr_frozen.json",
+      "bytes": 6292,
+      "sha256": "7d4d9d7ff5c07e34a263f7ad39815d89293758047025b385ed8c171636b33f4f"
+    },
+    {
+      "path": "docs/v2/XPR_RISK_RESULTS.md",
+      "bytes": 4062,
+      "sha256": "29735d48c6bbe750fcdf41ae0b997d0f8171c2b56d45c44c72cc8c6d96849a78"
+    },
+    {
+      "path": "tools/v2/run_xpr_risk.py",
+      "bytes": 7641,
+      "sha256": "da7de62e3b22ea77f1a327a535ae32c3d0bb28d7c0aea017a87ac9c4f7bea999"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/__init__.py",
+      "bytes": 84,
+      "sha256": "d1e765c13e59e7ff0bc06b62cc8807ecba7ce757592642ea7435459b437d599e"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/risk.py",
+      "bytes": 9377,
+      "sha256": "b2295e933d55dab1438ed2375c0c4b1c4568d2a701364079d9df7a99bed6e15e"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/scoring.py",
+      "bytes": 3976,
+      "sha256": "f5fbb8f94482a344b6d2de2940cda67519efaac521aad99cabc8331a2c802ffc"
+    }
+  ],
+  "publication": "local only; no upload authorization implied"
+}

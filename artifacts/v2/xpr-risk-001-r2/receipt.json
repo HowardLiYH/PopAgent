@@ -1,0 +1,30 @@
+{
+  "run_id": "xpr-risk-001-r2",
+  "source_commit": "456674afa8a8e15eddd0d3319db9f8a5fee7c9f3",
+  "config_sha256": "7d4d9d7ff5c07e34a263f7ad39815d89293758047025b385ed8c171636b33f4f",
+  "seconds": 3.443111417000182,
+  "new_fits": 0,
+  "new_market_requests": 0,
+  "usd": 0,
+  "rows": 5653,
+  "forecast_contracts": 11397,
+  "basket_exclusions": 62,
+  "files": [
+    {
+      "path": ".evidence/xpr-risk-001-r2/exclusions.parquet",
+      "sha256": "82d7ce0ab2860354312f343c6a8271754e957b0dcdcbddb8eed8bf37249db8eb",
+      "bytes": 3760
+    },
+    {
+      "path": ".evidence/xpr-risk-001-r2/forecasts.parquet",
+      "sha256": "4e95c453528840ac998d37436fc98b518e5abe1b32c9401f1a831321eb936b4c",
+      "bytes": 677153
+    },
+    {
+      "path": ".evidence/xpr-risk-001-r2/risk_rows.parquet",
+      "sha256": "ab609ee6e7ad88c805ac07e59aad3abdabd75c483ad8e8337064384af71ada90",
+      "bytes": 219195
+    }
+  ],
+  "known_limit": "historical modeled availability; native trade proxies; inspected development, no promotion"
+}

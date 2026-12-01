@@ -1,0 +1,530 @@
+{
+  "cross/equal_long/all13": {
+    "rows": 123,
+    "dates": 123,
+    "known_listing_dates": 0,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 1.0110134088403306,
+        "predicted_annual_risk": 0.1762413523021226,
+        "realized_proxy_annual_risk": 0.17098986286778944
+      },
+      "R1": {
+        "realized_over_forecast": 0.8429558963128232,
+        "predicted_annual_risk": 0.18789987143455616,
+        "realized_proxy_annual_risk": 0.17098986286778944
+      },
+      "R2": {
+        "realized_over_forecast": 0.8515680402844924,
+        "predicted_annual_risk": 0.18723328538482312,
+        "realized_proxy_annual_risk": 0.17098986286778944
+      }
+    }
+  },
+  "cross/equal_long/core5": {
+    "rows": 123,
+    "dates": 123,
+    "known_listing_dates": 0,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 1.0182553154740117,
+        "predicted_annual_risk": 0.20743200583118832,
+        "realized_proxy_annual_risk": 0.20411275124221367
+      },
+      "R1": {
+        "realized_over_forecast": 0.788291322719993,
+        "predicted_annual_risk": 0.22795284719973757,
+        "realized_proxy_annual_risk": 0.20411275124221367
+      },
+      "R2": {
+        "realized_over_forecast": 0.7934237336995686,
+        "predicted_annual_risk": 0.22718756852893693,
+        "realized_proxy_annual_risk": 0.20411275124221367
+      }
+    }
+  },
+  "cross/equal_long/crypto3": {
+    "rows": 208,
+    "dates": 208,
+    "known_listing_dates": 0,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 1.1521253416070696,
+        "predicted_annual_risk": 0.43517247637465317,
+        "realized_proxy_annual_risk": 0.4575172844880468
+      },
+      "R1": {
+        "realized_over_forecast": 1.0228174419471565,
+        "predicted_annual_risk": 0.46762506139144194,
+        "realized_proxy_annual_risk": 0.4575172844880468
+      },
+      "R2": {
+        "realized_over_forecast": 1.0228174419471565,
+        "predicted_annual_risk": 0.46762506139144194,
+        "realized_proxy_annual_risk": 0.4575172844880468
+      }
+    }
+  },
+  "cross/individual/AAPLUSDT": {
+    "rows": 123,
+    "dates": 123,
+    "known_listing_dates": 1,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 0.9257666013242409,
+        "predicted_annual_risk": 0.2824430953730745,
+        "realized_proxy_annual_risk": 0.26486799972934877
+      },
+      "R1": {
+        "realized_over_forecast": 1.0848700133283764,
+        "predicted_annual_risk": 0.2651752428193551,
+        "realized_proxy_annual_risk": 0.26486799972934877
+      },
+      "R2": {
+        "realized_over_forecast": 0.8122842979577977,
+        "predicted_annual_risk": 0.29687688912806576,
+        "realized_proxy_annual_risk": 0.26486799972934877
+      }
+    }
+  },
+  "cross/individual/BTCUSDT": {
+    "rows": 208,
+    "dates": 208,
+    "known_listing_dates": 0,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 1.003857470995018,
+        "predicted_annual_risk": 0.3851810830049447,
+        "realized_proxy_annual_risk": 0.3771566581515267
+      },
+      "R1": {
+        "realized_over_forecast": 0.8877899191932391,
+        "predicted_annual_risk": 0.41235160077192007,
+        "realized_proxy_annual_risk": 0.3771566581515267
+      },
+      "R2": {
+        "realized_over_forecast": 0.8877899191932391,
+        "predicted_annual_risk": 0.41235160077192007,
+        "realized_proxy_annual_risk": 0.3771566581515267
+      }
+    }
+  },
+  "cross/individual/BZUSDT": {
+    "rows": 123,
+    "dates": 123,
+    "known_listing_dates": 1,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 0.9336615649756307,
+        "predicted_annual_risk": 0.4686171470091942,
+        "realized_proxy_annual_risk": 0.4486680901617849
+      },
+      "R1": {
+        "realized_over_forecast": 0.6351397992727955,
+        "predicted_annual_risk": 0.581569791998409,
+        "realized_proxy_annual_risk": 0.4486680901617849
+      },
+      "R2": {
+        "realized_over_forecast": 0.7621098628417617,
+        "predicted_annual_risk": 0.5223350319801786,
+        "realized_proxy_annual_risk": 0.4486680901617849
+      }
+    }
+  },
+  "cross/individual/CLUSDT": {
+    "rows": 123,
+    "dates": 123,
+    "known_listing_dates": 1,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 0.936498192387958,
+        "predicted_annual_risk": 0.4971765624961489,
+        "realized_proxy_annual_risk": 0.4764735543255902
+      },
+      "R1": {
+        "realized_over_forecast": 0.6938077985740915,
+        "predicted_annual_risk": 0.5762798432064142,
+        "realized_proxy_annual_risk": 0.4764735543255902
+      },
+      "R2": {
+        "realized_over_forecast": 0.8031901278913478,
+        "predicted_annual_risk": 0.5358020191842006,
+        "realized_proxy_annual_risk": 0.4764735543255902
+      }
+    }
+  },
+  "cross/individual/ETHUSDT": {
+    "rows": 208,
+    "dates": 208,
+    "known_listing_dates": 0,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 1.0299708195102832,
+        "predicted_annual_risk": 0.5134033164868305,
+        "realized_proxy_annual_risk": 0.503953605151299
+      },
+      "R1": {
+        "realized_over_forecast": 0.9847609821682468,
+        "predicted_annual_risk": 0.5436025121705318,
+        "realized_proxy_annual_risk": 0.503953605151299
+      },
+      "R2": {
+        "realized_over_forecast": 0.9847609821682468,
+        "predicted_annual_risk": 0.5436025121705318,
+        "realized_proxy_annual_risk": 0.503953605151299
+      }
+    }
+  },
+  "cross/individual/NVDAUSDT": {
+    "rows": 153,
+    "dates": 153,
+    "known_listing_dates": 1,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 0.9835370418942702,
+        "predicted_annual_risk": 0.36987430967919643,
+        "realized_proxy_annual_risk": 0.36116847969543525
+      },
+      "R1": {
+        "realized_over_forecast": 0.7798569417306864,
+        "predicted_annual_risk": 0.4060321111345791,
+        "realized_proxy_annual_risk": 0.36116847969543525
+      },
+      "R2": {
+        "realized_over_forecast": 0.80825632239877,
+        "predicted_annual_risk": 0.40760415961631785,
+        "realized_proxy_annual_risk": 0.36116847969543525
+      }
+    }
+  },
+  "cross/individual/QQQUSDT": {
+    "rows": 123,
+    "dates": 123,
+    "known_listing_dates": 1,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 0.9194030698085295,
+        "predicted_annual_risk": 0.20455385187621253,
+        "realized_proxy_annual_risk": 0.18860263204743752
+      },
+      "R1": {
+        "realized_over_forecast": 0.7753014723589305,
+        "predicted_annual_risk": 0.21871700970915464,
+        "realized_proxy_annual_risk": 0.18860263204743752
+      },
+      "R2": {
+        "realized_over_forecast": 0.7767521165648515,
+        "predicted_annual_risk": 0.21738840512749324,
+        "realized_proxy_annual_risk": 0.18860263204743752
+      }
+    }
+  },
+  "cross/individual/SOLUSDT": {
+    "rows": 208,
+    "dates": 208,
+    "known_listing_dates": 0,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 1.014369909594558,
+        "predicted_annual_risk": 0.5707236225229135,
+        "realized_proxy_annual_risk": 0.5656063694594674
+      },
+      "R1": {
+        "realized_over_forecast": 0.8573967330406168,
+        "predicted_annual_risk": 0.6255987950109848,
+        "realized_proxy_annual_risk": 0.5656063694594674
+      },
+      "R2": {
+        "realized_over_forecast": 0.8573967330406168,
+        "predicted_annual_risk": 0.6255987950109848,
+        "realized_proxy_annual_risk": 0.5656063694594674
+      }
+    }
+  },
+  "cross/individual/SPYUSDT": {
+    "rows": 123,
+    "dates": 123,
+    "known_listing_dates": 1,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 0.9233155274711118,
+        "predicted_annual_risk": 0.11815412984200939,
+        "realized_proxy_annual_risk": 0.10861928172010188
+      },
+      "R1": {
+        "realized_over_forecast": 0.7672831443147119,
+        "predicted_annual_risk": 0.1255517189700877,
+        "realized_proxy_annual_risk": 0.10861928172010188
+      },
+      "R2": {
+        "realized_over_forecast": 0.7649224959568108,
+        "predicted_annual_risk": 0.1266343458220512,
+        "realized_proxy_annual_risk": 0.10861928172010188
+      }
+    }
+  },
+  "cross/individual/TSLAUSDT": {
+    "rows": 208,
+    "dates": 208,
+    "known_listing_dates": 1,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 1.0464342893708625,
+        "predicted_annual_risk": 0.43687894785413495,
+        "realized_proxy_annual_risk": 0.4382811293666415
+      },
+      "R1": {
+        "realized_over_forecast": 1.3426874074218067,
+        "predicted_annual_risk": 0.43791029207074356,
+        "realized_proxy_annual_risk": 0.4382811293666415
+      },
+      "R2": {
+        "realized_over_forecast": 0.933216580758557,
+        "predicted_annual_risk": 0.4626551835548473,
+        "realized_proxy_annual_risk": 0.4382811293666415
+      }
+    }
+  },
+  "cross/individual/TSMUSDT": {
+    "rows": 123,
+    "dates": 123,
+    "known_listing_dates": 1,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 0.9107731582567645,
+        "predicted_annual_risk": 0.4091124620408713,
+        "realized_proxy_annual_risk": 0.38108692161480023
+      },
+      "R1": {
+        "realized_over_forecast": 0.8371854743546383,
+        "predicted_annual_risk": 0.42220199002718944,
+        "realized_proxy_annual_risk": 0.38108692161480023
+      },
+      "R2": {
+        "realized_over_forecast": 0.8506713987095941,
+        "predicted_annual_risk": 0.4209031542010529,
+        "realized_proxy_annual_risk": 0.38108692161480023
+      }
+    }
+  },
+  "cross/individual/XAGUSDT": {
+    "rows": 208,
+    "dates": 208,
+    "known_listing_dates": 1,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 0.9018330649202663,
+        "predicted_annual_risk": 0.4891098998912824,
+        "realized_proxy_annual_risk": 0.4521633831372726
+      },
+      "R1": {
+        "realized_over_forecast": 0.7266880469371058,
+        "predicted_annual_risk": 0.5375474224520023,
+        "realized_proxy_annual_risk": 0.4521633831372726
+      },
+      "R2": {
+        "realized_over_forecast": 0.806269042416835,
+        "predicted_annual_risk": 0.5019104913988913,
+        "realized_proxy_annual_risk": 0.4521633831372726
+      }
+    }
+  },
+  "cross/individual/XAUUSDT": {
+    "rows": 207,
+    "dates": 207,
+    "known_listing_dates": 1,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 0.9165808916822819,
+        "predicted_annual_risk": 0.24268637857127393,
+        "realized_proxy_annual_risk": 0.2245621024469873
+      },
+      "R1": {
+        "realized_over_forecast": 0.7074050230232533,
+        "predicted_annual_risk": 0.26752960345565296,
+        "realized_proxy_annual_risk": 0.2245621024469873
+      },
+      "R2": {
+        "realized_over_forecast": 0.7456711161705657,
+        "predicted_annual_risk": 0.2609315980329774,
+        "realized_proxy_annual_risk": 0.2245621024469873
+      }
+    }
+  },
+  "cross/signed_60d/all13": {
+    "rows": 123,
+    "dates": 123,
+    "known_listing_dates": 0,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 1.0221407098517001,
+        "predicted_annual_risk": 0.14134794510653587,
+        "realized_proxy_annual_risk": 0.14011536119752122
+      },
+      "R1": {
+        "realized_over_forecast": 0.847566278230995,
+        "predicted_annual_risk": 0.1540630651454467,
+        "realized_proxy_annual_risk": 0.14011536119752122
+      },
+      "R2": {
+        "realized_over_forecast": 0.871884768682332,
+        "predicted_annual_risk": 0.15201633933401737,
+        "realized_proxy_annual_risk": 0.14011536119752122
+      }
+    }
+  },
+  "cross/signed_60d/core5": {
+    "rows": 123,
+    "dates": 123,
+    "known_listing_dates": 0,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 0.9903092672614013,
+        "predicted_annual_risk": 0.18347010626613242,
+        "realized_proxy_annual_risk": 0.18206693633094162
+      },
+      "R1": {
+        "realized_over_forecast": 0.771144348109503,
+        "predicted_annual_risk": 0.2036144438699214,
+        "realized_proxy_annual_risk": 0.18206693633094162
+      },
+      "R2": {
+        "realized_over_forecast": 0.7769370893227279,
+        "predicted_annual_risk": 0.2027747716266084,
+        "realized_proxy_annual_risk": 0.18206693633094162
+      }
+    }
+  },
+  "cross/signed_60d/crypto3": {
+    "rows": 208,
+    "dates": 208,
+    "known_listing_dates": 0,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 1.1013467430089956,
+        "predicted_annual_risk": 0.40620272956373665,
+        "realized_proxy_annual_risk": 0.4283746185261819
+      },
+      "R1": {
+        "realized_over_forecast": 0.9696015158588749,
+        "predicted_annual_risk": 0.43861092209646113,
+        "realized_proxy_annual_risk": 0.4283746185261819
+      },
+      "R2": {
+        "realized_over_forecast": 0.9696015158588749,
+        "predicted_annual_risk": 0.43861092209646113,
+        "realized_proxy_annual_risk": 0.4283746185261819
+      }
+    }
+  },
+  "crypto2025/equal_long/crypto3": {
+    "rows": 365,
+    "dates": 365,
+    "known_listing_dates": 0,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 1.141219339148583,
+        "predicted_annual_risk": 0.5928621582183329,
+        "realized_proxy_annual_risk": 0.6276307441277515
+      },
+      "R1": {
+        "realized_over_forecast": 1.0365964785766122,
+        "predicted_annual_risk": 0.6228138245814426,
+        "realized_proxy_annual_risk": 0.6276307441277515
+      },
+      "R2": {
+        "realized_over_forecast": 1.0365964785766122,
+        "predicted_annual_risk": 0.6228138245814426,
+        "realized_proxy_annual_risk": 0.6276307441277515
+      }
+    }
+  },
+  "crypto2025/individual/BTCUSDT": {
+    "rows": 365,
+    "dates": 365,
+    "known_listing_dates": 0,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 1.0072708345083718,
+        "predicted_annual_risk": 0.4496586123692164,
+        "realized_proxy_annual_risk": 0.4440754571427376
+      },
+      "R1": {
+        "realized_over_forecast": 0.8683201643105471,
+        "predicted_annual_risk": 0.48111221090699624,
+        "realized_proxy_annual_risk": 0.4440754571427376
+      },
+      "R2": {
+        "realized_over_forecast": 0.8683201643105471,
+        "predicted_annual_risk": 0.48111221090699624,
+        "realized_proxy_annual_risk": 0.4440754571427376
+      }
+    }
+  },
+  "crypto2025/individual/ETHUSDT": {
+    "rows": 365,
+    "dates": 365,
+    "known_listing_dates": 0,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 1.0183476279050623,
+        "predicted_annual_risk": 0.7302042286877773,
+        "realized_proxy_annual_risk": 0.724991537467482
+      },
+      "R1": {
+        "realized_over_forecast": 0.952153503292156,
+        "predicted_annual_risk": 0.7615677651436764,
+        "realized_proxy_annual_risk": 0.724991537467482
+      },
+      "R2": {
+        "realized_over_forecast": 0.952153503292156,
+        "predicted_annual_risk": 0.7615677651436764,
+        "realized_proxy_annual_risk": 0.724991537467482
+      }
+    }
+  },
+  "crypto2025/individual/SOLUSDT": {
+    "rows": 365,
+    "dates": 365,
+    "known_listing_dates": 0,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 0.9987287982751767,
+        "predicted_annual_risk": 0.8743610990035612,
+        "realized_proxy_annual_risk": 0.8651620282534667
+      },
+      "R1": {
+        "realized_over_forecast": 0.9139528541660925,
+        "predicted_annual_risk": 0.9201633031840939,
+        "realized_proxy_annual_risk": 0.8651620282534667
+      },
+      "R2": {
+        "realized_over_forecast": 0.9139528541660925,
+        "predicted_annual_risk": 0.9201633031840939,
+        "realized_proxy_annual_risk": 0.8651620282534667
+      }
+    }
+  },
+  "crypto2025/signed_60d/crypto3": {
+    "rows": 365,
+    "dates": 365,
+    "known_listing_dates": 0,
+    "calibration": {
+      "R0": {
+        "realized_over_forecast": 1.0757774710351125,
+        "predicted_annual_risk": 0.5480404321385306,
+        "realized_proxy_annual_risk": 0.5776633868292886
+      },
+      "R1": {
+        "realized_over_forecast": 0.9777458656313803,
+        "predicted_annual_risk": 0.575386704705634,
+        "realized_proxy_annual_risk": 0.5776633868292886
+      },
+      "R2": {
+        "realized_over_forecast": 0.9777458656313803,
+        "predicted_annual_risk": 0.575386704705634,
+        "realized_proxy_annual_risk": 0.5776633868292886
+      }
+    }
+  }
+}
