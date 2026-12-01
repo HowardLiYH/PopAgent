@@ -324,5 +324,5 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    with offline_runtime(ExecutionMode.BACKTEST):
+    with offline_runtime(ExecutionMode()):
         run(args.output)
