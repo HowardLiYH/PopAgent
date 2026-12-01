@@ -11,7 +11,7 @@ from ..provenance import digest, canonical
 from .adapters import ewma_feature_packet
 from .capabilities import DAY
 from .runtime import Pipeline
-from .durable import AtomicStore
+from .durable import AtomicStore, BoundedQueue
 
 H = 3600000
 
@@ -34,6 +34,7 @@ def serial_workload(n, cycles, *, four_experts=False, store_path=None, seed=2026
     symbols = ["BTCUSDT", "ETHUSDT", "SOLUSDT"][:n]
     p = Pipeline(symbols, policy="fixed_reference", fixture=True)
     store = AtomicStore(store_path) if store_path else None
+    queue = BoundedQueue(64)
     durations = {
         k: [] for k in ["feature", "inference", "fit", "decision", "event_commit"]
     }
@@ -55,7 +56,10 @@ def serial_workload(n, cycles, *, four_experts=False, store_path=None, seed=2026
             namespace="capacity", id=identity, kind=kind, known_ms=t, payload=payload
         )
         before = time.perf_counter()
-        result = p.apply(event, store)
+        queue.put(event)
+        answers = []
+        queue.drain(lambda e: answers.append(p.apply(e, store)), t)
+        result = answers[-1]
         durations["event_commit"].append(time.perf_counter() - before)
         traces.append(event)
         if p.engine.actions:
@@ -214,6 +218,10 @@ def serial_workload(n, cycles, *, four_experts=False, store_path=None, seed=2026
         checkpoint_hash=digest(p.checkpoint()),
         output_hash=digest(expert_rows),
         worker_count=1,
+        queue_high_water=queue.high_water,
+        final_backlog=len(queue.heap),
+        unaccepted_events=queue.rejected,
+        checkpoint_write_bytes=store.bytes_written if store else 0,
         parallel_equivalence="not exercised; no worker implementation justified by serial profile",
         active_transport=False,
         external_usd=0,

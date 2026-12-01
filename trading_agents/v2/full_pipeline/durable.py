@@ -1,6 +1,7 @@
 """Bounded deterministic ingress and single-writer atomic checkpoints."""
 
 import fcntl
+from copy import deepcopy
 import heapq
 import json
 import os
@@ -24,6 +25,16 @@ PRIORITY = {
 
 
 def event_key(event):
+    if (
+        type(event.get("known_ms")) is not int
+        or event["known_ms"] < 0
+        or not isinstance(event.get("id"), str)
+        or not event["id"]
+        or not isinstance(event.get("namespace"), str)
+        or not event["namespace"]
+        or ":" in event["namespace"]
+    ):
+        raise ValueError("invalid event identity/clock")
     return (event["known_ms"], PRIORITY[event["kind"]], event["namespace"], event["id"])
 
 
@@ -52,7 +63,7 @@ class BoundedQueue:
         if len(self.heap) >= self.capacity:
             self.rejected += 1
             raise BufferError("backpressure: caller retains unaccepted event")
-        heapq.heappush(self.heap, (key, event))
+        heapq.heappush(self.heap, (key, deepcopy(event)))
         self.seen[identity] = fingerprint
         self.high_water = max(self.high_water, len(self.heap))
         return True
@@ -73,6 +84,7 @@ class AtomicStore:
     def __init__(self, path, max_bytes=16000000):
         self.path = Path(path)
         self.max_bytes = max_bytes
+        self.bytes_written = 0
         if any(p.is_symlink() for p in (self.path, *self.path.parents)):
             raise ValueError("unsafe checkpoint path")
         self.path.parent.mkdir(parents=True, exist_ok=True)
@@ -102,6 +114,7 @@ class AtomicStore:
             temporary = self.path.with_name(self.path.name + ".pending-" + body["hash"])
             with temporary.open("xb") as f:
                 f.write(raw if not interrupt else raw[: len(raw) // 2])
+                self.bytes_written += len(raw) if not interrupt else len(raw) // 2
                 f.flush()
                 os.fsync(f.fileno())
             if interrupt:

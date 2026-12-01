@@ -19,6 +19,8 @@ class NormalForecast:
             raise ValueError("finite mean and positive scale required")
 
     def cdf(self, x):
+        if not math.isfinite(x):
+            raise ValueError("finite observation required")
         return NormalDist(self.mean, self.sigma).cdf(x)
 
     def quantile(self, p):
@@ -27,6 +29,8 @@ class NormalForecast:
         return NormalDist(self.mean, self.sigma).inv_cdf(p)
 
     def log_score(self, y):
+        if not math.isfinite(y):
+            raise ValueError("finite observation required")
         return (
             0.5 * math.log(2 * math.pi)
             + math.log(self.sigma)
@@ -34,6 +38,8 @@ class NormalForecast:
         )
 
     def crps(self, y):
+        if not math.isfinite(y):
+            raise ValueError("finite observation required")
         z = (y - self.mean) / self.sigma
         phi = math.exp(-0.5 * z * z) / math.sqrt(2 * math.pi)
         return self.sigma * (
@@ -47,7 +53,7 @@ def mixture_quantile(components, weights, p):
         or not components
         or any(not math.isfinite(w) or w < 0 for w in weights)
         or abs(sum(weights) - 1) > 1e-12
-        or not 0 < p < 1
+        or not 1e-10 <= p <= 1 - 1e-10
     ):
         raise ValueError("normalized nonnegative mixture required")
     lo = min(c.quantile(max(1e-12, p / 2)) for c in components)
