@@ -1,0 +1,14 @@
+{
+  "base_commit": "5dd3db169e2c340223b2bbd4352127660ea7fbe2",
+  "files": {
+    "trading_agents/v2/contracts.py": "c4f54743098d4c7c7db81c64d7f5b0432d1991da48e5485216d8ab00537c06f5",
+    "trading_agents/v2/joint.py": "68fcdd7ee23bfd7ae4a48fc5305e24972a6e8a68a733bdabb5e18bc2312e5ea3",
+    "trading_agents/v2/portfolio.py": "2b8ed3d531c61d62def1d47e9c8a73c2f4af50837ee546a5709bb8a31acf6c08",
+    "trading_agents/v2/ledger.py": "04ce5e9c182959d6dc7d344036e30d7e631352d8a0683b5b4eb79d4ceb30e653",
+    "trading_agents/v2/execution.py": "4f4e26d2b2de48b7009766c68db0fca9813c46bfbb7813725ac8cd5d6fb0536c",
+    "trading_agents/v2/replay.py": "6e082fa5d17262b9ac4a31223ed83db4e86c6a134d57bf938c6ffafb5b6b742d",
+    "trading_agents/v2/timing.py": "7d312201edf692978d9176c96183d61e0cb94046c2e64729290ab160c20b8364",
+    "trading_agents/v2/guards.py": "3ed180a62fc098f66ea2ccd006dbebf69927f045b0bea4f363cd6d7cfe88c5c2"
+  },
+  "findings": "See CROSS_ASSET_ARCHITECTURE.md; no edits, no optimizer/runtime expansion"
+}

@@ -1,0 +1,64 @@
+{
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "2df4f22419cf056f0fbc1e38e6b3d8015db5e54765ba412bcad3fb3636f3391c",
+      "local_links_checked": 31
+    },
+    {
+      "path": "docs/v2/CROSS_ASSET_WORK_PACKAGE.md",
+      "sha256": "a6fb4ca70eba5e6c6f4aa2acee23d4c700b8245287adebafac5797f8278cbd21",
+      "local_links_checked": 3
+    },
+    {
+      "path": "docs/v2/CROSS_ASSET_ROADMAP.md",
+      "sha256": "9b78603e18e3941c1aa2caf6404cfe071c6abc32fe3e7269a0f11efd52d55e05",
+      "local_links_checked": 8
+    },
+    {
+      "path": "docs/v2/CROSS_ASSET_ARCHITECTURE.md",
+      "sha256": "e8a3f76cff087c355087e2315026ae6d3b748d1319d011a40ac2151c053ebd87",
+      "local_links_checked": 10
+    },
+    {
+      "path": "docs/v2/CROSS_ASSET_EXPERT_PROTOCOL_DRAFT.md",
+      "sha256": "17fa1970dd593cf6518507e7fd180334ad5b271e6f4172aa3224b785d1265564",
+      "local_links_checked": 2
+    },
+    {
+      "path": "docs/v2/CROSS_ASSET_OPTIMIZER_DESIGN.md",
+      "sha256": "1e6d3d664e22eb1b1c6522611e1dbff4674f9b5172a688c167f182b2b76a8b3c",
+      "local_links_checked": 2
+    },
+    {
+      "path": "docs/v2/CROSS_ASSET_MOE_EXTENSION.md",
+      "sha256": "7072b183df9363ba13d7c5b7cf6efad8b9822ab88f26769ef950eee04869c3b6",
+      "local_links_checked": 2
+    },
+    {
+      "path": "docs/v2/LIQUIDATION_SOURCE_CLARIFICATION_XA.md",
+      "sha256": "7efabb44c5281e3e813ed703d318be5a4ece6c263613fd1852b966363b948807",
+      "local_links_checked": 2
+    },
+    {
+      "path": "docs/v2/PROGRESS.md",
+      "sha256": "15b60f5e6990b177437759ff3944680ecb782e6ed21286af9de255c2c7cd696c",
+      "local_links_checked": 99
+    },
+    {
+      "path": "docs/v2/GATES.md",
+      "sha256": "10becf6fc6d43946f69d4f7610d779d921648a21c1c8e327c460595c9a95088d",
+      "local_links_checked": 53
+    },
+    {
+      "path": "docs/v2/EVIDENCE.md",
+      "sha256": "eef95359a67a8080d641643aa7fef49bc068e570026ebc4d06bf25e92160086a",
+      "local_links_checked": 36
+    }
+  ],
+  "protected_original_files_unchanged": 1199,
+  "canonical_tasks": 126,
+  "canonical_complete": 66,
+  "new_source_tests_required": false,
+  "scope": "Documentation/local evidence verification only; no new efficacy test, market API, paid request, collector or holdout read"
+}

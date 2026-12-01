@@ -21,7 +21,11 @@ XA1 [catalog audit](docs/v2/CROSS_ASSET_UNIVERSE.md) is complete: 24 verified cu
 identifiers, three absent aliases; historical study eligibility remains unestablished.
 XA2 [feasibility](docs/v2/CROSS_ASSET_DATA_FEASIBILITY.md) verified 120 hourly native
 trade bars across BTC/gold/silver/NVDA/SPY on one fixed day. Full replay remains
-blocked; XA3–XA6 are design only. No new efficacy backtest or MoE implementation.
+blocked. XA3–XA6 plans are complete: [architecture](docs/v2/CROSS_ASSET_ARCHITECTURE.md),
+[risk-study draft](docs/v2/CROSS_ASSET_EXPERT_PROTOCOL_DRAFT.md),
+[solver ADR](docs/v2/CROSS_ASSET_OPTIMIZER_DESIGN.md), and
+[shared/sparse experts](docs/v2/CROSS_ASSET_MOE_EXTENSION.md). Implementation remains
+deferred. No new efficacy backtest or MoE implementation.
 [Additive roadmap](docs/v2/CROSS_ASSET_ROADMAP.md).
 
 [Scope decision](docs/v2/SCOPE_DECISION_20261201.md) ·

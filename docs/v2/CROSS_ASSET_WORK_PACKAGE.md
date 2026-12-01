@@ -32,11 +32,11 @@ is recorded without claiming continuous health or changing its operation/cap.
 - [x] XA0 publication: [PR #16](https://github.com/HowardLiYH/PopAgent/pull/16), scoped CI passed; merge `7efb96bb6a4f6b635e3891441d535856cee57915`.
 - [x] XA10–XA15: verify product families, identities/fields, reference distinctions, terms and quality-based eligibility; publish catalog.
 - [x] XA20–XA27: native/reference history, time/session/coverage/power feasibility, conditional five-reference panel and readiness decisions.
-- [ ] XA30–XA34: evidence-informed instrument/account architecture and independently calculable fixtures — DESIGN ONLY.
-- [ ] XA40–XA44: one or two target-specific study drafts and statistical/confirmation gates — DESIGN ONLY.
-- [ ] XA50–XA51: additive solver/constraint/profiling design — DESIGN ONLY.
-- [ ] XA60–XA64: shared/residual specialization and real pre-inference routing extension — DESIGN ONLY; F1 remains deferred.
-- [ ] XA-LIQ: documentary delta check and unsent provider questions; preserve block if no new evidence.
+- [x] XA30–XA34: evidence-informed instrument/account architecture and independently calculable fixtures — DESIGN ONLY.
+- [x] XA40–XA44: one or two target-specific study drafts and statistical/confirmation gates — DESIGN ONLY.
+- [x] XA50–XA51: additive solver/constraint/profiling design — DESIGN ONLY.
+- [x] XA60–XA64: shared/residual specialization and real pre-inference routing extension — DESIGN ONLY; F1 remains deferred.
+- [x] XA-LIQ: documentary delta check and unsent provider questions; preserve block if no new evidence.
 - [ ] XA-FINAL: publish checkpoint, final README/progress/evidence and STOP.
 
 Detailed subtask acceptance follows the supplied specification; a completed audit can
@@ -79,3 +79,5 @@ No personal PR queue, automatic scope expansion, repeated M4/M5/M7 experiment or
 MPP primary. Independent human replication remains outstanding.
 
 XA1 publication: [PR #17](https://github.com/HowardLiYH/PopAgent/pull/17), CI passed; merge `9c32548dc5135ab81f53072d0590ae4da49d550a`. XA2 fixed-day native trade-bar sample is licensed for noncommercial schema research under the specifically verified Binance Vision dataset terms; other unresolved history permissions remain blocked.
+
+XA2 publication: [PR #18](https://github.com/HowardLiYH/PopAgent/pull/18), CI passed; merge `5dd3db169e2c340223b2bbd4352127660ea7fbe2`. XA3–XA6 are completed plans, not implemented modules or approved experiments.
