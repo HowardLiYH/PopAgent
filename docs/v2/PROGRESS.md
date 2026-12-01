@@ -1,5 +1,10 @@
 # V2.2 task progress
 
+**Current authorization:** [Full-pipeline C0–C7](FULL_PIPELINE_EXECUTION.md) adopted by
+owner; [all remaining task IDs](task_crosswalk.json) reconciled. C0 complete; C1–C7
+pending. Canonical66/126 unchanged; no data gate, model or prospective promotion.
+
+
 **Updated December 1, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **66 tasks validated; 60 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.
 
 **Latest bounded package:** [XP-R checkpoint](XPR_CHECKPOINT.md) is complete: actual N-asset offline integration and eligible exploratory results, with exact TradFi accounting and independent confirmation still blocked/deferred. All schedules remain cancelled. No automatic continuation.

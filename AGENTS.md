@@ -52,3 +52,13 @@ CI. Close tested V4 increment this cycle. Canonical 66/126 stays unchanged unles
 original gate truly passes. Stop after the XP-R result checkpoint.
 
 - **XP-R closed checkpoint:** [Results and stopping decision](docs/v2/XPR_CHECKPOINT.md) complete XP0–XP7 within their bounded scope. No new acquisition, forecast activation, schedule, confirmation, specialist search or production claim follows automatically. Exact TradFi/full-period funding constraints remain; all original gates and frozen reservations persist.
+
+## Full-pipeline C0–C7 authorization (December 1, 2026)
+
+The owner explicitly adopted [C0–C7](docs/v2/FULL_PIPELINE_EXECUTION.md). This supersedes
+the XP stop only for the approved free-data, exploratory and offline engineering scope.
+Follow configs/v2/full_envelope.json; commit exact request/protocol manifests before
+acquisition/scoring. Preserve all 1,532 protected pre-C files except the five current
+status documents. Source rights and denial are hard stops for the affected branch.
+Continue independent permitted work, publish/merge after CI, preserve cancelled
+schedules/disabled logger and untouched reservations, and stop after the C7 checkpoint.

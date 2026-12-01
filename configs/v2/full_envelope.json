@@ -1,0 +1,41 @@
+{
+  "version": "full-20261201-v1",
+  "adopted_by_owner": true,
+  "baseline_commit": "a8fd5eb49728fae266b8b0a0a968541cf59d3123",
+  "market_requests_max": 400,
+  "market_bytes_max": 1000000000,
+  "external_usd_max": 0,
+  "phase_seconds_max": 2700,
+  "evidence_bytes_per_run_max": 2000000000,
+  "minimum_free_disk_bytes": 6000000000,
+  "budgets": {
+    "options": {
+      "requests": 180,
+      "bytes": 400000000
+    },
+    "positioning": {
+      "requests": 100,
+      "bytes": 300000000
+    },
+    "settlement_crossmarket": {
+      "requests": 120,
+      "bytes": 300000000
+    }
+  },
+  "retry_policy": "none; redirects refused and charged as attempts",
+  "source_gate": "documented permitted research use before payload; stop source on denial or uncertain required rights",
+  "end_of_development": "2026-10-31T23:59:59.999Z",
+  "blocked": [
+    "reserved Jan-Mar2027",
+    "MPP seeds9400-9411",
+    "paid data",
+    "credentials",
+    "orders",
+    "schedules",
+    "collector changes",
+    "new services",
+    "broad model search"
+  ],
+  "documentation": "separate receipts, byte counts when available",
+  "publication": "no raw sources; restricted derived data not published;1MB/file5MB/run"
+}
