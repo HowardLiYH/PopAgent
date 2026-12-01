@@ -86,3 +86,7 @@ acceptance. [Liquidation documentary clarification](LIQUIDATION_SOURCE_CLARIFICA
 finds no resolution of original-version/availability and continuous mark/OI blockers;
 provider questions are drafted, not sent. No F1, XA7, GD/G6/G7, capacity or master-task
 promotion. Final package checkpoint remains to publish.
+
+## XA final checkpoint
+
+[Closing report](CROSS_ASSET_CHECKPOINT.md) links merged stage commits/CI and all compact evidence. Current identifiers: 24 verified, three exact aliases absent; native schema sample: five instruments × 24 hours, one date. No admitted financial study or power claim. Twenty independent design arithmetic checks and 1,199 preserved-file hashes pass. Request batch closed at 15 / 1,507,068 bytes / $0. Designs complete; no new runtime, fit, paid acquisition, schedule or confirmation.

@@ -1,0 +1,138 @@
+{
+  "scope": "All compact XA evidence at final checkpoint; excludes this self-referential manifest, ignored raw sources and unrelated artifacts",
+  "files": [
+    {
+      "path": "artifacts/v2/xa0-reconcile-001/baseline_tests.json",
+      "bytes": 4369,
+      "sha256": "8984843d4faefc613b6d2115fad2c6be6435f723c636d826a9ac0c239891e4a8"
+    },
+    {
+      "path": "artifacts/v2/xa0-reconcile-001/markdown.json",
+      "bytes": 775,
+      "sha256": "f81d538c2b1215c556cfbcb79f6399995c6b86ed2edcb8fb8156097b97f69f69"
+    },
+    {
+      "path": "artifacts/v2/xa0-reconcile-001/protected_inventory.json",
+      "bytes": 153466,
+      "sha256": "71681253619e895eaf037b63f83daa88f3bdec1e28d4892569fc14e6191b7efc"
+    },
+    {
+      "path": "artifacts/v2/xa0-reconcile-001/reconciliation.json",
+      "bytes": 1705,
+      "sha256": "e91bd0974c346e479b8eaeeeeecc720de7bf204dbd90daf39f7a87dba3ac0064"
+    },
+    {
+      "path": "artifacts/v2/xa0-reconcile-001/validation.json",
+      "bytes": 1461,
+      "sha256": "6c0402b2e433803ec76b187f8ec6ad5a4f6fe00a2dcce78a71f7e282315037e1"
+    },
+    {
+      "path": "artifacts/v2/xa-universe-001/catalog.json",
+      "bytes": 141335,
+      "sha256": "1b8a3010a93ba6d8e3575c383fbd1ba3ea93e17405ace1170ffc819634f94a13"
+    },
+    {
+      "path": "artifacts/v2/xa-universe-001/documentation_receipts.json",
+      "bytes": 554,
+      "sha256": "d4f6bf0324bd860bad6ef37a76b930aa293e4858c14c2944326149be1f5fcf94"
+    },
+    {
+      "path": "artifacts/v2/xa-universe-001/manifest.json",
+      "bytes": 1215,
+      "sha256": "f7b4627aeb5b5258936262b2d16633f25c95ad8c94fc42d0dcbfeadbbf765f5e"
+    },
+    {
+      "path": "artifacts/v2/xa-universe-001/request_receipts.json",
+      "bytes": 5169,
+      "sha256": "ad31a8372fe3950031028729a03c550294dd38e1e95f45bc4c1aeceb8401ed95"
+    },
+    {
+      "path": "artifacts/v2/xa-universe-001/validation.json",
+      "bytes": 1307,
+      "sha256": "5a5aeb18360d20724b4192c0d8e8b189c7dbb23848fffa1a186a45af6b3a7eec"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/DATA_LICENSE.md",
+      "bytes": 1254,
+      "sha256": "cab8e78be9b608f3c748d8a608e1b5868700f84ce6adce893e8e8525b83c8aad"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/audit_sample.py",
+      "bytes": 4144,
+      "sha256": "7456b52fbc555a75a0c47490fe24807d19ccf3d9f0d2f79d1876bd17b0a72dbb"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/candidate_panel.json",
+      "bytes": 1927,
+      "sha256": "c841d1228665d5606110907b0dd1686880af5d3e4ee3841a13f81e712dc7af3e"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/coverage.json",
+      "bytes": 129361,
+      "sha256": "19f203526adef187f3e74bd91ee63d0f16eab8ade19a8ba3614f7dec55fec140"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/manifest.json",
+      "bytes": 1927,
+      "sha256": "e9595c1d9e651fa0444b13bc24b2d9b4007e495a0df47d1d54d161c85e6ba53e"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/request_receipts.json",
+      "bytes": 17228,
+      "sha256": "3e2ea442ab8889e8f235f6bcce42abc7373e510450c733060e8b2d33f8f9ab5b"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/sample_audit.json",
+      "bytes": 5106,
+      "sha256": "507ff9ce96281856e0feca896713faf4f1e70f57e31d432474f45b6a78ce4170"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/sample_plan.json",
+      "bytes": 6377,
+      "sha256": "d132abcf932860697d782ba65e52eafd9921097f5ab0b0659b69a25da78b2c4f"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/terms_receipt.json",
+      "bytes": 506,
+      "sha256": "f6f3e5da841e5115991cf70acd633ca2c4b14e76cb8791d11bb4524ff2811336"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/validation.json",
+      "bytes": 1685,
+      "sha256": "8de88e9bfdb723124771e10b709da8e197283e983b680292be0628d548310eaf"
+    },
+    {
+      "path": "artifacts/v2/xa-design-001/manifest.json",
+      "bytes": 808,
+      "sha256": "31f51eae3918bd5a8cfa5de9e63bd6fbd81126ea11ec312d263d08124fe15013"
+    },
+    {
+      "path": "artifacts/v2/xa-design-001/math_checks.json",
+      "bytes": 3014,
+      "sha256": "b410e1883cbe12ea74b9239baf820efc19447955bd5f5a54a611e4affaff2ec4"
+    },
+    {
+      "path": "artifacts/v2/xa-design-001/source_audit.json",
+      "bytes": 1004,
+      "sha256": "1af943d9690ec41172f3fcb55e12b67199d21ec95e4fbb1466e31fb8841a6d04"
+    },
+    {
+      "path": "artifacts/v2/xa-design-001/validation.json",
+      "bytes": 2237,
+      "sha256": "357e341655e960acf5115677b8af7432225fe87623c75d50e9383b3b92b1e5a1"
+    },
+    {
+      "path": "artifacts/v2/xa-final-001/closure.json",
+      "bytes": 2224,
+      "sha256": "e344881c92f79b7f036585bbba02a123c746444f781ccf6c53a5e6eb2b2dca55"
+    },
+    {
+      "path": "artifacts/v2/xa-final-001/validation.json",
+      "bytes": 1466,
+      "sha256": "11b343c087f48f116e3c7552a9ad33f7cb14db106bcd7a46d328cf2fdd5112c4"
+    }
+  ],
+  "bytes_without_this_manifest": 491624,
+  "raw_sources": "Exact request/body hashes and local locations in stage receipts. Raw files are not publicly mirrored; no independent availability/backup guarantee.",
+  "source_code_frozen_inventory": "../xa0-reconcile-001/protected_inventory.json"
+}

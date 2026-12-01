@@ -2,9 +2,9 @@
 
 **Previous bounded-package ordering:** [reconciled scope decision](SCOPE_DECISION_20261201.md) and [bounded package](WORK_PACKAGE_20261201.md) supersede earlier next-work suggestions. [Evidence index](EVIDENCE.md). Historical results and gate decisions below are preserved.
 
-**Updated November 30, 2026.** Source: [master roadmap](MASTER_ROADMAP.md); execution checklist: [PROGRESS](PROGRESS.md). **G0–G3 pass within their documented engineering/control scope; no scientific promotion or capacity tier is certified.** Existing pilot reports are prior evidence, not acceptance of a new V2 protocol.
+**Updated December 1, 2026.** Source: [master roadmap](MASTER_ROADMAP.md); execution checklist: [PROGRESS](PROGRESS.md). **G0–G3 pass within their documented engineering/control scope; no scientific promotion or capacity tier is certified.** Existing pilot reports are prior evidence, not acceptance of a new V2 protocol.
 
-**Current ordering:** [XA cross-asset feasibility](CROSS_ASSET_WORK_PACKAGE.md) is authorized; XA3–XA6 are design only and XA7 remains locked. Catalog/schema readiness does not pass GD/G6/G7 or promote a strategy. All cancelled schedules stay cancelled.
+**Current disposition:** [XA checkpoint](CROSS_ASSET_CHECKPOINT.md) completes the authorized audit/design package. XA3–XA6 implementation remains deferred and XA7 locked. No wider GD/G6/G7 or scientific promotion. All cancelled schedules stay cancelled; work stops pending a new instruction.
 
 ## Bounded-package disposition (December 1 UTC)
 
@@ -154,3 +154,7 @@ acceptance. [Liquidation documentary clarification](LIQUIDATION_SOURCE_CLARIFICA
 finds no resolution of original-version/availability and continuous mark/OI blockers;
 provider questions are drafted, not sent. No F1, XA7, GD/G6/G7, capacity or master-task
 promotion. Final package checkpoint remains to publish.
+
+## XA final gate record
+
+Catalog/current schema: PASS for the inspected identifiers. Five native trade-bar files: PASS for one-day schema/integrity use. Predictive readiness: PARTIAL/UNKNOWN; full new financial replay BLOCKED. Statistical power: UNKNOWN. XA3–XA6 design complete, implementation/F1 DEFERRED; XA7 LOCKED; liquidation original-source/mark blockers retained. [Closing evidence](CROSS_ASSET_CHECKPOINT.md).

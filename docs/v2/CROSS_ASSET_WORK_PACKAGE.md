@@ -37,7 +37,7 @@ is recorded without claiming continuous health or changing its operation/cap.
 - [x] XA50–XA51: additive solver/constraint/profiling design — DESIGN ONLY.
 - [x] XA60–XA64: shared/residual specialization and real pre-inference routing extension — DESIGN ONLY; F1 remains deferred.
 - [x] XA-LIQ: documentary delta check and unsent provider questions; preserve block if no new evidence.
-- [ ] XA-FINAL: publish checkpoint, final README/progress/evidence and STOP.
+- [x] XA-FINAL: publish checkpoint, final README/progress/evidence and STOP.
 
 Detailed subtask acceptance follows the supplied specification; a completed audit can
 end with BLOCKED/UNKNOWN data and does not certify the universe or GD/G6/G7.
@@ -81,3 +81,5 @@ MPP primary. Independent human replication remains outstanding.
 XA1 publication: [PR #17](https://github.com/HowardLiYH/PopAgent/pull/17), CI passed; merge `9c32548dc5135ab81f53072d0590ae4da49d550a`. XA2 fixed-day native trade-bar sample is licensed for noncommercial schema research under the specifically verified Binance Vision dataset terms; other unresolved history permissions remain blocked.
 
 XA2 publication: [PR #18](https://github.com/HowardLiYH/PopAgent/pull/18), CI passed; merge `5dd3db169e2c340223b2bbd4352127660ea7fbe2`. XA3–XA6 are completed plans, not implemented modules or approved experiments.
+
+XA3–XA6/XA-LIQ publication: [PR #19](https://github.com/HowardLiYH/PopAgent/pull/19), CI passed; merge `db16de12ae577478c59fed59895df2d847a8468e`. [Final checkpoint](CROSS_ASSET_CHECKPOINT.md) closes this package. **STOP; no next work package is started.**

@@ -2,6 +2,8 @@
 
 **Updated December 1, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **66 tasks validated; 60 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.
 
+**Latest bounded package:** [XA checkpoint](CROSS_ASSET_CHECKPOINT.md) is complete at its audit/design boundary. Free native-bar schema checks passed; new financial replay remains blocked, designs are not implementations, and work is stopped pending a new instruction.
+
 ## How to read and maintain this register
 
 - `[x]` means the task's scoped deliverable and required verification are complete, with evidence. An implementation-only task may finish with validated tests; an experiment task needs its declared report and decision. Neither automatically establishes scientific support.
@@ -688,3 +690,7 @@ acceptance. [Liquidation documentary clarification](LIQUIDATION_SOURCE_CLARIFICA
 finds no resolution of original-version/availability and continuous mark/OI blockers;
 provider questions are drafted, not sent. No F1, XA7, GD/G6/G7, capacity or master-task
 promotion. Final package checkpoint remains to publish.
+
+## XA final disposition
+
+[Final checkpoint](CROSS_ASSET_CHECKPOINT.md): all authorized XA audit/design tasks complete; no canonical task promotion. Fifteen market requests, 1,507,068 bytes, $0. No source-lock/core/report change, primary sample or schedule. Next prerequisite is free contract/history clarification. STOP.

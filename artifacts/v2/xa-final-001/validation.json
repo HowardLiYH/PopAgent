@@ -1,0 +1,44 @@
+{
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "ed93d20d04fe2d81bbd51cbcf9d65f9d2b9bde75fb02dd1d16d2e25b40cd574f",
+      "local_links_checked": 32
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "7aeeb86ea8c6012124acc81f88f532921d7b5e81cc84caf4756be542ed188531",
+      "local_links_checked": 7
+    },
+    {
+      "path": "docs/v2/CROSS_ASSET_CHECKPOINT.md",
+      "sha256": "27c0c3a9dbf4b9ddcc4f770886e884a5190db57db4b03f0d6cc077563262b660",
+      "local_links_checked": 12
+    },
+    {
+      "path": "docs/v2/CROSS_ASSET_WORK_PACKAGE.md",
+      "sha256": "2b39f4becdbe5efda81f4197f5b6410dd714c74a217882b2b51ac54f18b34d7f",
+      "local_links_checked": 4
+    },
+    {
+      "path": "docs/v2/PROGRESS.md",
+      "sha256": "79873896008554ed7578fc20e6cbbb8558a88a064c2038b19f97b4cb38b54c1f",
+      "local_links_checked": 101
+    },
+    {
+      "path": "docs/v2/GATES.md",
+      "sha256": "19a27148f9071594a9129e23ce8a445e87fd53007bffee0b05c3abea8a66fb0e",
+      "local_links_checked": 54
+    },
+    {
+      "path": "docs/v2/EVIDENCE.md",
+      "sha256": "cbea935af795682eb69e75b0d538589d5bee5df4335fdb095d56204fd8668332",
+      "local_links_checked": 37
+    }
+  ],
+  "protected_original_files_unchanged": 1199,
+  "canonical_tasks": 126,
+  "canonical_complete": 66,
+  "new_source_tests_required": false,
+  "scope": "Documentation/local evidence verification only; no new efficacy test, market API, paid request, collector or holdout read"
+}

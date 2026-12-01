@@ -1,0 +1,70 @@
+{
+  "run_id": "xa-final-001",
+  "observed_at": "2026-12-01T06:06:40.174325+00:00",
+  "base_commit": "db16de12ae577478c59fed59895df2d847a8468e",
+  "phase_started_at": "2026-12-01T06:03:00+00:00",
+  "phase_start_basis": "Conservative lower-bound start before final checkpoint drafting",
+  "phase_completed_at": "2026-12-01T06:06:40.174325+00:00",
+  "phase_elapsed_seconds": 220.174325,
+  "scope_status": "COMPLETE_AUDIT_AND_DESIGN_STOP",
+  "canonical": {
+    "complete": 66,
+    "total": 126
+  },
+  "requests": {
+    "market_attempts": 15,
+    "received_payload_bytes": 1507068,
+    "external_cost_usd": 0,
+    "max_attempts": 25,
+    "max_payload_bytes": 50000000,
+    "closed": true,
+    "no_future_use_of_remaining_budget": true,
+    "ordinary_documentation_bytes": "not exposed by web/connector; separate direct XYZ doc 403 stopped"
+  },
+  "findings": {
+    "verified_native_ids": 24,
+    "absent_exact_aliases": 3,
+    "native_bar_schema_ready": 5,
+    "predictive_partial": 5,
+    "predictive_unknown": 19,
+    "financial_admissions": 0,
+    "market_endpoint_restrictions_observed": 0,
+    "exact_native_sample_rows": 120,
+    "matched_dates": 1,
+    "power": null
+  },
+  "protected_original_files_unchanged": 1199,
+  "automation_configs": [],
+  "paper_runner_invocations": 0,
+  "collector_mutations": 0,
+  "new_fits_or_efficacy_runs": 0,
+  "orders_or_credentials": 0,
+  "next": "Free authoritative candidate contract/history clarification; no automatic continuation",
+  "stages": [
+    {
+      "pr": 16,
+      "commit": "98c781ad72aa6326bb87729ac6bc8c435e146f2b",
+      "merge": "7efb96bb6a4f6b635e3891441d535856cee57915",
+      "ci": 46583692836
+    },
+    {
+      "pr": 17,
+      "commit": "ee3b9ceda8888ba5bce5383e775252cddbdc5493",
+      "merge": "9c32548dc5135ab81f53072d0590ae4da49d550a",
+      "ci": 46585200764
+    },
+    {
+      "pr": 18,
+      "commit": "9524149198b2d90a5179fdc1db13821131b7ce6b",
+      "merge": "5dd3db169e2c340223b2bbd4352127660ea7fbe2",
+      "ci": 46586185449
+    },
+    {
+      "pr": 19,
+      "commit": "9285835f634a15c7be415be0af4026f51ab12ebf",
+      "merge": "db16de12ae577478c59fed59895df2d847a8468e",
+      "ci": 46587314397
+    }
+  ],
+  "existing_core_runtime_files_changed": 0
+}
