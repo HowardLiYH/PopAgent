@@ -11,9 +11,9 @@ remains 66/126; XV IDs are separate. Earlier results/source locks are immutable.
 - [x] XV10 inventory/hash eligible native caches and source rights.
 - [x] XV11 freeze/acquire bounded native hourly history, verify checksums.
 - [x] XV12 publish core/extension coverage and excluded candidate catalog.
-- [ ] XV20 implement additive panel, targets, models and offline runner.
-- [ ] XV21 preserve identity, units, source/receipt/assumed-availability clocks.
-- [ ] XV22 validate timing, missingness, maturity, refits and reproducibility.
+- [x] XV20 implement additive panel, targets, models and offline runner.
+- [x] XV21 preserve identity, units, source/receipt/assumed-availability clocks.
+- [x] XV22 validate timing, missingness, maturity, refits and reproducibility.
 - [ ] XV30 independent legacy comparison; external seven-asset claim unverified.
 - [ ] XV31 run V0–V5 and eligible V6; publish all cells/coverage.
 - [ ] XV32 run separate 60/120/240/480-day emulated history diagnostic.
