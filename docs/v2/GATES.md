@@ -1,5 +1,7 @@
 # V2.2 acceptance gates and research decisions
 
+**C6 checkpoint:** [Integrated offline release](M8_INTEGRATED_EVALUATION.md):17 synthetic cases,252 V2 tests, exact accounting/restore;7 scoped tasks newly validated,73/126 total. G8 remains partial; scientific R11 and confirmation deferred. [Every remaining task](FULL_REMAINING_TASKS.md).
+
 **C5 checkpoint:** [Learning disposition](FULL_LEARNING_DISPOSITION.md): conditional expansion deferred; no new study, no reserved outcomes, no advanced module enablement.
 
 **C4 checkpoint:** [Runtime and measured capacity](FULL_RUNTIME_AND_CAPACITY.md): typed six-domain registry, unchanged XP risk/ledger, atomic recovery, C0 scoped serial PASS and C1 serial evidence/PARTIAL tier. No operational activation or model promotion.

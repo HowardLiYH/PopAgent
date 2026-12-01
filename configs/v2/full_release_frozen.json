@@ -1,0 +1,140 @@
+{
+  "run_id": "full-release-001",
+  "decision": "scope-limited offline engineering release only",
+  "sample": "17 fixed synthetic cases; no actual or reserved outcomes",
+  "cases": [
+    {
+      "id": "1-cash",
+      "arguments": {
+        "n": 1,
+        "policy": "cash"
+      }
+    },
+    {
+      "id": "1-reference",
+      "arguments": {
+        "n": 1,
+        "policy": "fixed_reference"
+      }
+    },
+    {
+      "id": "3-cash",
+      "arguments": {
+        "n": 3,
+        "policy": "cash"
+      }
+    },
+    {
+      "id": "3-reference",
+      "arguments": {
+        "n": 3,
+        "policy": "fixed_reference"
+      }
+    },
+    {
+      "id": "5-cash",
+      "arguments": {
+        "n": 5,
+        "policy": "cash"
+      }
+    },
+    {
+      "id": "5-reference",
+      "arguments": {
+        "n": 5,
+        "policy": "fixed_reference"
+      }
+    },
+    {
+      "id": "13-cash",
+      "arguments": {
+        "n": 13,
+        "policy": "cash"
+      }
+    },
+    {
+      "id": "13-reference",
+      "arguments": {
+        "n": 13,
+        "policy": "fixed_reference"
+      }
+    },
+    {
+      "id": "without-price",
+      "arguments": {
+        "n": 3,
+        "missing_domain": "price"
+      }
+    },
+    {
+      "id": "without-positioning",
+      "arguments": {
+        "n": 3,
+        "missing_domain": "positioning"
+      }
+    },
+    {
+      "id": "without-microstructure",
+      "arguments": {
+        "n": 3,
+        "missing_domain": "microstructure"
+      }
+    },
+    {
+      "id": "without-liquidation",
+      "arguments": {
+        "n": 3,
+        "missing_domain": "liquidation"
+      }
+    },
+    {
+      "id": "without-options",
+      "arguments": {
+        "n": 3,
+        "missing_domain": "options"
+      }
+    },
+    {
+      "id": "without-cross_market",
+      "arguments": {
+        "n": 3,
+        "missing_domain": "cross_market"
+      }
+    },
+    {
+      "id": "double-cost",
+      "arguments": {
+        "n": 3,
+        "cost_multiplier": 2
+      }
+    },
+    {
+      "id": "high-variance",
+      "arguments": {
+        "n": 3,
+        "variance_scale": 4
+      }
+    },
+    {
+      "id": "3-price-only",
+      "arguments": {
+        "n": 3,
+        "full_domains": false
+      }
+    }
+  ],
+  "optional_domains": [
+    "positioning",
+    "microstructure",
+    "liquidation",
+    "options",
+    "cross_market"
+  ],
+  "primary": "exact accounting and checkpoint restore; identical minimal/full execution and optional-domain ablations; price absence abstains",
+  "comparators": "fixed same execution assumptions; cash; missing domains; doubled fees; quadrupled forecast variance",
+  "interpretation": "no efficacy, statistical power or financial promotion claim; scientific R11 deferred",
+  "stopping": "any accounting/chronology/risk failure blocks release; preserve every attempt",
+  "max_seconds": 2700,
+  "max_bytes": 2000000000,
+  "external_usd": 0
+}

@@ -1,6 +1,7 @@
 """Static local evidence view. No hosted service or live transport."""
 
 from dataclasses import asdict
+from decimal import Decimal
 import html
 import json
 
@@ -8,6 +9,17 @@ from ..provenance import canonical
 
 
 def evidence_view(runtime):
+    account = runtime.engine.account
+    reserve = Decimal(0)
+    for symbol, position in account.positions.items():
+        quantities = [position["q"]] + [
+            position["q"] + order["remaining"]
+            for order in runtime.engine.pending.values()
+            if order["symbol"] == symbol
+        ]
+        if symbol in account.prices:
+            reserve += max(abs(q) for q in quantities) * account.prices[symbol]
+    buffered = reserve * (1 + Decimal(".02") + runtime.engine.fee + runtime.engine.slip)
     forecasts = [
         dict(
             id=k,
@@ -25,6 +37,26 @@ def evidence_view(runtime):
         coverage=runtime.masks(max(0, runtime.last_ms)),
         forecasts=forecasts,
         features=runtime.features,
+        aggregate_fragility={
+            "status": "unavailable",
+            "reason": "no eligible contemporaneous liquidation zones/depth",
+        },
+        expert_competence={
+            "status": "no learned router enabled",
+            "risk_scores": list(runtime.outcomes.values()),
+            "note": "synthetic outcomes are engineering checks, not market competence",
+        },
+        expert_weights={
+            "price_ewma": 1.0,
+            "scope": "single risk control; no directional aggregate",
+        },
+        margin={
+            "basis": "modeled XP account and full pending-order reserves",
+            "venue_accurate": False,
+            "reserved_notional": str(reserve),
+            "buffered_reserve": str(buffered),
+            "equity_headroom": str(account.equity - buffered),
+        },
         risk_decisions=[
             row for row in runtime.events if row["event"]["kind"] == "decision"
         ],

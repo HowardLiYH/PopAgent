@@ -12,7 +12,7 @@ The [reconciled bounded package](docs/v2/WORK_PACKAGE_20261201.md) has reached i
 [final checkpoint](docs/v2/WORK_PACKAGE_CHECKPOINT_20261201.md): governance and expert
 diagnostics complete; MPP primary stopped as underpowered; liquidation acquisition
 stopped on source/timing feasibility; operations reported; MoE design complete with
-implementation deferred. **66/126 master tasks are validated.** No candidate is promoted.
+implementation deferred. **73/126 master tasks are validated.** No candidate is promoted.
 
 **Current stage: [C0–C7 full-pipeline package in progress](docs/v2/FULL_PIPELINE_EXECUTION.md).**
 C0 reconciled all 60 remaining canonical tasks and froze the free-data envelope.
@@ -20,8 +20,70 @@ C1 acquired actual options data and completed a [frozen comparison](docs/v2/OPTI
 98 dates, no incremental risk information; tested candidate disabled. [Settlement clarification](docs/v2/FULL_SETTLEMENT_READINESS.md) preserves exact-data blockers.
 [C3 flow-risk comparison](docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md) is inconclusive across365 dates;
 no learning expansion. [C4 runtime and recovery](docs/v2/FULL_RUNTIME_AND_CAPACITY.md) are implemented;
-C0 serial capacity passes its frozen workload, full C1 remains partial. [C5 defers learning expansion](docs/v2/FULL_LEARNING_DISPOSITION.md); C6–C7 release/readiness follow.
-[Task crosswalk](docs/v2/task_crosswalk.json). No schedules, orders or holdout opening.
+C0 serial capacity passes its frozen workload, full C1 remains partial. [C5 defers learning expansion](docs/v2/FULL_LEARNING_DISPOSITION.md); [C6 offline release](docs/v2/M8_INTEGRATED_EVALUATION.md) passes 17 synthetic integration cases and 252 V2 tests. C7 prospective readiness follows; activation remains blocked.
+[All 60 original remaining-task dispositions](docs/v2/FULL_REMAINING_TASKS.md) · [Task crosswalk](docs/v2/task_crosswalk.json). No schedules, orders or holdout opening.
+
+### Implemented route and target architecture
+
+The six-domain architecture remains the target. Only price risk is enabled in the default
+release; failed or unavailable modules retain explicit status and missing-data masks.
+Risk forecasts do not supply trading direction. The default stays in cash.
+
+```mermaid
+flowchart TB
+ subgraph Domains[Six economic domains]
+ P[Price: EWMA research control]
+ F[Funding and positioning: candidate closed]
+ M[Microstructure: flow inconclusive; L2 unavailable]
+ L[Liquidation: timing and mark labels blocked]
+ O[Options: O1 closed; chain metadata incomplete]
+ C[Cross-market: source rights and clocks blocked]
+ end
+ P --> R[Typed capability registry]
+ F -. disabled .-> R
+ M -. disabled .-> R
+ L -. disabled .-> R
+ O -. disabled .-> R
+ C -. disabled .-> R
+ R --> J[Compatible risk forecasts and joint covariance]
+ J --> A[Central allocation proposal]
+ A --> I[Independent risk and pending-order reserves]
+ I --> E[Later simulated fills and quantity ledger]
+ E --> V[Reconciliation and mature evidence]
+ V --> G[Confirmation gate: locked]
+```
+
+```mermaid
+sequenceDiagram
+ participant S as Source
+ participant F as Features
+ participant D as Decision
+ participant L as Ledger
+ participant O as Outcome
+ S->>F: Event, release, actual receipt, processing clocks
+ F->>D: Only available data and mature training labels
+ D->>D: Validate registry, risk, account version and deadline
+ D->>L: Immutable approved intent or abstention
+ L->>L: Later partial fill, fees, funding and reconciliation
+ L->>O: Score once after horizon and availability delay
+ Note over S,O: Historical modeled clocks and synthetic clocks are labelled separately
+```
+
+```mermaid
+flowchart LR
+ Q[Bounded queue] --> T[Transactional processing]
+ T --> H[Hash-linked journal]
+ H --> W[Atomic checkpoint write]
+ W --> R[Restart: replay and verify]
+ R --> A[Compare account and independent cashbook]
+ A --> D[Static evidence report]
+ B[Pending upstream input] -. explicit replay .-> Q
+ X[Corruption or stale writer] --> S[Stop new risk; preserve evidence]
+```
+
+**Capacity:** the frozen serial C0 workload passes. The larger C1 serial workload was
+measured; the full tier remains partial. C2–C4 and capital capacity are unvalidated.
+The 13-instrument fixture does not certify large-scale deployment.
 
 **Completed baseline: [XP-R bounded offline integration](docs/v2/XPR_CHECKPOINT.md).**
 XV completed 229,739 hourly bars, 13 contracts and 4,730 fits. Simple pooling is an
@@ -64,7 +126,7 @@ is disabled. No model is promoted and no new study starts automatically.
 [Completed XV results](docs/v2/XV_VOLATILITY_RESULTS.md) ·
 [Source coverage](docs/v2/XV_DATA_COVERAGE.md) ·
 [XP-R frozen protocol](configs/v2/xpr_frozen.json).
-**66/126 canonical tasks remain validated. Schedules stay cancelled.**
+**Current canonical progress: 73/126. Schedules stay cancelled.**
 
 The earlier [XA audit/design package](docs/v2/CROSS_ASSET_CHECKPOINT.md) is complete:
 24 verified current identifiers, three absent aliases; [architecture](docs/v2/CROSS_ASSET_ARCHITECTURE.md),
@@ -84,7 +146,7 @@ Broader implementation and scientific promotion remain deferred.
 
 | Area | Established result | Remaining limit |
 |---|---|---|
-| Engineering | Versioned contracts, mature-only learning, signed-quantity accounting, independent risk, simulated OMS and shared BTC/ETH/SOL replay | Approximate execution/margin; no capacity certification |
+| Engineering | Versioned contracts, mature-only learning, signed-quantity accounting, independent risk, simulated OMS and shared BTC/ETH/SOL replay | Approximate execution/margin; scoped serial C0 capacity only |
 | Price/funding/flow pilots | The attractive BTC window reproduced; ETH/SOL and broader periods did not establish transferability | Retrospective, inspected data and modeled fills |
 | M2 forecast controls | Equal forecasts have worse MSE than zero in all six asset/year slices | Most descriptive intervals include zero; no proof that all ensembles fail |
 | M4 hierarchy | Synthetic loss worsened; longer utility passed 0/8 continuation contrasts | Tested candidate closed, broader MoE question remains open |

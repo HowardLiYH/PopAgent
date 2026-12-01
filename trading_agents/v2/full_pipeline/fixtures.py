@@ -1,6 +1,7 @@
 """Explicit synthetic six-domain integration; no real source or efficacy claims."""
 
 from dataclasses import replace
+import math
 
 import numpy as np
 
@@ -44,7 +45,10 @@ def integrated_fixture(
     cost_multiplier=1,
     full_domains=True,
     registry=None,
+    variance_scale=1.0,
 ):
+    if not math.isfinite(variance_scale) or variance_scale <= 0:
+        raise ValueError("positive finite variance scale required")
     symbols = ["BTCUSDT", "ETHUSDT", "SOLUSDT"] + [
         f"SYNTHETIC{i}" for i in range(3, 13)
     ]
@@ -133,7 +137,7 @@ def integrated_fixture(
             runtime.registry,
             s,
             2 * HOUR,
-            0.01 + i * 0.001,
+            (0.01 + i * 0.001) * variance_scale,
             source_hash="a" * 64,
             feature_hash="b" * 64,
             feature_end=HOUR,
@@ -202,6 +206,7 @@ def integrated_fixture(
         n=n,
         policy=policy,
         missing_domain=missing_domain,
+        variance_scale=variance_scale,
         events=len(runtime.events),
         forecasts=len(runtime.forecasts),
         mature_outcomes=len(runtime.outcomes),
@@ -217,6 +222,7 @@ def integrated_fixture(
                 "registry": runtime.registry.state(),
                 "policy": policy,
                 "cost_multiplier": cost_multiplier,
+                "variance_scale": variance_scale,
             }
         ),
     )

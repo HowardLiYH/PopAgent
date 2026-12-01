@@ -12,7 +12,7 @@ their exact definitions, prior evidence and route. Original denominator remains1
 - [x] C3: one fixed flow-risk information test plus bounded real microstructure feasibility; liquidation/cross-market blockers preserved.
 - [x] C4: capability registry, integrated XP-R runtime, faults, reporting and measured capacity.
 - [x] C5: conditional learning disposition; no expansion without complementary evidence.
-- [ ] C6: integrated engineering release, candidate/ablation disposition and research report draft.
+- [x] C6: integrated engineering release, candidate/ablation disposition and research report draft.
 - [ ] C7: prospective readiness only; logger and schedules remain disabled.
 
 ## Frozen operating boundaries
@@ -96,3 +96,7 @@ decisions; do not wait for future observations or launch another study automatic
 ## C5 checkpoint
 
 [Learning disposition](FULL_LEARNING_DISPOSITION.md): no established complementary information from O1/flow; learning expansion deferred, prior failed candidates stay closed.0new fits/requests/$0. Engineering C6 proceeds; scientific R11 stays deferred.
+
+## C6 checkpoint
+
+[Integrated release](M8_INTEGRATED_EVALUATION.md):17 synthetic cases and252 V2 tests pass;73/126 canonical tasks validated,53unchecked. First attempt stopped at disk guard; owner approved3GBreserve/100MBremaining evidence, accepted run retained6GBguard after space recovered. No financial reruns or model promotion. C4 PR43 merged48abf16, CI46715986335/46715797986passed; C5 PR44 merged6f4b979, CI46717349220/46717330193passed.

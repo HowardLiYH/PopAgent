@@ -1,5 +1,7 @@
 # V2.2 task progress
 
+**C6 checkpoint:** [Integrated offline release](M8_INTEGRATED_EVALUATION.md):17 synthetic cases,252 V2 tests, exact accounting/restore;7 scoped tasks newly validated,73/126 total. G8 remains partial; scientific R11 and confirmation deferred. [Every remaining task](FULL_REMAINING_TASKS.md).
+
 **C5 checkpoint:** [Learning disposition](FULL_LEARNING_DISPOSITION.md): conditional expansion deferred; no new study, no reserved outcomes, no advanced module enablement.
 
 **C4 checkpoint:** [Runtime and measured capacity](FULL_RUNTIME_AND_CAPACITY.md): typed six-domain registry, unchanged XP risk/ledger, atomic recovery, C0 scoped serial PASS and C1 serial evidence/PARTIAL tier. No operational activation or model promotion.
@@ -11,13 +13,12 @@
 **C1 checkpoint:** [Actual options/O1 result](OPTIONS_INTELLIGENCE_RESULTS.md): 231V2 tests, 176 requests/$0, 98 evaluation dates; candidate closed without promotion. Chain history/metadata/OI clocks remain partial. Canonical66/126 unchanged.
 
 **Current authorization:** [Full-pipeline C0–C7](FULL_PIPELINE_EXECUTION.md) adopted by
-owner; [all remaining task IDs](task_crosswalk.json) reconciled. C0 complete; C1–C7
-pending. Canonical66/126 unchanged; no data gate, model or prospective promotion.
+owner; [all remaining task IDs](task_crosswalk.json) reconciled. C0–C6 complete; C7 readiness verification pending. Canonical73/126; no data gate, model or prospective promotion.
 
 
-**Updated December 1, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **66 tasks validated; 60 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.
+**Updated December 1, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **73 tasks validated; 53 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.
 
-**Latest bounded package:** [XP-R checkpoint](XPR_CHECKPOINT.md) is complete: actual N-asset offline integration and eligible exploratory results, with exact TradFi accounting and independent confirmation still blocked/deferred. All schedules remain cancelled. No automatic continuation.
+**Earlier bounded package:** [XP-R checkpoint](XPR_CHECKPOINT.md) is complete: actual N-asset offline integration and eligible exploratory results, with exact TradFi accounting and independent confirmation still blocked/deferred. All schedules remain cancelled. No automatic continuation.
 
 ## How to read and maintain this register
 
@@ -44,7 +45,7 @@ At the initial documentation snapshot, PRs were unmerged. Subsequent merges and 
 
 ## Current stopping point and historical handoffs
 
-[Current XP-R checkpoint](XPR_CHECKPOINT.md) · [evidence](EVIDENCE.md) · [completed XP checklist](XPR_WORK_PACKAGE.md).
+[Prior XP-R checkpoint](XPR_CHECKPOINT.md) · [evidence](EVIDENCE.md) · [completed XP checklist](XPR_WORK_PACKAGE.md).
 
 Earlier dated handoffs below are historical. They do not reopen completed scopes.
 
@@ -358,13 +359,13 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Evidence / decision:** [M5 completed synthetic report](M5_CONTINUAL_LEARNING_REPORT.md), Stage 13 / PR #7; 192 predeclared cases, paired uncertainty, 16 deterministic repeats and complete log audit. No component meets all promotion criteria; negative findings retained.
   - **Next:** Retain simple controls; real-market confirmation requires a separately justified untouched recurrence sample.
 
-- [ ] <a id="l56"></a> **L56** — `IN_PROGRESS` — Run primary synthetic recurrence tests, then frozen BTC walk-forward confirmation where enough independent recurring episodes exist.
-  - **Evidence / decision:** [M5 report](M5_CONTINUAL_LEARNING_REPORT.md): primary synthetic studies complete, real BTC recurrence confirmation unavailable. [Stage 21 follow-up](M5_MEMORY_RESOURCE_REPORT.md) adds 384 fresh synthetic cases: faster equivalent implementation, but resource/context criteria fail. Examined historical windows are not untouched evidence.
-  - **Next:** Freeze a separate eligible confirmation protocol/sample; do not infer market recurrence from synthetic gains.
+- [ ] <a id="l56"></a> **L56** — `BLOCKED` — Run primary synthetic recurrence tests, then frozen BTC walk-forward confirmation where enough independent recurring episodes exist.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_LEARNING_DISPOSITION.md). Independent recurring BTC episodes, frozen effect/power design and owner-approved opening remain absent; synthetic recurrence is insufficient.
+  - **Next:** Independent recurring BTC episodes, frozen effect/power design and owner-approved opening remain absent; synthetic recurrence is insufficient.
 
 - [ ] <a id="l57"></a> **L57** — `DEFERRED` — Add optional bounded candidate admission/retirement experiment only after a fixed registry comparison.
-  - **Evidence / decision:** Optional dynamic candidates deferred after fixed-library comparisons; no M5 component is promoted.
-  - **Next:** Revisit only under a separate bounded protocol with evidence justifying added complexity.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_LEARNING_DISPOSITION.md). No promoted fixed-library gain justifies dynamic admission; a new bounded hypothesis is required.
+  - **Next:** No promoted fixed-library gain justifies dynamic admission; a new bounded hypothesis is required.
 
 - [x] <a id="l58"></a> **L58** — `VALIDATED` — Literature/novelty checkpoint: map the final mechanism to fixed-share/expert tracking, contextual mixtures, continual learning, replay, modular networks, quality diversity and transfer.
   - **Evidence / decision:** [M5 completed synthetic report](M5_CONTINUAL_LEARNING_REPORT.md), Stage 13 / PR #7; 192 predeclared cases, paired uncertainty, 16 deterministic repeats and complete log audit. No component meets all promotion criteria; negative findings retained.
@@ -380,29 +381,29 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Owner / evidence:** Codex; `v2-tiny-btc-20261130` / r2; [data feasibility](DATA_FEASIBILITY.md); immutable cached fixture, 40 offline V2 tests, two identical replays.
   - **Decision / next:** Engineering scope only; missing historical marks/oracle and full venue fidelity disclosed. Continue eligible studies; Binance access is now explicitly authorized.
 
-- [ ] <a id="d03"></a> **D03** — `IN_PROGRESS` — Begin permitted read-only prospective collection of aggregate position observations, L2, trades, contexts and funding; add monitoring and versioned manifests.
-  - **Evidence / decision:** [coverage pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/status.json). Trades/contexts collection exists; L2/aggregate positions are not complete and no collection expansion is authorized here.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [ ] <a id="d03"></a> **D03** — `BLOCKED` — Begin permitted read-only prospective collection of aggregate position observations, L2, trades, contexts and funding; add monitoring and versioned manifests.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_PROSPECTIVE_PROPOSAL.md). New L2/aggregate collection needs explicit operational permission and verified live rights; schedules remain cancelled.
+  - **Next:** New L2/aggregate collection needs explicit operational permission and verified live rights; schedules remain cancelled.
 
-- [ ] <a id="d04"></a> **D04** — `TODO` — Request sample crypto option chain histories and cross-market sources with release-time metadata; inspect coverage, units and license.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="d04"></a> **D04** — `IN_PROGRESS` — Request sample crypto option chain histories and cross-market sources with release-time metadata; inspect coverage, units and license.
+  - **Evidence / decision:** [C0–C7 evidence](OPTIONS_INTELLIGENCE_RESULTS.md). Actual crypto sample obtained; complete historical release metadata and eligible US/cross-market sample permissions still missing; no provider contact authorized.
+  - **Next:** Actual crypto sample obtained; complete historical release metadata and eligible US/cross-market sample permissions still missing; no provider contact authorized.
 
 - [ ] <a id="d05"></a> **D05** — `IN_PROGRESS` — Maintain dataset-specific readiness matrix: raw rows, usable rows after warmup/masks, common window, mature labels, effective sample count, units, gaps, source version, observed/estimated timestamps, license and cost.
-  - **Evidence / decision:** [initial data matrix](GATES.md#data-readiness). Initial readiness matrix recorded; usable rows, mature/effective counts, lineage/license and per-source manifests remain incomplete.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+  - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). Dataset matrix now records rows/windows/blocks/unknowns; exact effective sample sizes, older usable lineage and unavailable-source clocks remain unresolved.
+  - **Next:** Dataset matrix now records rows/windows/blocks/unknowns; exact effective sample sizes, older usable lineage and unavailable-source clocks remain unresolved.
 
 - [ ] <a id="d06"></a> **D06** — `IN_PROGRESS` — Measure bytes/day, peak event rate and host uptime on actual collector; plan capped retention, checksum-verified archival, recovery and capacity review (§17).
-  - **Evidence / decision:** [dated reconciliation](status/2026-11-30.json). Current bytes and the 5 GB cap recorded; bytes/day, peak rate, uptime, verified archive and recovery plan remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Local archive/restore measured; actual collector bytes/day, peak rates and uptime need an authorized observation window without modifying it.
+  - **Next:** Local archive/restore measured; actual collector bytes/day, peak rates and uptime need an authorized observation window without modifying it.
 
-- [ ] <a id="d07"></a> **D07** — `TODO` — Prepare bounded sampling plans for L2, aggregate liquidation positions and crypto options now, even before their predictors are implemented.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="d07"></a> **D07** — `VALIDATED` — Prepare bounded sampling plans for L2, aggregate liquidation positions and crypto options now, even before their predictors are implemented.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_SAMPLING_PLANS.md). Planning acceptance complete for bounded options, aggregate positions and L2 with explicit rights/storage/activation stops; collection is not authorized by this checkbox.
+  - **Next:** Maintain this scoped acceptance; no operational or scientific promotion implied.
 
-- [ ] <a id="d08"></a> **D08** — `IN_PROGRESS` — Verify historical funding/oracle and matching gate for the original forward candidate.
-  - **Evidence / decision:** [coverage pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/status.json). Frozen matching gate retained; usable flow and historical funding/oracle evidence remain inadequate.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [ ] <a id="d08"></a> **D08** — `BLOCKED` — Verify historical funding/oracle and matching gate for the original forward candidate.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_SETTLEMENT_READINESS.md). Original Hyperliquid candidate still lacks matched usable flow and historical funding/oracle coverage; Binance proxies cannot satisfy its venue gate.
+  - **Next:** Original Hyperliquid candidate still lacks matched usable flow and historical funding/oracle coverage; Binance proxies cannot satisfy its venue gate.
 
 <a id="m6a"></a>
 
@@ -411,32 +412,32 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 **Dependency:** Relevant GD dataset gates; G1 and fixed controls for financial comparisons. **Owner:** Unassigned until execution is assigned.
 
 - [ ] <a id="d60"></a> **D60** — `IN_PROGRESS` — Extend A0/A1 to A2 with verified L2/trade features: spread, depth, imbalance, microprice, signed flow, OFI and impact.
-  - **Evidence / decision:** [matched pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE2_RESULTS.md). Signed-flow pilot exists; full L2 spread/depth/OFI/impact coverage and V2 A2 remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). Signed taker flow exists; price-level sequences, spread/OFI/impact and verified L2 units/arrival history remain missing. Band depth is not L2.
+  - **Next:** Signed taker flow exists; price-level sequences, spread/OFI/impact and verified L2 units/arrival history remain missing. Band depth is not L2.
 
 - [ ] <a id="d61"></a> **D61** — `IN_PROGRESS` — Fit regularized return models and optional GBDT with common target/horizon; add shorter-horizon execution forecasts only when timestamps support them.
-  - **Evidence / decision:** [matched pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE2_RESULTS.md). Regularized pilot return models exist; eligible V2 microstructure comparison remains.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). Old return pilot preserved and new flow-risk candidate closed; shorter-horizon return/execution models need eligible timestamps and a fresh justified protocol.
+  - **Next:** Old return pilot preserved and new flow-risk candidate closed; shorter-horizon return/execution models need eligible timestamps and a fresh justified protocol.
 
 - [ ] <a id="d62"></a> **D62** — `IN_PROGRESS` — If verified position snapshot coverage exists, build frozen aggregate liquidation zones, coverage/uncertainty and scenario-aware cross-margin estimates; no individual targeting.
-  - **Evidence / decision:** [liquidation pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE3_LIQUIDATION.md). Aggregate-map prototype only; verified point-in-time coverage and cross-margin uncertainty remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). Aggregate-map prototype lacks contemporaneous version/coverage and cross-margin assumptions; obtain lawful original capture/publication metadata first.
+  - **Next:** Aggregate-map prototype lacks contemporaneous version/coverage and cross-margin assumptions; obtain lawful original capture/publication metadata first.
 
 - [ ] <a id="d63"></a> **D63** — `BLOCKED` — Build vulnerable-notional/depth pressure, mark-price zone-hit labels, conditional cascade labels where confirmed events exist, and severity/tail forecasts.
-  - **Evidence / decision:** Verified time-available zones, mark paths and confirmed event labels are missing. Synthetic scenarios may proceed separately.
-  - **Next:** Resolve the named prerequisite; record a separate synthetic or reduced-scope study if appropriate.
+  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). Time-available zones, continuous marks, matched depth and independently confirmed cascade events are absent; no reliable hit/severity labels.
+  - **Next:** Time-available zones, continuous marks, matched depth and independently confirmed cascade events are absent; no reliable hit/severity labels.
 
 - [ ] <a id="d64"></a> **D64** — `BLOCKED` — Compare distance/volatility/OI controls vs map-enhanced logistic/survival/GBDT models on matched periods.
-  - **Evidence / decision:** Matched point-in-time map/event dataset is missing; sparse prototypes do not validate predictions.
-  - **Next:** Resolve the named prerequisite; record a separate synthetic or reduced-scope study if appropriate.
+  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). Need D62/D63 matched event panel and sufficient date/event support before freezing logistic/survival comparison; no surrogate labels.
+  - **Next:** Need D62/D63 matched event panel and sufficient date/event support before freezing logistic/survival comparison; no surrogate labels.
 
 - [ ] <a id="d65"></a> **D65** — `BLOCKED` — Add liquidation risk scenarios to the common optimizer/risk engine as independent ablation; do not treat cluster hits as guaranteed direction.
-  - **Evidence / decision:** Integrated risk/optimizer and eligible liquidation scenario evidence are missing.
-  - **Next:** Resolve the named prerequisite; record a separate synthetic or reduced-scope study if appropriate.
+  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). Risk integration exists but no calibrated eligible liquidation scenarios; synthetic optional-domain removal is not a defensive financial ablation.
+  - **Next:** Risk integration exists but no calibrated eligible liquidation scenarios; synthetic optional-domain removal is not a defensive financial ablation.
 
 - [ ] <a id="d66"></a> **D66** — `DEFERRED` — Defer marked Hawkes or endogenous liquidity/forced-flow dynamics until sufficiently granular confirmed event evidence exists.
-  - **Evidence / decision:** Wait for granular confirmed events and simple point-process baselines.
-  - **Next:** Revisit only under the stated prerequisites and authorized scope.
+  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). Confirmed granular events and simple point-process baselines must justify any future Hawkes model; not promoted by deferral.
+  - **Next:** Confirmed granular events and simple point-process baselines must justify any future Hawkes model; not promoted by deferral.
 
 <a id="m6b"></a>
 
@@ -444,21 +445,21 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 **Dependency:** Options GD gate; liquidation required only for the liquidation interaction sub-study. **Owner:** Unassigned until execution is assigned.
 
-- [ ] <a id="d67"></a> **D67** — `TODO` — Validate historical BTC/ETH option chains, expired contracts, strikes, expiry, quote units, multiplier, underlying, OI, Greeks, trade-side semantics and timestamps.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="d67"></a> **D67** — `IN_PROGRESS` — Validate historical BTC/ETH option chains, expired contracts, strikes, expiry, quote units, multiplier, underlying, OI, Greeks, trade-side semantics and timestamps.
+  - **Evidence / decision:** [C0–C7 evidence](OPTIONS_INTELLIGENCE_RESULTS.md). Resolve historical contract multiplier, Greek derivative basis, exact expiry and OI-asof/publication; one-day chains are not historical surface coverage.
+  - **Next:** Resolve historical contract multiplier, Greek derivative basis, exact expiry and OI-asof/publication; one-day chains are not historical surface coverage.
 
-- [ ] <a id="d68"></a> **D68** — `TODO` — Implement IV/skew/term structure, unsigned Greek exposures, scenario signed GEX/DEX and alternative dealer-inventory assumptions.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="d68"></a> **D68** — `IN_PROGRESS` — Implement IV/skew/term structure, unsigned Greek exposures, scenario signed GEX/DEX and alternative dealer-inventory assumptions.
+  - **Evidence / decision:** [C0–C7 evidence](OPTIONS_INTELLIGENCE_RESULTS.md). Unit-safe feature arithmetic and finite-difference checks pass; real signed/unsigned exposure validation depends on D67 and dealer scenarios stay hypothetical.
+  - **Next:** Unit-safe feature arithmetic and finite-difference checks pass; real signed/unsigned exposure validation depends on D67 and dealer scenarios stay hypothetical.
 
-- [ ] <a id="d69"></a> **D69** — `TODO` — Fit options-only incremental models against the same available price/perp/microstructure baseline; test directional, volatility, tail and risk metrics.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="d69"></a> **D69** — `REJECTED` — Fit options-only incremental models against the same available price/perp/microstructure baseline; test directional, volatility, tail and risk metrics.
+  - **Evidence / decision:** [C0–C7 evidence](OPTIONS_INTELLIGENCE_RESULTS.md). Fixed O1 risk study closed with worse mean losses and uncertain differences; broader directional/tail scope untested. No tuning or enlarged search this cycle.
+  - **Next:** Fixed O1 risk study closed with worse mean losses and uncertain differences; broader directional/tail scope untested. No tuning or enlarged search this cycle.
 
-- [ ] <a id="d70"></a> **D70** — `TODO` — If eligible liquidation data also exist, compare joint gamma × liquidity × liquidation interactions with additive controls.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="d70"></a> **D70** — `BLOCKED` — If eligible liquidation data also exist, compare joint gamma × liquidity × liquidation interactions with additive controls.
+  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). Joint gamma/liquidity/liquidation study requires independently eligible chains, L2 and liquidation labels on a common window.
+  - **Next:** Joint gamma/liquidity/liquidation study requires independently eligible chains, L2 and liquidation labels on a common window.
 
 <a id="m6c"></a>
 
@@ -466,25 +467,25 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 **Dependency:** Source-specific GD gates, release-time semantics and common-window controls. **Owner:** Unassigned until execution is assigned.
 
-- [ ] <a id="d71"></a> **D71** — `TODO` — Integrate direct crypto-linked data first: cross-venue perps/spot, CME BTC/ETH derivatives, crypto ETF flows and crypto-linked options, subject to coverage/licensing.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="d71"></a> **D71** — `IN_PROGRESS` — Integrate direct crypto-linked data first: cross-venue perps/spot, CME BTC/ETH derivatives, crypto ETF flows and crypto-linked options, subject to coverage/licensing.
+  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). Crypto-linked options index integrated descriptively; other venues/CME/ETF flows need separate permitted histories and publication semantics.
+  - **Next:** Crypto-linked options index integrated descriptively; other venues/CME/ETF flows need separate permitted histories and publication semantics.
 
-- [ ] <a id="d72"></a> **D72** — `TODO` — Test lagged cross-market signals and regime conditioning against identical core feature/model controls; use common windows.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="d72"></a> **D72** — `BLOCKED` — Test lagged cross-market signals and regime conditioning against identical core feature/model controls; use common windows.
+  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). No eligible new lagged cross-market panel; freeze a specific information-value hypothesis only after release-clock and rights verification.
+  - **Next:** No eligible new lagged cross-market panel; freeze a specific information-value hypothesis only after release-clock and rights verification.
 
-- [ ] <a id="d73"></a> **D73** — `TODO` — Only after feasibility and a clear hypothesis, evaluate SPX/QQQ options, VIX, broad index/rates and selected crypto-linked equity features.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="d73"></a> **D73** — `BLOCKED` — Only after feasibility and a clear hypothesis, evaluate SPX/QQQ options, VIX, broad index/rates and selected crypto-linked equity features.
+  - **Evidence / decision:** [C0–C7 evidence](OPTIONS_INTELLIGENCE_RESULTS.md). US option/index history needs use-specific license, reference/session/holiday and publication proof; public index availability is not OPRA entitlement.
+  - **Next:** US option/index history needs use-specific license, reference/session/holiday and publication proof; public index availability is not OPRA entitlement.
 
-- [ ] <a id="d74"></a> **D74** — `TODO` — Evaluate off-exchange prints and options-flow features with reporting delays, venue flags and uncertainty.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="d74"></a> **D74** — `BLOCKED` — Evaluate off-exchange prints and options-flow features with reporting delays, venue flags and uncertainty.
+  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). FINRA aggregate delayed reports are not institution-identified flow; exact reporting/venue flags and options-flow rights/history missing.
+  - **Next:** FINRA aggregate delayed reports are not institution-identified flow; exact reporting/venue flags and options-flow rights/history missing.
 
-- [ ] <a id="d75"></a> **D75** — `TODO` — Compare marginal predictive/risk improvement, acquisition cost, maintenance burden, data availability and robustness.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="d75"></a> **D75** — `IN_PROGRESS` — Compare marginal predictive/risk improvement, acquisition cost, maintenance burden, data availability and robustness.
+  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). O1 and flow report marginal risk loss, support and zero acquisition cost; broader cross-market cost/maintenance/robustness comparison awaits eligible sources.
+  - **Next:** O1 and flow report marginal risk loss, support and zero acquisition cost; broader cross-market cost/maintenance/robustness comparison awaits eligible sources.
 
 <a id="m7"></a>
 
@@ -493,8 +494,8 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 **Dependency:** G1 plus stable M2 interfaces; begins independently of M4–M6. **Owner:** Codex; integrated into main (historical delivery: PR #7).
 
 - [ ] <a id="p70"></a> **P70** — `IN_PROGRESS` — Generalize instrument keys, metadata, mark/oracle/funding streams, signed quantity and state accounting to ETH/SOL.
-  - **Evidence / decision:** [Joint replay validation](M7_PORTFOLIO_VALIDATION.md), Stage 9 / PR #7; 21 repeated trials and restored shared-account checkpoints, 81 tests, complete target/risk/cost logs and funding bridges. Conservative 1× cross scope; no efficacy or venue liquidation claim. Non-USDT conversion/dynamic universe remain unsupported.
-  - **Next:** Preserve joint invariants; separately freeze longer risk-matched/generalization studies and complete eligible data/systems work.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_SETTLEMENT_READINESS.md). Native USDT N-asset keys/ledger exist; actual scope-specific marks/oracles/reference types and other collateral/venue semantics remain unverified.
+  - **Next:** Native USDT N-asset keys/ledger exist; actual scope-specific marks/oracles/reference types and other collateral/venue semantics remain unverified.
 
 - [x] <a id="p71"></a> **P71** — `VALIDATED` — Build joint return scenarios/shrinkage covariance with past-only estimation, PSD tests and missing asset handling.
   - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
@@ -516,9 +517,9 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Evidence / decision:** [Longer utility report](M7_LONG_UTILITY_REPORT.md), Stage 20 / `m7-long-utility-001`: 54 declared policies/periods/cost trials, exact repeats/restores, 433,512 hourly states independently reconciled. Common proposal-risk ceilings and actual exposure/cost diagnostics; passive natural reference kept separate. Hierarchy passes 0/8 continuation contrasts. Earlier M4 forecast rejection remains; no promotion.
   - **Next:** Complete P76 untouched generalization and unsupported scope before broader M7 acceptance; do not select historical winners.
 
-- [ ] <a id="p76"></a> **P76** — `TODO` — Evaluate transfer/generalization across assets with held-out asset/time tests; do not assume correlated assets supply independent observations.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="p76"></a> **P76** — `BLOCKED` — Evaluate transfer/generalization across assets with held-out asset/time tests; do not assume correlated assets supply independent observations.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_LEARNING_DISPOSITION.md). Examined asset/time outcomes are development; need a fresh independent cohort, frozen controls and powered design with explicit owner approval.
+  - **Next:** Examined asset/time outcomes are development; need a fresh independent cohort, frozen controls and powered design with explicit owner approval.
 
 - [x] <a id="p77"></a> **P77** — `VALIDATED` — Demonstrate BTC, ETH and SOL targets decided against one reconciled equity/margin state and one global risk budget.
   - **Evidence / decision:** [Joint replay validation](M7_PORTFOLIO_VALIDATION.md), Stage 9 / PR #7; 21 repeated trials and restored shared-account checkpoints, 81 tests, complete target/risk/cost logs and funding bridges. Conservative 1× cross scope; no efficacy or venue liquidation claim.
@@ -531,24 +532,24 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 **Dependency:** Fixed-library controls and independent protocols; L63 is a separate optional LLM study. **Owner:** Unassigned until execution is assigned.
 
 - [ ] <a id="l59"></a> **L59** — `DEFERRED` — Register R9 fixed-vs-evolving population study with bounded candidate search, admission/retirement rules, immutable versions, independent future acceptance, archive and complexity costs.
-  - **Evidence / decision:** Optional GX study after fixed-library controls; not a core integration prerequisite.
-  - **Next:** Revisit only under the stated prerequisites and authorized scope.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_LEARNING_DISPOSITION.md). R9 fixed-versus-evolving search is optional and needs new useful information plus explicit hypothesis/scope; no candidate search now.
+  - **Next:** R9 fixed-versus-evolving search is optional and needs new useful information plus explicit hypothesis/scope; no candidate search now.
 
 - [ ] <a id="l60"></a> **L60** — `DEFERRED` — Build R10 scheduler interface and cost/gain logger, using measured local costs and synthetic heterogeneous opportunity budgets; implement conventional controls before any GAUSE-derived policy.
-  - **Evidence / decision:** Optional GX study after fixed-library controls; not a core integration prerequisite.
-  - **Next:** Revisit only under the stated prerequisites and authorized scope.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_LEARNING_DISPOSITION.md). Measured inference cost exists but no justified R10 learning scheduler/opportunity experiment; cost registry alone is not scheduler validation.
+  - **Next:** Measured inference cost exists but no justified R10 learning scheduler/opportunity experiment; cost registry alone is not scheduler validation.
 
 - [ ] <a id="l61"></a> **L61** — `DEFERRED` — Compare learning allocation policies on paired synthetic episodes, then independently on real-data tasks with fixed budgets and enough mature feedback.
-  - **Evidence / decision:** Optional GX study after fixed-library controls; not a core integration prerequisite.
-  - **Next:** Revisit only under the stated prerequisites and authorized scope.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_LEARNING_DISPOSITION.md). Learning-allocation comparisons require L60 controls, fixed budgets, paired synthetic design and independent mature real feedback.
+  - **Next:** Learning-allocation comparisons require L60 controls, fixed budgets, paired synthetic design and independent mature real feedback.
 
 - [ ] <a id="l62"></a> **L62** — `DEFERRED` — If R9/R10 earn promotion, integrate the scheduler and versioned admission/rollback as optional features.
-  - **Evidence / decision:** Optional GX study after fixed-library controls; not a core integration prerequisite.
-  - **Next:** Revisit only under the stated prerequisites and authorized scope.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_LEARNING_DISPOSITION.md). No R9/R10 promotion; do not enable scheduler/admission based on registry rollback alone.
+  - **Next:** No R9/R10 promotion; do not enable scheduler/admission based on registry rollback alone.
 
 - [ ] <a id="l63"></a> **L63** — `DEFERRED` — If studying LLM features, register a separate optional comparison: numeric-only vs identical numeric model plus timestamped LLM extraction; record model/version, prompt hash, inference time/cost, source publication/availability and structured output schema.
-  - **Evidence / decision:** Optional separate LLM feature experiment; no LLM/API budget enabled.
-  - **Next:** Revisit only under the stated prerequisites and authorized scope.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_LEARNING_DISPOSITION.md). No approved timestamped LLM-feature hypothesis, inference budget or eligible content; numeric controls remain baseline.
+  - **Next:** No approved timestamped LLM-feature hypothesis, inference budget or eligible content; numeric controls remain baseline.
 
 <a id="m8"></a>
 
@@ -556,45 +557,45 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 **Dependency:** Applicable hard gates, G7, accepted GS workload, R11 and explicit GX decision. **Owner:** Unassigned until execution is assigned.
 
-- [ ] <a id="p80"></a> **P80** — `TODO` — Assemble a capability registry showing for each domain `candidate`, `validated`, `deferred`, `rejected`, or `enabled_for_research`, with target contracts, coverage, model version, computational cost and supporting run IDs.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="p80"></a> **P80** — `VALIDATED` — Assemble a capability registry showing for each domain `candidate`, `validated`, `deferred`, `rejected`, or `enabled_for_research`, with target contracts, coverage, model version, computational cost and supporting run IDs.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Six-domain versioned capability/cost/evidence registry and minimal BTC cash CLI verified; failed/unavailable modules disabled, no model promotion.
+  - **Next:** Maintain this scoped acceptance; no operational or scientific promotion implied.
 
-- [ ] <a id="p81"></a> **P81** — `TODO` — Integrate eligible statistical price, funding/positioning, microstructure, liquidation, options/hedging and cross-market domains.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="p81"></a> **P81** — `IN_PROGRESS` — Integrate eligible statistical price, funding/positioning, microstructure, liquidation, options/hedging and cross-market domains.
+  - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). Typed compatible risk interfaces and six-domain synthetic integration pass; real liquidation/options/cross-market source/model eligibility still absent.
+  - **Next:** Typed compatible risk interfaces and six-domain synthetic integration pass; real liquidation/options/cross-market source/model eligibility still absent.
 
-- [ ] <a id="p82"></a> **P82** — `TODO` — Upgrade to calibrated predictive distributions and tail estimates where validation supports them.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="p82"></a> **P82** — `IN_PROGRESS` — Upgrade to calibrated predictive distributions and tail estimates where validation supports them.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Proper-score/mixture inversion mathematics pass; learned calibrated distributions/tails and joint market scenarios require actual validation.
+  - **Next:** Proper-score/mixture inversion mathematics pass; learned calibrated distributions/tails and joint market scenarios require actual validation.
 
-- [ ] <a id="p83"></a> **P83** — `TODO` — Enable best supported contextual/hierarchical learning, regime memory, archive and gated transfer independently.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="p83"></a> **P83** — `DEFERRED` — Enable best supported contextual/hierarchical learning, regime memory, archive and gated transfer independently.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_LEARNING_DISPOSITION.md). Failed hierarchy/memory/transfer remain disabled; no supported advanced mechanism to enable. Simple EWMA/HAR controls preserved.
+  - **Next:** Failed hierarchy/memory/transfer remain disabled; no supported advanced mechanism to enable. Simple EWMA/HAR controls preserved.
 
-- [ ] <a id="p84"></a> **P84** — `TODO` — Integrate centralized portfolio optimizer, risk engine and simulated OMS.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="p84"></a> **P84** — `VALIDATED` — Integrate centralized portfolio optimizer, risk engine and simulated OMS.
+  - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). XP allocator, independent risk and simulated OMS integrated; causal/stale/pending checks and identical minimal/full three-asset synthetic replay verified, with1/5/13fixtures. Scope is native-USDT proxy research.
+  - **Next:** Maintain this scoped acceptance; no operational or scientific promotion implied.
 
-- [ ] <a id="p85"></a> **P85** — `TODO` — Test component additions and leave-one-domain-out/leave-one-mechanism-out ablations.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="p85"></a> **P85** — `IN_PROGRESS` — Test component additions and leave-one-domain-out/leave-one-mechanism-out ablations.
+  - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). Engineering missing-domain ablations pass; scientific R11/causal contribution study deferred without a new eligible useful signal.
+  - **Next:** Engineering missing-domain ablations pass; scientific R11/causal contribution study deferred without a new eligible useful signal.
 
-- [ ] <a id="p86"></a> **P86** — `TODO` — Stress robustness under gaps, delayed US feeds, high volatility, low liquidity, fee/funding changes, corrupted features, model drift, rare regimes, solver failure and missing experts.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="p86"></a> **P86** — `IN_PROGRESS` — Stress robustness under gaps, delayed US feeds, high volatility, low liquidity, fee/funding changes, corrupted features, model drift, rare regimes, solver failure and missing experts.
+  - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). Timing/corruption/pending/restart/high-variance/double-cost fixtures pass; real regime drift, liquidity stress and cost/risk-matched net utility remain unvalidated.
+  - **Next:** Timing/corruption/pending/restart/high-variance/double-cost fixtures pass; real regime drift, liquidity stress and cost/risk-matched net utility remain unvalidated.
 
-- [ ] <a id="p87"></a> **P87** — `TODO` — Freeze final candidate, configs, data versions, registry, model/search budget and acceptance rules before untouched historical test.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="p87"></a> **P87** — `IN_PROGRESS` — Freeze final candidate, configs, data versions, registry, model/search budget and acceptance rules before untouched historical test.
+  - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). Engineering candidate/config/data/registry frozen; confirmatory meaningful effect, powered sample and human opening approval absent; reservations locked.
+  - **Next:** Engineering candidate/config/data/registry frozen; confirmatory meaningful effect, powered sample and human opening approval absent; reservations locked.
 
 - [ ] <a id="p88"></a> **P88** — `DEFERRED` — Add optional research extensions only as new experiments: state-space inference, Hawkes, DeepLOB, dynamic expert admission, stochastic control/MPC, GAUSE-style retraining allocation or NicheMem-style retrieval.
-  - **Evidence / decision:** Optional extensions require an observed failure mode and independent registered experiment.
-  - **Next:** Revisit only under the stated prerequisites and authorized scope.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_LEARNING_DISPOSITION.md). Optional DeepLOB/Hawkes/MPC/GAUSE/NicheMem require measured failure mode and new approved resource-matched hypothesis.
+  - **Next:** Optional DeepLOB/Hawkes/MPC/GAUSE/NicheMem require measured failure mode and new approved resource-matched hypothesis.
 
-- [ ] <a id="p89"></a> **P89** — `TODO` — Add dashboards/reporting from the evidence ledger: data coverage, aggregate fragility, forecast uncertainty, expert competence/weights, portfolio exposure, risk decisions, costs, margin and reconciliation.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="p89"></a> **P89** — `VALIDATED` — Add dashboards/reporting from the evidence ledger: data coverage, aggregate fragility, forecast uncertainty, expert competence/weights, portfolio exposure, risk decisions, costs, margin and reconciliation.
+  - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). Static evidence view includes coverage, unavailable fragility, uncertainty, control weights/scores, positions, risk, fees/funding, modeled margin and reconciliation; no hosted service.
+  - **Next:** Maintain this scoped acceptance; no operational or scientific promotion implied.
 
 <a id="m9"></a>
 
@@ -603,28 +604,28 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 **Dependency:** Frozen validated candidate and separate prospective protocol; P95 optional. **Owner:** Unassigned until execution is assigned.
 
 - [ ] <a id="p90"></a> **P90** — `IN_PROGRESS` — Freeze prospective protocol before collection: primary endpoints, comparison policies, required event/period counts, coverage, costs, uncertainty, drift rules, safe failures, stopping/extension rule and no tuning on evaluation outcomes.
-  - **Evidence / decision:** [protocol pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/protocol.json). Earlier frozen pilot protocols exist; M9 protocol must be registered separately for its final candidate.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_PROSPECTIVE_PROPOSAL.md). Disabled proposal specifies reliability endpoints/cadence/caps, but scientific primary, event-count power, exact current rights and activation approval not frozen.
+  - **Next:** Disabled proposal specifies reliability endpoints/cadence/caps, but scientific primary, event-count power, exact current rights and activation approval not frozen.
 
-- [ ] <a id="p91"></a> **P91** — `IN_PROGRESS` — Run read-only shadow with actual arrival times, immutable forecast/decision IDs before outcomes, conservative simulated fills, all errors and abstentions.
-  - **Evidence / decision:** [binance pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/forward/results/SETUP_REPORT.md). Earlier runner and HL collector exist; no integrated V2 shadow forecast/trade loop or prospective result yet.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [ ] <a id="p91"></a> **P91** — `BLOCKED` — Run read-only shadow with actual arrival times, immutable forecast/decision IDs before outcomes, conservative simulated fills, all errors and abstentions.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_PROSPECTIVE_PROPOSAL.md). No approved activation or actual prospectively received immutable predictions; synthetic logs do not count.
+  - **Next:** No approved activation or actual prospectively received immutable predictions; synthetic logs do not count.
 
 - [ ] <a id="p92"></a> **P92** — `IN_PROGRESS` — Validate streaming/restart/fault behavior, timestamp lag, stale feeds, duplicate/out-of-order messages, risk halts and equity reconciliation.
-  - **Evidence / decision:** [hyperliquid pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/SETUP_REPORT.md). Pilot restart/integrity checks exist; integrated streaming fault/risk/reconciliation suite remains.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_PROSPECTIVE_PROPOSAL.md). Offline queue/restart/timing/accounting faults validated; actual stream lag/incidents and shadow-versus-historical assumption audit require approved observation.
+  - **Next:** Offline queue/restart/timing/accounting faults validated; actual stream lag/incidents and shadow-versus-historical assumption audit require approved observation.
 
 - [ ] <a id="p93"></a> **P93** — `BLOCKED` — Analyze prospective results under frozen rules with paired comparisons and cost/risk uncertainty.
-  - **Evidence / decision:** No completed V2 prospective evaluation or mature shadow outcomes.
-  - **Next:** Resolve the named prerequisite; record a separate synthetic or reduced-scope study if appropriate.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_PROSPECTIVE_PROPOSAL.md). No prospective mature data or approved scientific rules; do not score/open reserved outcomes or extend retrospectively.
+  - **Next:** No prospective mature data or approved scientific rules; do not score/open reserved outcomes or extend retrospectively.
 
-- [ ] <a id="p94"></a> **P94** — `TODO` — Prepare research paper: describe task, theory assumptions, mechanism, literature positioning, synthetic and market results, data provenance, ablations, constraints, limitations, artifacts and negative findings.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="p94"></a> **P94** — `IN_PROGRESS` — Prepare research paper: describe task, theory assumptions, mechanism, literature positioning, synthetic and market results, data provenance, ablations, constraints, limitations, artifacts and negative findings.
+  - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). Local reproducible manuscript scaffold prepared with negative findings/prior art; final claims, independent human reproduction and publication decision remain open.
+  - **Next:** Local reproducible manuscript scaffold prepared with negative findings/prior art; final claims, independent human reproduction and publication decision remain open.
 
 - [ ] <a id="p95"></a> **P95** — `DEFERRED` — Optional, only after independent current eligibility/venue terms/compliance and risk review: implement restricted authorized test adapter, isolated credentials and test reconciliation/guard suite.
-  - **Evidence / decision:** Optional signed test adapter; no order authorization supplied.
-  - **Next:** Revisit only under the stated prerequisites and authorized scope.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_PROSPECTIVE_PROPOSAL.md). Optional signed test adapter requires separate current eligibility/risk/credential approval; no transport implemented or enabled.
+  - **Next:** Optional signed test adapter requires separate current eligibility/risk/credential approval; no transport implemented or enabled.
 
 <a id="gs"></a>
 
@@ -633,60 +634,60 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 **Dependency:** Start measurement at M0; advance C tiers only with their correctness and workload gates. **Owner:** Unassigned until execution is assigned.
 
 - [ ] <a id="s00"></a> **S00** — `IN_PROGRESS` — Record actual machine specs, existing collector limits/health, observed event rates, storage growth and data license; keep documented operational constraints intact.
-  - **Evidence / decision:** [dated reconciliation](status/2026-11-30.json). Collector health/size/cap recorded; host specs, sustained rates/growth and source license audit remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Host specs/caps recorded; current actual collector rates/growth/uptime unmeasured and no collector changes authorized.
+  - **Next:** Host specs/caps recorded; current actual collector rates/growth/uptime unmeasured and no collector changes authorized.
 
-- [ ] <a id="s01"></a> **S01** — `TODO` — Establish manifest-based capacity benchmark config, serial reference runner, instrumentation and per-clock deadlines, resource budgets and measured baselines for C0.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="s01"></a> **S01** — `VALIDATED` — Establish manifest-based capacity benchmark config, serial reference runner, instrumentation and per-clock deadlines, resource budgets and measured baselines for C0.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Frozen C0 serial workload/profile/deadlines/resources/instrumentation pass with retained traces and exact replay; no operational tier extrapolation.
+  - **Next:** Maintain this scoped acceptance; no operational or scientific promotion implied.
 
-- [ ] <a id="s02"></a> **S02** — `TODO` — Establish raw/normalized/derived retention plan, verified archival/backup and restore drill; no unapproved retention, purchases or collector changes.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="s02"></a> **S02** — `IN_PROGRESS` — Establish raw/normalized/derived retention plan, verified archival/backup and restore drill; no unapproved retention, purchases or collector changes.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Complete local bundles and fresh hash-verified restores pass; independent backup/failure-domain copy and approved longer retention still absent.
+  - **Next:** Complete local bundles and fresh hash-verified restores pass; independent backup/failure-domain copy and approved longer retention still absent.
 
-- [ ] <a id="s03"></a> **S03** — `IN_PROGRESS` — Add bounded queues, deterministic ordering, idempotent consumer checkpoints and safe backpressure; test duplicate and interrupted writes.
-  - **Evidence / decision:** [hyperliquid pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/SETUP_REPORT.md). SQLite deduplication exists; bounded queues, consumer checkpoints and backpressure fault tests remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+- [x] <a id="s03"></a> **S03** — `VALIDATED` — Add bounded queues, deterministic ordering, idempotent consumer checkpoints and safe backpressure; test duplicate and interrupted writes.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Bounded ordered queue, transactional idempotency, interrupted/stale writer and killed-writer recovery pass; committed-event RPO0 only, upstream pending replay required.
+  - **Next:** Maintain this scoped acceptance; no operational or scientific promotion implied.
 
 - [x] <a id="s04"></a> **S04** — `VALIDATED` — Establish authoritative portfolio state/version, pending-order reserve, atomic risk/OMS transitions and concurrent intent tests; tie to P77 and G7.
   - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
   - **Next:** Full deterministic shared BTC/ETH/SOL replay, then separately frozen longer comparisons.
 
 - [ ] <a id="s05"></a> **S05** — `IN_PROGRESS` — Add structured metrics and failure logs for ingestion lag, backlog, gaps, memory/CPU, inference/training, risk rejection, fill discrepancy, model version and recovery; define incident ownership.
-  - **Evidence / decision:** [coverage pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/status.json). Pilot health/audit files exist; complete resource/latency/failure metrics and incident ownership remain.
-  - **Next:** Complete the remaining acceptance work described above and in the master.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Structured runtime/cost/latency/backlog/recovery metrics exist; actual feed gaps/lag/fill discrepancy and operational incident owner unresolved.
+  - **Next:** Structured runtime/cost/latency/backlog/recovery metrics exist; actual feed gaps/lag/fill discrepancy and operational incident owner unresolved.
 
-- [ ] <a id="s10"></a> **S10** — `TODO` — Run miniature C1 benchmark with eligible four-expert workload and then joint three-asset portfolio once G7 passes.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="s10"></a> **S10** — `IN_PROGRESS` — Run miniature C1 benchmark with eligible four-expert workload and then joint three-asset portfolio once G7 passes.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Frozen one/three-asset five-implementation serial workloads pass; no serial/parallel equivalence or operational worker workload, so full C1 remains partial.
+  - **Next:** Frozen one/three-asset five-implementation serial workloads pass; no serial/parallel equivalence or operational worker workload, so full C1 remains partial.
 
-- [ ] <a id="s11"></a> **S11** — `TODO` — Introduce bounded local process workers only if profiling justifies; separate training and inference budgets, cache features by snapshot ID and pin model versions.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="s11"></a> **S11** — `DEFERRED` — Introduce bounded local process workers only if profiling justifies; separate training and inference budgets, cache features by snapshot ID and pin model versions.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). No measured bottleneck warrants workers; timeout/caching controls become relevant only after justified scope, not automatic process expansion.
+  - **Next:** No measured bottleneck warrants workers; timeout/caching controls become relevant only after justified scope, not automatic process expansion.
 
-- [ ] <a id="s12"></a> **S12** — `TODO` — Benchmark C2 with realistic replay/synthetic stress, 1× and 2× peak rate, declared latency/RAM/disk constraints and fault matrix.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="s12"></a> **S12** — `BLOCKED` — Benchmark C2 with realistic replay/synthetic stress, 1× and 2× peak rate, declared latency/RAM/disk constraints and fault matrix.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). C2 lacks12–24eligible implementations, actual peak-rate basis, completed lower-tier parallel comparison and1x/2x workload evidence.
+  - **Next:** C2 lacks12–24eligible implementations, actual peak-rate basis, completed lower-tier parallel comparison and1x/2x workload evidence.
 
-- [ ] <a id="s13"></a> **S13** — `TODO` — Implement versioned deployment/config migration and rollback, supervised process restart, durable backup and restore procedures.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="s13"></a> **S13** — `IN_PROGRESS` — Implement versioned deployment/config migration and rollback, supervised process restart, durable backup and restore procedures.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Version guards, disable-only rollback and local killed-writer restart pass; supervised deployment/migration and separate durable backup not authorized/validated.
+  - **Next:** Version guards, disable-only rollback and local killed-writer restart pass; supervised deployment/migration and separate durable backup not authorized/validated.
 
-- [ ] <a id="s14"></a> **S14** — `TODO` — Test C3 sustained/soak profile with multi-source data and failure scenarios; measure daily growth, deadline misses, backlog drain and recovery.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="s14"></a> **S14** — `BLOCKED` — Test C3 sustained/soak profile with multi-source data and failure scenarios; measure daily growth, deadline misses, backlog drain and recovery.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). C3 requires prior-tier acceptance and approved sustained multi-source workload/soak;13synthetic instruments do not certify it.
+  - **Next:** C3 requires prior-tier acceptance and approved sustained multi-source workload/soak;13synthetic instruments do not certify it.
 
 - [ ] <a id="s15"></a> **S15** — `DEFERRED` — Optional C4 large-scale stress capacity, using synthetic/replay workloads before actual coverage.
-  - **Evidence / decision:** Optional C4 stress capability; lower-tier measurements and justification first.
-  - **Next:** Revisit only under the stated prerequisites and authorized scope.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Optional large-scale C4 stress requires prior tiers, workload necessity and fresh resource scope; no distributed infrastructure.
+  - **Next:** Optional large-scale C4 stress requires prior tiers, workload necessity and fresh resource scope; no distributed infrastructure.
 
-- [ ] <a id="s16"></a> **S16** — `TODO` — Evaluate simulation trading capacity vs notional, conservative participation, depth, slippage, liquidity stress and turnover.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [ ] <a id="s16"></a> **S16** — `BLOCKED` — Evaluate simulation trading capacity vs notional, conservative participation, depth, slippage, liquidity stress and turnover.
+  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). Band-depth sample cannot identify executable spread/impact/participation. Capital-capacity sweep requires eligible L2/trades and calibrated execution assumptions.
+  - **Next:** Band-depth sample cannot identify executable spread/impact/participation. Capital-capacity sweep requires eligible L2/trades and calibrated execution assumptions.
 
-- [ ] <a id="s17"></a> **S17** — `TODO` — Publish scaling report per level: hardware, trace/seed/hash, rates, active instances and forecasts per clock, latency percentiles, CPU/RAM/storage, costs, missingness, fault outcomes, RPO/RTO, decisions and unresolved bottlenecks.
-  - **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.
-  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.
+- [x] <a id="s17"></a> **S17** — `VALIDATED` — Publish scaling report per level: hardware, trace/seed/hash, rates, active instances and forecasts per clock, latency percentiles, CPU/RAM/storage, costs, missingness, fault outcomes, RPO/RTO, decisions and unresolved bottlenecks.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Measured C0/scoped-C1 report includes hardware, jobs, traces, costs, latency/resources/faults/RPO/RTO; higher tiers explicitly unresolved, not certified.
+  - **Next:** Maintain this scoped acceptance; no operational or scientific promotion implied.
 
 
 ## XA1 bounded catalog checkpoint

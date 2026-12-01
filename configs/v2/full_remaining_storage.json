@@ -1,0 +1,8 @@
+{
+  "scope": "C6-C7 verification only",
+  "owner_approved_minimum_free_disk_bytes": 3000000000,
+  "effective_runner_reserve_bytes": 6000000000,
+  "combined_new_evidence_archive_restore_bytes_max": 100000000,
+  "note": "Owner explicitly permitted3GB reserve/100MBcap. A fresh OS reading recovered to10.70GB; retain stricter6GB guard while available. No deletion by this task.",
+  "preserve_existing_evidence": true
+}
