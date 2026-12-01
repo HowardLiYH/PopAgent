@@ -23,14 +23,13 @@ def file_hash(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def main(output, artifact):
+def main(output, artifact, ledger):
     started = time.monotonic()
     output.mkdir(parents=True, exist_ok=False)
     artifact.mkdir(parents=True, exist_ok=False)
     protocol = json.loads(Path("configs/v2/full_o1_frozen.json").read_text())
-    source_ledger = json.loads(
-        Path(".evidence/full-market-001/requests.json").read_text()
-    )
+    source_ledger = json.loads(ledger.read_text())
+    (output / "source_requests.json").write_bytes(ledger.read_bytes())
     index_rows, chains, sources = [], [], []
     for source in source_ledger:
         name = source["name"]
@@ -174,5 +173,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--artifact", type=Path, required=True)
+    parser.add_argument(
+        "--ledger", type=Path, default=Path(".evidence/full-market-001/requests.json")
+    )
     args = parser.parse_args()
-    main(args.output, args.artifact)
+    main(args.output, args.artifact, args.ledger)
