@@ -1,0 +1,114 @@
+{
+  "source_commit": "230a739cbf3f5afb462a3d95e63db2c0e18b4497",
+  "existing_events_sha256": "07e6fddc655d3d4f1d2cebdd574a3050a07825421354174098fe05170af012aa",
+  "existing_events": 15060,
+  "tradfi_events": 9039,
+  "missing_tradfi_references": 9039,
+  "unknown_tradfi_classifications": 9039,
+  "revision": [
+    {
+      "symbol": "XAUUSDT",
+      "sha256": "29467081b6ab8c784fd8da6dd775958af61b27a093c877c1f8ccb765061b5b14",
+      "old_sha256": "29467081b6ab8c784fd8da6dd775958af61b27a093c877c1f8ccb765061b5b14",
+      "identical_bytes": true,
+      "rows": 179,
+      "schema": [
+        "calc_time",
+        "funding_interval_hours",
+        "last_funding_rate"
+      ],
+      "target_ms": 1782273600000,
+      "target_records": 0,
+      "reference_field_present": false,
+      "classification_field_present": false
+    },
+    {
+      "symbol": "XAGUSDT",
+      "sha256": "1484c82dfc3a3de5a2d6ec5319061548aafbba4d929b4b921a20a38c20dedc0f",
+      "old_sha256": "1484c82dfc3a3de5a2d6ec5319061548aafbba4d929b4b921a20a38c20dedc0f",
+      "identical_bytes": true,
+      "rows": 179,
+      "schema": [
+        "calc_time",
+        "funding_interval_hours",
+        "last_funding_rate"
+      ],
+      "target_ms": 1782273600000,
+      "target_records": 0,
+      "reference_field_present": false,
+      "classification_field_present": false
+    },
+    {
+      "symbol": "CLUSDT",
+      "sha256": "66803d4557057c662bb36327e63ad9e4c0a7728a43f989908fac3a1dc7baf607",
+      "old_sha256": "66803d4557057c662bb36327e63ad9e4c0a7728a43f989908fac3a1dc7baf607",
+      "identical_bytes": true,
+      "rows": 179,
+      "schema": [
+        "calc_time",
+        "funding_interval_hours",
+        "last_funding_rate"
+      ],
+      "target_ms": 1782273600000,
+      "target_records": 0,
+      "reference_field_present": false,
+      "classification_field_present": false
+    },
+    {
+      "symbol": "BZUSDT",
+      "sha256": "7f21d857a1c7c5ca1e0713ec11600e9c65d5cbdb7375daa43ff2f5ce5dcbbb89",
+      "old_sha256": "7f21d857a1c7c5ca1e0713ec11600e9c65d5cbdb7375daa43ff2f5ce5dcbbb89",
+      "identical_bytes": true,
+      "rows": 179,
+      "schema": [
+        "calc_time",
+        "funding_interval_hours",
+        "last_funding_rate"
+      ],
+      "target_ms": 1782273600000,
+      "target_records": 0,
+      "reference_field_present": false,
+      "classification_field_present": false
+    }
+  ],
+  "illustrative_input": {
+    "mark": 100,
+    "dividend": 1,
+    "additional_ratio": "0.1"
+  },
+  "raw_source_expressions": {
+    "faq_20261001": {
+      "cash": "-0.01",
+      "stock": "-0.09090909090909090909090909091",
+      "combined": "-0.1"
+    },
+    "clearing_73A_observed_20261201": {
+      "cash": "0.01010101010101010101010101010",
+      "stock": "-0.1",
+      "combined": "0.001010101010101010101010101010"
+    }
+  },
+  "hypothetical_schedules": {
+    "faq_20261001": {
+      "hourly_notice": "2026-09-17T19:30:00+00:00",
+      "hourly_effective": "2026-09-17T20:00:00+00:00",
+      "reduce_only": "2026-09-17T23:30:00+00:00",
+      "special_after_regular": "2026-09-18T00:00:00+00:00",
+      "restore_interval": "2026-09-18T00:01:00+00:00"
+    },
+    "clearing_73A_observed_20261201": {
+      "hourly_notice": "2026-09-17T13:30:00+00:00",
+      "hourly_effective": "2026-09-17T14:00:00+00:00",
+      "reduce_only": "2026-09-17T20:00:00+00:00",
+      "special_after_regular": "2026-09-18T00:00:00+00:00",
+      "restore_interval": "2026-09-18T14:00:00+00:00"
+    }
+  },
+  "historical_source_resolution": "UNRESOLVED: current expressions/schedules disagree; no dated event-specific rule selection",
+  "exact_tradfi_eligible": 0,
+  "new_backtests": 0,
+  "requests": 8,
+  "received_bytes": 5641,
+  "external_usd": 0,
+  "seconds": 0.19061258299916517
+}

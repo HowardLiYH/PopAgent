@@ -124,7 +124,8 @@
       "baseline_notes": "- **Evidence / decision:** [coverage pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/status.json). Frozen matching gate retained; usable flow and historical funding/oracle evidence remain inadequate.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
       "next_decision": "Original Hyperliquid candidate still lacks matched usable flow and historical funding/oracle coverage; Binance proxies cannot satisfy its venue gate.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false
+      "validated": false,
+      "sf2_evidence": "docs/v2/FREE_SETTLEMENT_CLARIFICATION.md; no canonical acceptance change"
     },
     {
       "task": "D60",
@@ -382,7 +383,8 @@
       "baseline_notes": "- **Evidence / decision:** [Joint replay validation](M7_PORTFOLIO_VALIDATION.md), Stage 9 / PR #7; 21 repeated trials and restored shared-account checkpoints, 81 tests, complete target/risk/cost logs and funding bridges. Conservative 1\u00d7 cross scope; no efficacy or venue liquidation claim. Non-USDT conversion/dynamic universe remain unsupported.\n  - **Next:** Preserve joint invariants; separately freeze longer risk-matched/generalization studies and complete eligible data/systems work.",
       "next_decision": "Native USDT N-asset keys/ledger exist; actual scope-specific marks/oracles/reference types and other collateral/venue semantics remain unverified.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false
+      "validated": false,
+      "sf2_evidence": "docs/v2/FREE_SETTLEMENT_CLARIFICATION.md; no canonical acceptance change"
     },
     {
       "task": "P76",
@@ -397,7 +399,8 @@
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
       "next_decision": "Examined asset/time outcomes are development; need a fresh independent cohort, frozen controls and powered design with explicit owner approval.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false
+      "validated": false,
+      "sf2_evidence": "docs/v2/FREE_SETTLEMENT_CLARIFICATION.md; no canonical acceptance change"
     },
     {
       "task": "L59",

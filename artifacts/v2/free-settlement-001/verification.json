@@ -1,0 +1,10 @@
+{
+  "tests": 267,
+  "lint": "pass",
+  "format": "pass",
+  "protected_files": 1641,
+  "protected_changed": [],
+  "live_trading": false,
+  "scheduled_tasks_created": 0,
+  "external_usd": 0
+}

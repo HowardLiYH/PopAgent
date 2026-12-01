@@ -7,7 +7,7 @@ The starting main is6de280e (PR46). Baseline257 V2 tests,73/126 canonical tasks.
 Existing scientific outcomes, source locks and complete archives remain protected.
 
 - [x] SF1: verify dated options metadata/units/clocks; implement and run a separate cached-chain readiness audit, with any eligible acquisition frozen first.
-- [ ] SF2: reconcile formal settlement rules and public FAQ/schema, test exact mathematical cases and audit historical event feasibility without guessing missing references or event types.
+- [x] SF2: reconcile formal settlement rules and public FAQ/schema, test exact mathematical cases and audit historical event feasibility without guessing missing references or event types.
 - [ ] SF3: complete independent free acceptance work supported by those findings, reconcile all remaining dependencies, archive/restore and publish a final checkpoint.
 
 [Envelope](../../configs/v2/free_followup_envelope.json):$0,at most40new market requests/
@@ -26,3 +26,5 @@ gates merely to check a task. Current-status documents may link new additive evi
 prior study/config/result files remain unchanged.
 
 SF1: [options clarification](FREE_OPTIONS_CLARIFICATION.md),261 V2 tests, actual cached11,738rows audited,0 exposure-eligible rows; no new market requests. Historical definition gaps remain explicit.
+
+SF2: [settlement clarification](FREE_SETTLEMENT_CLARIFICATION.md),267 tests; eight funding-only requests/$0, unchanged four gaps and unresolved official formulas/timing. No exact TradFi upgrade.
