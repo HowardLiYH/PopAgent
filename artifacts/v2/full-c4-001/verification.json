@@ -1,0 +1,12 @@
+{
+  "protected_files": 1532,
+  "changed": [],
+  "local_full_suite": 250,
+  "additional_lost_ack_regression_passed": true,
+  "expected_ci_tests": 251,
+  "external_usd": 0,
+  "new_market_requests": 0,
+  "schedules": "unchanged cancelled",
+  "logger": "disabled",
+  "trading_transport": false
+}

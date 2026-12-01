@@ -1,0 +1,126 @@
+{
+  "version": "full-research-v1-costed",
+  "capabilities": [
+    {
+      "identifier": "cross_market_unavailable",
+      "domain": "cross_market",
+      "status": "deferred",
+      "source_status": "not_enabled",
+      "target": "trade_log_rv_24h",
+      "units": "log_return_squared",
+      "horizon_ms": 86400000,
+      "model_version": "none",
+      "checkpoint": "0000000000000000000000000000000000000000000000000000000000000000",
+      "coverage": "see source readiness; no substituted zero",
+      "evidence": [
+        "source_readiness"
+      ],
+      "measured_cost_seconds": null,
+      "owner": "local research operator",
+      "rollback": "disable capability and retain account/journal; no flatten",
+      "enabled_for_research": false,
+      "promoted": false
+    },
+    {
+      "identifier": "liquidation_unavailable",
+      "domain": "liquidation",
+      "status": "deferred",
+      "source_status": "not_enabled",
+      "target": "trade_log_rv_24h",
+      "units": "log_return_squared",
+      "horizon_ms": 86400000,
+      "model_version": "none",
+      "checkpoint": "0000000000000000000000000000000000000000000000000000000000000000",
+      "coverage": "see source readiness; no substituted zero",
+      "evidence": [
+        "source_readiness"
+      ],
+      "measured_cost_seconds": null,
+      "owner": "local research operator",
+      "rollback": "disable capability and retain account/journal; no flatten",
+      "enabled_for_research": false,
+      "promoted": false
+    },
+    {
+      "identifier": "microstructure_unavailable",
+      "domain": "microstructure",
+      "status": "deferred",
+      "source_status": "not_enabled",
+      "target": "trade_log_rv_24h",
+      "units": "log_return_squared",
+      "horizon_ms": 86400000,
+      "model_version": "none",
+      "checkpoint": "0000000000000000000000000000000000000000000000000000000000000000",
+      "coverage": "see source readiness; no substituted zero",
+      "evidence": [
+        "source_readiness"
+      ],
+      "measured_cost_seconds": null,
+      "owner": "local research operator",
+      "rollback": "disable capability and retain account/journal; no flatten",
+      "enabled_for_research": false,
+      "promoted": false
+    },
+    {
+      "identifier": "options_unavailable",
+      "domain": "options",
+      "status": "rejected",
+      "source_status": "not_enabled",
+      "target": "trade_log_rv_24h",
+      "units": "log_return_squared",
+      "horizon_ms": 86400000,
+      "model_version": "none",
+      "checkpoint": "0000000000000000000000000000000000000000000000000000000000000000",
+      "coverage": "see source readiness; no substituted zero",
+      "evidence": [
+        "full-o1-001"
+      ],
+      "measured_cost_seconds": null,
+      "owner": "local research operator",
+      "rollback": "disable capability and retain account/journal; no flatten",
+      "enabled_for_research": false,
+      "promoted": false
+    },
+    {
+      "identifier": "positioning_unavailable",
+      "domain": "positioning",
+      "status": "rejected",
+      "source_status": "not_enabled",
+      "target": "trade_log_rv_24h",
+      "units": "log_return_squared",
+      "horizon_ms": 86400000,
+      "model_version": "none",
+      "checkpoint": "0000000000000000000000000000000000000000000000000000000000000000",
+      "coverage": "see source readiness; no substituted zero",
+      "evidence": [
+        "full-flow-001"
+      ],
+      "measured_cost_seconds": null,
+      "owner": "local research operator",
+      "rollback": "disable capability and retain account/journal; no flatten",
+      "enabled_for_research": false,
+      "promoted": false
+    },
+    {
+      "identifier": "price_ewma",
+      "domain": "price",
+      "status": "enabled_for_research",
+      "source_status": "eligible_research",
+      "target": "trade_log_rv_24h",
+      "units": "log_return_squared",
+      "horizon_ms": 86400000,
+      "model_version": "ewma_0.94",
+      "checkpoint": "4c47e0d4bd7fb4e7be67f16f8beba26b8594302937b4abad99eb146007e8e6cc",
+      "coverage": "eligible causal native price window",
+      "evidence": [
+        "xv-model-001",
+        "full-capacity-001-r2"
+      ],
+      "measured_cost_seconds": 0.000194646003365051,
+      "owner": "local research operator",
+      "rollback": "disable capability and retain account/journal; no flatten",
+      "enabled_for_research": true,
+      "promoted": false
+    }
+  ]
+}

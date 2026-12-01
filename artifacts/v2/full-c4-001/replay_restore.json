@@ -1,0 +1,29 @@
+[
+  {
+    "state": ".evidence/full-capacity-001-r2/1-assets-1-experts-state.json",
+    "exact_serial_replay": true,
+    "exact_disk_restart": true,
+    "restore_seconds": 0.5694217919954099,
+    "events": 234,
+    "committed_events_lost": 0,
+    "sha256": "9054d714852d825ef07f97473277625718f8cdd6dd54ac9de47cb52621d3ba2d"
+  },
+  {
+    "state": ".evidence/full-capacity-001-r2/1-assets-5-experts-state.json",
+    "exact_serial_replay": true,
+    "exact_disk_restart": true,
+    "restore_seconds": 0.6322381250065519,
+    "events": 234,
+    "committed_events_lost": 0,
+    "sha256": "9054d714852d825ef07f97473277625718f8cdd6dd54ac9de47cb52621d3ba2d"
+  },
+  {
+    "state": ".evidence/full-capacity-001-r2/3-assets-5-experts-state.json",
+    "exact_serial_replay": true,
+    "exact_disk_restart": true,
+    "restore_seconds": 1.7880162920046132,
+    "events": 385,
+    "committed_events_lost": 0,
+    "sha256": "54da4891161fcb6534876f217eca86e58a5431979a7889536eadc82a138b0d7a"
+  }
+]

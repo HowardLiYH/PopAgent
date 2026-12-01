@@ -1,5 +1,7 @@
 # V2.2 acceptance gates and research decisions
 
+**C4 checkpoint:** [Runtime and measured capacity](FULL_RUNTIME_AND_CAPACITY.md): typed six-domain registry, unchanged XP risk/ledger, atomic recovery, C0 scoped serial PASS and C1 serial evidence/PARTIAL tier. No operational activation or model promotion.
+
 **C3 checkpoint:** [Flow-risk/source results](FLOW_RISK_AND_SOURCE_RESULTS.md),235V2 tests;365 dates and inconclusive increment. Candidate closed; real depth/OI sample descriptive, liquidation/US source gates preserved.
 
 **C2 checkpoint:** [Settlement clarification](FULL_SETTLEMENT_READINESS.md), 233V2 tests; no new requests or financial replay; exact TradFi source rights/reference/type gates remain blocked.
@@ -126,12 +128,12 @@ R1/R2 and the M3 portion of R3 have scoped exploratory/control evidence below. R
 
 ## Capacity acceptance register
 
-All profiles are proposed, not measured. Freeze actual active instances/jobs/forecasts, clocks, event trace/seed/hash, hardware and numeric deadlines/RAM/disk/cost/RPO/RTO before a benchmark. A benchmark can use synthetic/replay load; passing it does not certify data eligibility or trading capacity at large capital.
+C4 now measures the frozen C0/C1 serial profiles ([report](FULL_RUNTIME_AND_CAPACITY.md)); higher profiles remain proposed. Freeze actual active instances/jobs/forecasts, clocks, event trace/seed/hash, hardware and numeric deadlines/RAM/disk/cost/RPO/RTO before a benchmark. A benchmark can use synthetic/replay load; passing it does not certify data eligibility or trading capacity at large capital.
 
 | Tier | Planned assets / expert implementations / horizons | Required gate and current status |
 |---|---|---|
-| C0 | 1 / 1–2 / 1 | G1 plus serial resource reference; **INCONCLUSIVE — not run**. |
-| C1 | 1–3 / 4–8 / 1–2 | G2; G7 for joint three-asset operation; serial/parallel and failure equivalence; **INCONCLUSIVE — not run**. |
+| C0 | 1 / 1–2 / 1 | G1 plus serial resource reference; **PASS for frozen offline C0 profile**, full-capacity-001-r2. |
+| C1 | 1–3 / 4–8 / 1–2 | G2/G7 scoped prerequisites pass; **PARTIAL: serial1/3-asset five-expert workload passes**, parallel/operational profile not certified. |
 | C2 | 5–10 / 12–24 / 2–4 | Bounded workers, 1×/2× declared peaks, resources/faults/recovery; **INCONCLUSIVE — not run**. |
 | C3 | 20–25 / 20–40 / 2–4 | Multi-source soak, durable state, migration, restore/backlog recovery; **INCONCLUSIVE — not run**. |
 | C4 | 50+ / up to 100 / configurable | Optional justified stress workload and budget; **DEFERRED**. |

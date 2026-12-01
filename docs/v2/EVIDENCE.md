@@ -1,5 +1,7 @@
 # PopAgent evidence register
 
+**C4 checkpoint:** [Runtime and measured capacity](FULL_RUNTIME_AND_CAPACITY.md): typed six-domain registry, unchanged XP risk/ledger, atomic recovery, C0 scoped serial PASS and C1 serial evidence/PARTIAL tier. No operational activation or model promotion.
+
 **C3 checkpoint:** [Flow-risk/source results](FLOW_RISK_AND_SOURCE_RESULTS.md),235V2 tests;365 dates and inconclusive increment. Candidate closed; real depth/OI sample descriptive, liquidation/US source gates preserved.
 
 **C2 checkpoint:** [Settlement clarification](FULL_SETTLEMENT_READINESS.md), 233V2 tests; no new requests or financial replay; exact TradFi source rights/reference/type gates remain blocked.

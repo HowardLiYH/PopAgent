@@ -19,7 +19,8 @@ C0 reconciled all 60 remaining canonical tasks and froze the free-data envelope.
 C1 acquired actual options data and completed a [frozen comparison](docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md):
 98 dates, no incremental risk information; tested candidate disabled. [Settlement clarification](docs/v2/FULL_SETTLEMENT_READINESS.md) preserves exact-data blockers.
 [C3 flow-risk comparison](docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md) is inconclusive across365 dates;
-no learning expansion. C4 modular offline integration and recovery are next.
+no learning expansion. [C4 runtime and recovery](docs/v2/FULL_RUNTIME_AND_CAPACITY.md) are implemented;
+C0 serial capacity passes its frozen workload, full C1 remains partial. C5–C7 follow.
 [Task crosswalk](docs/v2/task_crosswalk.json). No schedules, orders or holdout opening.
 
 **Completed baseline: [XP-R bounded offline integration](docs/v2/XPR_CHECKPOINT.md).**

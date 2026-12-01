@@ -24,6 +24,10 @@ def evidence_view(runtime):
         registry=runtime.registry.state(),
         coverage=runtime.masks(max(0, runtime.last_ms)),
         forecasts=forecasts,
+        features=runtime.features,
+        risk_decisions=[
+            row for row in runtime.events if row["event"]["kind"] == "decision"
+        ],
         pending_outcomes=len(forecasts) - len(runtime.outcomes),
         mature_outcomes=list(runtime.outcomes.values()),
         positions=runtime.engine.account.state(),

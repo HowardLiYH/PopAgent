@@ -270,3 +270,38 @@ def test_serial_workload_orders_same_time_fills_before_advancing_watermark(tmp_p
     assert r["final_backlog"] == 0 and r["unaccepted_events"] == 0
     assert float(r["independent_equity_error"]) == 0
     assert len(trace) == len(p.events)
+
+
+def test_minimal_btc_disables_fixture_domains_and_cash_has_no_orders():
+    from trading_agents.v2.full_pipeline.fixtures import integrated_fixture
+
+    p, r = integrated_fixture(1, policy="cash", full_domains=False)
+    assert len(p.forecasts) == 1 and not p.engine.orders
+    assert all(
+        not c.enabled_for_research
+        for c in p.registry.entries.values()
+        if c.domain != "price"
+    )
+    with pytest.raises(ValueError, match="namespace"):
+        p.apply(event("collision", "decision", 28 * H, namespace="a:b"))
+
+
+def test_committed_but_unacknowledged_write_recovers_once(tmp_path, monkeypatch):
+    p = Pipeline(["BTCUSDT"])
+    store = AtomicStore(tmp_path / "state.json")
+    first = event("first", "decision", 1)
+    p.apply(first, store)
+    original = store.write
+
+    def lose_ack(*args, **kwargs):
+        original(*args, **kwargs)
+        raise InterruptedError("lost acknowledgement after durable commit")
+
+    monkeypatch.setattr(store, "write", lose_ack)
+    second = event("second", "decision", 2)
+    with pytest.raises(InterruptedError):
+        p.apply(second, store)
+    assert len(p.events) == 1
+    recovered = Pipeline.from_store(store)
+    assert len(recovered.events) == 2 and recovered.apply(second) is False
+    assert not recovered.engine.orders

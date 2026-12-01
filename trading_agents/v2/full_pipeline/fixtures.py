@@ -42,6 +42,8 @@ def integrated_fixture(
     missing_domain=None,
     store_path=None,
     cost_multiplier=1,
+    full_domains=True,
+    registry=None,
 ):
     symbols = ["BTCUSDT", "ETHUSDT", "SOLUSDT"] + [
         f"SYNTHETIC{i}" for i in range(3, 13)
@@ -49,7 +51,8 @@ def integrated_fixture(
     symbols = symbols[:n]
     runtime = Pipeline(
         symbols,
-        registry=fixture_registry(),
+        registry=registry
+        or (fixture_registry() if full_domains else default_registry()),
         policy=policy,
         fixture=True,
         cost_multiplier=cost_multiplier,
@@ -85,7 +88,10 @@ def integrated_fixture(
         ),
     )
     for domain in DOMAINS[1:]:
-        if domain == missing_domain:
+        if (
+            domain == missing_domain
+            or "fixture_" + domain not in runtime.registry.entries
+        ):
             continue
         cap = "fixture_" + domain
         body = dict(
@@ -101,7 +107,10 @@ def integrated_fixture(
         )
         call("feature", 2 * HOUR - 2000, body, name="feature-" + domain)
     for domain in DOMAINS[1:]:
-        if domain == missing_domain:
+        if (
+            domain == missing_domain
+            or "fixture_" + domain not in runtime.registry.entries
+        ):
             continue
         feature = runtime.features["integration:feature-" + domain]
         packet = variance_packet(

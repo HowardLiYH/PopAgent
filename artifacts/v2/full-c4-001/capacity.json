@@ -1,0 +1,303 @@
+{
+  "source_commit": "c727f84df3d316d2d252b3dc57e884edbd54fee5",
+  "profile": false,
+  "config": {
+    "run_id": "full-capacity-001",
+    "basis": "development profile full-capacity-profile-001; p99 .0143s BTC and .0378s three assets, peakRSS103MB; conservative hourly deadlines, no measured worker bottleneck",
+    "development_profile_sha256": "b33c6002fb57171e17769165d194a07487d8e1d6116c6226c62c9e6195b6f30c",
+    "implementation_commit": "0767f1094349094ad5b938a300cc0f4f302c15e0",
+    "seed": 20261201,
+    "cycles": 30,
+    "workloads": [
+      [
+        1,
+        false
+      ],
+      [
+        1,
+        true
+      ],
+      [
+        3,
+        true
+      ]
+    ],
+    "limits": {
+      "decision_deadline_seconds": 60,
+      "decision_p99_seconds": 1,
+      "rss_bytes": 1000000000,
+      "restore_seconds": 300,
+      "checkpoint_bytes": 16000000,
+      "phase_seconds": 2700,
+      "complete_evidence_bytes": 2000000000,
+      "minimum_free_disk_bytes": 6000000000,
+      "queue_capacity": 64,
+      "committed_event_loss": 0,
+      "independent_equity_error": 0
+    },
+    "units": "seconds and decimal bytes",
+    "source_profile": "fixed synthetic daily price/context/funding trace,30 decisions per workload; no real feed-rate or trading-capacity claim",
+    "forecast_workload": "C0 oneEWMA24h; C1 four unchangedM2 four-hour experts plusEWMA24h, separate targets; no cross-target aggregation",
+    "acceptance": "C0 scoped serial profile; C1 serial workload evidence only until parallel/deployment profile justified; no C2/C3/C4 certification",
+    "deployment": "offline bounded process; no installed services/schedules",
+    "workers": "one; defer bounded worker implementation absent measured bottleneck",
+    "stopping": "retain failures; no post-result threshold change; C2requires12-24eligibleexperts/concurrentprofile,C3requirespriorcapacityplus20-25assets/soak"
+  },
+  "config_hash": "eafece92c4d08450a6f01f60fd4b5d1b1ea176e460f8bd2d63786bf96e08e89d",
+  "host": {
+    "platform": "macOS-15.3.1-arm64-arm-64bit",
+    "processor": "arm64"
+  },
+  "results": [
+    {
+      "assets": 1,
+      "cycles": 30,
+      "expert_implementations": 1,
+      "trained_instances": 0,
+      "state_instances": 1,
+      "forecast_jobs": 30,
+      "risk_forecasts": 30,
+      "auxiliary_return_forecasts": 0,
+      "refits": 0,
+      "horizons_hours": [
+        24
+      ],
+      "source": "fixed synthetic price/context/funding trace; no real ingestion-rate or efficacy claim",
+      "seconds": 2.851388125010999,
+      "cpu_seconds": 3.892724,
+      "peak_rss_platform_units": 107708416,
+      "events": 234,
+      "events_per_second": 82.06529232112074,
+      "latency_seconds": {
+        "feature": {
+          "n": 30,
+          "p50": 6.783400021959096e-05,
+          "p95": 7.173520207288675e-05,
+          "p99": 7.628813895280473e-05,
+          "max": 7.812499825377017e-05
+        },
+        "inference": {
+          "n": 30,
+          "p50": 0.000194646003365051,
+          "p95": 0.0002090357505949214,
+          "p99": 0.0002353395018144511,
+          "max": 0.0002454170025885105
+        },
+        "fit": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "decision": {
+          "n": 30,
+          "p50": 0.03534970800683368,
+          "p95": 0.06457634374673943,
+          "p99": 0.07170651750377147,
+          "max": 0.07412200000544544
+        },
+        "event_commit": {
+          "n": 234,
+          "p50": 0.012035771003866103,
+          "p95": 0.02195222885638941,
+          "p99": 0.02622433563548836,
+          "max": 0.029736458993284032
+        }
+      },
+      "independent_equity_error": "0",
+      "restore_seconds": 1.080500291995122,
+      "committed_event_loss": 0,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 0,
+        "decisions": 30,
+        "fills": 25,
+        "outcomes": 29,
+        "deadline_misses": 0
+      },
+      "checkpoint_bytes": 296834,
+      "trace_hash": "6d08e6506181bdfdb74308db4baefcde8bb390caa920d2d0002c71fba9258cf6",
+      "checkpoint_hash": "36f2e545f0da12474d7f6be845f41b78108fe426bf64e45d0652de80bfe39807",
+      "output_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "worker_count": 1,
+      "queue_high_water": 1,
+      "final_backlog": 0,
+      "unaccepted_events": 0,
+      "checkpoint_write_bytes": 35651553,
+      "parallel_equivalence": "not exercised; no worker implementation justified by serial profile",
+      "active_transport": false,
+      "external_usd": 0,
+      "peak_rss_bytes": 107708416,
+      "scoped_serial_pass": true
+    },
+    {
+      "assets": 1,
+      "cycles": 30,
+      "expert_implementations": 5,
+      "trained_instances": 4,
+      "state_instances": 1,
+      "forecast_jobs": 150,
+      "risk_forecasts": 30,
+      "auxiliary_return_forecasts": 120,
+      "refits": 24,
+      "horizons_hours": [
+        4,
+        24
+      ],
+      "source": "fixed synthetic price/context/funding trace; no real ingestion-rate or efficacy claim",
+      "seconds": 3.2256495409965282,
+      "cpu_seconds": 4.086263000000001,
+      "peak_rss_platform_units": 112164864,
+      "events": 234,
+      "events_per_second": 72.54352868343791,
+      "latency_seconds": {
+        "feature": {
+          "n": 30,
+          "p50": 6.954149284865707e-05,
+          "p95": 7.709374840487726e-05,
+          "p99": 8.388357251533308e-05,
+          "max": 8.65420006448403e-05
+        },
+        "inference": {
+          "n": 150,
+          "p50": 1.2146003427915275e-05,
+          "p95": 0.00021417704192572265,
+          "p99": 0.00023280966008314854,
+          "max": 0.0002386659907642752
+        },
+        "fit": {
+          "n": 24,
+          "p50": 0.00010539600043557584,
+          "p95": 0.00019765369943343099,
+          "p99": 0.00021477161280927248,
+          "max": 0.0002192090032622218
+        },
+        "decision": {
+          "n": 30,
+          "p50": 0.04038497899455251,
+          "p95": 0.06885917935214818,
+          "p99": 0.07418410074853454,
+          "max": 0.07477341699996032
+        },
+        "event_commit": {
+          "n": 234,
+          "p50": 0.01287008300278103,
+          "p95": 0.026809837944892934,
+          "p99": 0.03503000325566971,
+          "max": 0.15664258399920072
+        }
+      },
+      "independent_equity_error": "0",
+      "restore_seconds": 1.1295599169970956,
+      "committed_event_loss": 0,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 0,
+        "decisions": 30,
+        "fills": 25,
+        "outcomes": 29,
+        "deadline_misses": 0
+      },
+      "checkpoint_bytes": 296834,
+      "trace_hash": "6d08e6506181bdfdb74308db4baefcde8bb390caa920d2d0002c71fba9258cf6",
+      "checkpoint_hash": "36f2e545f0da12474d7f6be845f41b78108fe426bf64e45d0652de80bfe39807",
+      "output_hash": "7221d2f77c365721d063042bc135eac41d9c699e431df38d015ae793a0484086",
+      "worker_count": 1,
+      "queue_high_water": 1,
+      "final_backlog": 0,
+      "unaccepted_events": 0,
+      "checkpoint_write_bytes": 35651553,
+      "parallel_equivalence": "not exercised; no worker implementation justified by serial profile",
+      "active_transport": false,
+      "external_usd": 0,
+      "peak_rss_bytes": 112164864,
+      "scoped_serial_pass": true
+    },
+    {
+      "assets": 3,
+      "cycles": 30,
+      "expert_implementations": 5,
+      "trained_instances": 12,
+      "state_instances": 3,
+      "forecast_jobs": 450,
+      "risk_forecasts": 90,
+      "auxiliary_return_forecasts": 360,
+      "refits": 72,
+      "horizons_hours": [
+        4,
+        24
+      ],
+      "source": "fixed synthetic price/context/funding trace; no real ingestion-rate or efficacy claim",
+      "seconds": 7.951945249995333,
+      "cpu_seconds": 10.793825000000002,
+      "peak_rss_platform_units": 114900992,
+      "events": 385,
+      "events_per_second": 48.415826303661476,
+      "latency_seconds": {
+        "feature": {
+          "n": 90,
+          "p50": 6.883300375193357e-05,
+          "p95": 7.974359759828075e-05,
+          "p99": 8.483125406200997e-05,
+          "max": 8.650000381749123e-05
+        },
+        "inference": {
+          "n": 450,
+          "p50": 1.1583499144762754e-05,
+          "p95": 0.0002002813955186866,
+          "p99": 0.0002303140853473451,
+          "max": 0.00025520898634567857
+        },
+        "fit": {
+          "n": 72,
+          "p50": 8.345799869857728e-05,
+          "p95": 0.00016401249522459698,
+          "p99": 0.00020024889337946666,
+          "max": 0.0002059580001514405
+        },
+        "decision": {
+          "n": 30,
+          "p50": 0.10424110400344944,
+          "p95": 0.18519211685052137,
+          "p99": 0.19227803324451087,
+          "max": 0.19281029199191835
+        },
+        "event_commit": {
+          "n": 385,
+          "p50": 0.02028508301009424,
+          "p95": 0.038155883204308336,
+          "p99": 0.04683546999818643,
+          "max": 0.07844104200194124
+        }
+      },
+      "independent_equity_error": "0",
+      "restore_seconds": 3.0289737089915434,
+      "committed_event_loss": 0,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 0,
+        "decisions": 30,
+        "fills": 58,
+        "outcomes": 87,
+        "deadline_misses": 0
+      },
+      "checkpoint_bytes": 491325,
+      "trace_hash": "418d8309b078922d5e54425b63f60ce204f99ce77494588aa0ff24a5624c3e4d",
+      "checkpoint_hash": "e6ea11932d5e972209938887118bab754bfe2bd89601db4e2f30722bdfdc7b8c",
+      "output_hash": "16387bca3eb53bac1eb33d300732a17e6495a48b3475085c29d1fa1a18cd8b1e",
+      "worker_count": 1,
+      "queue_high_water": 1,
+      "final_backlog": 0,
+      "unaccepted_events": 0,
+      "checkpoint_write_bytes": 96219947,
+      "parallel_equivalence": "not exercised; no worker implementation justified by serial profile",
+      "active_transport": false,
+      "external_usd": 0,
+      "peak_rss_bytes": 114900992,
+      "scoped_serial_pass": true
+    }
+  ],
+  "seconds": 19.474590790996444,
+  "external_usd": 0
+}
