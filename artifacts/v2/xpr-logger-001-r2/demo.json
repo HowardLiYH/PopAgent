@@ -1,0 +1,16 @@
+{
+  "records": 3,
+  "kinds": [
+    "forecast_slot",
+    "missed_slot",
+    "synthetic_mature_outcome"
+  ],
+  "chain": "5fa6b3f13224befc243c6a43e97d088010f02ff370191f2f99ee6459457d808a",
+  "default_enabled": false,
+  "network_calls": 0,
+  "scheduled_tasks_created": 0,
+  "actual_forecasts": 0,
+  "synthetic_date": "2026-12-05",
+  "restore": "hash chain validated",
+  "outcomes_scored_once": 1
+}
