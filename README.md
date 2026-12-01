@@ -2,8 +2,8 @@
 
 PopAgent asks whether specialized predictors, adaptive learning and reusable knowledge
 can improve financial forecasts and risk decisions. The long-term target remains a
-six-domain, multi-asset research system with one portfolio ledger, independent risk
-controls and causal execution. Only supported components should earn inclusion.
+six-domain, multi-asset research system with a coordinated portfolio view, separate
+collateral ledgers, independent risk controls and causal execution. Only supported components should earn inclusion.
 
 **Status: December 1, 2026, New York; repository checkpoints use UTC.**
 The V2 offline foundation is integrated into `main`. The examined ensemble,
@@ -14,9 +14,8 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **66/126 master tasks are validated.** No candidate is promoted.
 
-**Current focus:** [cross-asset feasibility (XA)](docs/v2/CROSS_ASSET_WORK_PACKAGE.md):
-verify actual contracts and free historical-data readiness for crypto, metals and
-US equity/ETF/index exposures, then write conditional architecture/study plans.
+**Latest completed work:** [cross-asset feasibility (XA)](docs/v2/CROSS_ASSET_CHECKPOINT.md),
+finished at its bounded audit/design endpoint. Work is stopped pending a new instruction.
 XA1 [catalog audit](docs/v2/CROSS_ASSET_UNIVERSE.md) is complete: 24 verified current
 identifiers, three absent aliases; historical study eligibility remains unestablished.
 XA2 [feasibility](docs/v2/CROSS_ASSET_DATA_FEASIBILITY.md) verified 120 hourly native
@@ -75,6 +74,35 @@ cross-market, dynamic populations, scale certification and final integration are
 deferred. [Eight detailed diagrams](docs/v2/ARCHITECTURE.md) distinguish implemented,
 experimental and planned components. A future sparse MoE must route **before**
 expensive inference; masking precomputed forecasts does not demonstrate compute savings.
+
+## Cross-asset checklist and next decision
+
+- [x] **XA0:** reconcile main, baseline tests, frozen evidence and cancelled schedules.
+- [x] **XA1:** verify 24 current native identifiers and retain three absent aliases.
+- [x] **XA2:** verify the free five-reference native-bar sample and publish use-specific data blockers.
+- [x] **XA3–XA6:** write instrument/account, risk-study, solver and shared/sparse designs; implementation remains deferred.
+- [x] **XA-LIQ:** documentary clarification and unsent provider questions; source/timing block retained.
+- [x] **XA-FINAL:** publish the [checkpoint](docs/v2/CROSS_ASSET_CHECKPOINT.md), update evidence/checklists and stop.
+
+These are completed **audit/design** deliverables, separate from the unchanged
+66/126 master implementation count. Total market requests: **15**, received **1.507 MB**,
+external cost **$0**. One sampled date demonstrates schema availability, not alpha
+or sufficient statistical power. No fresh efficacy backtest or financial promotion.
+
+```mermaid
+flowchart LR
+    Catalog["DONE: native instrument catalog"] --> Sample["DONE: five-reference free schema sample"]
+    Sample --> Plans["DONE: architecture and research designs"]
+    Plans --> Clarify["NEXT DECISION: free contract / history clarification"]
+    Clarify --> Approval["Separate implementation or study approval"]
+    Approval --> Future["LATER: validated replay and unused confirmation"]
+```
+
+The next prerequisite is a free authoritative answer on exact contract units,
+reference definitions, historical rule versions and mark/index/funding use and
+completeness. No purchase, collector, schedule, fitting or implementation follows
+automatically. The native trade-variance draft remains non-runnable until its causal
+coverage and precision prerequisites are resolved.
 
 ## Completed bounded checkpoint
 
