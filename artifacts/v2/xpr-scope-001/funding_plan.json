@@ -1,0 +1,1254 @@
+{
+  "run_id": "xpr-funding-001",
+  "frozen_at": "2026-12-01T15:35:48.328967+00:00",
+  "requests": [
+    {
+      "name": "XAUUSDT-fundingRate-2026-04.zip",
+      "symbol": "XAUUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-04.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "XAUUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "symbol": "XAUUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "XAUUSDT-fundingRate-2026-05.zip",
+      "symbol": "XAUUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-05.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "XAUUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "symbol": "XAUUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "XAUUSDT-fundingRate-2026-06.zip",
+      "symbol": "XAUUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "XAUUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "symbol": "XAUUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "XAUUSDT-fundingRate-2026-07.zip",
+      "symbol": "XAUUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-07.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "XAUUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "symbol": "XAUUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "XAUUSDT-fundingRate-2026-08.zip",
+      "symbol": "XAUUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-08.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "XAUUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "symbol": "XAUUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "XAUUSDT-fundingRate-2026-10.zip",
+      "symbol": "XAUUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-10.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "XAUUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "symbol": "XAUUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT-fundingRate-2026-04.zip",
+      "symbol": "XAGUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-04.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "XAGUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "symbol": "XAGUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT-fundingRate-2026-05.zip",
+      "symbol": "XAGUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-05.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "XAGUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "symbol": "XAGUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT-fundingRate-2026-06.zip",
+      "symbol": "XAGUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "XAGUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "symbol": "XAGUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT-fundingRate-2026-07.zip",
+      "symbol": "XAGUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-07.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "XAGUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "symbol": "XAGUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT-fundingRate-2026-08.zip",
+      "symbol": "XAGUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-08.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "XAGUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "symbol": "XAGUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT-fundingRate-2026-10.zip",
+      "symbol": "XAGUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-10.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "XAGUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "symbol": "XAGUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "NVDAUSDT-fundingRate-2026-04.zip",
+      "symbol": "NVDAUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-04.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "NVDAUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "symbol": "NVDAUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "NVDAUSDT-fundingRate-2026-05.zip",
+      "symbol": "NVDAUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-05.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "NVDAUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "symbol": "NVDAUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "NVDAUSDT-fundingRate-2026-06.zip",
+      "symbol": "NVDAUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "NVDAUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "symbol": "NVDAUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "NVDAUSDT-fundingRate-2026-07.zip",
+      "symbol": "NVDAUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-07.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "NVDAUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "symbol": "NVDAUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "NVDAUSDT-fundingRate-2026-08.zip",
+      "symbol": "NVDAUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-08.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "NVDAUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "symbol": "NVDAUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "NVDAUSDT-fundingRate-2026-10.zip",
+      "symbol": "NVDAUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-10.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "NVDAUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "symbol": "NVDAUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "SPYUSDT-fundingRate-2026-04.zip",
+      "symbol": "SPYUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-04.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "SPYUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "symbol": "SPYUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "SPYUSDT-fundingRate-2026-05.zip",
+      "symbol": "SPYUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-05.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "SPYUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "symbol": "SPYUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "SPYUSDT-fundingRate-2026-06.zip",
+      "symbol": "SPYUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "SPYUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "symbol": "SPYUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "SPYUSDT-fundingRate-2026-07.zip",
+      "symbol": "SPYUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-07.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "SPYUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "symbol": "SPYUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "SPYUSDT-fundingRate-2026-08.zip",
+      "symbol": "SPYUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-08.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "SPYUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "symbol": "SPYUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "SPYUSDT-fundingRate-2026-10.zip",
+      "symbol": "SPYUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-10.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "SPYUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "symbol": "SPYUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "QQQUSDT-fundingRate-2026-04.zip",
+      "symbol": "QQQUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/QQQUSDT/QQQUSDT-fundingRate-2026-04.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "QQQUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "symbol": "QQQUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/QQQUSDT/QQQUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "QQQUSDT-fundingRate-2026-05.zip",
+      "symbol": "QQQUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/QQQUSDT/QQQUSDT-fundingRate-2026-05.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "QQQUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "symbol": "QQQUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/QQQUSDT/QQQUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "QQQUSDT-fundingRate-2026-06.zip",
+      "symbol": "QQQUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/QQQUSDT/QQQUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "QQQUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "symbol": "QQQUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/QQQUSDT/QQQUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "QQQUSDT-fundingRate-2026-07.zip",
+      "symbol": "QQQUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/QQQUSDT/QQQUSDT-fundingRate-2026-07.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "QQQUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "symbol": "QQQUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/QQQUSDT/QQQUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "QQQUSDT-fundingRate-2026-08.zip",
+      "symbol": "QQQUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/QQQUSDT/QQQUSDT-fundingRate-2026-08.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "QQQUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "symbol": "QQQUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/QQQUSDT/QQQUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "QQQUSDT-fundingRate-2026-09.zip",
+      "symbol": "QQQUSDT",
+      "month": "2026-09",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/QQQUSDT/QQQUSDT-fundingRate-2026-09.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "QQQUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "symbol": "QQQUSDT",
+      "month": "2026-09",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/QQQUSDT/QQQUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "QQQUSDT-fundingRate-2026-10.zip",
+      "symbol": "QQQUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/QQQUSDT/QQQUSDT-fundingRate-2026-10.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "QQQUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "symbol": "QQQUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/QQQUSDT/QQQUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "AAPLUSDT-fundingRate-2026-04.zip",
+      "symbol": "AAPLUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/AAPLUSDT/AAPLUSDT-fundingRate-2026-04.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "AAPLUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "symbol": "AAPLUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/AAPLUSDT/AAPLUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "AAPLUSDT-fundingRate-2026-05.zip",
+      "symbol": "AAPLUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/AAPLUSDT/AAPLUSDT-fundingRate-2026-05.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "AAPLUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "symbol": "AAPLUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/AAPLUSDT/AAPLUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "AAPLUSDT-fundingRate-2026-06.zip",
+      "symbol": "AAPLUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/AAPLUSDT/AAPLUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "AAPLUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "symbol": "AAPLUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/AAPLUSDT/AAPLUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "AAPLUSDT-fundingRate-2026-07.zip",
+      "symbol": "AAPLUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/AAPLUSDT/AAPLUSDT-fundingRate-2026-07.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "AAPLUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "symbol": "AAPLUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/AAPLUSDT/AAPLUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "AAPLUSDT-fundingRate-2026-08.zip",
+      "symbol": "AAPLUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/AAPLUSDT/AAPLUSDT-fundingRate-2026-08.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "AAPLUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "symbol": "AAPLUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/AAPLUSDT/AAPLUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "AAPLUSDT-fundingRate-2026-09.zip",
+      "symbol": "AAPLUSDT",
+      "month": "2026-09",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/AAPLUSDT/AAPLUSDT-fundingRate-2026-09.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "AAPLUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "symbol": "AAPLUSDT",
+      "month": "2026-09",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/AAPLUSDT/AAPLUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "AAPLUSDT-fundingRate-2026-10.zip",
+      "symbol": "AAPLUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/AAPLUSDT/AAPLUSDT-fundingRate-2026-10.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "AAPLUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "symbol": "AAPLUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/AAPLUSDT/AAPLUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "TSMUSDT-fundingRate-2026-04.zip",
+      "symbol": "TSMUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSMUSDT/TSMUSDT-fundingRate-2026-04.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "TSMUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "symbol": "TSMUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSMUSDT/TSMUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "TSMUSDT-fundingRate-2026-05.zip",
+      "symbol": "TSMUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSMUSDT/TSMUSDT-fundingRate-2026-05.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "TSMUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "symbol": "TSMUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSMUSDT/TSMUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "TSMUSDT-fundingRate-2026-06.zip",
+      "symbol": "TSMUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSMUSDT/TSMUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "TSMUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "symbol": "TSMUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSMUSDT/TSMUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "TSMUSDT-fundingRate-2026-07.zip",
+      "symbol": "TSMUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSMUSDT/TSMUSDT-fundingRate-2026-07.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "TSMUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "symbol": "TSMUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSMUSDT/TSMUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "TSMUSDT-fundingRate-2026-08.zip",
+      "symbol": "TSMUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSMUSDT/TSMUSDT-fundingRate-2026-08.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "TSMUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "symbol": "TSMUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSMUSDT/TSMUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "TSMUSDT-fundingRate-2026-09.zip",
+      "symbol": "TSMUSDT",
+      "month": "2026-09",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSMUSDT/TSMUSDT-fundingRate-2026-09.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "TSMUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "symbol": "TSMUSDT",
+      "month": "2026-09",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSMUSDT/TSMUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "TSMUSDT-fundingRate-2026-10.zip",
+      "symbol": "TSMUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSMUSDT/TSMUSDT-fundingRate-2026-10.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "TSMUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "symbol": "TSMUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSMUSDT/TSMUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-fundingRate-2026-04.zip",
+      "symbol": "TSLAUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSLAUSDT/TSLAUSDT-fundingRate-2026-04.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "TSLAUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSLAUSDT/TSLAUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-fundingRate-2026-05.zip",
+      "symbol": "TSLAUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSLAUSDT/TSLAUSDT-fundingRate-2026-05.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "TSLAUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSLAUSDT/TSLAUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-fundingRate-2026-06.zip",
+      "symbol": "TSLAUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSLAUSDT/TSLAUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "TSLAUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSLAUSDT/TSLAUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-fundingRate-2026-07.zip",
+      "symbol": "TSLAUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSLAUSDT/TSLAUSDT-fundingRate-2026-07.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "TSLAUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSLAUSDT/TSLAUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-fundingRate-2026-08.zip",
+      "symbol": "TSLAUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSLAUSDT/TSLAUSDT-fundingRate-2026-08.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "TSLAUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSLAUSDT/TSLAUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-fundingRate-2026-09.zip",
+      "symbol": "TSLAUSDT",
+      "month": "2026-09",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSLAUSDT/TSLAUSDT-fundingRate-2026-09.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "TSLAUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "month": "2026-09",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSLAUSDT/TSLAUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-fundingRate-2026-10.zip",
+      "symbol": "TSLAUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSLAUSDT/TSLAUSDT-fundingRate-2026-10.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "TSLAUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/TSLAUSDT/TSLAUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "CLUSDT-fundingRate-2026-04.zip",
+      "symbol": "CLUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-04.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "CLUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "symbol": "CLUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "CLUSDT-fundingRate-2026-05.zip",
+      "symbol": "CLUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-05.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "CLUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "symbol": "CLUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "CLUSDT-fundingRate-2026-06.zip",
+      "symbol": "CLUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "CLUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "symbol": "CLUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "CLUSDT-fundingRate-2026-07.zip",
+      "symbol": "CLUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-07.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "CLUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "symbol": "CLUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "CLUSDT-fundingRate-2026-08.zip",
+      "symbol": "CLUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-08.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "CLUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "symbol": "CLUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "CLUSDT-fundingRate-2026-09.zip",
+      "symbol": "CLUSDT",
+      "month": "2026-09",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-09.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "CLUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "symbol": "CLUSDT",
+      "month": "2026-09",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "CLUSDT-fundingRate-2026-10.zip",
+      "symbol": "CLUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-10.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "CLUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "symbol": "CLUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "BZUSDT-fundingRate-2026-04.zip",
+      "symbol": "BZUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-04.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "BZUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "symbol": "BZUSDT",
+      "month": "2026-04",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "BZUSDT-fundingRate-2026-05.zip",
+      "symbol": "BZUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-05.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "BZUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "symbol": "BZUSDT",
+      "month": "2026-05",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "BZUSDT-fundingRate-2026-06.zip",
+      "symbol": "BZUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "BZUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "symbol": "BZUSDT",
+      "month": "2026-06",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "BZUSDT-fundingRate-2026-07.zip",
+      "symbol": "BZUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-07.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "BZUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "symbol": "BZUSDT",
+      "month": "2026-07",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "BZUSDT-fundingRate-2026-08.zip",
+      "symbol": "BZUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-08.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "BZUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "symbol": "BZUSDT",
+      "month": "2026-08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-08.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "BZUSDT-fundingRate-2026-09.zip",
+      "symbol": "BZUSDT",
+      "month": "2026-09",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-09.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "BZUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "symbol": "BZUSDT",
+      "month": "2026-09",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_bytes": 2000
+    },
+    {
+      "name": "BZUSDT-fundingRate-2026-10.zip",
+      "symbol": "BZUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-10.zip",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "BZUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "symbol": "BZUSDT",
+      "month": "2026-10",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-10.zip.CHECKSUM",
+      "max_bytes": 2000
+    }
+  ],
+  "reuse_xc": [
+    {
+      "symbol": "XAUUSDT",
+      "month": "2026-09",
+      "path": ".evidence/xc-20261201/market/XAUUSDT_fundingRate.body",
+      "sha256": "d445025c0749d0428afc07c1f8251c5c66da65ec53cc2f982fa79b82ca2ffc5c"
+    },
+    {
+      "symbol": "XAUUSDT",
+      "month": "2026-09",
+      "path": ".evidence/xc-20261201/market/XAUUSDT_fundingRate_checksum.body",
+      "sha256": "967cac7bf6098e14f2557f2335545ae300158e8b5635b46959b03df47a0a80b6"
+    },
+    {
+      "symbol": "XAGUSDT",
+      "month": "2026-09",
+      "path": ".evidence/xc-20261201/market/XAGUSDT_fundingRate.body",
+      "sha256": "0942591614195343872ad921ff2c163b416f5429774e10233be025be40256558"
+    },
+    {
+      "symbol": "XAGUSDT",
+      "month": "2026-09",
+      "path": ".evidence/xc-20261201/market/XAGUSDT_fundingRate_checksum.body",
+      "sha256": "95ba09e59b3f5c869b42320f25d4bbc5a9f5b9a71e046bab00af792b1d7e8266"
+    },
+    {
+      "symbol": "NVDAUSDT",
+      "month": "2026-09",
+      "path": ".evidence/xc-20261201/market/NVDAUSDT_fundingRate.body",
+      "sha256": "1b328cd097923f9cd1051aed71e938261ee1158289f62e213f2c93109b247ba2"
+    },
+    {
+      "symbol": "NVDAUSDT",
+      "month": "2026-09",
+      "path": ".evidence/xc-20261201/market/NVDAUSDT_fundingRate_checksum.body",
+      "sha256": "c05ef6bdf2260992f2ba2d30750e4e95554379dc4b6a8bb4ff9574c66b867330"
+    },
+    {
+      "symbol": "SPYUSDT",
+      "month": "2026-09",
+      "path": ".evidence/xc-20261201/market/SPYUSDT_fundingRate.body",
+      "sha256": "bee729f942eb412ee6f7c3f2908b37dc11b42622310162d71dcae6059f417b2c"
+    },
+    {
+      "symbol": "SPYUSDT",
+      "month": "2026-09",
+      "path": ".evidence/xc-20261201/market/SPYUSDT_fundingRate_checksum.body",
+      "sha256": "d44d44feb3b34b590bfa13f5270e3fe3dd0932245153be52ee0d4dec92da9404"
+    }
+  ],
+  "reuse_crypto": [
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-01.json",
+      "sha256": "939e39e7aed84e9a0cb2f9141b566c3eb97bf25d20d1d1dd1b8adaaafee95d40"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-02.json",
+      "sha256": "adb58ae9c1071537be9ec89fa1cd705a6ac1885d46c72494888bfd1476073c7b"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-03.json",
+      "sha256": "d1a747af415d32299786646187a72cc2d84c9f17260a4eabcc908735dbdd7d48"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-04.json",
+      "sha256": "b08adfd4a0d110b417ce7d46a2a2d0c6e957b55457a1e5e20a64bb39d2cfe566"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-05.json",
+      "sha256": "d62ef21e376cfb1f3c42d832d4bc3ab43697fc01947c62c531751e4f73844ad0"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-06.json",
+      "sha256": "775f408b7470a8297e743ab52c805d0c083edf46d731559d77a9cd282376cb83"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-07.json",
+      "sha256": "25da2bf84f21dd86f1061246cd659ac24684afabdc826369c3836c4402f913f6"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-08.json",
+      "sha256": "f711f82a5909fe07efa268e53af2e7ab4a9627d5f77610e10d656f519f4072f8"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-09.json",
+      "sha256": "92b309d2b78272716f6e9d9c0a3aa66c959f6767728f89d2bc134c631beebed3"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-10.json",
+      "sha256": "ab0eb68b9b97b76cd4d1b618e5f79ac7f76ef1a967b36ca21c9bbab1132020a2"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-11.json",
+      "sha256": "cfa2938dd6735fbd50d2352969e459d66bce6ee1453b863c9c2b33475f6a29e9"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2025-12.json",
+      "sha256": "d5c68e546fbc447801e307037d2fdfd83ef61962a3fd3c0ccce7349299433318"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-01.json",
+      "sha256": "b1d4720d5f61914e4af2bf94a7513e44f5caa738676fe42b08fe90aa72d7f458"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-02.json",
+      "sha256": "a96b2bdefa1bee32cbd46f5fd27fe599507dc5676ba419001777e2320bbc30bf"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-03.json",
+      "sha256": "dbf1370b45191de436331348e9a59e3c5df9a2b2165d3ec719b012bef295a506"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-04.json",
+      "sha256": "fb8c088cd10cbbfcaaa2a5ea83d5418168960d26f1fbb02699be121ebc60a557"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-05.json",
+      "sha256": "0b8545aae019a0a270315aea6d3bb0e5587a9871695796d50a5c2b298d2f5256"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-06.json",
+      "sha256": "2ee0a2458df53a24cfdeb720d17a9a6e1706b30998c2b12cc1685ca9de87a61a"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-07.json",
+      "sha256": "57c307180be139742f2f1cd155bcba0c78d5f8cff8eeccdc3d7df69e7312bdeb"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-08.json",
+      "sha256": "350de41fc3f74325af5e27b2ef8ca5e4807f4f22494da23a667ba83cbfeaf23c"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-09.json",
+      "sha256": "83bbc90ad0d62616ae382517280129052af323878cf7410f6bb9d8f9f9b101c5"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/BTCUSDT-2026-10.json",
+      "sha256": "a4c6b94fc145793206a260d9a79ffe548380d5e25505e1e2bb19ae8266b85d68"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-01.json",
+      "sha256": "e69dc99075e7c4d1e4289971d1420af5b919e9b440524d93ba0351ff9e215d7f"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-02.json",
+      "sha256": "09f9176d0ea7d7eb4b4384c53d03842de69d50e78801fe4df01cf2b389be0e17"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-03.json",
+      "sha256": "983105e9b41edecb1c21134cc6d807484715e0469d55203840ed3587ed8438c0"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-04.json",
+      "sha256": "6cfa587ecb1fe366216a5123bc6229cf633ffb5aa116e4c65bc6974496df5af6"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-05.json",
+      "sha256": "ea57dcc09f1488675f31308ce9abdde25550b2d50fb9d4e6c350503a8504841f"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-06.json",
+      "sha256": "395cc1e58aaa04e3b52b9855e992fa129bf0f65c3600f2ccb0bec856e791afe3"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-07.json",
+      "sha256": "8c0b29f417fd518591732d8771509f3f3f427675b8166ef42cfe8f6c5fbea1cc"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-08.json",
+      "sha256": "34bbcb32e6e24a079b7d2cf08d31536ac1617de9463d2d0ae45a0032e0cdfc79"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-09.json",
+      "sha256": "789caec61094491e3515df523f7adb41ece2d278f06218b15806029d63888114"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-10.json",
+      "sha256": "6199f72b0149155c62260cbc2184e5943e320c479df6aaf59a2143b93d59cb5b"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-11.json",
+      "sha256": "c6b049f5924ada11c4d737d1411e445eb402855d064bb38c12a3e0d9265cf153"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2025-12.json",
+      "sha256": "13ed5c4fbc2163005cf0bda04bea0fcdec68da4fcd4cabd4c8e58b1bbd5ffd08"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-01.json",
+      "sha256": "78e59e2a86d4ba80ea1c3ac9e3ea22df595097a274377c56c21306429c5aaf33"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-02.json",
+      "sha256": "98fb303db7c5db4140e4d1c03d52c958c13afb04b08fd775d8e98c6b6c5b0f3e"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-03.json",
+      "sha256": "88ed23a61773a3f07939830da55e458c44303687336fbeb9ed4db0bdbadea3fe"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-04.json",
+      "sha256": "6d580eef444d53499035a6d193689ddcabeb313a423f82a64627de3284d3270e"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-05.json",
+      "sha256": "d88aa2983c51c7c0204dbd7585d0601feb6289de2c6b81e3100280afaf143184"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-06.json",
+      "sha256": "fef4061f73946666695290fdfd9ec9e57e40edc721c87dbf0b4ecb89cfe8b61c"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-07.json",
+      "sha256": "2ed631d69475f30758dc85f86cd1294d9054bc03e72b83f33988eb1a3ea0f6f9"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-08.json",
+      "sha256": "60ac0335b077aca56570181e13f1a5d2f749c4fd42fb6f9b2df9b246d89b3df9"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-09.json",
+      "sha256": "f4bb8f3c77a7d4b4e32be02ff984231f55dd1661997ffbf2ef7a9234f57d755c"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/ETHUSDT-2026-10.json",
+      "sha256": "c083aea86fdeba5110706feae0b29bd040c33b1f82e009fb2a9338eb679a8948"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-01.json",
+      "sha256": "aa9472f194e28e989acbf2726cc5b8f28a758868468019095eeef261e7b6d7f3"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-02.json",
+      "sha256": "249c039e5739f5440841828fed9cc15b0c467b9ebce78939f82c66cbc8f716e3"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-03.json",
+      "sha256": "3461bb9b1e656feec43174f6a7e321cd1f2e3bec264e85fb22f9054339945b27"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-04.json",
+      "sha256": "aaa75c0b83d3beacf5b9f1b7d7ad558950f4de9c703fa9639f91f0f7ea47b013"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-05.json",
+      "sha256": "d17bdcc07e4aa54b32b16d8263e354f3e602f82ef7fe1eab4deb8e779f4cd03e"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-06.json",
+      "sha256": "5f2b196ff9528dd0aff018dd4be3e36854106bc5d5fabf99ea0343f23f264d49"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-07.json",
+      "sha256": "fdb2d6831988bd5544889863fe16ff3495c4f57f48bc2ad3f253ea002ba89dd7"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-08.json",
+      "sha256": "7db7b29032f1870c6d9944bc884fa2103ad32934cb511bd6f5536fe896ffe1b8"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-09.json",
+      "sha256": "323bbd6c8ece1886cf4cb4880a373859f9ee9869777761c7f5cc444bd547a9ca"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-10.json",
+      "sha256": "a00d0883d08171fe36caf5cce072cb768ed21e93f66586d00e2e11393b2561a1"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-11.json",
+      "sha256": "088adbd9cbe237373faebccc58694cf9a1d16b65a2223d034379ea0a94a04433"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2025-12.json",
+      "sha256": "60ce57e9ae4637ace1feb664f1a7f19a1de1ba6dcff243b8f8f09b2deb027125"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-01.json",
+      "sha256": "eedc27341f036c06c73edb956f49a1390dc7e3bac66e2a234014107c5f9e230a"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-02.json",
+      "sha256": "267efd8d65c1dbf1859177596913703c4ab4369302c24f9484bfcb7aa33260aa"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-03.json",
+      "sha256": "957382ff269510d29988522e13850ab51a60b1c0f837e927517aacb258c95e13"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-04.json",
+      "sha256": "a74d6a4af151fa04f2652f8c747c028044ea9b8ead60db612a79c764ad8a09ab"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-05.json",
+      "sha256": "8e9f01df87f5df0ca49dc5502e433097a6fcffbed3a686ea35a30a18b9fe0141"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-06.json",
+      "sha256": "fa19362d028dff66266e8673cb2a0598c744ae5b7d6ff31d3933420d42824a5c"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-07.json",
+      "sha256": "8c05d58ba63733cb4f34ba237da4969612ed10135bcda0d97f170f08b02681d8"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-08.json",
+      "sha256": "d1ef44db6dd3e9301582553e3cf50e43a6c567166d2739174d4b1b71863a87b9"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-09.json",
+      "sha256": "3c18d7cb976b72d93c1c978e24f11867745da2d9fbb33e61ef85c95f352a7512"
+    },
+    {
+      "path": "artifacts/v2/binance-funding-history-001/SOLUSDT-2026-10.json",
+      "sha256": "a0224efce9230aa4cc2992498a4eecc4ebe91e78cd46c70c3d12440e1d32b5c3"
+    }
+  ],
+  "max_requests": 200,
+  "max_bytes": 200000000,
+  "max_minutes": 45,
+  "retries": 0,
+  "redirects": false,
+  "usd": 0,
+  "stop": "any denial/payment/size cap; missing ZIP stops only paired checksum; never retry attempted name",
+  "rights": "native exchange-generated rates; CC BY-NC-SA 4.0 noncommercial historical simulation; no vendor mark/index acquisition"
+}

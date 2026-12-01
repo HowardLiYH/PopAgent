@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-01T15:35:48.328967+00:00",
+  "main": "906f6a55b5322a4884c92cf445a291d131c5df2a",
+  "main_ci": {
+    "id": 46670738623,
+    "conclusion": "success"
+  },
+  "protected_files": 1399,
+  "archive_verification": {
+    "xv-model-001": {
+      "verified_files": 422,
+      "verified_bytes": 33860012,
+      "restored": false
+    },
+    "xv-analysis-001": {
+      "verified_files": 61,
+      "verified_bytes": 13362225,
+      "restored": false
+    }
+  },
+  "config_sha256": "7d4d9d7ff5c07e34a263f7ad39815d89293758047025b385ed8c171636b33f4f",
+  "instruments_sha256": "34d778afae5db16727585675b997f72625bcab755c461915ee5c24cb29be06a6",
+  "market_requests_planned": 132,
+  "new_market_requests": 0,
+  "external_cost_usd": 0,
+  "master_tasks": "66/126",
+  "schedules": "remain cancelled"
+}
