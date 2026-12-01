@@ -11,7 +11,7 @@ their exact definitions, prior evidence and route. Original denominator remains1
 - [x] C2: exact funding/event/source clarification and conditional accounting fixtures.
 - [x] C3: one fixed flow-risk information test plus bounded real microstructure feasibility; liquidation/cross-market blockers preserved.
 - [x] C4: capability registry, integrated XP-R runtime, faults, reporting and measured capacity.
-- [ ] C5: conditional learning disposition; no expansion without complementary evidence.
+- [x] C5: conditional learning disposition; no expansion without complementary evidence.
 - [ ] C6: integrated engineering release, candidate/ablation disposition and research report draft.
 - [ ] C7: prospective readiness only; logger and schedules remain disabled.
 
@@ -92,3 +92,7 @@ decisions; do not wait for future observations or launch another study automatic
 ## C4 checkpoint
 
 [Runtime/capacity](FULL_RUNTIME_AND_CAPACITY.md): additive six-domain registry, mandatory XP risk/ledger, durable queue/restart, proper-score interfaces and static reports. Frozen C0 serial benchmark passes; C1 serial workload measured, full C1 tier partial. No workers/services or trading capacity claim. C5–7 remain.
+
+## C5 checkpoint
+
+[Learning disposition](FULL_LEARNING_DISPOSITION.md): no established complementary information from O1/flow; learning expansion deferred, prior failed candidates stay closed.0new fits/requests/$0. Engineering C6 proceeds; scientific R11 stays deferred.

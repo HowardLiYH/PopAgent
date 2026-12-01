@@ -1,0 +1,15 @@
+{
+  "stage": "C5",
+  "decision": "defer learning expansion; no established new complementary information",
+  "source_commit": "e4a456ab48c087fad5ac0f35612919c84cec1126",
+  "inputs": {
+    "artifacts/v2/full-o1-001/decision.json": "4f5e2d1d3773dfa7e98133b49cd10a7b008db0cc24eba6720a0c31ec719289b7",
+    "artifacts/v2/full-flow-001/decision.json": "4e15e2869730f63be58033ad6a3e1e857ca4365ed87ef09c6536cbbb6883b7af",
+    "docs/v2/FULL_LEARNING_DISPOSITION.md": "876cc0b4990d1023e906f3c595b88d048e574a27f816cf52e09fcaafb46719fe"
+  },
+  "market_requests": 0,
+  "new_fits": 0,
+  "external_usd": 0,
+  "reserved_outcomes_opened": false,
+  "advanced_modules_enabled": false
+}
