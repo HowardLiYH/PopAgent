@@ -1,0 +1,63 @@
+{
+  "source_commit": "e8750262b44f0e72f339a6fc11b910b7e3cf9907",
+  "sample_sha256": "6f746b2350b93ba0dbdba58d4f6a53bdd9215217755949eb7fa1cbbb320fa73c",
+  "fact_config_sha256": "5d058b83bbd626d53ffbff86f1900f1564dd02a7578e244bc94da2fefa2f190d",
+  "rows": 11738,
+  "asset_audit": {
+    "BTCUSDT": {
+      "rows": 5498,
+      "distinct_contracts": 232,
+      "hours": 24,
+      "union_contract_hour_rectangle": 5568,
+      "absent_union_cells": 70,
+      "actual_universe_complete": false,
+      "note": "union rectangle is a diagnostic, not contemporaneous listing inventory",
+      "expiries": [
+        "2023-10-27",
+        "2023-11-03",
+        "2023-11-24",
+        "2023-12-29",
+        "2024-03-29",
+        "2024-06-28",
+        "2024-09-27"
+      ]
+    },
+    "ETHUSDT": {
+      "rows": 6240,
+      "distinct_contracts": 260,
+      "hours": 24,
+      "union_contract_hour_rectangle": 6240,
+      "absent_union_cells": 0,
+      "actual_universe_complete": false,
+      "note": "union rectangle is a diagnostic, not contemporaneous listing inventory",
+      "expiries": [
+        "2023-10-27",
+        "2023-11-03",
+        "2023-11-24",
+        "2023-12-29",
+        "2024-03-29",
+        "2024-06-28",
+        "2024-09-27"
+      ]
+    }
+  },
+  "quality_flag_counts": {
+    "missing_or_nonfinite:openinterest_contracts": 242,
+    "crossed_quote": 224
+  },
+  "metadata_status_counts": {
+    "multiplier:unresolved": 11738,
+    "exercise:unresolved": 11738,
+    "premium_currency:unresolved": 11738,
+    "settlement_currency:unresolved": 11738
+  },
+  "oi_weighted_economic_coverage": null,
+  "oi_coverage_reason": "historical OI unit/multiplier/clock unverified; do not invent weighted exposure",
+  "exposure_eligible_rows": 0,
+  "market_requests": 0,
+  "new_fits": 0,
+  "external_usd": 0,
+  "seconds": 0.3311969170026714,
+  "rows_sha256": "996b4b84c807f1148eec791f57b51acd2230e0d72505251c220ac95ecd3c6d7e",
+  "decision": "current primary metadata verified; historical chain scope remains blocked; original O1 unchanged"
+}

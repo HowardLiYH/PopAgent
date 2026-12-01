@@ -1,0 +1,26 @@
+{
+  "purpose": "primary public legal documentation, local inspection only; no market-data payload",
+  "max_total_bytes": 15000000,
+  "requests": [
+    {
+      "name": "options-spec-20260105.pdf",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be.pdf",
+      "max_bytes": 5000000
+    },
+    {
+      "name": "clearing-current.pdf",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/a86691f40d8155992c622715ce727d608d7f972ebb93ce90fa0106830e8a0a36.pdf",
+      "max_bytes": 5000000
+    },
+    {
+      "name": "clearing-prior-linked.pdf",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/10a764d88875977486e0dc0c203d1f9e4c1917290b0e7254cf9ad8c4497dba9a.pdf",
+      "max_bytes": 5000000
+    }
+  ],
+  "no_redirects": true,
+  "no_retries": true,
+  "redistribution": "PDFs stay local",
+  "correction": "First attempt failed locally before HTTP due to missing CA chain. One separately recorded reattempt with system /etc/ssl/cert.pem, certificate verification enabled. No retries on HTTP/access failure.",
+  "supersedes_attempt_only": ".evidence/free-source-docs/receipts.json"
+}

@@ -1,0 +1,9 @@
+{
+  "tests": 261,
+  "protected_unchanged": 1641,
+  "market_requests": 0,
+  "external_usd": 0,
+  "first_and_corrected_row_decisions_identical": true,
+  "canonical_validated": 73,
+  "source_commit": "e8750262b44f0e72f339a6fc11b910b7e3cf9907"
+}

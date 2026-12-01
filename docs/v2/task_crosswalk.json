@@ -57,7 +57,8 @@
       "stage": "C1",
       "evidence": [
         "docs/v2/PROGRESS.md#d04",
-        "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md"
+        "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md",
+        "docs/v2/FREE_OPTIONS_CLARIFICATION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
       "next_decision": "Actual crypto sample obtained; complete historical release metadata and eligible US/cross-market sample permissions still missing; no provider contact authorized.",
@@ -238,7 +239,8 @@
       "stage": "C1",
       "evidence": [
         "docs/v2/PROGRESS.md#d67",
-        "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md"
+        "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md",
+        "docs/v2/FREE_OPTIONS_CLARIFICATION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
       "next_decision": "Resolve historical contract multiplier, Greek derivative basis, exact expiry and OI-asof/publication; one-day chains are not historical surface coverage.",
@@ -253,7 +255,8 @@
       "stage": "C1",
       "evidence": [
         "docs/v2/PROGRESS.md#d68",
-        "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md"
+        "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md",
+        "docs/v2/FREE_OPTIONS_CLARIFICATION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
       "next_decision": "Unit-safe feature arithmetic and finite-difference checks pass; real signed/unsigned exposure validation depends on D67 and dealer scenarios stay hypothetical.",
