@@ -1,0 +1,62 @@
+{
+  "run_id": "full-o1-001",
+  "decision": "whether shared BTC options-derived index contains incremental next-day BTC/ETH native-price risk information worth independent follow-up",
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+  ],
+  "source_feature": "log_positive_BTCBVOLUSDT_index_level; common crypto risk context, not ETH implied volatility",
+  "source_start": "2025-07-08",
+  "source_end": "2025-12-14",
+  "origin_start": "2025-07-09",
+  "origin_end": "2025-12-15",
+  "source_choice": "last160 consecutive documented2025BTC index dates; onlydailyfiles within180-request ceiling, no outcome-based selection",
+  "index_snapshot": "last valid calc_time strictly before origin minus1hour; age<=60seconds; assumed available calc_time+5minutes strictly before origin",
+  "index_units": "index points; no annual-volatility/decimal conversion assumed; log/standardization is scale invariant",
+  "availability": "retrospective modeled publication; actual2026archive receipt separately retained; never observed historical receipt",
+  "price_input": ".evidence/xv-model-001/daily_examples.parquet",
+  "price_columns": [
+    "x0",
+    "x1",
+    "x2"
+  ],
+  "own_capacity_control": "own1 = previous daily logRV; same one added column",
+  "models": [
+    "local_HAR",
+    "pooled_intercepts"
+  ],
+  "variants": [
+    "price",
+    "price_plus_iv_index",
+    "price_plus_own1"
+  ],
+  "estimator": "unchangedXVfit_model V1/V3 ridge/logtarget/smearing; new separate fits, same training masks",
+  "fit_cadence": "daily",
+  "max_training_days": 365,
+  "minimum_mature_training_dates": 60,
+  "training": "strict maturity<origin; same common usable dates/rows across all six fits; no scaling outside training",
+  "target": "trade_log_rv_24h; existingXV25endpoints t..t+24h, maturity+5min",
+  "primary": "date-equal pairedQLIKE log(h)+y/h, IVminusprice and IVminusownlag; report bothlocal/pooled; exploratory only",
+  "normalization": "mean excess QLIKE y/h-log(y/h)-1 onpositive common targets only; loss ratios onlysamepositive target sample",
+  "uncertainty": {
+    "primary_block_days": 14,
+    "sensitivity": [
+      7,
+      28
+    ],
+    "draws": 2000,
+    "seed": 20261201,
+    "unit": "date, jointlyretainBTCETH; no2xsamplepower",
+    "min_dates_to_run": 56
+  },
+  "support": "retrospective data-value diagnostic; CI limitations and insufficient cells explicit; no formal promotion or independent power claim",
+  "stopping": "if primary common-mask results do not support incremental risk information over both price and own-lag control, close O1 candidate thiscycle; no source/feature/window/model tuning",
+  "cashflow": "no PnL or option execution",
+  "budget": {
+    "phase_seconds": 2700,
+    "evidence_bytes": 2000000000,
+    "external_usd": 0,
+    "fits_expected_upper": 1000
+  },
+  "archived_XV_predictions": "preserved; this controlled matched-training experiment has newIDs and is not an exact repeat of archivedXVforecasts"
+}
