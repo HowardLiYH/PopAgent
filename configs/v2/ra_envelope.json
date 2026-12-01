@@ -1,15 +1,20 @@
 {
-  "version": "ra-free-roadmap-v1",
+  "version": "ra-free-roadmap-v2",
   "baseline": "ca0cb82a8689922d1bbd74412f9b4fab1650bba5",
   "usd_max": 0,
   "requests_max": 7,
   "received_market_bytes_max": 5000000,
-  "minimum_free_disk_bytes": 6000000000,
+  "minimum_free_disk_bytes": 3000000000,
   "complete_new_evidence_bytes_max": 150000000,
   "phase_seconds_max": 2700,
   "documentation": "primary source browsing/receipts tracked separately; no authentication",
   "network": "exact seven metadata/catalog requests only; no retries/redirects; denial stops affected source branch",
   "execution": "foreground audits and bounded local tests only; no installed service, collector modification, schedule, live/test order, secret or paid access",
   "models": "preserve all existing model/config/output bytes; no refit or new model research",
-  "scope": "RA0-RA4, then every remaining roadmap condition assessed; continue feasible fixed-model free engineering; do not manufacture scientific success or future observations"
+  "scope": "RA0-RA4, then every remaining roadmap condition assessed; continue feasible fixed-model free engineering; do not manufacture scientific success or future observations",
+  "reserve_approval": {
+    "date": "2026-12-01",
+    "instruction": "Allow the 3 GB reserve and 150 MB cap. Finish the runtime comparison and final archive, update the checklist, and push and merge to main. Keep models fixed and schedules and live trading disabled.",
+    "scope": "RA continuation only; no deletion, no changes to original production/durability guards or frozen models"
+  }
 }
