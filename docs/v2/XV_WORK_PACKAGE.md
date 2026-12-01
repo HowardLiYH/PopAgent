@@ -8,7 +8,7 @@ remains 66/126; XV IDs are separate. Earlier results/source locks are immutable.
 
 - [x] XV00 reconcile main, CI and reviewer files; exact `cross_asset_vol.py` absent.
 - [x] XV01 record tiers, settings and stopping rules before outcomes.
-- [ ] XV10 inventory/hash eligible native caches and source rights.
+- [x] XV10 inventory/hash eligible native caches and source rights.
 - [ ] XV11 freeze/acquire bounded native hourly history, verify checksums.
 - [ ] XV12 publish core/extension coverage and excluded candidate catalog.
 - [ ] XV20 implement additive panel, targets, models and offline runner.

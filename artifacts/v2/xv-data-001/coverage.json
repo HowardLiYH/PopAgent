@@ -1,0 +1,65 @@
+{
+  "coverage": {
+    "BTCUSDT": {
+      "bars": 59904,
+      "first_utc": "2020-01-01T00:00:00+00:00",
+      "last_utc": "2026-10-31T23:59:59.999000+00:00",
+      "gaps": 0,
+      "zero_volume_or_trades": 1
+    },
+    "ETHUSDT": {
+      "bars": 59904,
+      "first_utc": "2020-01-01T00:00:00+00:00",
+      "last_utc": "2026-10-31T23:59:59.999000+00:00",
+      "gaps": 0,
+      "zero_volume_or_trades": 1
+    },
+    "SOLUSDT": {
+      "bars": 53328,
+      "first_utc": "2020-10-01T00:00:00+00:00",
+      "last_utc": "2026-10-31T23:59:59.999000+00:00",
+      "gaps": 0,
+      "zero_volume_or_trades": 1
+    },
+    "XAUUSDT": {
+      "bars": 7296,
+      "first_utc": "2026-01-01T00:00:00+00:00",
+      "last_utc": "2026-10-31T23:59:59.999000+00:00",
+      "gaps": 0,
+      "zero_volume_or_trades": 0
+    },
+    "XAGUSDT": {
+      "bars": 7142,
+      "first_utc": "2026-01-07T10:00:00+00:00",
+      "last_utc": "2026-10-31T23:59:59.999000+00:00",
+      "gaps": 0,
+      "zero_volume_or_trades": 0
+    },
+    "NVDAUSDT": {
+      "bars": 5266,
+      "first_utc": "2026-03-26T14:00:00+00:00",
+      "last_utc": "2026-10-31T23:59:59.999000+00:00",
+      "gaps": 0,
+      "zero_volume_or_trades": 0
+    },
+    "SPYUSDT": {
+      "bars": 5003,
+      "first_utc": "2026-04-06T13:00:00+00:00",
+      "last_utc": "2026-10-31T23:59:59.999000+00:00",
+      "gaps": 0,
+      "zero_volume_or_trades": 0
+    }
+  },
+  "requests": 62,
+  "bytes": 1016636,
+  "usd": 0,
+  "phases": {
+    "core": {
+      "started_at": "2026-12-01T13:59:52.842070+00:00",
+      "elapsed_seconds": 40.155474375002086,
+      "completed_at": "2026-12-01T14:00:33.014523+00:00"
+    }
+  },
+  "source_objects": 277,
+  "total_bars": 197843
+}

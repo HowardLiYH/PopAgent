@@ -1,0 +1,1086 @@
+{
+  "frozen_at": "2026-12-01T13:59:48.816858+00:00",
+  "requests": [
+    {
+      "name": "XAUUSDT-1h-2026-01.zip",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-01.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-01.zip.CHECKSUM",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-01.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-02.zip",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-02.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-02.zip.CHECKSUM",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-02.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-03.zip",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-03.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-03.zip.CHECKSUM",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-03.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-04.zip",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-04.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-04.zip.CHECKSUM",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-04.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-05.zip",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-05.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-05.zip.CHECKSUM",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-05.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-06.zip",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-06.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-06.zip.CHECKSUM",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-06.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-07.zip",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-07.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-07.zip.CHECKSUM",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-07.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-08.zip",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-08.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-08.zip.CHECKSUM",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-08.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-10.zip",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-10.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAUUSDT-1h-2026-10.zip.CHECKSUM",
+      "symbol": "XAUUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-10.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-01.zip",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-01.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-01.zip.CHECKSUM",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-01.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-02.zip",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-02.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-02.zip.CHECKSUM",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-02.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-03.zip",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-03.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-03.zip.CHECKSUM",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-03.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-04.zip",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-04.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-04.zip.CHECKSUM",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-04.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-05.zip",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-05.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-05.zip.CHECKSUM",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-05.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-06.zip",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-06.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-06.zip.CHECKSUM",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-06.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-07.zip",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-07.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-07.zip.CHECKSUM",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-07.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-08.zip",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-08.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-08.zip.CHECKSUM",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-08.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-10.zip",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-10.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "XAGUSDT-1h-2026-10.zip.CHECKSUM",
+      "symbol": "XAGUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-10.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "NVDAUSDT-1h-2026-03.zip",
+      "symbol": "NVDAUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-03.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "NVDAUSDT-1h-2026-03.zip.CHECKSUM",
+      "symbol": "NVDAUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-03.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "NVDAUSDT-1h-2026-04.zip",
+      "symbol": "NVDAUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-04.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "NVDAUSDT-1h-2026-04.zip.CHECKSUM",
+      "symbol": "NVDAUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-04.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "NVDAUSDT-1h-2026-05.zip",
+      "symbol": "NVDAUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-05.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "NVDAUSDT-1h-2026-05.zip.CHECKSUM",
+      "symbol": "NVDAUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-05.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "NVDAUSDT-1h-2026-06.zip",
+      "symbol": "NVDAUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-06.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "NVDAUSDT-1h-2026-06.zip.CHECKSUM",
+      "symbol": "NVDAUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-06.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "NVDAUSDT-1h-2026-07.zip",
+      "symbol": "NVDAUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-07.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "NVDAUSDT-1h-2026-07.zip.CHECKSUM",
+      "symbol": "NVDAUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-07.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "NVDAUSDT-1h-2026-08.zip",
+      "symbol": "NVDAUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-08.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "NVDAUSDT-1h-2026-08.zip.CHECKSUM",
+      "symbol": "NVDAUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-08.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "NVDAUSDT-1h-2026-10.zip",
+      "symbol": "NVDAUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-10.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "NVDAUSDT-1h-2026-10.zip.CHECKSUM",
+      "symbol": "NVDAUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-10.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "SPYUSDT-1h-2026-04.zip",
+      "symbol": "SPYUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-04.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "SPYUSDT-1h-2026-04.zip.CHECKSUM",
+      "symbol": "SPYUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-04.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "SPYUSDT-1h-2026-05.zip",
+      "symbol": "SPYUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-05.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "SPYUSDT-1h-2026-05.zip.CHECKSUM",
+      "symbol": "SPYUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-05.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "SPYUSDT-1h-2026-06.zip",
+      "symbol": "SPYUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-06.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "SPYUSDT-1h-2026-06.zip.CHECKSUM",
+      "symbol": "SPYUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-06.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "SPYUSDT-1h-2026-07.zip",
+      "symbol": "SPYUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-07.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "SPYUSDT-1h-2026-07.zip.CHECKSUM",
+      "symbol": "SPYUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-07.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "SPYUSDT-1h-2026-08.zip",
+      "symbol": "SPYUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-08.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "SPYUSDT-1h-2026-08.zip.CHECKSUM",
+      "symbol": "SPYUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-08.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "SPYUSDT-1h-2026-10.zip",
+      "symbol": "SPYUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-10.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "SPYUSDT-1h-2026-10.zip.CHECKSUM",
+      "symbol": "SPYUSDT",
+      "batch": "core",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-10.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "QQQUSDT-1h-2026-04.zip",
+      "symbol": "QQQUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/QQQUSDT/1h/QQQUSDT-1h-2026-04.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "QQQUSDT-1h-2026-04.zip.CHECKSUM",
+      "symbol": "QQQUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/QQQUSDT/1h/QQQUSDT-1h-2026-04.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "QQQUSDT-1h-2026-05.zip",
+      "symbol": "QQQUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/QQQUSDT/1h/QQQUSDT-1h-2026-05.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "QQQUSDT-1h-2026-05.zip.CHECKSUM",
+      "symbol": "QQQUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/QQQUSDT/1h/QQQUSDT-1h-2026-05.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "QQQUSDT-1h-2026-06.zip",
+      "symbol": "QQQUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/QQQUSDT/1h/QQQUSDT-1h-2026-06.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "QQQUSDT-1h-2026-06.zip.CHECKSUM",
+      "symbol": "QQQUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/QQQUSDT/1h/QQQUSDT-1h-2026-06.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "QQQUSDT-1h-2026-07.zip",
+      "symbol": "QQQUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/QQQUSDT/1h/QQQUSDT-1h-2026-07.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "QQQUSDT-1h-2026-07.zip.CHECKSUM",
+      "symbol": "QQQUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/QQQUSDT/1h/QQQUSDT-1h-2026-07.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "QQQUSDT-1h-2026-08.zip",
+      "symbol": "QQQUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/QQQUSDT/1h/QQQUSDT-1h-2026-08.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "QQQUSDT-1h-2026-08.zip.CHECKSUM",
+      "symbol": "QQQUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/QQQUSDT/1h/QQQUSDT-1h-2026-08.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "QQQUSDT-1h-2026-09.zip",
+      "symbol": "QQQUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/QQQUSDT/1h/QQQUSDT-1h-2026-09.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "QQQUSDT-1h-2026-09.zip.CHECKSUM",
+      "symbol": "QQQUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/QQQUSDT/1h/QQQUSDT-1h-2026-09.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "QQQUSDT-1h-2026-10.zip",
+      "symbol": "QQQUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/QQQUSDT/1h/QQQUSDT-1h-2026-10.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "QQQUSDT-1h-2026-10.zip.CHECKSUM",
+      "symbol": "QQQUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/QQQUSDT/1h/QQQUSDT-1h-2026-10.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "BZUSDT-1h-2026-04.zip",
+      "symbol": "BZUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BZUSDT/1h/BZUSDT-1h-2026-04.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "BZUSDT-1h-2026-04.zip.CHECKSUM",
+      "symbol": "BZUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BZUSDT/1h/BZUSDT-1h-2026-04.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "BZUSDT-1h-2026-05.zip",
+      "symbol": "BZUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BZUSDT/1h/BZUSDT-1h-2026-05.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "BZUSDT-1h-2026-05.zip.CHECKSUM",
+      "symbol": "BZUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BZUSDT/1h/BZUSDT-1h-2026-05.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "BZUSDT-1h-2026-06.zip",
+      "symbol": "BZUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BZUSDT/1h/BZUSDT-1h-2026-06.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "BZUSDT-1h-2026-06.zip.CHECKSUM",
+      "symbol": "BZUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BZUSDT/1h/BZUSDT-1h-2026-06.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "BZUSDT-1h-2026-07.zip",
+      "symbol": "BZUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BZUSDT/1h/BZUSDT-1h-2026-07.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "BZUSDT-1h-2026-07.zip.CHECKSUM",
+      "symbol": "BZUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BZUSDT/1h/BZUSDT-1h-2026-07.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "BZUSDT-1h-2026-08.zip",
+      "symbol": "BZUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BZUSDT/1h/BZUSDT-1h-2026-08.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "BZUSDT-1h-2026-08.zip.CHECKSUM",
+      "symbol": "BZUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BZUSDT/1h/BZUSDT-1h-2026-08.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "BZUSDT-1h-2026-09.zip",
+      "symbol": "BZUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BZUSDT/1h/BZUSDT-1h-2026-09.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "BZUSDT-1h-2026-09.zip.CHECKSUM",
+      "symbol": "BZUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BZUSDT/1h/BZUSDT-1h-2026-09.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "BZUSDT-1h-2026-10.zip",
+      "symbol": "BZUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BZUSDT/1h/BZUSDT-1h-2026-10.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "BZUSDT-1h-2026-10.zip.CHECKSUM",
+      "symbol": "BZUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BZUSDT/1h/BZUSDT-1h-2026-10.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "AAPLUSDT-1h-2026-04.zip",
+      "symbol": "AAPLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAPLUSDT/1h/AAPLUSDT-1h-2026-04.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "AAPLUSDT-1h-2026-04.zip.CHECKSUM",
+      "symbol": "AAPLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAPLUSDT/1h/AAPLUSDT-1h-2026-04.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "AAPLUSDT-1h-2026-05.zip",
+      "symbol": "AAPLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAPLUSDT/1h/AAPLUSDT-1h-2026-05.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "AAPLUSDT-1h-2026-05.zip.CHECKSUM",
+      "symbol": "AAPLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAPLUSDT/1h/AAPLUSDT-1h-2026-05.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "AAPLUSDT-1h-2026-06.zip",
+      "symbol": "AAPLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAPLUSDT/1h/AAPLUSDT-1h-2026-06.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "AAPLUSDT-1h-2026-06.zip.CHECKSUM",
+      "symbol": "AAPLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAPLUSDT/1h/AAPLUSDT-1h-2026-06.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "AAPLUSDT-1h-2026-07.zip",
+      "symbol": "AAPLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAPLUSDT/1h/AAPLUSDT-1h-2026-07.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "AAPLUSDT-1h-2026-07.zip.CHECKSUM",
+      "symbol": "AAPLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAPLUSDT/1h/AAPLUSDT-1h-2026-07.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "AAPLUSDT-1h-2026-08.zip",
+      "symbol": "AAPLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAPLUSDT/1h/AAPLUSDT-1h-2026-08.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "AAPLUSDT-1h-2026-08.zip.CHECKSUM",
+      "symbol": "AAPLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAPLUSDT/1h/AAPLUSDT-1h-2026-08.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "AAPLUSDT-1h-2026-09.zip",
+      "symbol": "AAPLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAPLUSDT/1h/AAPLUSDT-1h-2026-09.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "AAPLUSDT-1h-2026-09.zip.CHECKSUM",
+      "symbol": "AAPLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAPLUSDT/1h/AAPLUSDT-1h-2026-09.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "AAPLUSDT-1h-2026-10.zip",
+      "symbol": "AAPLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAPLUSDT/1h/AAPLUSDT-1h-2026-10.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "AAPLUSDT-1h-2026-10.zip.CHECKSUM",
+      "symbol": "AAPLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/AAPLUSDT/1h/AAPLUSDT-1h-2026-10.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "CLUSDT-1h-2026-04.zip",
+      "symbol": "CLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/CLUSDT/1h/CLUSDT-1h-2026-04.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "CLUSDT-1h-2026-04.zip.CHECKSUM",
+      "symbol": "CLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/CLUSDT/1h/CLUSDT-1h-2026-04.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "CLUSDT-1h-2026-05.zip",
+      "symbol": "CLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/CLUSDT/1h/CLUSDT-1h-2026-05.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "CLUSDT-1h-2026-05.zip.CHECKSUM",
+      "symbol": "CLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/CLUSDT/1h/CLUSDT-1h-2026-05.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "CLUSDT-1h-2026-06.zip",
+      "symbol": "CLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/CLUSDT/1h/CLUSDT-1h-2026-06.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "CLUSDT-1h-2026-06.zip.CHECKSUM",
+      "symbol": "CLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/CLUSDT/1h/CLUSDT-1h-2026-06.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "CLUSDT-1h-2026-07.zip",
+      "symbol": "CLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/CLUSDT/1h/CLUSDT-1h-2026-07.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "CLUSDT-1h-2026-07.zip.CHECKSUM",
+      "symbol": "CLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/CLUSDT/1h/CLUSDT-1h-2026-07.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "CLUSDT-1h-2026-08.zip",
+      "symbol": "CLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/CLUSDT/1h/CLUSDT-1h-2026-08.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "CLUSDT-1h-2026-08.zip.CHECKSUM",
+      "symbol": "CLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/CLUSDT/1h/CLUSDT-1h-2026-08.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "CLUSDT-1h-2026-09.zip",
+      "symbol": "CLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/CLUSDT/1h/CLUSDT-1h-2026-09.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "CLUSDT-1h-2026-09.zip.CHECKSUM",
+      "symbol": "CLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/CLUSDT/1h/CLUSDT-1h-2026-09.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "CLUSDT-1h-2026-10.zip",
+      "symbol": "CLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/CLUSDT/1h/CLUSDT-1h-2026-10.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "CLUSDT-1h-2026-10.zip.CHECKSUM",
+      "symbol": "CLUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/CLUSDT/1h/CLUSDT-1h-2026-10.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSMUSDT-1h-2026-04.zip",
+      "symbol": "TSMUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSMUSDT/1h/TSMUSDT-1h-2026-04.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSMUSDT-1h-2026-04.zip.CHECKSUM",
+      "symbol": "TSMUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSMUSDT/1h/TSMUSDT-1h-2026-04.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSMUSDT-1h-2026-05.zip",
+      "symbol": "TSMUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSMUSDT/1h/TSMUSDT-1h-2026-05.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSMUSDT-1h-2026-05.zip.CHECKSUM",
+      "symbol": "TSMUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSMUSDT/1h/TSMUSDT-1h-2026-05.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSMUSDT-1h-2026-06.zip",
+      "symbol": "TSMUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSMUSDT/1h/TSMUSDT-1h-2026-06.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSMUSDT-1h-2026-06.zip.CHECKSUM",
+      "symbol": "TSMUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSMUSDT/1h/TSMUSDT-1h-2026-06.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSMUSDT-1h-2026-07.zip",
+      "symbol": "TSMUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSMUSDT/1h/TSMUSDT-1h-2026-07.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSMUSDT-1h-2026-07.zip.CHECKSUM",
+      "symbol": "TSMUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSMUSDT/1h/TSMUSDT-1h-2026-07.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSMUSDT-1h-2026-08.zip",
+      "symbol": "TSMUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSMUSDT/1h/TSMUSDT-1h-2026-08.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSMUSDT-1h-2026-08.zip.CHECKSUM",
+      "symbol": "TSMUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSMUSDT/1h/TSMUSDT-1h-2026-08.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSMUSDT-1h-2026-09.zip",
+      "symbol": "TSMUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSMUSDT/1h/TSMUSDT-1h-2026-09.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSMUSDT-1h-2026-09.zip.CHECKSUM",
+      "symbol": "TSMUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSMUSDT/1h/TSMUSDT-1h-2026-09.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSMUSDT-1h-2026-10.zip",
+      "symbol": "TSMUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSMUSDT/1h/TSMUSDT-1h-2026-10.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSMUSDT-1h-2026-10.zip.CHECKSUM",
+      "symbol": "TSMUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSMUSDT/1h/TSMUSDT-1h-2026-10.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-01.zip",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-01.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-01.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-01.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-02.zip",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-02.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-02.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-02.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-03.zip",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-03.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-03.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-03.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-04.zip",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-04.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-04.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-04.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-05.zip",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-05.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-05.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-05.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-06.zip",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-06.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-06.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-06.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-07.zip",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-07.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-07.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-07.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-08.zip",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-08.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-08.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-08.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-09.zip",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-09.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-09.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-09.zip.CHECKSUM",
+      "cap_bytes": 2000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-10.zip",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-10.zip",
+      "cap_bytes": 2000000
+    },
+    {
+      "name": "TSLAUSDT-1h-2026-10.zip.CHECKSUM",
+      "symbol": "TSLAUSDT",
+      "batch": "extension",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/TSLAUSDT/1h/TSLAUSDT-1h-2026-10.zip.CHECKSUM",
+      "cap_bytes": 2000
+    }
+  ],
+  "limits": {
+    "requests": 250,
+    "core": 150,
+    "extension": 100,
+    "bytes": 1000000000,
+    "usd": 0,
+    "minutes_per_phase": 45
+  },
+  "expected_zip_bytes": 40000,
+  "selection": "Fixed pre-outcome candidate frame: XA core plus six primary-notice verified alternatives QQQ/BZ/AAPL/CL/TSM/TSLA, deterministic class rotation then older TSLA. Not a full historical exchange universe. No performance-based replacement. All through October 2026.",
+  "excluded": [
+    "HIP-3 inspected xyz aliases: no verified listing-time history or research dataset license; no inference that interface terms prohibit separate public API. 5000-candle rolling limit does not establish listing age.",
+    "MSFT/AMD: launch/unit evidence not verified in bounded candidate frame.",
+    "All other current metadata identities: outside this fixed source-evidence frame, no outcome-based selection.",
+    "November daily expansion and all reserved outcomes excluded."
+  ],
+  "rights": "Vision native exchange prices, noncommercial exploratory research under dataset terms v1.0; no vendor mark/index/funding/portfolio use; derived data CC BY-NC-SA 4.0."
+}
