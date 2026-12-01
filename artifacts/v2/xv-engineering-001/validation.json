@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-12-01T14:20:15.488060+00:00",
+  "full_v2_tests_passed": 179,
+  "new_xv_test_cases": 17,
+  "test_seconds": 7.63,
+  "offline_network_guard": true,
+  "protected_files_unchanged": 1327,
+  "known_legacy_failure": "tests/test_knowledge_transfer.py::TestTransferTiming::test_should_transfer_respects_frequency (pre-existing; old suite not rerun)",
+  "model_outcomes_inspected": false,
+  "validation": "Hand RV, future mutation, strict maturity, zero/missing endpoints, listing uncertainty, ridge stationarity, fit-only smear/moments, unseen group, cap context isolation, restart, QLIKE scale identity, joint calendar bootstrap alignment, exact triple masks."
+}

@@ -118,3 +118,7 @@ Frozen manifest acquired 31 core monthly native-price ZIPs and checksums: 62 req
 ### XV1 acquisition complete
 
 [XV native coverage](XV_DATA_COVERAGE.md): XV10–XV12 complete, 229,739 native bars / 13 IDs, 152 requests / 2,433,934 bytes / $0. Core merged PR #26 after both CI runs passed. No financial/scientific promotion; canonical 66/126 and cancelled schedules unchanged. Forecast implementation/results next.
+
+### XV2 causal forecasting engine
+
+XV20–XV22 complete: additive native panel, fixed local/pooled/partial-pooling models, monthly mature-label fits, isolated emulated histories, offline runners and paired calendar-block statistics. [179 offline tests pass](../../artifacts/v2/xv-engineering-001/validation.json), including 17 XV cases; protected source/results remain unchanged. All model/config choices are frozen before outcomes in `configs/v2/xv_frozen.json`. Fixture validation is not efficacy or independent replication. Actual exploratory runs follow within this authorization. Extension PR #27 merged after both CI runs passed.
