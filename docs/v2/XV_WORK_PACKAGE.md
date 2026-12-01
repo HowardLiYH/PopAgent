@@ -17,7 +17,7 @@ remains 66/126; XV IDs are separate. Earlier results/source locks are immutable.
 - [x] XV30 independent legacy comparison; external seven-asset claim unverified.
 - [x] XV31 run V0–V5 and eligible V6; publish all cells/coverage.
 - [x] XV32 run separate 60/120/240/480-day emulated history diagnostic.
-- [ ] XV40 report matched effects, dependence-aware uncertainty and decision.
+- [x] XV40 report matched effects, dependence-aware uncertainty and decision.
 
 ## Frozen research settings
 
@@ -90,3 +90,7 @@ CC BY-NC-SA derived-data notice; no vendor-data permission is implied.
 Use existing artifact limits (1 MB/file, 5 MB/run); full forecasts/fit snapshots/raw
 inputs remain hashed locally when larger. Push/merge checked stages. Stop after
 the empirical report; no automatic confirmation or further candidate search.
+
+## Completed exploratory checkpoint
+
+[XV results](XV_VOLATILITY_RESULTS.md): fixed comparisons and every declared cap/cell complete. Sharing is promising against local HAR on genuine young contracts; the extra V4 increment over V3 is inconclusive. Prefer simpler pooling, defer specialist expansion and untouched confirmation. A design-only confirmation feasibility draft is deferred on precision. No spending, scheduled task, collector change or financial promotion. Canonical count 66/126. STOP after this package.

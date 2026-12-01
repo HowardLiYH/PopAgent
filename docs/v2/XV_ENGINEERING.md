@@ -30,3 +30,15 @@ The runner disables network sockets and refuses to overwrite an existing outcome
 Actual XV3 runs completed from source commit `5b4892459a6d35302d86d722553b10109bedfb51`: 14 study/scenario runs, 26,530 row records, 4,730 fits. [Resources/input hashes](../../artifacts/v2/xv-model-001/run.json). No residual-smearing clipping occurred. A pandas future-dtype warning was logged; the pinned version completed normally.
 
 The complete canonical input/model archive is local at `.evidence/xv-model-001.tar.gz`. Its [manifest](../../artifacts/v2/xv-model-001/archive.json) pins 422 members, including all native inputs and every fit in `fits.jsonl`. Redundant per-fit cache copies are losslessly reconstructed by `python tools/v2/restore_xv_fits.py RESTORED/.evidence/xv-model-001`; all 4,730 original byte hashes/sizes were verified after an actual restore. No trial or fit is omitted. Source code is pinned in Git; actual raw paths are in the manifest. Local-only archives have no independent remote backup guarantee; nothing is deleted.
+
+
+For a later verification session, use fresh output directories. These commands read only the preserved local bundles and fixed forecasts:
+
+```sh
+python tools/v2/evidence_archive.py verify --archive .evidence/xv-model-001.tar.gz --manifest artifacts/v2/xv-model-001/archive.json --extract-to .evidence/NEW-model-restore
+python tools/v2/restore_xv_fits.py .evidence/NEW-model-restore/.evidence/xv-model-001
+python tools/v2/evidence_archive.py verify --archive .evidence/xv-analysis-001.tar.gz --manifest artifacts/v2/xv-model-001/analysis_archive.json --extract-to .evidence/NEW-analysis-restore
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python tools/v2/analyze_xv.py --reproduce --input .evidence/NEW-model-restore/.evidence/xv-model-001 --artifact .evidence/NEW-reproduced-tables
+```
+
+The `--reproduce` wrapper verifies every original checkpoint hash/size before granting a fresh 45-minute analysis-only budget, refuses an existing output destination, and creates the new one. This fixes future restore usability; the forecast models, statistical calculations, source hashes and original reported outputs are unchanged. It never refits, downloads data or opens a new sample. Compare scientific JSONs byte for byte; `tables.json` legitimately differs in runtime and wrapper source hash. The original analysis snapshot and all row-level losses/masks are in the separate analysis archive. Derived-data attribution follows the data-stage notice; full bundles remain local.

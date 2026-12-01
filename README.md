@@ -14,14 +14,37 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **66/126 master tasks are validated.** No candidate is promoted.
 
-**Current stage: [XV exploratory volatility research](docs/v2/XV_WORK_PACKAGE.md).**
-The user authorized native-price history expansion, a causal variance-forecast
-implementation and actual exploratory comparisons. XC clarification is complete;
-its financial-accounting limits remain, but do not block declared retrospective
-price-only forecasting. No profitability or confirmation claim. Schedules stay cancelled.
-[XV data acquisition](docs/v2/XV_DATA_COVERAGE.md) is complete: 229,739 hourly bars
-across 13 native contracts for $0. The fixed forecast suite has completed 4,730 fits;
-paired statistical reporting and the final exploratory decision are being finalized.
+**Current stage: [XV exploratory pilot completed](docs/v2/XV_VOLATILITY_RESULTS.md).**
+The free native-price study used **229,739 hourly bars across 13 contracts**.
+On 383 matched genuinely young-contract observations, V4 reduced normalized QLIKE
+by **22.50% versus local HAR**, but its **0.46% increment over simpler V3 pooling
+was inconclusive**. The 28-day uncertainty sensitivity also weakens the local-HAR
+comparison. Prefer simple pooling as the research baseline; retain local HAR for
+mature crypto. This is a variance-forecast result, not profitability or confirmation.
+
+- [x] XV0: freeze the exploratory scope/settings and preserve prior evidence.
+- [x] XV1: acquire and verify native hourly histories; 152 requests, $0.
+- [x] XV2: implement causal models and inference; 179 offline tests pass.
+- [x] XV3: complete 4,730 fits and all four history-cap diagnostics.
+- [x] XV4: publish all comparisons, uncertainty, exclusions and the decision.
+- [ ] Independent confirmation: design-only draft deferred on precision/feasibility.
+- [ ] Specialist/MoE expansion and financial efficacy: not promoted by this pilot.
+
+```mermaid
+flowchart LR
+ H[13 native price histories] --> T[Past-only monthly risk forecasts]
+ T --> E[Matched exploratory comparisons]
+ E --> P[Simple pooling: promising for young contracts]
+ E --> L[Local HAR: strong mature-crypto baseline]
+ E --> D[Extra specialist slopes: inconclusive]
+ P --> G[Independent design gate remains closed]
+```
+
+[Coverage and source rights](docs/v2/XV_DATA_COVERAGE.md) ·
+[Implementation and restore procedure](docs/v2/XV_ENGINEERING.md) ·
+[Completed XV checklist](docs/v2/XV_WORK_PACKAGE.md).
+**66/126 canonical tasks remain validated. Schedules stay cancelled.** XV stops here;
+there is no automatic new data purchase, confirmation run or model search.
 
 The earlier [XA audit/design package](docs/v2/CROSS_ASSET_CHECKPOINT.md) is complete:
 24 verified current identifiers, three absent aliases; [architecture](docs/v2/CROSS_ASSET_ARCHITECTURE.md),

@@ -1,0 +1,390 @@
+{
+  "legacy": {
+    "rows": 4560,
+    "dates": 1520,
+    "assets": 3,
+    "losses": [
+      {
+        "model": "V0last",
+        "rows": 4560,
+        "dates": 1520,
+        "assets": 3,
+        "positive_rows": 4560,
+        "mean_L": -5.413232820935939,
+        "mean_Q": 0.7484284820968068,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V0ewma",
+        "rows": 4560,
+        "dates": 1520,
+        "assets": 3,
+        "positive_rows": 4560,
+        "mean_L": -5.695456977800053,
+        "mean_Q": 0.4662043252326912,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V1",
+        "rows": 4560,
+        "dates": 1520,
+        "assets": 3,
+        "positive_rows": 4560,
+        "mean_L": -5.767707285644891,
+        "mean_Q": 0.3939540173878525,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V2",
+        "rows": 4560,
+        "dates": 1520,
+        "assets": 3,
+        "positive_rows": 4560,
+        "mean_L": -5.764200694207605,
+        "mean_Q": 0.39746060882513917,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V3",
+        "rows": 4560,
+        "dates": 1520,
+        "assets": 3,
+        "positive_rows": 4560,
+        "mean_L": -5.76629682223158,
+        "mean_Q": 0.39536448080116465,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V4",
+        "rows": 4560,
+        "dates": 1520,
+        "assets": 3,
+        "positive_rows": 4560,
+        "mean_L": -5.766966330477134,
+        "mean_Q": 0.3946949725556104,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V5",
+        "rows": 4560,
+        "dates": 1520,
+        "assets": 3,
+        "positive_rows": 4560,
+        "mean_L": -5.764162120910334,
+        "mean_Q": 0.3974991821224098,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V6cross",
+        "rows": 4560,
+        "dates": 1520,
+        "assets": 3,
+        "positive_rows": 4560,
+        "mean_L": -5.7663719788842265,
+        "mean_Q": 0.3952893241485182,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V6own",
+        "rows": 4560,
+        "dates": 1520,
+        "assets": 3,
+        "positive_rows": 4560,
+        "mean_L": -5.761849041886073,
+        "mean_Q": 0.3998122611466716,
+        "prediction_clips": 0
+      }
+    ]
+  },
+  "core": {
+    "rows": 1008,
+    "dates": 304,
+    "assets": 5,
+    "losses": [
+      {
+        "model": "V0last",
+        "rows": 1008,
+        "dates": 304,
+        "assets": 5,
+        "positive_rows": 1008,
+        "mean_L": -4.80237273493739,
+        "mean_Q": 2.7730153977240968,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V0ewma",
+        "rows": 1008,
+        "dates": 304,
+        "assets": 5,
+        "positive_rows": 1008,
+        "mean_L": -6.9820712443968445,
+        "mean_Q": 0.5933168882646422,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V1",
+        "rows": 1008,
+        "dates": 304,
+        "assets": 5,
+        "positive_rows": 1008,
+        "mean_L": -7.02273608103755,
+        "mean_Q": 0.5526520516239362,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V2",
+        "rows": 1008,
+        "dates": 304,
+        "assets": 5,
+        "positive_rows": 1008,
+        "mean_L": -7.058300167786082,
+        "mean_Q": 0.5170879648754059,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V3",
+        "rows": 1008,
+        "dates": 304,
+        "assets": 5,
+        "positive_rows": 1008,
+        "mean_L": -7.060265903885028,
+        "mean_Q": 0.5151222287764582,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V4",
+        "rows": 1008,
+        "dates": 304,
+        "assets": 5,
+        "positive_rows": 1008,
+        "mean_L": -7.061027288759527,
+        "mean_Q": 0.5143608439019595,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V5",
+        "rows": 1008,
+        "dates": 304,
+        "assets": 5,
+        "positive_rows": 1008,
+        "mean_L": -7.056677603809406,
+        "mean_Q": 0.5187105288520811,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V6cross",
+        "rows": 1008,
+        "dates": 304,
+        "assets": 5,
+        "positive_rows": 1008,
+        "mean_L": -7.058421637890206,
+        "mean_Q": 0.516966494771281,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V6own",
+        "rows": 1008,
+        "dates": 304,
+        "assets": 5,
+        "positive_rows": 1008,
+        "mean_L": -7.073196900934149,
+        "mean_Q": 0.5021912317273367,
+        "prediction_clips": 0
+      }
+    ]
+  },
+  "extension": {
+    "rows": 829,
+    "dates": 214,
+    "assets": 6,
+    "losses": [
+      {
+        "model": "V0last",
+        "rows": 829,
+        "dates": 214,
+        "assets": 6,
+        "positive_rows": 829,
+        "mean_L": -4.5959601240340655,
+        "mean_Q": 2.8948272990230204,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V0ewma",
+        "rows": 829,
+        "dates": 214,
+        "assets": 6,
+        "positive_rows": 829,
+        "mean_L": -6.784957793693611,
+        "mean_Q": 0.7058296293634744,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V1",
+        "rows": 829,
+        "dates": 214,
+        "assets": 6,
+        "positive_rows": 829,
+        "mean_L": -6.566606765609899,
+        "mean_Q": 0.9241806574471865,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V2",
+        "rows": 829,
+        "dates": 214,
+        "assets": 6,
+        "positive_rows": 829,
+        "mean_L": -6.824797249414219,
+        "mean_Q": 0.6659901736428662,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V3",
+        "rows": 829,
+        "dates": 214,
+        "assets": 6,
+        "positive_rows": 829,
+        "mean_L": -6.825287104726294,
+        "mean_Q": 0.6655003183307922,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V4",
+        "rows": 829,
+        "dates": 214,
+        "assets": 6,
+        "positive_rows": 829,
+        "mean_L": -6.825432479861602,
+        "mean_Q": 0.665354943195484,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V5",
+        "rows": 829,
+        "dates": 214,
+        "assets": 6,
+        "positive_rows": 829,
+        "mean_L": -6.8270947246910145,
+        "mean_Q": 0.6636926983660705,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V6cross",
+        "rows": 829,
+        "dates": 214,
+        "assets": 6,
+        "positive_rows": 829,
+        "mean_L": -6.830895349319468,
+        "mean_Q": 0.6598920737376176,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V6own",
+        "rows": 829,
+        "dates": 214,
+        "assets": 6,
+        "positive_rows": 829,
+        "mean_L": -6.849108698293005,
+        "mean_Q": 0.6416787247640806,
+        "prediction_clips": 0
+      }
+    ]
+  },
+  "real_60_120": {
+    "rows": 383,
+    "dates": 123,
+    "assets": 10,
+    "losses": [
+      {
+        "model": "V0last",
+        "rows": 383,
+        "dates": 123,
+        "assets": 10,
+        "positive_rows": 383,
+        "mean_L": -2.4512132062896255,
+        "mean_Q": 5.059341918929858,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V0ewma",
+        "rows": 383,
+        "dates": 123,
+        "assets": 10,
+        "positive_rows": 383,
+        "mean_L": -6.74855706494379,
+        "mean_Q": 0.761998060275693,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V1",
+        "rows": 383,
+        "dates": 123,
+        "assets": 10,
+        "positive_rows": 383,
+        "mean_L": -6.638137644881158,
+        "mean_Q": 0.8724174803383247,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V2",
+        "rows": 383,
+        "dates": 123,
+        "assets": 10,
+        "positive_rows": 383,
+        "mean_L": -6.829283889986029,
+        "mean_Q": 0.6812712352334531,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V3",
+        "rows": 383,
+        "dates": 123,
+        "assets": 10,
+        "positive_rows": 383,
+        "mean_L": -6.831305842702178,
+        "mean_Q": 0.6792492825173033,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V4",
+        "rows": 383,
+        "dates": 123,
+        "assets": 10,
+        "positive_rows": 383,
+        "mean_L": -6.834423807005397,
+        "mean_Q": 0.6761313182140835,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V5",
+        "rows": 383,
+        "dates": 123,
+        "assets": 10,
+        "positive_rows": 383,
+        "mean_L": -6.829705299834287,
+        "mean_Q": 0.6808498253851953,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V6cross",
+        "rows": 383,
+        "dates": 123,
+        "assets": 10,
+        "positive_rows": 383,
+        "mean_L": -6.83278574003605,
+        "mean_Q": 0.6777693851834327,
+        "prediction_clips": 0
+      },
+      {
+        "model": "V6own",
+        "rows": 383,
+        "dates": 123,
+        "assets": 10,
+        "positive_rows": 383,
+        "mean_L": -6.848512790159587,
+        "mean_Q": 0.6620423350598941,
+        "prediction_clips": 0
+      }
+    ]
+  }
+}
