@@ -75,12 +75,14 @@
         "docs/v2/PROGRESS.md#d05",
         "docs/v2/FULL_SETTLEMENT_READINESS.md",
         "docs/v2/M8_INTEGRATED_EVALUATION.md",
-        "docs/v2/FREE_READINESS_CHECKPOINT.md"
+        "docs/v2/FREE_READINESS_CHECKPOINT.md",
+        "docs/v2/EXECUTION_FIDELITY_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [initial data matrix](GATES.md#data-readiness). Initial readiness matrix recorded; usable rows, mature/effective counts, lineage/license and per-source manifests remain incomplete.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Current branch per-asset usable lineage and contrast-specific dependence diagnostics audited; earlier pilot lineage remains incomplete and unavailable clocks/rights unresolved. Estimates are not exact independent counts.",
+      "next_decision": "Complete missing wider-source readiness/clock/rights evidence; do not treat hourly observations as independent samples.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false
+      "validated": false,
+      "ef_evidence": "The EF source audit adds complete matched 2025 native crypto trade/mark/funding lineage and modeled-versus-observed clocks. Wider source readiness and earlier pilot lineage remain incomplete."
     },
     {
       "task": "D06",
@@ -379,13 +381,15 @@
       "stage": "C2",
       "evidence": [
         "docs/v2/PROGRESS.md#p70",
-        "docs/v2/FULL_SETTLEMENT_READINESS.md"
+        "docs/v2/FULL_SETTLEMENT_READINESS.md",
+        "docs/v2/EXECUTION_FIDELITY_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [Joint replay validation](M7_PORTFOLIO_VALIDATION.md), Stage 9 / PR #7; 21 repeated trials and restored shared-account checkpoints, 81 tests, complete target/risk/cost logs and funding bridges. Conservative 1\u00d7 cross scope; no efficacy or venue liquidation claim. Non-USDT conversion/dynamic universe remain unsupported.\n  - **Next:** Preserve joint invariants; separately freeze longer risk-matched/generalization studies and complete eligible data/systems work.",
-      "next_decision": "Native USDT N-asset keys/ledger exist; actual scope-specific marks/oracles/reference types and other collateral/venue semantics remain unverified.",
+      "next_decision": "Establish the remaining dated metadata/universe/conversion and venue semantics before full canonical acceptance.",
       "owner": "Codex within C0-C7; future operations unassigned",
       "validated": false,
-      "sf2_evidence": "docs/v2/FREE_SETTLEMENT_CLARIFICATION.md; no canonical acceptance change"
+      "sf2_evidence": "docs/v2/FREE_SETTLEMENT_CLARIFICATION.md; no canonical acceptance change",
+      "ef_evidence": "The frozen BTC/ETH/SOL native mark-valued, actual-reference-funding replay now passes asset-specific accounting and full source reproduction. Dynamic point-in-time universes, currency conversion, other venue/oracle semantics and historical execution rules remain incomplete."
     },
     {
       "task": "P76",
@@ -576,12 +580,14 @@
       "stage": "C4",
       "evidence": [
         "docs/v2/PROGRESS.md#p86",
-        "docs/v2/M8_INTEGRATED_EVALUATION.md"
+        "docs/v2/M8_INTEGRATED_EVALUATION.md",
+        "docs/v2/EXECUTION_FIDELITY_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Timing/corruption/pending/restart/high-variance/double-cost fixtures pass; real regime drift, liquidity stress and cost/risk-matched net utility remain unvalidated.",
+      "next_decision": "Audit dated execution rules and eligible free liquidity evidence before freezing any new fill-stress run; no model retuning or automatic acquisition.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false
+      "validated": false,
+      "ef_evidence": "All frozen base/double-cost and mark-versus-trade cases are retained, with independent cash accounting and exact archive reproduction. Real liquidity/impact, drift and broader failure/regime stress remain unvalidated."
     },
     {
       "task": "P87",

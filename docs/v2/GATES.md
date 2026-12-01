@@ -1,5 +1,7 @@
 # V2.2 acceptance gates and research decisions
 
+**Current EF3 completed checkpoint:** [Frozen 2025 mark-valued results](EXECUTION_FIDELITY_RESULTS.md): 13 cases,178,698 reconciled states, exact source-driven reproduction of all results from a 579-file restore,283 tests/$0. EF0–EF3 complete; D05/P70/P86 gain partial evidence. Canonical74/126 remains unchanged; schedules/loggers/live trading disabled. Earlier dated checkpoints below are historical.
+
 **EF2 engineering checkpoint:** [Additive mark accounting and offline replay](EXECUTION_FIDELITY_ENGINEERING.md),283 tests, no model changes. EF3 actual comparisons next; canonical 74/126 unchanged.
 
 **EF1 source checkpoint:** [Crypto mark-history audit](EXECUTION_FIDELITY_DATA.md),275 tests,28,512 hourly marks, no required gaps.78requests/$0 closed;74/126 unchanged.

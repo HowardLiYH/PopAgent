@@ -14,7 +14,36 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **74/126 master tasks are validated.** No candidate is promoted.
 
-**Current stage: [EF0–EF3 crypto execution-fidelity upgrade](docs/v2/EXECUTION_FIDELITY_PLAN.md).** EF2 additive mark-valued accounting and replay verification pass: **283 offline tests**. The free history audit is complete (28,512 hourly marks, no required gaps); all 13 frozen 2025 cases are ready for EF3 execution. Models remain fixed; schedules/loggers/live trading disabled. Canonical 74/126 unchanged.
+**Current stage: [EF0–EF3 crypto execution-fidelity upgrade completed](docs/v2/EXECUTION_FIDELITY_RESULTS.md).** All 13 frozen 2025 BTC/ETH/SOL cases ran and reproduced exactly from restored source evidence. **283 offline tests pass; $0 spent; no model refits.** Native marks now value inventory and size orders; native trades supply fills; actual event references supply funding. The master remains **74/126 validated, 52 unchecked**. Schedules/loggers/live trading remain disabled.
+
+- [x] EF0: freeze models, original outputs, full comparison family and source/budget scope.
+- [x] EF1: audit free mark history (28,512 rows; complete required hourly coverage).
+- [x] EF2: validate separate mark/trade/funding accounting and causal replay.
+- [x] EF3: run all cases, reconcile 178,698 states, restore and reproduce all results.
+
+| Frozen directional policy | Base-cost return | Double-cost return |
+|---|---:|---:|
+| P2 / EWMA sizing | +3.9762% | +2.9327% |
+| P2 / HAR sizing | +4.2116% | +2.7087% |
+
+R2 repeats HAR on mature crypto. Cash returns zero; all long-only cases lose money. For P2/HAR at base cost, BTC contributes +275.95 USDT, ETH +532.27 and SOL −387.07; the portfolio gain is not a gain in every asset. The largest final-equity change from the original trade-valued benchmark is only **$0.19 per $10,000**. [All 13 cases, cost components and equity charts](artifacts/v2/ef3-replay-001/RESULTS.md) · [Archive reproduction](docs/v2/EXECUTION_FIDELITY_REPRODUCE.md).
+
+This supports the result's stability to hourly mark valuation, not robust alpha or exact venue execution. Historical fees/filters, depth/liquidity and intrahour liquidation remain unvalidated. The next useful free step is a dated execution-rule/liquidity evidence audit under a new frozen scope; no new acquisition or operation starts automatically.
+
+```mermaid
+flowchart LR
+ W[Frozen 2025 model weights] --> A[Mark-based sizing and risk admission]
+ M[Native hourly mark history] --> A
+ A --> O[Research orders]
+ T[Later native trade open] --> O
+ O --> L[Quantity and fee ledger]
+ F[Actual event-specific funding reference] --> L
+ M --> L
+ L --> C[Independent cashbook]
+ L --> R[Complete traces and exact source reproduction]
+ OLD[Original simulated fills] --> V[Fixed-fill mark valuation control]
+ M --> V
+```
 
 **Previous completed stage: [SF1–SF3 free follow-up completed](docs/v2/FREE_READINESS_CHECKPOINT.md).**
 **271 V2 tests pass; $0 spent.** Historical options metadata remains incomplete; refreshed funding archives retain four gaps and published settlement rules disagree. Exact TradFi backtesting remains blocked. Cached readiness now includes usable counts and dependence diagnostics; [research manuscript draft](docs/v2/RESEARCH_MANUSCRIPT_DRAFT.md) preparation (P94) is complete. No scientific or trading promotion.

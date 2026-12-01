@@ -1,0 +1,406 @@
+{
+  "cases": 13,
+  "independently_reconciled_states": 178698,
+  "simulated_fills": 12946,
+  "same_weight_tapes": 13,
+  "cash_return_pct": 0.0,
+  "max_external_error": "1.0E-34",
+  "all_fills_strictly_after_decision": true,
+  "all_components_reconciled": true,
+  "R1_R2_duplicate_controls": "identical journals and weights in each policy/cost pair",
+  "max_abs_terminal_change_usdt": 0.19342550437613681,
+  "max_abs_terminal_return_change_percentage_points": 0.0019342550437562167,
+  "max_fixed_fill_hourly_valuation_difference_usdt": 14.70173679021961,
+  "per_asset": [
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P0-cash-c1",
+      "symbol": "BTCUSDT",
+      "fills": 0,
+      "net_pnl": "0E-16",
+      "fees": "0",
+      "slippage": "0",
+      "funding": "0E-16",
+      "final_quantity": "0"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P0-cash-c1",
+      "symbol": "ETHUSDT",
+      "fills": 0,
+      "net_pnl": "0E-16",
+      "fees": "0",
+      "slippage": "0",
+      "funding": "0E-16",
+      "final_quantity": "0"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P0-cash-c1",
+      "symbol": "SOLUSDT",
+      "fills": 0,
+      "net_pnl": "0E-16",
+      "fees": "0",
+      "slippage": "0",
+      "funding": "0E-16",
+      "final_quantity": "0"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R0-c1",
+      "symbol": "BTCUSDT",
+      "fills": 359,
+      "net_pnl": "-91.6131023616243354078500",
+      "fees": "4.183887670109135000",
+      "slippage": "0.83676847323000",
+      "funding": "-51.5149821182852004078500",
+      "final_quantity": "0.009942"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R0-c1",
+      "symbol": "ETHUSDT",
+      "fills": 350,
+      "net_pnl": "53.9144432649094851836202",
+      "fees": "3.197191057754912000",
+      "slippage": "0.63943278621600",
+      "funding": "-28.4101194085909628163798",
+      "final_quantity": "0.211648"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R0-c1",
+      "symbol": "SOLUSDT",
+      "fills": 352,
+      "net_pnl": "-24.1213879984191887333824",
+      "fees": "2.993477227213069500",
+      "slippage": "0.59868969307900",
+      "funding": "-3.4871340234134492333824",
+      "final_quantity": "4.480539"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R0-c2",
+      "symbol": "BTCUSDT",
+      "fills": 360,
+      "net_pnl": "-96.4926436514912989366732",
+      "fees": "8.365719888367920000",
+      "slippage": "1.67310778064000",
+      "funding": "-51.4783953824833789366732",
+      "final_quantity": "0.009930"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R0-c2",
+      "symbol": "ETHUSDT",
+      "fills": 350,
+      "net_pnl": "50.0285835290245782508811",
+      "fees": "6.390341995116134000",
+      "slippage": "1.27804672564600",
+      "funding": "-28.3909588389464477491189",
+      "final_quantity": "0.211388"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R0-c2",
+      "symbol": "SOLUSDT",
+      "fills": 352,
+      "net_pnl": "-27.6065402141861475784977",
+      "fees": "5.983266296492302000",
+      "slippage": "1.19663028134200",
+      "funding": "-3.4849370213411255784977",
+      "final_quantity": "4.475024"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R1-c1",
+      "symbol": "BTCUSDT",
+      "fills": 363,
+      "net_pnl": "-130.1748570356334531315339",
+      "fees": "22.100544651739745000",
+      "slippage": "4.42009862409000",
+      "funding": "-48.2840144598037081315339",
+      "final_quantity": "0.011132"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R1-c1",
+      "symbol": "ETHUSDT",
+      "fills": 362,
+      "net_pnl": "22.4076543380491673730901",
+      "fees": "13.932125219912636000",
+      "slippage": "2.78641758729600",
+      "funding": "-28.1404567142832366269099",
+      "final_quantity": "0.273672"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R1-c1",
+      "symbol": "SOLUSDT",
+      "fills": 360,
+      "net_pnl": "-99.2912524131074730338312",
+      "fees": "13.760555216471278000",
+      "slippage": "2.75210288788800",
+      "funding": "-4.1622390385003850338312",
+      "final_quantity": "5.915177"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R1-c2",
+      "symbol": "BTCUSDT",
+      "fills": 362,
+      "net_pnl": "-155.8027627736609744815671",
+      "fees": "44.069672981357100000",
+      "slippage": "8.81389362610000",
+      "funding": "-48.1383584662038744815671",
+      "final_quantity": "0.011066"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R1-c2",
+      "symbol": "ETHUSDT",
+      "fills": 362,
+      "net_pnl": "5.6611778784081797828128",
+      "fees": "27.781441680196338000",
+      "slippage": "5.55625869365000",
+      "funding": "-28.0615597874610522171872",
+      "final_quantity": "0.272051"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R1-c2",
+      "symbol": "SOLUSDT",
+      "fills": 360,
+      "net_pnl": "-115.1732356745547063126937",
+      "fees": "27.440320308421186000",
+      "slippage": "5.48803163537400",
+      "funding": "-4.1484137081648403126937",
+      "final_quantity": "5.880156"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R2-c1",
+      "symbol": "BTCUSDT",
+      "fills": 363,
+      "net_pnl": "-130.1748570356334531315339",
+      "fees": "22.100544651739745000",
+      "slippage": "4.42009862409000",
+      "funding": "-48.2840144598037081315339",
+      "final_quantity": "0.011132"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R2-c1",
+      "symbol": "ETHUSDT",
+      "fills": 362,
+      "net_pnl": "22.4076543380491673730901",
+      "fees": "13.932125219912636000",
+      "slippage": "2.78641758729600",
+      "funding": "-28.1404567142832366269099",
+      "final_quantity": "0.273672"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R2-c1",
+      "symbol": "SOLUSDT",
+      "fills": 360,
+      "net_pnl": "-99.2912524131074730338312",
+      "fees": "13.760555216471278000",
+      "slippage": "2.75210288788800",
+      "funding": "-4.1622390385003850338312",
+      "final_quantity": "5.915177"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R2-c2",
+      "symbol": "BTCUSDT",
+      "fills": 362,
+      "net_pnl": "-155.8027627736609744815671",
+      "fees": "44.069672981357100000",
+      "slippage": "8.81389362610000",
+      "funding": "-48.1383584662038744815671",
+      "final_quantity": "0.011066"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R2-c2",
+      "symbol": "ETHUSDT",
+      "fills": 362,
+      "net_pnl": "5.6611778784081797828128",
+      "fees": "27.781441680196338000",
+      "slippage": "5.55625869365000",
+      "funding": "-28.0615597874610522171872",
+      "final_quantity": "0.272051"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R2-c2",
+      "symbol": "SOLUSDT",
+      "fills": 360,
+      "net_pnl": "-115.1732356745547063126937",
+      "fees": "27.440320308421186000",
+      "slippage": "5.48803163537400",
+      "funding": "-4.1484137081648403126937",
+      "final_quantity": "5.880156"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R0-c1",
+      "symbol": "BTCUSDT",
+      "fills": 354,
+      "net_pnl": "343.2351870501907194122665",
+      "fees": "36.174354723636075000",
+      "slippage": "7.23488410963000",
+      "funding": "-19.7708322165432055877335",
+      "final_quantity": "-0.010388"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R0-c1",
+      "symbol": "ETHUSDT",
+      "fills": 353,
+      "net_pnl": "671.2958541171644083705922",
+      "fees": "19.351565180895674500",
+      "slippage": "3.87032665605900",
+      "funding": "-10.5976482367535371294078",
+      "final_quantity": "-0.221134"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R0-c1",
+      "symbol": "SOLUSDT",
+      "fills": 357,
+      "net_pnl": "-616.9149528187347480150755",
+      "fees": "27.847594941970508500",
+      "slippage": "5.56951899581100",
+      "funding": "-1.0265831027940395150755",
+      "final_quantity": "-4.681360"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R0-c2",
+      "symbol": "BTCUSDT",
+      "fills": 355,
+      "net_pnl": "298.2709190451806099257586",
+      "fees": "71.931991186247360000",
+      "slippage": "14.38645044480000",
+      "funding": "-19.7232536237720300742414",
+      "final_quantity": "-0.010283"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R0-c2",
+      "symbol": "ETHUSDT",
+      "fills": 353,
+      "net_pnl": "643.6390803081751810587891",
+      "fees": "38.548004943944426000",
+      "slippage": "7.70965501835800",
+      "funding": "-10.5613750273183429412109",
+      "final_quantity": "-0.218915"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R0-c2",
+      "symbol": "SOLUSDT",
+      "fills": 357,
+      "net_pnl": "-648.6427894918913678423878",
+      "fees": "55.442817305872732000",
+      "slippage": "11.08856331238000",
+      "funding": "-1.0308365878826858423878",
+      "final_quantity": "-4.634385"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R1-c1",
+      "symbol": "BTCUSDT",
+      "fills": 363,
+      "net_pnl": "275.9541355282549696233764",
+      "fees": "51.336679004969710000",
+      "slippage": "10.26734970658000",
+      "funding": "-16.7694691601953203766236",
+      "final_quantity": "-0.011828"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R1-c1",
+      "symbol": "ETHUSDT",
+      "fills": 364,
+      "net_pnl": "532.2712171702929946061558",
+      "fees": "30.005280854389408500",
+      "slippage": "6.00107058890900",
+      "funding": "-9.7535604814615768938442",
+      "final_quantity": "-0.290786"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R1-c1",
+      "symbol": "SOLUSDT",
+      "fills": 362,
+      "net_pnl": "-387.0686214791432266081346",
+      "fees": "39.259251446440780000",
+      "slippage": "7.85185474392400",
+      "funding": "-2.4125966284510866081346",
+      "final_quantity": "-6.285088"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R1-c2",
+      "symbol": "BTCUSDT",
+      "fills": 363,
+      "net_pnl": "212.4990611742781811629666",
+      "fees": "101.861422592219440000",
+      "slippage": "20.37233943000000",
+      "funding": "-16.7185182035023788370334",
+      "final_quantity": "-0.011658"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R1-c2",
+      "symbol": "ETHUSDT",
+      "fills": 364,
+      "net_pnl": "491.2802873797511008990250",
+      "fees": "59.622631426293252000",
+      "slippage": "11.92458323978800",
+      "funding": "-9.6981492389056471009750",
+      "final_quantity": "-0.286600"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R1-c2",
+      "symbol": "SOLUSDT",
+      "fills": 362,
+      "net_pnl": "-432.9134373699324921559059",
+      "fees": "77.991097714026492000",
+      "slippage": "15.59823693574800",
+      "funding": "-2.4099714054940701559059",
+      "final_quantity": "-6.194619"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R2-c1",
+      "symbol": "BTCUSDT",
+      "fills": 363,
+      "net_pnl": "275.9541355282549696233764",
+      "fees": "51.336679004969710000",
+      "slippage": "10.26734970658000",
+      "funding": "-16.7694691601953203766236",
+      "final_quantity": "-0.011828"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R2-c1",
+      "symbol": "ETHUSDT",
+      "fills": 364,
+      "net_pnl": "532.2712171702929946061558",
+      "fees": "30.005280854389408500",
+      "slippage": "6.00107058890900",
+      "funding": "-9.7535604814615768938442",
+      "final_quantity": "-0.290786"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R2-c1",
+      "symbol": "SOLUSDT",
+      "fills": 362,
+      "net_pnl": "-387.0686214791432266081346",
+      "fees": "39.259251446440780000",
+      "slippage": "7.85185474392400",
+      "funding": "-2.4125966284510866081346",
+      "final_quantity": "-6.285088"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R2-c2",
+      "symbol": "BTCUSDT",
+      "fills": 363,
+      "net_pnl": "212.4990611742781811629666",
+      "fees": "101.861422592219440000",
+      "slippage": "20.37233943000000",
+      "funding": "-16.7185182035023788370334",
+      "final_quantity": "-0.011658"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R2-c2",
+      "symbol": "ETHUSDT",
+      "fills": 364,
+      "net_pnl": "491.2802873797511008990250",
+      "fees": "59.622631426293252000",
+      "slippage": "11.92458323978800",
+      "funding": "-9.6981492389056471009750",
+      "final_quantity": "-0.286600"
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R2-c2",
+      "symbol": "SOLUSDT",
+      "fills": 362,
+      "net_pnl": "-432.9134373699324921559059",
+      "fees": "77.991097714026492000",
+      "slippage": "15.59823693574800",
+      "funding": "-2.4099714054940701559059",
+      "final_quantity": "-6.194619"
+    }
+  ]
+}

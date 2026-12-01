@@ -1,5 +1,7 @@
 # V2.2 task progress
 
+**Current EF3 completed checkpoint:** [Frozen 2025 mark-valued results](EXECUTION_FIDELITY_RESULTS.md): 13 cases,178,698 reconciled states, exact source-driven reproduction of all results from a 579-file restore,283 tests/$0. EF0–EF3 complete; D05/P70/P86 gain partial evidence. Canonical74/126 remains unchanged; schedules/loggers/live trading disabled. Earlier dated checkpoints below are historical.
+
 **EF2 engineering checkpoint:** [Additive mark accounting and offline replay](EXECUTION_FIDELITY_ENGINEERING.md),283 tests, no model changes. EF3 actual comparisons next; canonical 74/126 unchanged.
 
 **EF1 source checkpoint:** [Crypto mark-history audit](EXECUTION_FIDELITY_DATA.md),275 tests,28,512 hourly marks, no required gaps.78requests/$0 closed;74/126 unchanged.
@@ -404,8 +406,8 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Next:** Actual crypto sample obtained; complete historical release metadata and eligible US/cross-market sample permissions still missing; no provider contact authorized.
 
 - [ ] <a id="d05"></a> **D05** — `IN_PROGRESS` — Maintain dataset-specific readiness matrix: raw rows, usable rows after warmup/masks, common window, mature labels, effective sample count, units, gaps, source version, observed/estimated timestamps, license and cost.
-  - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). [SF3 readiness audit](FREE_READINESS_CHECKPOINT.md) supplies current per-asset usable lineage and contrast-specific dependence estimates; earlier pilot lineage and unavailable-source clocks/rights remain incomplete. No exact IID count is asserted.
-  - **Next:** [SF3 readiness audit](FREE_READINESS_CHECKPOINT.md) supplies current per-asset usable lineage and contrast-specific dependence estimates; earlier pilot lineage and unavailable-source clocks/rights remain incomplete. No exact IID count is asserted.
+  - **Evidence / decision:** [EF3 scoped evidence](EXECUTION_FIDELITY_RESULTS.md). The EF source audit adds complete matched 2025 native crypto trade/mark/funding lineage and modeled-versus-observed clocks. Wider source readiness and earlier pilot lineage remain incomplete.
+  - **Next:** Complete missing wider-source readiness/clock/rights evidence; do not treat hourly observations as independent samples.
 
 - [ ] <a id="d06"></a> **D06** — `IN_PROGRESS` — Measure bytes/day, peak event rate and host uptime on actual collector; plan capped retention, checksum-verified archival, recovery and capacity review (§17).
   - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Local archive/restore measured; actual collector bytes/day, peak rates and uptime need an authorized observation window without modifying it.
@@ -508,8 +510,8 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 **Dependency:** G1 plus stable M2 interfaces; begins independently of M4–M6. **Owner:** Codex; integrated into main (historical delivery: PR #7).
 
 - [ ] <a id="p70"></a> **P70** — `IN_PROGRESS` — Generalize instrument keys, metadata, mark/oracle/funding streams, signed quantity and state accounting to ETH/SOL.
-  - **Evidence / decision:** [C0–C7 evidence](FULL_SETTLEMENT_READINESS.md). Native USDT N-asset keys/ledger exist; actual scope-specific marks/oracles/reference types and other collateral/venue semantics remain unverified.
-  - **Next:** Native USDT N-asset keys/ledger exist; actual scope-specific marks/oracles/reference types and other collateral/venue semantics remain unverified.
+  - **Evidence / decision:** [EF3 scoped evidence](EXECUTION_FIDELITY_RESULTS.md). The frozen BTC/ETH/SOL native mark-valued, actual-reference-funding replay now passes asset-specific accounting and full source reproduction. Dynamic point-in-time universes, currency conversion, other venue/oracle semantics and historical execution rules remain incomplete.
+  - **Next:** Establish the remaining dated metadata/universe/conversion and venue semantics before full canonical acceptance.
 
 - [x] <a id="p71"></a> **P71** — `VALIDATED` — Build joint return scenarios/shrinkage covariance with past-only estimation, PSD tests and missing asset handling.
   - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
@@ -596,8 +598,8 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Next:** Engineering missing-domain ablations pass; scientific R11/causal contribution study deferred without a new eligible useful signal.
 
 - [ ] <a id="p86"></a> **P86** — `IN_PROGRESS` — Stress robustness under gaps, delayed US feeds, high volatility, low liquidity, fee/funding changes, corrupted features, model drift, rare regimes, solver failure and missing experts.
-  - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). Timing/corruption/pending/restart/high-variance/double-cost fixtures pass; real regime drift, liquidity stress and cost/risk-matched net utility remain unvalidated.
-  - **Next:** Timing/corruption/pending/restart/high-variance/double-cost fixtures pass; real regime drift, liquidity stress and cost/risk-matched net utility remain unvalidated.
+  - **Evidence / decision:** [EF3 scoped evidence](EXECUTION_FIDELITY_RESULTS.md). All frozen base/double-cost and mark-versus-trade cases are retained, with independent cash accounting and exact archive reproduction. Real liquidity/impact, drift and broader failure/regime stress remain unvalidated.
+  - **Next:** Audit dated execution rules and eligible free liquidity evidence before freezing any new fill-stress run; no model retuning or automatic acquisition.
 
 - [ ] <a id="p87"></a> **P87** — `IN_PROGRESS` — Freeze final candidate, configs, data versions, registry, model/search budget and acceptance rules before untouched historical test.
   - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). Engineering candidate/config/data/registry frozen; confirmatory meaningful effect, powered sample and human opening approval absent; reservations locked.
