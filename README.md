@@ -14,7 +14,7 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **66/126 master tasks are validated.** No candidate is promoted.
 
-**Current stage: [XP-R integration in progress](docs/v2/XPR_WORK_PACKAGE.md).**
+**Current stage: [XP-R bounded offline integration complete](docs/v2/XPR_CHECKPOINT.md).**
 XV completed 229,739 hourly bars, 13 contracts and 4,730 fits. Simple pooling is an
 exploratory young-contract lead; local HAR is the mature-crypto reference. The tested
 V4 incremental specialist is closed for this cycle; no model earned promotion.
@@ -25,7 +25,7 @@ V4 incremental specialist is closed for this cycle; no model earned promotion.
 - [x] XP3/XP4: historical fixed-policy replay and exact/proxy funding audit.
 - [x] XP5: one fixed weekend signal diagnostic.
 - [x] XP6: disabled prospective logger, synthetic tests only.
-- [ ] XP7: planning sensitivity, evidence and final bounded checkpoint.
+- [x] XP7: planning sensitivity, restored evidence and final bounded checkpoint.
 
 ```mermaid
 flowchart LR
@@ -38,6 +38,19 @@ flowchart LR
  L --> E[Reconciliation and matched evidence]
  E --> G[Independent confirmation remains locked]
 ```
+
+**Results:** 39 historical combinations and 585,232 states reconcile to an independent
+cashbook; synthetic 1/3/5/13-instrument replays pass. Risk forecasting improves under
+simple controls, but the age-switched policy has no clear incremental portfolio
+advantage. The weekend strategy loses after costs and is closed for this cycle.
+[All portfolio results](docs/v2/XPR_PORTFOLIO_RESULTS.md) ·
+[Risk results](docs/v2/XPR_RISK_RESULTS.md) ·
+[Reproduce locally](docs/v2/XPR_REPRODUCE.md).
+
+**Still blocked:** full-original-period 13-contract accounting, exact TradFi settlement
+references/classification and dated exchange rules. The historical replay uses explicit
+proxies and excludes incomplete source periods. Confirmation is deferred; the logger
+is disabled. No model is promoted and no new study starts automatically.
 
 [Completed XV results](docs/v2/XV_VOLATILITY_RESULTS.md) ·
 [Source coverage](docs/v2/XV_DATA_COVERAGE.md) ·
@@ -112,13 +125,16 @@ expensive inference; masking precomputed forecasts does not demonstrate compute 
 - [x] **XC2:** verify [September native history](docs/v2/HISTORY_AUDIT_XC.md): 3,600 matched-panel bars and 640 funding records; event/mark limitations retained.
 - [x] **XC3:** publish the [minimal backtest route and readiness decision](docs/v2/BACKTEST_READINESS_XC.md).
 - [x] **XV implementation:** causal 13-contract panel and frozen exploratory forecasts completed.
-- [ ] **XP-R integration:** bounded risk-to-portfolio implementation underway; see checklist above.
+- [x] **XP-R integration:** bounded risk-to-portfolio implementation, results and restores complete; see [checkpoint](docs/v2/XPR_CHECKPOINT.md).
+- [ ] Exact TradFi settlement and full-period funding/account-rule eligibility.
+- [ ] Independently justified confirmation design and human replication.
+- [ ] Separately authorized M8/M9 prospective validation; logger remains disabled.
+- [ ] Broader six-domain intelligence and scale/recovery acceptance.
 
-These are completed **audit/design** deliverables, separate from the unchanged
-66/126 master implementation count. XA: **15 requests / 1,507,068 bytes**; XC:
-**21 requests / 188,096 bytes**; external cost **$0**. The latest sample spans
-30 matched dates; this establishes coverage, not alpha or statistical power.
-No fresh efficacy backtest or financial promotion.
+XA/XC were audit/design stages; XV and XP-R now add implemented offline research
+and actual exploratory results. These additive completions do not change the original
+**66/126** master count. New XP funding acquisition: **132 requests / 71,877 bytes / $0**.
+The source batch is closed. Forecast and financial confirmation remain deferred.
 
 ```mermaid
 flowchart LR
@@ -126,12 +142,44 @@ flowchart LR
     Sample --> Plans["DONE: architecture and research designs"]
     Plans --> Clarify["DONE: contract clarification and readiness decision"]
     Clarify --> Approval["DONE: XV native panel and risk study"]
-    Approval --> Future["NOW: XP-R bounded offline integration"]
+    Approval --> Future["DONE: XP-R bounded offline integration"]
+    Future --> Review["STOP: review evidence and unresolved gates"]
 ```
 
-XV resolved the native trade-price panel prerequisites. XP-R now connects those
+XV resolved the native trade-price panel prerequisites. XP-R connects those
 forecasts to explicit exploratory accounting. Exact TradFi settlement references,
 exceptional-event completeness and dated account rules remain unresolved.
+
+## Current implementation and remaining gates
+
+```mermaid
+flowchart TD
+ P["Native trade prices + timestamped rates"] --> R["Archived variance forecasts"]
+ R --> A["N-asset inverse-volatility proposals"]
+ A --> G["Independent margin / pending / concentration guards"]
+ G --> F["Next-hour simulated fills"]
+ F --> L["Decimal quantity ledger"]
+ V["Separate funding modes: verified crypto / explicit proxy"] --> L
+ L --> C["Independent cashbook + deterministic restore"]
+ C --> E["Engineering passes; exploratory results retained"]
+ E --> B["Exact TradFi references / event rules still blocked"]
+ E --> Q["Independent confirmation and prospective validation deferred"]
+```
+
+```mermaid
+flowchart LR
+ S["Synthetic logger fixtures: PASS"] --> D["Actual logger: DISABLED"]
+ D --> U["Future explicit activation decision"]
+ U --> O["Observed receipt + processing clocks"]
+ O --> J["Durable predictions before origin"]
+ J --> M["Strictly mature outcomes"]
+ M --> N["Separate approved confirmation protocol"]
+ X["Jan–Mar 2027 reserve: LOCKED"] -.-> N
+```
+
+218 V2, 24 migration and 44 pilot tests pass. The unchanged legacy suite has 40 passes
+and one known transfer-timing failure. Complete local archives and restoration
+receipts are linked in the [final checkpoint](docs/v2/XPR_CHECKPOINT.md).
 
 ## Completed bounded checkpoint
 
@@ -143,9 +191,9 @@ exceptional-event completeness and dated account rules remain unresolved.
 - [x] **F0:** [conditional MoE design](docs/v2/MOE_RESEARCH_PLAN.md); **F1 deferred**, no MoE experiment or implementation.
 
 [Package checklist and stopping points](docs/v2/WORK_PACKAGE_20261201.md) govern this
-sequence. The next useful step is free source clarification on original snapshot
-versions/availability and compatible marks; a larger archive alone does not resolve
-those gaps. Paid access, new collection, held-out outcomes, prospective activation and
+sequence. The latest [XP-R checkpoint](docs/v2/XPR_CHECKPOINT.md) now governs the stopping
+point. Original liquidation snapshot availability and compatible marks remain
+unresolved; a larger archive alone does not resolve those gaps. Paid access, new collection, held-out outcomes, prospective activation and
 MoE implementation require their own stated decisions. The January–March 2027
 [confirmation reservation](configs/v2/experiments/confirmation_reservation.json)
 remains disabled. No work package silently opens it or promotes a candidate.
@@ -153,7 +201,7 @@ remains disabled. No work package silently opens it or promotes a candidate.
 ## Current operations
 
 **All app schedules were cancelled at the user's request.** The Binance paper schedule
-and Hyperliquid health schedule remain absent; this XA package does not restart them.
+and Hyperliquid health schedule remain absent; XP-R does not restart them.
 The last local Binance export at **November 30, 23:49 EST / December 1, 04:49 UTC**
 records a successful refresh, 4,617 observations, six missed decisions and no
 predictions/fills. This is dated evidence, not current connectivity or a future run.
@@ -167,7 +215,7 @@ records recent collector activity and about 194 MB local evidence; current usabl
 hours were not recomputed. No collector/settings change is made here.
 
 The prior research checkpoint and its authorized paper refresh remain historical
-evidence. XA makes no operational change and preserves frozen pilot settings.
+evidence. XP-R makes no operational change and preserves frozen pilot settings.
 No real orders, exchange credentials, paid data or
 cloud services are enabled. Current external data/API spend is $0; local compute,
 storage and existing app capacity are resources.

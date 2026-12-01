@@ -13,7 +13,9 @@ precede every new outcome. No original result or master requirement is rewritten
 - [x] XP3/XP4: eligible historical replay, funding audit, every cost policy and reconciliation.
 - [x] XP5: one fixed weekend association/strategy diagnostic with exclusions.
 - [x] XP6: disabled local logger; synthetic append/maturity/restart only.
-- [ ] XP7: V3 planning sensitivity, restore receipts, final evidence and decision.
+- [x] XP7: V3 planning sensitivity, restore receipts, final evidence and decision.
+
+**Complete:** [final checkpoint](XPR_CHECKPOINT.md). Stop and review; no automatic continuation.
 
 ## Fixed comparison
 

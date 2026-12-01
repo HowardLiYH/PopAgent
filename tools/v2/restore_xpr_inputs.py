@@ -8,15 +8,6 @@ import shutil
 from tools.v2.evidence_archive import verify, file_sha
 
 
-MODEL_INPUTS = {
-    "normalized.parquet",
-    "cross.parquet",
-    "legacy.parquet",
-    "daily_examples.parquet",
-    "fits.jsonl",
-}
-
-
 def install_file(source, target, expected):
     if file_sha(source) != expected:
         raise ValueError("source hash differs")
@@ -40,6 +31,11 @@ def restore_inputs(bundle, manifest, checkout, staging):
     nested = staging / "native-xv-extraction"
     xvmanifest = staging / "artifacts/v2/xv-model-001/archive.json"
     verify(staging / ".evidence/xv-model-001.tar.gz", xvmanifest, nested)
+    for row in json.loads(xvmanifest.read_text())["files"]:
+        if not row["path"].startswith(".evidence/"):
+            target = checkout / row["path"]
+            if not target.is_file() or file_sha(target) != row["sha256"]:
+                raise ValueError("checkout differs from canonical XV metadata/config")
     for row in json.loads(manifest.read_text())["files"]:
         name = row["path"]
         if name.startswith("trading_agents/v2/cross_asset/xpr/") or name in (
@@ -63,16 +59,14 @@ def restore_inputs(bundle, manifest, checkout, staging):
     ]:
         for row in receipt["files"]:
             name = row["path"]
-            path = Path(name)
             eligible = name.startswith(
                 (
                     ".evidence/xv/raw/",
+                    ".evidence/xv-model-001/",
                     ".evidence/xpr-funding-001/",
                     ".evidence/xc-20261201/market/",
                 )
-            ) or (
-                name.startswith(".evidence/xv-model-001/") and path.name in MODEL_INPUTS
-            )
+            ) or name == ".evidence/xv/requests.json"
             if eligible:
                 changed = install_file(base / name, checkout / name, row["sha256"])
                 copied += changed
