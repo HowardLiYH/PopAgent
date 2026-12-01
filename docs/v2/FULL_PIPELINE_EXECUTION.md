@@ -13,7 +13,7 @@ their exact definitions, prior evidence and route. Original denominator remains1
 - [x] C4: capability registry, integrated XP-R runtime, faults, reporting and measured capacity.
 - [x] C5: conditional learning disposition; no expansion without complementary evidence.
 - [x] C6: integrated engineering release, candidate/ablation disposition and research report draft.
-- [ ] C7: prospective readiness only; logger and schedules remain disabled.
+- [x] C7: prospective readiness only; logger and schedules remain disabled.
 
 ## Frozen operating boundaries
 
@@ -100,3 +100,7 @@ decisions; do not wait for future observations or launch another study automatic
 ## C6 checkpoint
 
 [Integrated release](M8_INTEGRATED_EVALUATION.md):17 synthetic cases and252 V2 tests pass;73/126 canonical tasks validated,53unchecked. First attempt stopped at disk guard; owner approved3GBreserve/100MBremaining evidence, accepted run retained6GBguard after space recovered. No financial reruns or model promotion. C4 PR43 merged48abf16, CI46715986335/46715797986passed; C5 PR44 merged6f4b979, CI46717349220/46717330193passed.
+
+## C7 final checkpoint
+
+[Bounded package completed](FULL_PIPELINE_CHECKPOINT.md):257 V2 tests,5 synthetic readiness scenarios, actual activation denied, schedules cancelled.73/126 canonical tasks validated;53 remain individually partial/blocked/deferred or narrower rejected candidate. C6 merged PR45 at674ba5e8, CI46720163589/46720152562passed. Stop this package; source clarification, independent confirmation or operations need new scope.

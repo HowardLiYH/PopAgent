@@ -14,14 +14,25 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **73/126 master tasks are validated.** No candidate is promoted.
 
-**Current stage: [C0–C7 full-pipeline package in progress](docs/v2/FULL_PIPELINE_EXECUTION.md).**
+**Current stage: [C0–C7 completed within scope](docs/v2/FULL_PIPELINE_CHECKPOINT.md).**
 C0 reconciled all 60 remaining canonical tasks and froze the free-data envelope.
 C1 acquired actual options data and completed a [frozen comparison](docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md):
-98 dates, no incremental risk information; tested candidate disabled. [Settlement clarification](docs/v2/FULL_SETTLEMENT_READINESS.md) preserves exact-data blockers.
+98 dates, no established incremental risk information; tested candidate disabled. [Settlement clarification](docs/v2/FULL_SETTLEMENT_READINESS.md) preserves exact-data blockers.
 [C3 flow-risk comparison](docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md) is inconclusive across365 dates;
 no learning expansion. [C4 runtime and recovery](docs/v2/FULL_RUNTIME_AND_CAPACITY.md) are implemented;
-C0 serial capacity passes its frozen workload, full C1 remains partial. [C5 defers learning expansion](docs/v2/FULL_LEARNING_DISPOSITION.md); [C6 offline release](docs/v2/M8_INTEGRATED_EVALUATION.md) passes 17 synthetic integration cases and 252 V2 tests. C7 prospective readiness follows; activation remains blocked.
+C0 serial capacity passes its frozen workload, full C1 remains partial. [C5 defers learning expansion](docs/v2/FULL_LEARNING_DISPOSITION.md); [C6 offline release](docs/v2/M8_INTEGRATED_EVALUATION.md) passes 17 synthetic integration cases and 252 V2 tests. C7 readiness checks pass; the final suite has **257 passing tests**. Logger activation remains blocked.
 [All 60 original remaining-task dispositions](docs/v2/FULL_REMAINING_TASKS.md) · [Task crosswalk](docs/v2/task_crosswalk.json). No schedules, orders or holdout opening.
+
+The completed execution package is separate from the 126-task master checklist:
+
+- [x] C0: audit protected evidence and freeze free-data/resource scope.
+- [x] C1: acquire eligible options samples and close the fixed information test.
+- [x] C2: audit settlement completeness and document exact-data blockers.
+- [x] C3: test flow-risk information and inspect depth/OI source limits.
+- [x] C4: integrate contracts, risk/ledger, recovery and measured serial capacity.
+- [x] C5: record conditional learning deferral after the information tests.
+- [x] C6: validate the bounded offline release and reconcile canonical tasks.
+- [x] C7: verify synthetic prospective readiness; keep activation disabled.
 
 ### Implemented route and target architecture
 
@@ -133,7 +144,7 @@ The earlier [XA audit/design package](docs/v2/CROSS_ASSET_CHECKPOINT.md) is comp
 [risk-study draft](docs/v2/CROSS_ASSET_EXPERT_PROTOCOL_DRAFT.md),
 [solver ADR](docs/v2/CROSS_ASSET_OPTIMIZER_DESIGN.md) and
 [shared/sparse expert design](docs/v2/CROSS_ASSET_MOE_EXTENSION.md).
-Broader implementation and scientific promotion remain deferred.
+The later C0–C7 package implemented the bounded offline pipeline. Remaining real-data domains, advanced learning and scientific promotion remain gated.
 [Additive roadmap](docs/v2/CROSS_ASSET_ROADMAP.md).
 
 [Scope decision](docs/v2/SCOPE_DECISION_20261201.md) ·
@@ -177,10 +188,10 @@ flowchart LR
     Feedback --> Learn
 ```
 
-This is the target architecture. The current offline reference covers price/perpetual
-experts and portfolio infrastructure. Liquidation is a feasibility track; options,
-cross-market, dynamic populations, scale certification and final integration are
-deferred. [Eight detailed diagrams](docs/v2/ARCHITECTURE.md) distinguish implemented,
+This is the target architecture. The current offline reference includes the integrated
+risk/OMS/ledger route, six-domain contracts, real options/flow information tests and
+local recovery. Liquidation and broad cross-market data remain feasibility tracks;
+dynamic populations, learned distributions and higher capacity tiers remain deferred. [Eight detailed diagrams](docs/v2/ARCHITECTURE.md) distinguish implemented,
 experimental and planned components. A future sparse MoE must route **before**
 expensive inference; masking precomputed forecasts does not demonstrate compute savings.
 
@@ -203,8 +214,8 @@ expensive inference; masking precomputed forecasts does not demonstrate compute 
 - [ ] Broader six-domain intelligence and scale/recovery acceptance.
 
 XA/XC were audit/design stages; XV and XP-R now add implemented offline research
-and actual exploratory results. These additive completions do not change the original
-**66/126** master count. New XP funding acquisition: **132 requests / 71,877 bytes / $0**.
+and actual exploratory results. Their checkpoint retained **66/126** canonical tasks;
+the later C0–C7 acceptance reconciliation raises the current count to **73/126**. New XP funding acquisition: **132 requests / 71,877 bytes / $0**.
 The source batch is closed. Forecast and financial confirmation remain deferred.
 
 ```mermaid
@@ -248,9 +259,10 @@ flowchart LR
  X["Jan–Mar 2027 reserve: LOCKED"] -.-> N
 ```
 
-218 V2, 24 migration and 44 pilot tests pass. The unchanged legacy suite has 40 passes
-and one known transfer-timing failure. Complete local archives and restoration
-receipts are linked in the [final checkpoint](docs/v2/XPR_CHECKPOINT.md).
+The final C0–C7 suite passes **257 V2 tests**. Earlier migration/pilot baselines were
+24 and 44 passes; the legacy baseline had 40 passes and one known transfer-timing
+failure. Those historical suites were not rerun or altered by this final stage.
+Complete archive/restore receipts are linked in the [current checkpoint](docs/v2/FULL_PIPELINE_CHECKPOINT.md).
 
 ## Completed bounded checkpoint
 
@@ -262,7 +274,7 @@ receipts are linked in the [final checkpoint](docs/v2/XPR_CHECKPOINT.md).
 - [x] **F0:** [conditional MoE design](docs/v2/MOE_RESEARCH_PLAN.md); **F1 deferred**, no MoE experiment or implementation.
 
 [Package checklist and stopping points](docs/v2/WORK_PACKAGE_20261201.md) govern this
-sequence. The latest [XP-R checkpoint](docs/v2/XPR_CHECKPOINT.md) now governs the stopping
+sequence. The [C0–C7 checkpoint](docs/v2/FULL_PIPELINE_CHECKPOINT.md) now governs the stopping
 point. Original liquidation snapshot availability and compatible marks remain
 unresolved; a larger archive alone does not resolve those gaps. Paid access, new collection, held-out outcomes, prospective activation and
 MoE implementation require their own stated decisions. The January–March 2027
