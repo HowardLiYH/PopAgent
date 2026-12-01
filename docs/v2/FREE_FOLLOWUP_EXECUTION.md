@@ -6,7 +6,7 @@ live trading remain disabled. This supersedes C7's stop only for this new scope.
 The starting main is6de280e (PR46). Baseline257 V2 tests,73/126 canonical tasks.
 Existing scientific outcomes, source locks and complete archives remain protected.
 
-- [ ] SF1: verify dated options metadata/units/clocks; implement and run a separate cached-chain readiness audit, with any eligible acquisition frozen first.
+- [x] SF1: verify dated options metadata/units/clocks; implement and run a separate cached-chain readiness audit, with any eligible acquisition frozen first.
 - [ ] SF2: reconcile formal settlement rules and public FAQ/schema, test exact mathematical cases and audit historical event feasibility without guessing missing references or event types.
 - [ ] SF3: complete independent free acceptance work supported by those findings, reconcile all remaining dependencies, archive/restore and publish a final checkpoint.
 
@@ -24,3 +24,5 @@ rights and conflicts per field. Stop affected data reads on unclear required rig
 access denial; continue independent offline implementation. Do not lower financial
 gates merely to check a task. Current-status documents may link new additive evidence;
 prior study/config/result files remain unchanged.
+
+SF1: [options clarification](FREE_OPTIONS_CLARIFICATION.md),261 V2 tests, actual cached11,738rows audited,0 exposure-eligible rows; no new market requests. Historical definition gaps remain explicit.

@@ -1,5 +1,7 @@
 # PopAgent evidence register
 
+**SF1 free follow-up:** [Options metadata audit](FREE_OPTIONS_CLARIFICATION.md),261 tests; dated2026 facts cannot certify2023chains.73/126 unchanged; settlement clarification continues.
+
 **Current C0–C7 final checkpoint:** [Completed bounded package](FULL_PIPELINE_CHECKPOINT.md),257 V2 tests,73/126 canonical tasks validated. Five synthetic readiness scenarios pass; actual logging remains disabled and schedules cancelled. G8 partial, G9 blocked; no model promotion.
 
 **C6 checkpoint:** [Integrated offline release](M8_INTEGRATED_EVALUATION.md):17 synthetic cases,252 V2 tests, exact accounting/restore;7 scoped tasks newly validated,73/126 total. G8 remains partial; scientific R11 and confirmation deferred. [Every remaining task](FULL_REMAINING_TASKS.md).
