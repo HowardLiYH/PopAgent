@@ -29,8 +29,14 @@ def validate(plan):
     if {r["name"] for r in plan["requests"]} != expected:
         raise ValueError("wrong fixed objects")
     for row in plan["requests"]:
+        symbol = row["name"].split("-", 1)[0]
         expected_url = f"https://data.binance.vision/data/futures/um/monthly/fundingRate/{row['symbol']}/{row['name']}"
-        if row["url"] != expected_url or row["max_bytes"] not in (512, 65536):
+        cap = 512 if row["name"].endswith(".CHECKSUM") else 65536
+        if (
+            row["symbol"] != symbol
+            or row["url"] != expected_url
+            or row["max_bytes"] != cap
+        ):
             raise ValueError("unapproved endpoint or cap")
 
 
