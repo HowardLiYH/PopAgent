@@ -1,6 +1,6 @@
 """Frozen daily decisions, later hourly first prints, explicit settlement accounting."""
 
-from decimal import Decimal
+from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR
 import gzip
 import json
 from pathlib import Path
@@ -405,7 +405,9 @@ def simulate(sample, mode, policy, risk_policy, cost, prepared, output, deadline
             q = D(r["result"]["quantity"])
             raw = D(r["command"]["price"])
             px = D(r["result"]["price"])
-            twice = raw * (1 + D(".0002") * (1 if q > 0 else -1))
+            twice = (raw * (1 + D(".0002") * (1 if q > 0 else -1))).quantize(
+                D(".00000001"), rounding=ROUND_CEILING if q > 0 else ROUND_FLOOR
+            )
             fixed_extra += (
                 q * (twice - px) + abs(q * twice) * D(".001") - D(r["result"]["fee"])
             )
