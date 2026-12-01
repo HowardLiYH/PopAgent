@@ -1,0 +1,56 @@
+{
+  "version": "ra-catalog-v1",
+  "permission": "public Binance native crypto metadata/catalog; existing archive license verified separately before payload; no requester-pays/auth or third-party vendor series",
+  "requests": [
+    {
+      "name": "exchangeInfo.json",
+      "url": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "max_bytes": 2000000,
+      "kind": "current_only_metadata"
+    },
+    {
+      "name": "BTCUSDT-bookTicker-catalog.xml",
+      "url": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?prefix=data%2Ffutures%2Fum%2Fdaily%2FbookTicker%2FBTCUSDT%2FBTCUSDT-bookTicker-2025-&max-keys=10",
+      "max_bytes": 100000,
+      "kind": "metadata_only_catalog",
+      "prefix": "data/futures/um/daily/bookTicker/BTCUSDT/BTCUSDT-bookTicker-2025-"
+    },
+    {
+      "name": "ETHUSDT-bookTicker-catalog.xml",
+      "url": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?prefix=data%2Ffutures%2Fum%2Fdaily%2FbookTicker%2FETHUSDT%2FETHUSDT-bookTicker-2025-&max-keys=10",
+      "max_bytes": 100000,
+      "kind": "metadata_only_catalog",
+      "prefix": "data/futures/um/daily/bookTicker/ETHUSDT/ETHUSDT-bookTicker-2025-"
+    },
+    {
+      "name": "SOLUSDT-bookTicker-catalog.xml",
+      "url": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?prefix=data%2Ffutures%2Fum%2Fdaily%2FbookTicker%2FSOLUSDT%2FSOLUSDT-bookTicker-2025-&max-keys=10",
+      "max_bytes": 100000,
+      "kind": "metadata_only_catalog",
+      "prefix": "data/futures/um/daily/bookTicker/SOLUSDT/SOLUSDT-bookTicker-2025-"
+    },
+    {
+      "name": "BTCUSDT-aggTrades-catalog.xml",
+      "url": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?prefix=data%2Ffutures%2Fum%2Fdaily%2FaggTrades%2FBTCUSDT%2FBTCUSDT-aggTrades-2025-01-02&max-keys=10",
+      "max_bytes": 100000,
+      "kind": "metadata_only_catalog",
+      "prefix": "data/futures/um/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2025-01-02"
+    },
+    {
+      "name": "ETHUSDT-aggTrades-catalog.xml",
+      "url": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?prefix=data%2Ffutures%2Fum%2Fdaily%2FaggTrades%2FETHUSDT%2FETHUSDT-aggTrades-2025-01-02&max-keys=10",
+      "max_bytes": 100000,
+      "kind": "metadata_only_catalog",
+      "prefix": "data/futures/um/daily/aggTrades/ETHUSDT/ETHUSDT-aggTrades-2025-01-02"
+    },
+    {
+      "name": "SOLUSDT-aggTrades-catalog.xml",
+      "url": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?prefix=data%2Ffutures%2Fum%2Fdaily%2FaggTrades%2FSOLUSDT%2FSOLUSDT-aggTrades-2025-01-02&max-keys=10",
+      "max_bytes": 100000,
+      "kind": "metadata_only_catalog",
+      "prefix": "data/futures/um/daily/aggTrades/SOLUSDT/SOLUSDT-aggTrades-2025-01-02"
+    }
+  ],
+  "no_retries": true,
+  "no_redirects": true
+}

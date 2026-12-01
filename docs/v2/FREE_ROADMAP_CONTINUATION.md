@@ -1,0 +1,25 @@
+# Free execution audit and roadmap continuation — RA0–RA4
+
+The owner authorized the free historical fee, execution-rule and liquidity audit for BTC/ETH/SOL, fixed models, stage-by-stage push/merge, disabled schedules/live trading, and continuation through the roadmap. This supersedes the previous EF stop and older package-only permission gates for feasible work under those constraints. It does not make unavailable data available, justify new model learning, waive scientific prerequisites or create future observations.
+
+- [x] RA0: freeze the starting inventory, audit definitions, exact bounded source manifest and roadmap disposition procedure.
+- [ ] RA1: check primary fee/rule/history sources and free catalog availability; distinguish dated facts, current settings, unknown intervals and assumptions.
+- [ ] RA2: implement/test source-aware rule diagnostics and audit every frozen 2025 case against available liquidity evidence; preserve original results.
+- [ ] RA3: complete further eligible fixed-model/free roadmap engineering: full readiness inventory, read-only collector/capacity evidence, and miniature serial/parallel comparison if its frozen scope fits available resources. Do not enable workers or learning merely to check a box.
+- [ ] RA4: verify all completed acceptance evidence, reconcile every remaining canonical task, archive/restore, publish and merge. Continue independent feasible work until all remaining items have a concrete external/evidence/constraint dependency.
+
+## Scope, ordering and limits
+
+Start at main ca0cb82,283 tests,74/126 tasks. All previously tracked source, model/config and result files are protected except the six live status/register files. [Protected inventory](../../artifacts/v2/ra0-scope-001/protected.json). New implementation is additive; old studies and failed candidates remain unchanged. No refit, threshold/feature search, new efficacy claim or reserved outcome opening. The instruction to finish does not certify profitability or authorize tuning around failed research gates.
+
+[Envelope](../../configs/v2/ra_envelope.json):$0;7 exact metadata/catalog requests,5 MB received market bytes;150 MB complete new evidence including archives/restores;6 GB free reserve;45 minutes per execution phase. Primary documentation is recorded separately. No account/credentials, paid/requester-pays access, provider messages, collector changes, service installation, schedules or live/test orders. Access denial or resource limits stop the affected branch; independent permitted work continues. Preserve all failures and existing files.
+
+[Source manifest](../../configs/v2/ra_source_manifest.json) is committed before payload:one current exchangeInfo snapshot and six small free archive catalogs. Current metadata is explicitly not historical evidence. Catalogs check BTC/ETH/SOL 2025 bookTicker and a fixed January2 aggregate-trade sample's existence/size, without acquiring bulky trade payloads. Existing hourly native archives and frozen fills supply the bounded liquidity audit. Any justified further acquisition must first get its own exact committed manifest within the owner's free scope, not silently reuse old closed batches.
+
+[Audit definition](../../configs/v2/ra_audit_frozen.json) preserves all13 cases and their fixed models. Distinguish actual native trade volume from ignored mark-bar volume; prior-hour information from fill-hour future observations; minimum quantity from quantity step; order-price ticks from actual trade-fill prices; published scheduled rule changes from proven effective histories; valid reduce-only exceptions from ordinary risk-reducing intentions. No same-fill diagnostic is presented as a feasible re-admitted strategy.
+
+## Roadmap acceptance
+
+Revisit all52 unchecked task IDs against the exact master definition and current evidence. Engineering completion can be earned by tested implementations. Scientific success requires its frozen test and appropriate data; negative studies remain negative. Foreground read-only inspection is allowed, while new collection schedules and trading remain disabled. Independent backup requires an actual separate failure domain; another same-disk copy is not enough. Prospective tasks require genuinely earlier predictions and later matured observations. Fixed models prohibit new learning/admission/LLM-feature experiments. Optional or externally blocked tasks stay unchecked with a precise next dependency.
+
+The first concrete deliverable is a fee/rule timeline with provenance and uncertainty plus a complete per-asset/per-case order-size/liquidity audit. Historical gaps must not be filled with today's configuration or inferred tick granularity. Runtime/scaling work will have its own committed workload before measurement and retain the distinction between benchmark worker comparisons and operational deployment.

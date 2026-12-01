@@ -1,0 +1,12 @@
+{
+  "source_commit": "ca0cb82a8689922d1bbd74412f9b4fab1650bba5",
+  "tests": 283,
+  "canonical_tasks": 126,
+  "validated": 74,
+  "remaining": 52,
+  "protected": 1729,
+  "models": "unchanged; no new fit/tune/feature/efficacy search",
+  "scheduled_tasks": "cancelled",
+  "live_trading": false,
+  "heldout_reservations": "remain locked"
+}
