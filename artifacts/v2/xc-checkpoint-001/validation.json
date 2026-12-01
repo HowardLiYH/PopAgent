@@ -1,0 +1,47 @@
+{
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "d8134816d31cddcb43ffc4b12364a85c11317420c4cdd22d5089e66f3b9bba97",
+      "local_links_checked": 34
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "c1bc372a8829b19729ebcaf7888d46416ac13ebf769de7719c4ada2dfdc34189",
+      "local_links_checked": 9
+    },
+    {
+      "path": "docs/v2/BACKTEST_READINESS_XC.md",
+      "sha256": "65583530d7e075305fff026d212612a5e342213dbaf50b5cd565c48fef708999",
+      "local_links_checked": 4
+    },
+    {
+      "path": "docs/v2/CONTRACT_HISTORY_WORK_PACKAGE.md",
+      "sha256": "7a90512853c62b99e8e46869c8a1faec65a764e7b31c75daa049e3771161963a",
+      "local_links_checked": 2
+    },
+    {
+      "path": "docs/v2/PROGRESS.md",
+      "sha256": "1595d9694f68a7f5077d57996e030f6e0cfc8b18c6e160ad79be2d003ffe4d46",
+      "local_links_checked": 106
+    },
+    {
+      "path": "docs/v2/GATES.md",
+      "sha256": "5085a8fbf0acea33faf890e944c0d4f93127e9b74f4a28bded17120e608252d9",
+      "local_links_checked": 59
+    },
+    {
+      "path": "docs/v2/EVIDENCE.md",
+      "sha256": "90cc64ef345832ee18e865172d7084de5a705ce6268da00b04a4f0b45124287d",
+      "local_links_checked": 41
+    }
+  ],
+  "protected_original_files_unchanged": 1307,
+  "canonical_tasks": 126,
+  "canonical_complete": 66,
+  "new_source_tests_required": false,
+  "scope": "Documentation/local evidence verification only; no new efficacy test, market API, paid request, collector or holdout read",
+  "mermaid": "README and readiness report parsed; Markdown DOM verified; no pixel/native GitHub rendering claim",
+  "offline_source_audit": "Exact retained-bundle audit reproduced; eight edge cases pass (XC2)",
+  "source_and_pilot_changes": false
+}

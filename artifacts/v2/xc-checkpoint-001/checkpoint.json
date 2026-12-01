@@ -1,0 +1,65 @@
+{
+  "closed_at_utc": "2026-12-01T12:47:53.369981+00:00",
+  "stage": "XC0-XC3 contract/history clarification complete; no efficacy run",
+  "market_batch": {
+    "requests": 21,
+    "bytes": 188096,
+    "usd": 0,
+    "closed": true
+  },
+  "document_pdf_payload_bytes": 2128863,
+  "canonical_tasks": 126,
+  "canonical_complete": 66,
+  "protected_files_unchanged": 1307,
+  "automation_configs_observed": 0,
+  "schedule_mutations": 0,
+  "collector_mutations": 0,
+  "new_model_fits": 0,
+  "reserved_period_access": false,
+  "readiness": {
+    "native_price_engineering": "READY for inspected month with timing assumptions explicit",
+    "btc_accounting_inputs": "READY for inspected month; new financial protocol still required",
+    "tradfi_financial_replay": "INCOMPLETE: settlement marks/type permissions and historical restrictions",
+    "scientific_confirmation": "NOT READY: protocol/precision/primary authorization incomplete"
+  },
+  "merged_stages": [
+    {
+      "stage": "XC0",
+      "pr": 21,
+      "head": "08e64742c1670a558894fe8a62704b17aed843da",
+      "merge": "ff4e8b2c4158e16387e4be5f9fe8d9f56a9286ab",
+      "passed_ci": [
+        46646185960,
+        46646167920
+      ]
+    },
+    {
+      "stage": "XC1",
+      "pr": 22,
+      "head": "03cafe570af7bb14f844502894481379d48fa506",
+      "merge": "5a1aa3789092da0584fc5b9f41bc47fa319db3dc",
+      "passed_ci": [
+        46647924346,
+        46647842186
+      ]
+    },
+    {
+      "stage": "XC2",
+      "pr": 23,
+      "head": "e59a5d613602ed95d5542dd8124098e97a7d219d",
+      "merge": "36c9e0b7828133feeb12edc1ddd69ec985e05a1b",
+      "passed_ci": [
+        46649123867,
+        46649021525
+      ]
+    }
+  ],
+  "final_integration": {
+    "branch": "codex/xc3-readiness-checkpoint",
+    "status_at_artifact_creation": "prepared for publication; verify final PR/merge CI on GitHub",
+    "self_hash_not_embedded": true
+  },
+  "exact_raw_bundle_location": ".evidence/xc-20261201/market",
+  "reproduce": "See artifacts/v2/xc-history-001/DATA_LICENSE.md",
+  "new_work_required": "Causal panel and target fixtures, then preregistered precision/protocol; no automatic continuation"
+}

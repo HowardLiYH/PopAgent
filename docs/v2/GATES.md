@@ -170,3 +170,7 @@ Catalog/current schema: PASS for the inspected identifiers. Five native trade-ba
 ## XC2 history checkpoint
 
 [September audit](HISTORY_AUDIT_XC.md): ten provider checksums pass; 3,600 bars, 720 matched hourly slots, zero gaps; 640 funding records, including two same-hour equity-event pairs preserved. BTC archive/REST rates and timestamps match exactly across 90 events. Eight offline edge cases pass. The fixed batch closes at 21 requests / 188,096 bytes / $0. TradFi marks/type history and historical execution rules remain prerequisites; no financial promotion. XC1 merged as PR #22 (`5a1aa3789092da0584fc5b9f41bc47fa319db3dc`), both head CI runs passed.
+
+## XC final readiness
+
+[Readiness and next procedure](BACKTEST_READINESS_XC.md): XC0–XC3 audit complete. Five-contract September price panel is ready for causal engineering; BTC funding matches across sources; full TradFi financial replay remains incomplete on settlement marks/event types and historical-rule evidence. No efficacy/power claim, canonical promotion or new runtime. Twenty-one requests / 188,096 bytes / $0; schedules remain cancelled. Canonical checklist stays 66/126. Next panel/target implementation and a frozen study protocol are separately scoped work.
