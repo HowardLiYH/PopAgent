@@ -1,0 +1,14 @@
+{
+  "measured_attempts": [
+    {
+      "url": "https://docs.trade.xyz/",
+      "attempted_at_utc": null,
+      "timestamp_precision": "Exact attempt timestamp not persisted; occurred after market request 5 and before this artifact",
+      "status": 403,
+      "body_bytes_read": 0,
+      "network_bytes": "UNKNOWN",
+      "action": "Stopped direct access; no alternate route used after restriction"
+    }
+  ],
+  "other_documentation": "Official pages read with web tool; transferred byte counts not exposed; citations in universe and feasibility docs"
+}

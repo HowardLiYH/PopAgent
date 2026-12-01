@@ -134,4 +134,8 @@ S16 separately tests simulated notional capacity, participation, depth, slippage
 - M7 begins when M2 interfaces are stable. G7 is required for definitive joint-portfolio claims, not for single-BTC forecast or synthetic mechanism studies.
 - Data readiness is per source. M6b does not depend on liquidation except its joint interaction; M6c sources receive independent decisions. GX is optional. GS measurement begins early and does not certify a tier without its own tests.
 - M8 requires applicable hard gates, G7, accepted GS scope, R11 and explicit GX decisions; disabled/deferred optional modules are valid. M9 needs its own predeclared prospective evidence.
-- **Binance is explicitly authorized for current work; public access works and the original frozen schedule resumed.** Preserve the 5 GB cap, frozen protocols, pilot separation and no-order boundaries. The deleted Hyperliquid health schedule stays deleted.
+- **Later operational instruction: all app schedules are cancelled.** Bounded public Binance metadata access remains authorized; do not resume the paper runner or any schedule. Preserve frozen protocols, source locks and separate collector operation.
+
+## XA1 catalog decision
+
+[XA1](CROSS_ASSET_UNIVERSE.md) completes current identity/schema discovery only. Historical-data/permission/contract-semantic prerequisites remain UNKNOWN/BLOCKED. No GD/G6/G7 or scientific gate is advanced by HTTP success or a verified identifier.

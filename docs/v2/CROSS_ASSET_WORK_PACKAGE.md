@@ -29,8 +29,8 @@ is recorded without claiming continuous health or changing its operation/cap.
 - [x] XA03: additive roadmap mapping, unchanged master text/denominator.
 - [x] XA04: supported PROGRESS/GATES handoff updates; no promotion or master-task completion.
 - [x] XA05 local checks: 163 V2, 24 migration, 44 pilot pass; legacy 40 pass/one unchanged known failure, lint/format pass. Links, diagrams and protected hashes checked.
-- [ ] XA0 publication: scoped CI and merge receipt.
-- [ ] XA10–XA15: verify product families, identities/fields, reference distinctions, terms and quality-based eligibility; publish catalog.
+- [x] XA0 publication: [PR #16](https://github.com/HowardLiYH/PopAgent/pull/16), scoped CI passed; merge `7efb96bb6a4f6b635e3891441d535856cee57915`.
+- [x] XA10–XA15: verify product families, identities/fields, reference distinctions, terms and quality-based eligibility; publish catalog.
 - [ ] XA20–XA27: native/reference history, time/session/coverage/power feasibility, conditional five-reference panel and readiness decisions.
 - [ ] XA30–XA34: evidence-informed instrument/account architecture and independently calculable fixtures — DESIGN ONLY.
 - [ ] XA40–XA44: one or two target-specific study drafts and statistical/confirmation gates — DESIGN ONLY.

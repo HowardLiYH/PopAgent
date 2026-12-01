@@ -1,0 +1,2982 @@
+{
+  "schema_version": 1,
+  "run_id": "xa-universe-001",
+  "generated_at": "2026-12-01T05:42:40.378673+00:00",
+  "status_definitions": {
+    "VERIFIED": "Native identifier observed, not full semantic/data/trading eligibility",
+    "NOT AVAILABLE IN OBSERVED NAMESPACE": "Exact requested alias absent in inspected universe only"
+  },
+  "counts": {
+    "VERIFIED": 24,
+    "NOT AVAILABLE IN OBSERVED NAMESPACE": 3
+  },
+  "eligible_new_financial_studies": 0,
+  "unknown_or_partial_returned_contracts": 24,
+  "restricted_response_candidates": 0,
+  "scope": "14 Binance, 3 native HL, 7 XYZ returned IDs; 3 retained absent aliases; other deployers not inspected",
+  "universe_counts": {
+    "binance": 958,
+    "binance_contract_types": {
+      "PERPETUAL": 705,
+      "TRADIFI_PERPETUAL": 249,
+      "CURRENT_QUARTER": 2,
+      "NEXT_QUARTER": 2
+    },
+    "hl_native": 235,
+    "hl_xyz": 150
+  },
+  "instruments": [
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "BTCUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:34:29.582951+00:00",
+      "source_request": "binance_exchange_info",
+      "asset_class": "crypto",
+      "economic_reference": {
+        "value": "Bitcoin spot composite",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Exact vendor constituents and historical versions not established"
+      },
+      "contract_type": "PERPETUAL",
+      "native_status": "TRADING",
+      "aliases": [
+        "BTC"
+      ],
+      "listing": {
+        "value": {
+          "onboardDate_ms": 1567965300000,
+          "onboardDate_utc": "2019-09-08T17:55:00+00:00",
+          "public_launch_date": "UNKNOWN"
+        },
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "onboardDate is not proof of first public trade; XAU differs from announcement"
+      },
+      "quantity_unit": {
+        "value": "BTC",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "baseAsset code alone does not certify economic units"
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Historical contract specification required"
+      },
+      "tick_size": "0.10",
+      "lot_step": "0.001",
+      "min_quantity": "0.001",
+      "min_notional": "50",
+      "quote_currency": "USDT",
+      "settlement_currency": {
+        "value": "USDT",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": null
+      },
+      "collateral_currency_observed": "USDT",
+      "margin_mode": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No account or signed leverage-bracket query; selected simulation account must be specified"
+      },
+      "account_boundary": "binance/usdsm/explicit simulation account; do not pool with Hyperliquid",
+      "funding": {
+        "value": {
+          "interval_hours": "UNKNOWN",
+          "formula": "Contract/version specific; positive rate is long payment",
+          "special_dividend": "not inferred"
+        },
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No funding history or fundingInfo queried"
+      },
+      "mark_oracle": {
+        "value": "Versioned Binance mark/index; TradFi session methods differ from crypto",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Current metadata cannot reconstruct historical index constituents/rule changes"
+      },
+      "sessions": {
+        "value": "Perp 24/7 subject to halts; reference calendar separate",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "not a cash-equity entitlement",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No volume/spread/depth query; not ranked by assumed liquidity"
+      },
+      "current_open_interest": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No OI query"
+      },
+      "history_sources": {
+        "documented_native": "klines, markPriceKlines, indexPriceKlines, fundingRate; availability per symbol unqueried",
+        "historical_specs": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended TradFi/reference reuse",
+        "raw_redistribution": "not authorized by endpoint success",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://www.binance.com/en/terms"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "historical coverage, units/rules, availability and intended-use permissions unverified"
+      }
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "ETHUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:34:29.582951+00:00",
+      "source_request": "binance_exchange_info",
+      "asset_class": "crypto",
+      "economic_reference": {
+        "value": "Ether spot composite",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Exact vendor constituents and historical versions not established"
+      },
+      "contract_type": "PERPETUAL",
+      "native_status": "TRADING",
+      "aliases": [
+        "ETH"
+      ],
+      "listing": {
+        "value": {
+          "onboardDate_ms": 1574840700000,
+          "onboardDate_utc": "2019-11-27T07:45:00+00:00",
+          "public_launch_date": "UNKNOWN"
+        },
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "onboardDate is not proof of first public trade; XAU differs from announcement"
+      },
+      "quantity_unit": {
+        "value": "ETH",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "baseAsset code alone does not certify economic units"
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Historical contract specification required"
+      },
+      "tick_size": "0.01",
+      "lot_step": "0.001",
+      "min_quantity": "0.001",
+      "min_notional": "20",
+      "quote_currency": "USDT",
+      "settlement_currency": {
+        "value": "USDT",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": null
+      },
+      "collateral_currency_observed": "USDT",
+      "margin_mode": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No account or signed leverage-bracket query; selected simulation account must be specified"
+      },
+      "account_boundary": "binance/usdsm/explicit simulation account; do not pool with Hyperliquid",
+      "funding": {
+        "value": {
+          "interval_hours": "UNKNOWN",
+          "formula": "Contract/version specific; positive rate is long payment",
+          "special_dividend": "not inferred"
+        },
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No funding history or fundingInfo queried"
+      },
+      "mark_oracle": {
+        "value": "Versioned Binance mark/index; TradFi session methods differ from crypto",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Current metadata cannot reconstruct historical index constituents/rule changes"
+      },
+      "sessions": {
+        "value": "Perp 24/7 subject to halts; reference calendar separate",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "not a cash-equity entitlement",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No volume/spread/depth query; not ranked by assumed liquidity"
+      },
+      "current_open_interest": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No OI query"
+      },
+      "history_sources": {
+        "documented_native": "klines, markPriceKlines, indexPriceKlines, fundingRate; availability per symbol unqueried",
+        "historical_specs": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended TradFi/reference reuse",
+        "raw_redistribution": "not authorized by endpoint success",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://www.binance.com/en/terms"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "historical coverage, units/rules, availability and intended-use permissions unverified"
+      }
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "SOLUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:34:29.582951+00:00",
+      "source_request": "binance_exchange_info",
+      "asset_class": "crypto",
+      "economic_reference": {
+        "value": "Solana spot composite",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Exact vendor constituents and historical versions not established"
+      },
+      "contract_type": "PERPETUAL",
+      "native_status": "TRADING",
+      "aliases": [
+        "SOL"
+      ],
+      "listing": {
+        "value": {
+          "onboardDate_ms": 1600066800000,
+          "onboardDate_utc": "2020-09-14T07:00:00+00:00",
+          "public_launch_date": "UNKNOWN"
+        },
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "onboardDate is not proof of first public trade; XAU differs from announcement"
+      },
+      "quantity_unit": {
+        "value": "SOL",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "baseAsset code alone does not certify economic units"
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Historical contract specification required"
+      },
+      "tick_size": "0.0100",
+      "lot_step": "0.01",
+      "min_quantity": "0.01",
+      "min_notional": "5",
+      "quote_currency": "USDT",
+      "settlement_currency": {
+        "value": "USDT",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": null
+      },
+      "collateral_currency_observed": "USDT",
+      "margin_mode": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No account or signed leverage-bracket query; selected simulation account must be specified"
+      },
+      "account_boundary": "binance/usdsm/explicit simulation account; do not pool with Hyperliquid",
+      "funding": {
+        "value": {
+          "interval_hours": "UNKNOWN",
+          "formula": "Contract/version specific; positive rate is long payment",
+          "special_dividend": "not inferred"
+        },
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No funding history or fundingInfo queried"
+      },
+      "mark_oracle": {
+        "value": "Versioned Binance mark/index; TradFi session methods differ from crypto",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Current metadata cannot reconstruct historical index constituents/rule changes"
+      },
+      "sessions": {
+        "value": "Perp 24/7 subject to halts; reference calendar separate",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "not a cash-equity entitlement",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No volume/spread/depth query; not ranked by assumed liquidity"
+      },
+      "current_open_interest": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No OI query"
+      },
+      "history_sources": {
+        "documented_native": "klines, markPriceKlines, indexPriceKlines, fundingRate; availability per symbol unqueried",
+        "historical_specs": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended TradFi/reference reuse",
+        "raw_redistribution": "not authorized by endpoint success",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://www.binance.com/en/terms"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "historical coverage, units/rules, availability and intended-use permissions unverified"
+      }
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "XAUUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:34:29.582951+00:00",
+      "source_request": "binance_exchange_info",
+      "asset_class": "metal",
+      "economic_reference": {
+        "value": "gold; exact spot/futures constituents UNKNOWN",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Exact vendor constituents and historical versions not established"
+      },
+      "contract_type": "TRADIFI_PERPETUAL",
+      "native_status": "TRADING",
+      "aliases": [
+        "XAU"
+      ],
+      "listing": {
+        "value": {
+          "onboardDate_ms": 1765440300000,
+          "onboardDate_utc": "2025-12-11T08:05:00+00:00",
+          "public_launch_date": "2026-01-05"
+        },
+        "source": "https://www.binance.com/en/support/announcement/detail/ecf7318c0d434c339e80878588e700d0",
+        "limitation": "onboardDate is not proof of first public trade; XAU differs from announcement"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "baseAsset code alone does not certify economic units"
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Historical contract specification required"
+      },
+      "tick_size": "0.01",
+      "lot_step": "0.001",
+      "min_quantity": "0.001",
+      "min_notional": "5",
+      "quote_currency": "USDT",
+      "settlement_currency": {
+        "value": "USDT",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "collateral_currency_observed": "USDT",
+      "margin_mode": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No account or signed leverage-bracket query; selected simulation account must be specified"
+      },
+      "account_boundary": "binance/usdsm/explicit simulation account; do not pool with Hyperliquid",
+      "funding": {
+        "value": {
+          "interval_hours": "UNKNOWN",
+          "formula": "Contract/version specific; positive rate is long payment",
+          "special_dividend": "not inferred"
+        },
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "No funding history or fundingInfo queried"
+      },
+      "mark_oracle": {
+        "value": "Versioned Binance mark/index; TradFi session methods differ from crypto",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Current metadata cannot reconstruct historical index constituents/rule changes"
+      },
+      "sessions": {
+        "value": "Perp 24/7 subject to halts; reference calendar separate",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "UNKNOWN",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No volume/spread/depth query; not ranked by assumed liquidity"
+      },
+      "current_open_interest": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No OI query"
+      },
+      "history_sources": {
+        "documented_native": "klines, markPriceKlines, indexPriceKlines, fundingRate; availability per symbol unqueried",
+        "historical_specs": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended TradFi/reference reuse",
+        "raw_redistribution": "not authorized by endpoint success",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://www.binance.com/en/terms"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "historical coverage, units/rules, availability and intended-use permissions unverified"
+      }
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "XAGUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:34:29.582951+00:00",
+      "source_request": "binance_exchange_info",
+      "asset_class": "metal",
+      "economic_reference": {
+        "value": "silver; exact spot/futures constituents UNKNOWN",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Exact vendor constituents and historical versions not established"
+      },
+      "contract_type": "TRADIFI_PERPETUAL",
+      "native_status": "TRADING",
+      "aliases": [
+        "XAG"
+      ],
+      "listing": {
+        "value": {
+          "onboardDate_ms": 1767780000000,
+          "onboardDate_utc": "2026-01-07T10:00:00+00:00",
+          "public_launch_date": "2026-01-07"
+        },
+        "source": "https://www.binance.com/en/support/announcement/detail/ecf7318c0d434c339e80878588e700d0",
+        "limitation": "onboardDate is not proof of first public trade; XAU differs from announcement"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "baseAsset code alone does not certify economic units"
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Historical contract specification required"
+      },
+      "tick_size": "0.0100",
+      "lot_step": "0.001",
+      "min_quantity": "0.001",
+      "min_notional": "5",
+      "quote_currency": "USDT",
+      "settlement_currency": {
+        "value": "USDT",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "collateral_currency_observed": "USDT",
+      "margin_mode": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No account or signed leverage-bracket query; selected simulation account must be specified"
+      },
+      "account_boundary": "binance/usdsm/explicit simulation account; do not pool with Hyperliquid",
+      "funding": {
+        "value": {
+          "interval_hours": "UNKNOWN",
+          "formula": "Contract/version specific; positive rate is long payment",
+          "special_dividend": "not inferred"
+        },
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "No funding history or fundingInfo queried"
+      },
+      "mark_oracle": {
+        "value": "Versioned Binance mark/index; TradFi session methods differ from crypto",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Current metadata cannot reconstruct historical index constituents/rule changes"
+      },
+      "sessions": {
+        "value": "Perp 24/7 subject to halts; reference calendar separate",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "UNKNOWN",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No volume/spread/depth query; not ranked by assumed liquidity"
+      },
+      "current_open_interest": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No OI query"
+      },
+      "history_sources": {
+        "documented_native": "klines, markPriceKlines, indexPriceKlines, fundingRate; availability per symbol unqueried",
+        "historical_specs": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended TradFi/reference reuse",
+        "raw_redistribution": "not authorized by endpoint success",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://www.binance.com/en/terms"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "historical coverage, units/rules, availability and intended-use permissions unverified"
+      }
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "TSLAUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:34:29.582951+00:00",
+      "source_request": "binance_exchange_info",
+      "asset_class": "equity",
+      "economic_reference": {
+        "value": "Tesla common equity",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Exact vendor constituents and historical versions not established"
+      },
+      "contract_type": "TRADIFI_PERPETUAL",
+      "native_status": "TRADING",
+      "aliases": [
+        "TSLA"
+      ],
+      "listing": {
+        "value": {
+          "onboardDate_ms": 1769610600000,
+          "onboardDate_utc": "2026-01-28T14:30:00+00:00",
+          "public_launch_date": "UNKNOWN"
+        },
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "onboardDate is not proof of first public trade; XAU differs from announcement"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "baseAsset code alone does not certify economic units"
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Historical contract specification required"
+      },
+      "tick_size": "0.01000",
+      "lot_step": "0.01",
+      "min_quantity": "0.01",
+      "min_notional": "5",
+      "quote_currency": "USDT",
+      "settlement_currency": {
+        "value": "USDT",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "collateral_currency_observed": "USDT",
+      "margin_mode": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No account or signed leverage-bracket query; selected simulation account must be specified"
+      },
+      "account_boundary": "binance/usdsm/explicit simulation account; do not pool with Hyperliquid",
+      "funding": {
+        "value": {
+          "interval_hours": "UNKNOWN",
+          "formula": "Contract/version specific; positive rate is long payment",
+          "special_dividend": "required special funding audit"
+        },
+        "source": "https://www.binance.com/en-UZ/support/faq/detail/7ced719b5e9a4859a1864c2fe657309f",
+        "limitation": "No funding history or fundingInfo queried"
+      },
+      "mark_oracle": {
+        "value": "Versioned Binance mark/index; TradFi session methods differ from crypto",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Current metadata cannot reconstruct historical index constituents/rule changes"
+      },
+      "sessions": {
+        "value": "Perp 24/7 subject to halts; reference calendar separate",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "Cash-dividend special funding; splits require event notice",
+        "source": "https://www.binance.com/en-UZ/support/faq/detail/7ced719b5e9a4859a1864c2fe657309f",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No volume/spread/depth query; not ranked by assumed liquidity"
+      },
+      "current_open_interest": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No OI query"
+      },
+      "history_sources": {
+        "documented_native": "klines, markPriceKlines, indexPriceKlines, fundingRate; availability per symbol unqueried",
+        "historical_specs": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended TradFi/reference reuse",
+        "raw_redistribution": "not authorized by endpoint success",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://www.binance.com/en/terms"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "historical coverage, units/rules, availability and intended-use permissions unverified"
+      }
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "NVDAUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:34:29.582951+00:00",
+      "source_request": "binance_exchange_info",
+      "asset_class": "equity",
+      "economic_reference": {
+        "value": "NVIDIA common equity",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Exact vendor constituents and historical versions not established"
+      },
+      "contract_type": "TRADIFI_PERPETUAL",
+      "native_status": "TRADING",
+      "aliases": [
+        "NVDA"
+      ],
+      "listing": {
+        "value": {
+          "onboardDate_ms": 1774536000000,
+          "onboardDate_utc": "2026-03-26T14:40:00+00:00",
+          "public_launch_date": "UNKNOWN"
+        },
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "onboardDate is not proof of first public trade; XAU differs from announcement"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "baseAsset code alone does not certify economic units"
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Historical contract specification required"
+      },
+      "tick_size": "0.01000",
+      "lot_step": "0.01",
+      "min_quantity": "0.01",
+      "min_notional": "5",
+      "quote_currency": "USDT",
+      "settlement_currency": {
+        "value": "USDT",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "collateral_currency_observed": "USDT",
+      "margin_mode": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No account or signed leverage-bracket query; selected simulation account must be specified"
+      },
+      "account_boundary": "binance/usdsm/explicit simulation account; do not pool with Hyperliquid",
+      "funding": {
+        "value": {
+          "interval_hours": "UNKNOWN",
+          "formula": "Contract/version specific; positive rate is long payment",
+          "special_dividend": "required special funding audit"
+        },
+        "source": "https://www.binance.com/en-UZ/support/faq/detail/7ced719b5e9a4859a1864c2fe657309f",
+        "limitation": "No funding history or fundingInfo queried"
+      },
+      "mark_oracle": {
+        "value": "Versioned Binance mark/index; TradFi session methods differ from crypto",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Current metadata cannot reconstruct historical index constituents/rule changes"
+      },
+      "sessions": {
+        "value": "Perp 24/7 subject to halts; reference calendar separate",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "Cash-dividend special funding; splits require event notice",
+        "source": "https://www.binance.com/en-UZ/support/faq/detail/7ced719b5e9a4859a1864c2fe657309f",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No volume/spread/depth query; not ranked by assumed liquidity"
+      },
+      "current_open_interest": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No OI query"
+      },
+      "history_sources": {
+        "documented_native": "klines, markPriceKlines, indexPriceKlines, fundingRate; availability per symbol unqueried",
+        "historical_specs": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended TradFi/reference reuse",
+        "raw_redistribution": "not authorized by endpoint success",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://www.binance.com/en/terms"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "historical coverage, units/rules, availability and intended-use permissions unverified"
+      }
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "CLUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:34:29.582951+00:00",
+      "source_request": "binance_exchange_info",
+      "asset_class": "energy",
+      "economic_reference": {
+        "value": "WTI-linked crude; exact future/roll UNKNOWN",
+        "source": "https://www.binance.com/en-PH/academy/articles/tradfi-assets-you-can-trade-on-binance-futures",
+        "limitation": "Exact vendor constituents and historical versions not established"
+      },
+      "contract_type": "TRADIFI_PERPETUAL",
+      "native_status": "TRADING",
+      "aliases": [
+        "CL"
+      ],
+      "listing": {
+        "value": {
+          "onboardDate_ms": 1775034000000,
+          "onboardDate_utc": "2026-04-01T09:00:00+00:00",
+          "public_launch_date": "UNKNOWN"
+        },
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "onboardDate is not proof of first public trade; XAU differs from announcement"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "baseAsset code alone does not certify economic units"
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Historical contract specification required"
+      },
+      "tick_size": "0.01000",
+      "lot_step": "0.01",
+      "min_quantity": "0.01",
+      "min_notional": "5",
+      "quote_currency": "USDT",
+      "settlement_currency": {
+        "value": "USDT",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "collateral_currency_observed": "USDT",
+      "margin_mode": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No account or signed leverage-bracket query; selected simulation account must be specified"
+      },
+      "account_boundary": "binance/usdsm/explicit simulation account; do not pool with Hyperliquid",
+      "funding": {
+        "value": {
+          "interval_hours": "UNKNOWN",
+          "formula": "Contract/version specific; positive rate is long payment",
+          "special_dividend": "not inferred"
+        },
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "No funding history or fundingInfo queried"
+      },
+      "mark_oracle": {
+        "value": "Versioned Binance mark/index; TradFi session methods differ from crypto",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Current metadata cannot reconstruct historical index constituents/rule changes"
+      },
+      "sessions": {
+        "value": "Perp 24/7 subject to halts; reference calendar separate",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "UNKNOWN",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No volume/spread/depth query; not ranked by assumed liquidity"
+      },
+      "current_open_interest": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No OI query"
+      },
+      "history_sources": {
+        "documented_native": "klines, markPriceKlines, indexPriceKlines, fundingRate; availability per symbol unqueried",
+        "historical_specs": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended TradFi/reference reuse",
+        "raw_redistribution": "not authorized by endpoint success",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://www.binance.com/en/terms"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "historical coverage, units/rules, availability and intended-use permissions unverified"
+      }
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "BZUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:34:29.582951+00:00",
+      "source_request": "binance_exchange_info",
+      "asset_class": "energy",
+      "economic_reference": {
+        "value": "Brent-linked crude; exact future/roll UNKNOWN",
+        "source": "https://www.binance.com/en-PH/academy/articles/tradfi-assets-you-can-trade-on-binance-futures",
+        "limitation": "Exact vendor constituents and historical versions not established"
+      },
+      "contract_type": "TRADIFI_PERPETUAL",
+      "native_status": "TRADING",
+      "aliases": [
+        "BZ"
+      ],
+      "listing": {
+        "value": {
+          "onboardDate_ms": 1775034600000,
+          "onboardDate_utc": "2026-04-01T09:10:00+00:00",
+          "public_launch_date": "UNKNOWN"
+        },
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "onboardDate is not proof of first public trade; XAU differs from announcement"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "baseAsset code alone does not certify economic units"
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Historical contract specification required"
+      },
+      "tick_size": "0.01000",
+      "lot_step": "0.01",
+      "min_quantity": "0.01",
+      "min_notional": "5",
+      "quote_currency": "USDT",
+      "settlement_currency": {
+        "value": "USDT",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "collateral_currency_observed": "USDT",
+      "margin_mode": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No account or signed leverage-bracket query; selected simulation account must be specified"
+      },
+      "account_boundary": "binance/usdsm/explicit simulation account; do not pool with Hyperliquid",
+      "funding": {
+        "value": {
+          "interval_hours": "UNKNOWN",
+          "formula": "Contract/version specific; positive rate is long payment",
+          "special_dividend": "not inferred"
+        },
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "No funding history or fundingInfo queried"
+      },
+      "mark_oracle": {
+        "value": "Versioned Binance mark/index; TradFi session methods differ from crypto",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Current metadata cannot reconstruct historical index constituents/rule changes"
+      },
+      "sessions": {
+        "value": "Perp 24/7 subject to halts; reference calendar separate",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "UNKNOWN",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No volume/spread/depth query; not ranked by assumed liquidity"
+      },
+      "current_open_interest": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No OI query"
+      },
+      "history_sources": {
+        "documented_native": "klines, markPriceKlines, indexPriceKlines, fundingRate; availability per symbol unqueried",
+        "historical_specs": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended TradFi/reference reuse",
+        "raw_redistribution": "not authorized by endpoint success",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://www.binance.com/en/terms"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "historical coverage, units/rules, availability and intended-use permissions unverified"
+      }
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "QQQUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:34:29.582951+00:00",
+      "source_request": "binance_exchange_info",
+      "asset_class": "ETF",
+      "economic_reference": {
+        "value": "Invesco QQQ Trust ETF; not cash Nasdaq-100",
+        "source": "https://www.binance.com/en-PH/academy/articles/tradfi-assets-you-can-trade-on-binance-futures",
+        "limitation": "Exact vendor constituents and historical versions not established"
+      },
+      "contract_type": "TRADIFI_PERPETUAL",
+      "native_status": "TRADING",
+      "aliases": [
+        "QQQ"
+      ],
+      "listing": {
+        "value": {
+          "onboardDate_ms": 1775482200000,
+          "onboardDate_utc": "2026-04-06T13:30:00+00:00",
+          "public_launch_date": "UNKNOWN"
+        },
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "onboardDate is not proof of first public trade; XAU differs from announcement"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "baseAsset code alone does not certify economic units"
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Historical contract specification required"
+      },
+      "tick_size": "0.01000",
+      "lot_step": "0.01",
+      "min_quantity": "0.01",
+      "min_notional": "5",
+      "quote_currency": "USDT",
+      "settlement_currency": {
+        "value": "USDT",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "collateral_currency_observed": "USDT",
+      "margin_mode": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No account or signed leverage-bracket query; selected simulation account must be specified"
+      },
+      "account_boundary": "binance/usdsm/explicit simulation account; do not pool with Hyperliquid",
+      "funding": {
+        "value": {
+          "interval_hours": "UNKNOWN",
+          "formula": "Contract/version specific; positive rate is long payment",
+          "special_dividend": "required special funding audit"
+        },
+        "source": "https://www.binance.com/en-UZ/support/faq/detail/7ced719b5e9a4859a1864c2fe657309f",
+        "limitation": "No funding history or fundingInfo queried"
+      },
+      "mark_oracle": {
+        "value": "Versioned Binance mark/index; TradFi session methods differ from crypto",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Current metadata cannot reconstruct historical index constituents/rule changes"
+      },
+      "sessions": {
+        "value": "Perp 24/7 subject to halts; reference calendar separate",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "Cash-dividend special funding; splits require event notice",
+        "source": "https://www.binance.com/en-UZ/support/faq/detail/7ced719b5e9a4859a1864c2fe657309f",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No volume/spread/depth query; not ranked by assumed liquidity"
+      },
+      "current_open_interest": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No OI query"
+      },
+      "history_sources": {
+        "documented_native": "klines, markPriceKlines, indexPriceKlines, fundingRate; availability per symbol unqueried",
+        "historical_specs": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended TradFi/reference reuse",
+        "raw_redistribution": "not authorized by endpoint success",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://www.binance.com/en/terms"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "historical coverage, units/rules, availability and intended-use permissions unverified"
+      }
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "SPYUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:34:29.582951+00:00",
+      "source_request": "binance_exchange_info",
+      "asset_class": "ETF",
+      "economic_reference": {
+        "value": "SPDR S&P 500 ETF Trust; not cash S&P 500",
+        "source": "https://www.binance.com/en-PH/academy/articles/tradfi-assets-you-can-trade-on-binance-futures",
+        "limitation": "Exact vendor constituents and historical versions not established"
+      },
+      "contract_type": "TRADIFI_PERPETUAL",
+      "native_status": "TRADING",
+      "aliases": [
+        "SPY"
+      ],
+      "listing": {
+        "value": {
+          "onboardDate_ms": 1775482800000,
+          "onboardDate_utc": "2026-04-06T13:40:00+00:00",
+          "public_launch_date": "UNKNOWN"
+        },
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "onboardDate is not proof of first public trade; XAU differs from announcement"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "baseAsset code alone does not certify economic units"
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Historical contract specification required"
+      },
+      "tick_size": "0.01000",
+      "lot_step": "0.01",
+      "min_quantity": "0.01",
+      "min_notional": "5",
+      "quote_currency": "USDT",
+      "settlement_currency": {
+        "value": "USDT",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "collateral_currency_observed": "USDT",
+      "margin_mode": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No account or signed leverage-bracket query; selected simulation account must be specified"
+      },
+      "account_boundary": "binance/usdsm/explicit simulation account; do not pool with Hyperliquid",
+      "funding": {
+        "value": {
+          "interval_hours": "UNKNOWN",
+          "formula": "Contract/version specific; positive rate is long payment",
+          "special_dividend": "required special funding audit"
+        },
+        "source": "https://www.binance.com/en-UZ/support/faq/detail/7ced719b5e9a4859a1864c2fe657309f",
+        "limitation": "No funding history or fundingInfo queried"
+      },
+      "mark_oracle": {
+        "value": "Versioned Binance mark/index; TradFi session methods differ from crypto",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Current metadata cannot reconstruct historical index constituents/rule changes"
+      },
+      "sessions": {
+        "value": "Perp 24/7 subject to halts; reference calendar separate",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "Cash-dividend special funding; splits require event notice",
+        "source": "https://www.binance.com/en-UZ/support/faq/detail/7ced719b5e9a4859a1864c2fe657309f",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No volume/spread/depth query; not ranked by assumed liquidity"
+      },
+      "current_open_interest": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No OI query"
+      },
+      "history_sources": {
+        "documented_native": "klines, markPriceKlines, indexPriceKlines, fundingRate; availability per symbol unqueried",
+        "historical_specs": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended TradFi/reference reuse",
+        "raw_redistribution": "not authorized by endpoint success",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://www.binance.com/en/terms"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "historical coverage, units/rules, availability and intended-use permissions unverified"
+      }
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "AAPLUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:34:29.582951+00:00",
+      "source_request": "binance_exchange_info",
+      "asset_class": "equity",
+      "economic_reference": {
+        "value": "Apple common equity",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Exact vendor constituents and historical versions not established"
+      },
+      "contract_type": "TRADIFI_PERPETUAL",
+      "native_status": "TRADING",
+      "aliases": [
+        "AAPL"
+      ],
+      "listing": {
+        "value": {
+          "onboardDate_ms": 1775483400000,
+          "onboardDate_utc": "2026-04-06T13:50:00+00:00",
+          "public_launch_date": "UNKNOWN"
+        },
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "onboardDate is not proof of first public trade; XAU differs from announcement"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "baseAsset code alone does not certify economic units"
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Historical contract specification required"
+      },
+      "tick_size": "0.01000",
+      "lot_step": "0.01",
+      "min_quantity": "0.01",
+      "min_notional": "5",
+      "quote_currency": "USDT",
+      "settlement_currency": {
+        "value": "USDT",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "collateral_currency_observed": "USDT",
+      "margin_mode": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No account or signed leverage-bracket query; selected simulation account must be specified"
+      },
+      "account_boundary": "binance/usdsm/explicit simulation account; do not pool with Hyperliquid",
+      "funding": {
+        "value": {
+          "interval_hours": "UNKNOWN",
+          "formula": "Contract/version specific; positive rate is long payment",
+          "special_dividend": "required special funding audit"
+        },
+        "source": "https://www.binance.com/en-UZ/support/faq/detail/7ced719b5e9a4859a1864c2fe657309f",
+        "limitation": "No funding history or fundingInfo queried"
+      },
+      "mark_oracle": {
+        "value": "Versioned Binance mark/index; TradFi session methods differ from crypto",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Current metadata cannot reconstruct historical index constituents/rule changes"
+      },
+      "sessions": {
+        "value": "Perp 24/7 subject to halts; reference calendar separate",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "Cash-dividend special funding; splits require event notice",
+        "source": "https://www.binance.com/en-UZ/support/faq/detail/7ced719b5e9a4859a1864c2fe657309f",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No volume/spread/depth query; not ranked by assumed liquidity"
+      },
+      "current_open_interest": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No OI query"
+      },
+      "history_sources": {
+        "documented_native": "klines, markPriceKlines, indexPriceKlines, fundingRate; availability per symbol unqueried",
+        "historical_specs": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended TradFi/reference reuse",
+        "raw_redistribution": "not authorized by endpoint success",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://www.binance.com/en/terms"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "historical coverage, units/rules, availability and intended-use permissions unverified"
+      }
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "MSFTUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:34:29.582951+00:00",
+      "source_request": "binance_exchange_info",
+      "asset_class": "equity",
+      "economic_reference": {
+        "value": "Microsoft common equity",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Exact vendor constituents and historical versions not established"
+      },
+      "contract_type": "TRADIFI_PERPETUAL",
+      "native_status": "TRADING",
+      "aliases": [
+        "MSFT"
+      ],
+      "listing": {
+        "value": {
+          "onboardDate_ms": 1776691800000,
+          "onboardDate_utc": "2026-04-20T13:30:00+00:00",
+          "public_launch_date": "UNKNOWN"
+        },
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "onboardDate is not proof of first public trade; XAU differs from announcement"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "baseAsset code alone does not certify economic units"
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Historical contract specification required"
+      },
+      "tick_size": "0.01000",
+      "lot_step": "0.01",
+      "min_quantity": "0.01",
+      "min_notional": "5",
+      "quote_currency": "USDT",
+      "settlement_currency": {
+        "value": "USDT",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "collateral_currency_observed": "USDT",
+      "margin_mode": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No account or signed leverage-bracket query; selected simulation account must be specified"
+      },
+      "account_boundary": "binance/usdsm/explicit simulation account; do not pool with Hyperliquid",
+      "funding": {
+        "value": {
+          "interval_hours": "UNKNOWN",
+          "formula": "Contract/version specific; positive rate is long payment",
+          "special_dividend": "required special funding audit"
+        },
+        "source": "https://www.binance.com/en-UZ/support/faq/detail/7ced719b5e9a4859a1864c2fe657309f",
+        "limitation": "No funding history or fundingInfo queried"
+      },
+      "mark_oracle": {
+        "value": "Versioned Binance mark/index; TradFi session methods differ from crypto",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Current metadata cannot reconstruct historical index constituents/rule changes"
+      },
+      "sessions": {
+        "value": "Perp 24/7 subject to halts; reference calendar separate",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "Cash-dividend special funding; splits require event notice",
+        "source": "https://www.binance.com/en-UZ/support/faq/detail/7ced719b5e9a4859a1864c2fe657309f",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No volume/spread/depth query; not ranked by assumed liquidity"
+      },
+      "current_open_interest": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No OI query"
+      },
+      "history_sources": {
+        "documented_native": "klines, markPriceKlines, indexPriceKlines, fundingRate; availability per symbol unqueried",
+        "historical_specs": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended TradFi/reference reuse",
+        "raw_redistribution": "not authorized by endpoint success",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://www.binance.com/en/terms"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "historical coverage, units/rules, availability and intended-use permissions unverified"
+      }
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "AMDUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:34:29.582951+00:00",
+      "source_request": "binance_exchange_info",
+      "asset_class": "equity",
+      "economic_reference": {
+        "value": "AMD common equity",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Exact vendor constituents and historical versions not established"
+      },
+      "contract_type": "TRADIFI_PERPETUAL",
+      "native_status": "TRADING",
+      "aliases": [
+        "AMD"
+      ],
+      "listing": {
+        "value": {
+          "onboardDate_ms": 1778074200000,
+          "onboardDate_utc": "2026-05-06T13:30:00+00:00",
+          "public_launch_date": "UNKNOWN"
+        },
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "onboardDate is not proof of first public trade; XAU differs from announcement"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "baseAsset code alone does not certify economic units"
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "Historical contract specification required"
+      },
+      "tick_size": "0.01000",
+      "lot_step": "0.01",
+      "min_quantity": "0.01",
+      "min_notional": "5",
+      "quote_currency": "USDT",
+      "settlement_currency": {
+        "value": "USDT",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "collateral_currency_observed": "USDT",
+      "margin_mode": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No account or signed leverage-bracket query; selected simulation account must be specified"
+      },
+      "account_boundary": "binance/usdsm/explicit simulation account; do not pool with Hyperliquid",
+      "funding": {
+        "value": {
+          "interval_hours": "UNKNOWN",
+          "formula": "Contract/version specific; positive rate is long payment",
+          "special_dividend": "required special funding audit"
+        },
+        "source": "https://www.binance.com/en-UZ/support/faq/detail/7ced719b5e9a4859a1864c2fe657309f",
+        "limitation": "No funding history or fundingInfo queried"
+      },
+      "mark_oracle": {
+        "value": "Versioned Binance mark/index; TradFi session methods differ from crypto",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": "Current metadata cannot reconstruct historical index constituents/rule changes"
+      },
+      "sessions": {
+        "value": "Perp 24/7 subject to halts; reference calendar separate",
+        "source": "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "Cash-dividend special funding; splits require event notice",
+        "source": "https://www.binance.com/en-UZ/support/faq/detail/7ced719b5e9a4859a1864c2fe657309f",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No volume/spread/depth query; not ranked by assumed liquidity"
+      },
+      "current_open_interest": {
+        "value": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+        "limitation": "No OI query"
+      },
+      "history_sources": {
+        "documented_native": "klines, markPriceKlines, indexPriceKlines, fundingRate; availability per symbol unqueried",
+        "historical_specs": "UNKNOWN",
+        "source": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended TradFi/reference reuse",
+        "raw_redistribution": "not authorized by endpoint success",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://www.binance.com/en/terms"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "historical coverage, units/rules, availability and intended-use permissions unverified"
+      }
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "native",
+        "native_instrument_id": "BTC",
+        "metadata_version": "5fd702bf8f83141765a66c21b12be7abb54d6184da88198e9693ca2447326701"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:39:35.823904+00:00",
+      "source_request": "hl_native_context",
+      "asset_class": "crypto",
+      "economic_reference": {
+        "value": "Bitcoin spot composite",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Ticker does not resolve reference units, calendar or historical oracle version"
+      },
+      "contract_type": "native perpetual",
+      "native_status": "present; no isDelisted=true flag; trading halt not proven absent",
+      "aliases": [],
+      "listing": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "lastFeeScaleChangeTime is NOT listing time"
+      },
+      "quantity_unit": {
+        "value": "BTC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Do not assume exchange futures contract multiplier"
+      },
+      "tick_size": {
+        "value": "up to 5 significant digits and 6-szDecimals decimals; integer prices allowed",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/tick-and-lot-size",
+        "limitation": "price-dependent grid, not one constant tick"
+      },
+      "lot_step": "1e-05",
+      "min_quantity": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "min_notional": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "not returned by metadata"
+      },
+      "quote_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Collateral token 0 resolved by spotMeta; exact reference price units need specification"
+      },
+      "settlement_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "collateral_currency_observed": {
+        "index": 0,
+        "name": "USDC",
+        "proof_request": "hl_spot_meta"
+      },
+      "margin_mode": {
+        "value": {
+          "maxLeverage": 40,
+          "marginTableId": 56
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Actual account mode not queried; metadata max leverage not liquidation formula"
+      },
+      "account_boundary": "hyperliquid/native/explicit margin account; no presumed cross-dex pooling",
+      "funding": {
+        "value": {
+          "interval_hours": 1,
+          "formula": "HL formula plus HIP-3 deployer-specific multiplier/interest if applicable",
+          "settlement_notional": "signed quantity times oracle price, NOT mark price",
+          "current_context_rate": "0.0000125"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+        "limitation": "Current rate is not historical funding; effective deployer parameters unresolved"
+      },
+      "mark_oracle": {
+        "value": "current context fields exist; historical continuous oracle/mark not sampled",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "sessions": {
+        "value": "crypto continuous, stale/halts still possible",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "not a cash-equity entitlement",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": {
+          "dayNtlVlm": "4751526959.6167993546",
+          "unit": "collateral notional as context reports",
+          "spread_depth": "UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "One trailing-day snapshot does not demonstrate historical fill capacity"
+      },
+      "current_open_interest": {
+        "value": {
+          "raw_base_size": "37974.27304",
+          "economic_unit": "base units; exact XYZ multiplier UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "history_sources": {
+        "documented_native": "candleSnapshot (recent 5000 candles), fundingHistory; no long continuous mark/OI REST proof",
+        "archive": "requester-pays excluded",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended reference reuse",
+        "raw_redistribution": "not established",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "history/availability/units/permissions unresolved; archive outside $0 scope"
+      }
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "native",
+        "native_instrument_id": "ETH",
+        "metadata_version": "5fd702bf8f83141765a66c21b12be7abb54d6184da88198e9693ca2447326701"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:39:35.823904+00:00",
+      "source_request": "hl_native_context",
+      "asset_class": "crypto",
+      "economic_reference": {
+        "value": "Ether spot composite",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Ticker does not resolve reference units, calendar or historical oracle version"
+      },
+      "contract_type": "native perpetual",
+      "native_status": "present; no isDelisted=true flag; trading halt not proven absent",
+      "aliases": [],
+      "listing": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "lastFeeScaleChangeTime is NOT listing time"
+      },
+      "quantity_unit": {
+        "value": "ETH",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Do not assume exchange futures contract multiplier"
+      },
+      "tick_size": {
+        "value": "up to 5 significant digits and 6-szDecimals decimals; integer prices allowed",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/tick-and-lot-size",
+        "limitation": "price-dependent grid, not one constant tick"
+      },
+      "lot_step": "0.0001",
+      "min_quantity": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "min_notional": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "not returned by metadata"
+      },
+      "quote_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Collateral token 0 resolved by spotMeta; exact reference price units need specification"
+      },
+      "settlement_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "collateral_currency_observed": {
+        "index": 0,
+        "name": "USDC",
+        "proof_request": "hl_spot_meta"
+      },
+      "margin_mode": {
+        "value": {
+          "maxLeverage": 25,
+          "marginTableId": 55
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Actual account mode not queried; metadata max leverage not liquidation formula"
+      },
+      "account_boundary": "hyperliquid/native/explicit margin account; no presumed cross-dex pooling",
+      "funding": {
+        "value": {
+          "interval_hours": 1,
+          "formula": "HL formula plus HIP-3 deployer-specific multiplier/interest if applicable",
+          "settlement_notional": "signed quantity times oracle price, NOT mark price",
+          "current_context_rate": "0.0000026769"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+        "limitation": "Current rate is not historical funding; effective deployer parameters unresolved"
+      },
+      "mark_oracle": {
+        "value": "current context fields exist; historical continuous oracle/mark not sampled",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "sessions": {
+        "value": "crypto continuous, stale/halts still possible",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "not a cash-equity entitlement",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": {
+          "dayNtlVlm": "786367933.7023611069",
+          "unit": "collateral notional as context reports",
+          "spread_depth": "UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "One trailing-day snapshot does not demonstrate historical fill capacity"
+      },
+      "current_open_interest": {
+        "value": {
+          "raw_base_size": "670663.5587999998",
+          "economic_unit": "base units; exact XYZ multiplier UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "history_sources": {
+        "documented_native": "candleSnapshot (recent 5000 candles), fundingHistory; no long continuous mark/OI REST proof",
+        "archive": "requester-pays excluded",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended reference reuse",
+        "raw_redistribution": "not established",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "history/availability/units/permissions unresolved; archive outside $0 scope"
+      }
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "native",
+        "native_instrument_id": "SOL",
+        "metadata_version": "5fd702bf8f83141765a66c21b12be7abb54d6184da88198e9693ca2447326701"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:39:35.823904+00:00",
+      "source_request": "hl_native_context",
+      "asset_class": "crypto",
+      "economic_reference": {
+        "value": "Solana spot composite",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Ticker does not resolve reference units, calendar or historical oracle version"
+      },
+      "contract_type": "native perpetual",
+      "native_status": "present; no isDelisted=true flag; trading halt not proven absent",
+      "aliases": [],
+      "listing": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "lastFeeScaleChangeTime is NOT listing time"
+      },
+      "quantity_unit": {
+        "value": "SOL",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Do not assume exchange futures contract multiplier"
+      },
+      "tick_size": {
+        "value": "up to 5 significant digits and 6-szDecimals decimals; integer prices allowed",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/tick-and-lot-size",
+        "limitation": "price-dependent grid, not one constant tick"
+      },
+      "lot_step": "0.01",
+      "min_quantity": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "min_notional": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "not returned by metadata"
+      },
+      "quote_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Collateral token 0 resolved by spotMeta; exact reference price units need specification"
+      },
+      "settlement_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "collateral_currency_observed": {
+        "index": 0,
+        "name": "USDC",
+        "proof_request": "hl_spot_meta"
+      },
+      "margin_mode": {
+        "value": {
+          "maxLeverage": 20,
+          "marginTableId": 54
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Actual account mode not queried; metadata max leverage not liquidation formula"
+      },
+      "account_boundary": "hyperliquid/native/explicit margin account; no presumed cross-dex pooling",
+      "funding": {
+        "value": {
+          "interval_hours": 1,
+          "formula": "HL formula plus HIP-3 deployer-specific multiplier/interest if applicable",
+          "settlement_notional": "signed quantity times oracle price, NOT mark price",
+          "current_context_rate": "0.0000125"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+        "limitation": "Current rate is not historical funding; effective deployer parameters unresolved"
+      },
+      "mark_oracle": {
+        "value": "current context fields exist; historical continuous oracle/mark not sampled",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "sessions": {
+        "value": "crypto continuous, stale/halts still possible",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "not a cash-equity entitlement",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": {
+          "dayNtlVlm": "134021004.9344200492",
+          "unit": "collateral notional as context reports",
+          "spread_depth": "UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "One trailing-day snapshot does not demonstrate historical fill capacity"
+      },
+      "current_open_interest": {
+        "value": {
+          "raw_base_size": "3911423.4800000018",
+          "economic_unit": "base units; exact XYZ multiplier UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "history_sources": {
+        "documented_native": "candleSnapshot (recent 5000 candles), fundingHistory; no long continuous mark/OI REST proof",
+        "archive": "requester-pays excluded",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended reference reuse",
+        "raw_redistribution": "not established",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "history/availability/units/permissions unresolved; archive outside $0 scope"
+      }
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:XYZ100",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:39:53.300453+00:00",
+      "source_request": "hl_xyz_context",
+      "asset_class": "index",
+      "economic_reference": {
+        "value": "XYZ100 proprietary reference; not assumed QQQ or licensed Nasdaq-100",
+        "source": "https://docs.trade.xyz/",
+        "limitation": "Ticker does not resolve reference units, calendar or historical oracle version"
+      },
+      "contract_type": "HIP-3 builder-deployed perpetual",
+      "native_status": "present; no isDelisted=true flag; trading halt not proven absent",
+      "aliases": [
+        "XYZ100"
+      ],
+      "listing": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "lastFeeScaleChangeTime is NOT listing time"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Do not assume exchange futures contract multiplier"
+      },
+      "tick_size": {
+        "value": "up to 5 significant digits and 6-szDecimals decimals; integer prices allowed",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/tick-and-lot-size",
+        "limitation": "price-dependent grid, not one constant tick"
+      },
+      "lot_step": "0.0001",
+      "min_quantity": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "min_notional": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "not returned by metadata"
+      },
+      "quote_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Collateral token 0 resolved by spotMeta; exact reference price units need specification"
+      },
+      "settlement_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "collateral_currency_observed": {
+        "index": 0,
+        "name": "USDC",
+        "proof_request": "hl_spot_meta"
+      },
+      "margin_mode": {
+        "value": {
+          "maxLeverage": 30,
+          "marginTableId": 30
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Actual account mode not queried; metadata max leverage not liquidation formula"
+      },
+      "account_boundary": "hyperliquid/xyz/explicit margin account; no presumed cross-dex pooling",
+      "funding": {
+        "value": {
+          "interval_hours": 1,
+          "formula": "HL formula plus HIP-3 deployer-specific multiplier/interest if applicable",
+          "settlement_notional": "signed quantity times oracle price, NOT mark price",
+          "current_context_rate": "0.00000625"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+        "limitation": "Current rate is not historical funding; effective deployer parameters unresolved"
+      },
+      "mark_oracle": {
+        "value": "current context fields exist; historical continuous oracle/mark not sampled",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "sessions": {
+        "value": "Perp continuous subject to halt; reference sessions UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": {
+          "dayNtlVlm": "372684330.8792996407",
+          "unit": "collateral notional as context reports",
+          "spread_depth": "UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "One trailing-day snapshot does not demonstrate historical fill capacity"
+      },
+      "current_open_interest": {
+        "value": {
+          "raw_base_size": "11814.689",
+          "economic_unit": "base units; exact XYZ multiplier UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "history_sources": {
+        "documented_native": "candleSnapshot (recent 5000 candles), fundingHistory; no long continuous mark/OI REST proof",
+        "archive": "requester-pays excluded",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended reference reuse",
+        "raw_redistribution": "not established",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://docs.trade.xyz/legal-and-disclaimers/general-disclaimer/"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "history/availability/units/permissions unresolved; archive outside $0 scope"
+      }
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:TSLA",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:39:53.300453+00:00",
+      "source_request": "hl_xyz_context",
+      "asset_class": "equity",
+      "economic_reference": {
+        "value": "Tesla common equity",
+        "source": "https://docs.trade.xyz/",
+        "limitation": "Ticker does not resolve reference units, calendar or historical oracle version"
+      },
+      "contract_type": "HIP-3 builder-deployed perpetual",
+      "native_status": "present; no isDelisted=true flag; trading halt not proven absent",
+      "aliases": [
+        "TSLA"
+      ],
+      "listing": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "lastFeeScaleChangeTime is NOT listing time"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Do not assume exchange futures contract multiplier"
+      },
+      "tick_size": {
+        "value": "up to 5 significant digits and 6-szDecimals decimals; integer prices allowed",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/tick-and-lot-size",
+        "limitation": "price-dependent grid, not one constant tick"
+      },
+      "lot_step": "0.001",
+      "min_quantity": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "min_notional": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "not returned by metadata"
+      },
+      "quote_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Collateral token 0 resolved by spotMeta; exact reference price units need specification"
+      },
+      "settlement_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "collateral_currency_observed": {
+        "index": 0,
+        "name": "USDC",
+        "proof_request": "hl_spot_meta"
+      },
+      "margin_mode": {
+        "value": {
+          "maxLeverage": 20,
+          "marginTableId": 20
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Actual account mode not queried; metadata max leverage not liquidation formula"
+      },
+      "account_boundary": "hyperliquid/xyz/explicit margin account; no presumed cross-dex pooling",
+      "funding": {
+        "value": {
+          "interval_hours": 1,
+          "formula": "HL formula plus HIP-3 deployer-specific multiplier/interest if applicable",
+          "settlement_notional": "signed quantity times oracle price, NOT mark price",
+          "current_context_rate": "0.00000625"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+        "limitation": "Current rate is not historical funding; effective deployer parameters unresolved"
+      },
+      "mark_oracle": {
+        "value": "current context fields exist; historical continuous oracle/mark not sampled",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "sessions": {
+        "value": "Perp continuous subject to halt; reference sessions UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": {
+          "dayNtlVlm": "60974447.2854500636",
+          "unit": "collateral notional as context reports",
+          "spread_depth": "UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "One trailing-day snapshot does not demonstrate historical fill capacity"
+      },
+      "current_open_interest": {
+        "value": {
+          "raw_base_size": "129263.042",
+          "economic_unit": "base units; exact XYZ multiplier UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "history_sources": {
+        "documented_native": "candleSnapshot (recent 5000 candles), fundingHistory; no long continuous mark/OI REST proof",
+        "archive": "requester-pays excluded",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended reference reuse",
+        "raw_redistribution": "not established",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://docs.trade.xyz/legal-and-disclaimers/general-disclaimer/"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "history/availability/units/permissions unresolved; archive outside $0 scope"
+      }
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:NVDA",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:39:53.300453+00:00",
+      "source_request": "hl_xyz_context",
+      "asset_class": "equity",
+      "economic_reference": {
+        "value": "NVIDIA common equity",
+        "source": "https://docs.trade.xyz/",
+        "limitation": "Ticker does not resolve reference units, calendar or historical oracle version"
+      },
+      "contract_type": "HIP-3 builder-deployed perpetual",
+      "native_status": "present; no isDelisted=true flag; trading halt not proven absent",
+      "aliases": [
+        "NVDA"
+      ],
+      "listing": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "lastFeeScaleChangeTime is NOT listing time"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Do not assume exchange futures contract multiplier"
+      },
+      "tick_size": {
+        "value": "up to 5 significant digits and 6-szDecimals decimals; integer prices allowed",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/tick-and-lot-size",
+        "limitation": "price-dependent grid, not one constant tick"
+      },
+      "lot_step": "0.001",
+      "min_quantity": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "min_notional": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "not returned by metadata"
+      },
+      "quote_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Collateral token 0 resolved by spotMeta; exact reference price units need specification"
+      },
+      "settlement_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "collateral_currency_observed": {
+        "index": 0,
+        "name": "USDC",
+        "proof_request": "hl_spot_meta"
+      },
+      "margin_mode": {
+        "value": {
+          "maxLeverage": 10,
+          "marginTableId": 10
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Actual account mode not queried; metadata max leverage not liquidation formula"
+      },
+      "account_boundary": "hyperliquid/xyz/explicit margin account; no presumed cross-dex pooling",
+      "funding": {
+        "value": {
+          "interval_hours": 1,
+          "formula": "HL formula plus HIP-3 deployer-specific multiplier/interest if applicable",
+          "settlement_notional": "signed quantity times oracle price, NOT mark price",
+          "current_context_rate": "0.0000063061"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+        "limitation": "Current rate is not historical funding; effective deployer parameters unresolved"
+      },
+      "mark_oracle": {
+        "value": "current context fields exist; historical continuous oracle/mark not sampled",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "sessions": {
+        "value": "Perp continuous subject to halt; reference sessions UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": {
+          "dayNtlVlm": "224254205.5031600595",
+          "unit": "collateral notional as context reports",
+          "spread_depth": "UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "One trailing-day snapshot does not demonstrate historical fill capacity"
+      },
+      "current_open_interest": {
+        "value": {
+          "raw_base_size": "2279302.1000000034",
+          "economic_unit": "base units; exact XYZ multiplier UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "history_sources": {
+        "documented_native": "candleSnapshot (recent 5000 candles), fundingHistory; no long continuous mark/OI REST proof",
+        "archive": "requester-pays excluded",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended reference reuse",
+        "raw_redistribution": "not established",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://docs.trade.xyz/legal-and-disclaimers/general-disclaimer/"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "history/availability/units/permissions unresolved; archive outside $0 scope"
+      }
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:GOLD",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:39:53.300453+00:00",
+      "source_request": "hl_xyz_context",
+      "asset_class": "metal",
+      "economic_reference": {
+        "value": "gold; exact spot/futures reference UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": "Ticker does not resolve reference units, calendar or historical oracle version"
+      },
+      "contract_type": "HIP-3 builder-deployed perpetual",
+      "native_status": "present; no isDelisted=true flag; trading halt not proven absent",
+      "aliases": [
+        "GOLD"
+      ],
+      "listing": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "lastFeeScaleChangeTime is NOT listing time"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Do not assume exchange futures contract multiplier"
+      },
+      "tick_size": {
+        "value": "up to 5 significant digits and 6-szDecimals decimals; integer prices allowed",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/tick-and-lot-size",
+        "limitation": "price-dependent grid, not one constant tick"
+      },
+      "lot_step": "0.0001",
+      "min_quantity": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "min_notional": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "not returned by metadata"
+      },
+      "quote_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Collateral token 0 resolved by spotMeta; exact reference price units need specification"
+      },
+      "settlement_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "collateral_currency_observed": {
+        "index": 0,
+        "name": "USDC",
+        "proof_request": "hl_spot_meta"
+      },
+      "margin_mode": {
+        "value": {
+          "maxLeverage": 25,
+          "marginTableId": 25
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Actual account mode not queried; metadata max leverage not liquidation formula"
+      },
+      "account_boundary": "hyperliquid/xyz/explicit margin account; no presumed cross-dex pooling",
+      "funding": {
+        "value": {
+          "interval_hours": 1,
+          "formula": "HL formula plus HIP-3 deployer-specific multiplier/interest if applicable",
+          "settlement_notional": "signed quantity times oracle price, NOT mark price",
+          "current_context_rate": "0.0000209922"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+        "limitation": "Current rate is not historical funding; effective deployer parameters unresolved"
+      },
+      "mark_oracle": {
+        "value": "current context fields exist; historical continuous oracle/mark not sampled",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "sessions": {
+        "value": "Perp continuous subject to halt; reference sessions UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": {
+          "dayNtlVlm": "74817228.8198500127",
+          "unit": "collateral notional as context reports",
+          "spread_depth": "UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "One trailing-day snapshot does not demonstrate historical fill capacity"
+      },
+      "current_open_interest": {
+        "value": {
+          "raw_base_size": "71857.6318",
+          "economic_unit": "base units; exact XYZ multiplier UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "history_sources": {
+        "documented_native": "candleSnapshot (recent 5000 candles), fundingHistory; no long continuous mark/OI REST proof",
+        "archive": "requester-pays excluded",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended reference reuse",
+        "raw_redistribution": "not established",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://docs.trade.xyz/legal-and-disclaimers/general-disclaimer/"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "history/availability/units/permissions unresolved; archive outside $0 scope"
+      }
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:SILVER",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:39:53.300453+00:00",
+      "source_request": "hl_xyz_context",
+      "asset_class": "metal",
+      "economic_reference": {
+        "value": "silver; exact spot/futures reference UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": "Ticker does not resolve reference units, calendar or historical oracle version"
+      },
+      "contract_type": "HIP-3 builder-deployed perpetual",
+      "native_status": "present; no isDelisted=true flag; trading halt not proven absent",
+      "aliases": [
+        "SILVER"
+      ],
+      "listing": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "lastFeeScaleChangeTime is NOT listing time"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Do not assume exchange futures contract multiplier"
+      },
+      "tick_size": {
+        "value": "up to 5 significant digits and 6-szDecimals decimals; integer prices allowed",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/tick-and-lot-size",
+        "limitation": "price-dependent grid, not one constant tick"
+      },
+      "lot_step": "0.01",
+      "min_quantity": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "min_notional": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "not returned by metadata"
+      },
+      "quote_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Collateral token 0 resolved by spotMeta; exact reference price units need specification"
+      },
+      "settlement_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "collateral_currency_observed": {
+        "index": 0,
+        "name": "USDC",
+        "proof_request": "hl_spot_meta"
+      },
+      "margin_mode": {
+        "value": {
+          "maxLeverage": 25,
+          "marginTableId": 25
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Actual account mode not queried; metadata max leverage not liquidation formula"
+      },
+      "account_boundary": "hyperliquid/xyz/explicit margin account; no presumed cross-dex pooling",
+      "funding": {
+        "value": {
+          "interval_hours": 1,
+          "formula": "HL formula plus HIP-3 deployer-specific multiplier/interest if applicable",
+          "settlement_notional": "signed quantity times oracle price, NOT mark price",
+          "current_context_rate": "0.000017272"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+        "limitation": "Current rate is not historical funding; effective deployer parameters unresolved"
+      },
+      "mark_oracle": {
+        "value": "current context fields exist; historical continuous oracle/mark not sampled",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "sessions": {
+        "value": "Perp continuous subject to halt; reference sessions UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": {
+          "dayNtlVlm": "106493808.4595900029",
+          "unit": "collateral notional as context reports",
+          "spread_depth": "UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "One trailing-day snapshot does not demonstrate historical fill capacity"
+      },
+      "current_open_interest": {
+        "value": {
+          "raw_base_size": "3328045.2800000007",
+          "economic_unit": "base units; exact XYZ multiplier UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "history_sources": {
+        "documented_native": "candleSnapshot (recent 5000 candles), fundingHistory; no long continuous mark/OI REST proof",
+        "archive": "requester-pays excluded",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended reference reuse",
+        "raw_redistribution": "not established",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://docs.trade.xyz/legal-and-disclaimers/general-disclaimer/"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "history/availability/units/permissions unresolved; archive outside $0 scope"
+      }
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:CL",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:39:53.300453+00:00",
+      "source_request": "hl_xyz_context",
+      "asset_class": "energy",
+      "economic_reference": {
+        "value": "WTI-linked crude; exact future/roll UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": "Ticker does not resolve reference units, calendar or historical oracle version"
+      },
+      "contract_type": "HIP-3 builder-deployed perpetual",
+      "native_status": "present; no isDelisted=true flag; trading halt not proven absent",
+      "aliases": [
+        "CL"
+      ],
+      "listing": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "lastFeeScaleChangeTime is NOT listing time"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Do not assume exchange futures contract multiplier"
+      },
+      "tick_size": {
+        "value": "up to 5 significant digits and 6-szDecimals decimals; integer prices allowed",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/tick-and-lot-size",
+        "limitation": "price-dependent grid, not one constant tick"
+      },
+      "lot_step": "0.001",
+      "min_quantity": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "min_notional": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "not returned by metadata"
+      },
+      "quote_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Collateral token 0 resolved by spotMeta; exact reference price units need specification"
+      },
+      "settlement_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "collateral_currency_observed": {
+        "index": 0,
+        "name": "USDC",
+        "proof_request": "hl_spot_meta"
+      },
+      "margin_mode": {
+        "value": {
+          "maxLeverage": 20,
+          "marginTableId": 20
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Actual account mode not queried; metadata max leverage not liquidation formula"
+      },
+      "account_boundary": "hyperliquid/xyz/explicit margin account; no presumed cross-dex pooling",
+      "funding": {
+        "value": {
+          "interval_hours": 1,
+          "formula": "HL formula plus HIP-3 deployer-specific multiplier/interest if applicable",
+          "settlement_notional": "signed quantity times oracle price, NOT mark price",
+          "current_context_rate": "0.00000625"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+        "limitation": "Current rate is not historical funding; effective deployer parameters unresolved"
+      },
+      "mark_oracle": {
+        "value": "current context fields exist; historical continuous oracle/mark not sampled",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "sessions": {
+        "value": "Perp continuous subject to halt; reference sessions UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": {
+          "dayNtlVlm": "60914181.0493990555",
+          "unit": "collateral notional as context reports",
+          "spread_depth": "UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "One trailing-day snapshot does not demonstrate historical fill capacity"
+      },
+      "current_open_interest": {
+        "value": {
+          "raw_base_size": "1596730.8720000004",
+          "economic_unit": "base units; exact XYZ multiplier UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "history_sources": {
+        "documented_native": "candleSnapshot (recent 5000 candles), fundingHistory; no long continuous mark/OI REST proof",
+        "archive": "requester-pays excluded",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended reference reuse",
+        "raw_redistribution": "not established",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://docs.trade.xyz/legal-and-disclaimers/general-disclaimer/"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "history/availability/units/permissions unresolved; archive outside $0 scope"
+      }
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:SP500",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "catalog_status": "VERIFIED",
+      "status_scope": "current API identifier only, not complete contract or research eligibility",
+      "observed_at": "2026-12-01T05:39:53.300453+00:00",
+      "source_request": "hl_xyz_context",
+      "asset_class": "index",
+      "economic_reference": {
+        "value": "licensed S&P 500 index-linked perpetual; not SPY",
+        "source": "https://docs.trade.xyz/legal-and-disclaimers/s-and-p-500-disclaimers/",
+        "limitation": "Ticker does not resolve reference units, calendar or historical oracle version"
+      },
+      "contract_type": "HIP-3 builder-deployed perpetual",
+      "native_status": "present; no isDelisted=true flag; trading halt not proven absent",
+      "aliases": [
+        "SP500"
+      ],
+      "listing": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "lastFeeScaleChangeTime is NOT listing time"
+      },
+      "quantity_unit": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "multiplier": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Do not assume exchange futures contract multiplier"
+      },
+      "tick_size": {
+        "value": "up to 5 significant digits and 6-szDecimals decimals; integer prices allowed",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/tick-and-lot-size",
+        "limitation": "price-dependent grid, not one constant tick"
+      },
+      "lot_step": "0.001",
+      "min_quantity": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "min_notional": {
+        "value": "UNKNOWN",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "not returned by metadata"
+      },
+      "quote_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Collateral token 0 resolved by spotMeta; exact reference price units need specification"
+      },
+      "settlement_currency": {
+        "value": "USDC",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "collateral_currency_observed": {
+        "index": 0,
+        "name": "USDC",
+        "proof_request": "hl_spot_meta"
+      },
+      "margin_mode": {
+        "value": {
+          "maxLeverage": 50,
+          "marginTableId": 50
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "Actual account mode not queried; metadata max leverage not liquidation formula"
+      },
+      "account_boundary": "hyperliquid/xyz/explicit margin account; no presumed cross-dex pooling",
+      "funding": {
+        "value": {
+          "interval_hours": 1,
+          "formula": "HL formula plus HIP-3 deployer-specific multiplier/interest if applicable",
+          "settlement_notional": "signed quantity times oracle price, NOT mark price",
+          "current_context_rate": "0.00000625"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+        "limitation": "Current rate is not historical funding; effective deployer parameters unresolved"
+      },
+      "mark_oracle": {
+        "value": "current context fields exist; historical continuous oracle/mark not sampled",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "sessions": {
+        "value": "Perp continuous subject to halt; reference sessions UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": null
+      },
+      "corporate_actions_roll": {
+        "value": "UNKNOWN",
+        "source": "https://docs.trade.xyz/",
+        "limitation": null
+      },
+      "current_liquidity": {
+        "value": {
+          "dayNtlVlm": "407674959.5436984897",
+          "unit": "collateral notional as context reports",
+          "spread_depth": "UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": "One trailing-day snapshot does not demonstrate historical fill capacity"
+      },
+      "current_open_interest": {
+        "value": {
+          "raw_base_size": "67327.954",
+          "economic_unit": "base units; exact XYZ multiplier UNKNOWN"
+        },
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+        "limitation": null
+      },
+      "history_sources": {
+        "documented_native": "candleSnapshot (recent 5000 candles), fundingHistory; no long continuous mark/OI REST proof",
+        "archive": "requester-pays excluded",
+        "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data"
+      },
+      "access_terms": {
+        "metadata_access": "HTTP 200 public no key",
+        "history_research_permission": "UNKNOWN for intended reference reuse",
+        "raw_redistribution": "not established",
+        "trading_eligibility": "UNKNOWN; not assessed",
+        "source": "https://docs.trade.xyz/legal-and-disclaimers/general-disclaimer/"
+      },
+      "readiness": {
+        "metadata_schema": "READY FOR SPECIFIED ENGINEERING USE",
+        "new_native_financial_backtest": "BLOCKED",
+        "reason": "history/availability/units/permissions unresolved; archive outside $0 scope"
+      }
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:SPY",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "catalog_status": "NOT AVAILABLE IN OBSERVED NAMESPACE",
+      "observed_at": "2026-12-01T05:39:53.300453+00:00",
+      "source_request": "hl_xyz_context",
+      "readiness": {
+        "metadata_schema": "rejected candidate alias",
+        "new_native_financial_backtest": "BLOCKED"
+      },
+      "limitation": "Not a claim about every deployer, venue or past listing. NATGAS-like aliases are not silently substituted."
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:QQQ",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "catalog_status": "NOT AVAILABLE IN OBSERVED NAMESPACE",
+      "observed_at": "2026-12-01T05:39:53.300453+00:00",
+      "source_request": "hl_xyz_context",
+      "readiness": {
+        "metadata_schema": "rejected candidate alias",
+        "new_native_financial_backtest": "BLOCKED"
+      },
+      "limitation": "Not a claim about every deployer, venue or past listing. NATGAS-like aliases are not silently substituted."
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "NGUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "catalog_status": "NOT AVAILABLE IN OBSERVED NAMESPACE",
+      "observed_at": "2026-12-01T05:34:29.582951+00:00",
+      "source_request": "binance_exchange_info",
+      "readiness": {
+        "metadata_schema": "rejected candidate alias",
+        "new_native_financial_backtest": "BLOCKED"
+      },
+      "limitation": "Not a claim about every deployer, venue or past listing. NATGAS-like aliases are not silently substituted."
+    }
+  ]
+}
