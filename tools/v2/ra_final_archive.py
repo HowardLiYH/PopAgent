@@ -4,6 +4,7 @@ import gzip
 import hashlib
 import io
 import json
+import lzma
 from pathlib import Path
 import shutil
 import sqlite3
@@ -67,6 +68,19 @@ def checked(path, expected=None):
     if expected and sha(data) != expected:
         raise ValueError("frozen source hash mismatch: " + str(path))
     return data
+
+
+def pack_objects(blobs):
+    """Lossless object container; restore verifies decoded bytes without disk expansion."""
+    output = io.BytesIO()
+    with lzma.LZMAFile(output, "w", preset=6) as compressed:
+        with tarfile.open(fileobj=compressed, mode="w|") as bundle:
+            for name, data in sorted(blobs.items()):
+                safe_name(name)
+                info = tarfile.TarInfo(name)
+                info.size, info.mode, info.mtime = len(data), 0o644, 0
+                bundle.addfile(info, io.BytesIO(data))
+    return output.getvalue()
 
 
 def collect(root):
@@ -172,6 +186,7 @@ def collect(root):
         ".evidence/ra-capacity-001*/*",
         ".evidence/ra-collector-001/*",
         ".evidence/ra-readiness-001/*",
+        ".evidence/ra-final-preflight-001/*",
     ]
     for pattern in patterns:
         for p in root.glob(pattern):
@@ -214,6 +229,20 @@ def collect(root):
         prior_complete_bundles=dependencies,
         note="Full new RA3 calculations are self-contained. Prior RA1/RA2 source studies are separate verified bundles; no duplicate archive copies or deleted evidence.",
     )
+    objects = {
+        k: v
+        for k, v in blobs.items()
+        if k.startswith(".evidence/ra-final-inputs-001/objects/")
+    }
+    container = ".evidence/ra-final-inputs-001/objects.tar.xz"
+    index["object_container"] = container
+    index["decoded_objects"] = {
+        k: dict(sha256=sha(v), bytes=len(v)) for k, v in objects.items()
+    }
+    index["decoded_object_bytes"] = sum(len(v) for v in objects.values())
+    # No input is removed: all original byte strings and reference mappings remain.
+    blobs = {k: v for k, v in blobs.items() if k not in objects}
+    blobs[container] = pack_objects(objects)
     blobs[".evidence/ra-final-inputs-001/index.json"] = encoded(index)
     return blobs, index
 

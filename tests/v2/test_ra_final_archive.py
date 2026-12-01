@@ -2,9 +2,9 @@ import hashlib
 import json
 
 import pytest
-from tools.v2.ra_final_archive import checked, pack
+from tools.v2.ra_final_archive import checked, pack, pack_objects
 from tools.v2.evidence_archive import verify
-from tools.v2.reproduce_ra_final import require_equal
+from tools.v2.reproduce_ra_final import require_equal, unpack_objects
 
 
 def test_content_addressed_archive_preserves_references_and_restores(tmp_path):
@@ -53,3 +53,20 @@ def test_archive_rejects_unsafe_sources_and_changed_frozen_bytes(tmp_path):
         checked(link)
     with pytest.raises(ValueError, match="restored calculation mismatch"):
         require_equal({"future_rows": 1}, {"future_rows": 0}, "clock guard")
+
+
+def test_compressed_objects_are_verified_losslessly_without_expanding_to_disk(tmp_path):
+    raw = b"full immutable observation bytes"
+    container = tmp_path / "objects.tar.xz"
+    container.write_bytes(pack_objects({"objects/a": raw}))
+    index = dict(
+        object_container=container,
+        decoded_objects={
+            "objects/a": dict(bytes=len(raw), sha256=hashlib.sha256(raw).hexdigest())
+        },
+    )
+    assert unpack_objects(index) == {"objects/a": raw}
+    assert list(tmp_path.iterdir()) == [container]
+    index["decoded_objects"]["objects/a"]["sha256"] = "0" * 64
+    with pytest.raises(ValueError, match="decoded hash"):
+        unpack_objects(index)

@@ -2,8 +2,10 @@
 
 import argparse
 import hashlib
+import io
 import json
 from pathlib import Path
+import tarfile
 
 import pandas as pd
 
@@ -21,17 +23,46 @@ def read(path):
     return json.loads(Path(path).read_text())
 
 
+def hash_bytes(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def unpack_objects(index):
+    expected = index["decoded_objects"]
+    if sum(r["bytes"] for r in expected.values()) > 50_000_000:
+        raise ValueError("decoded object memory cap")
+    objects = {}
+    with tarfile.open(index["object_container"], "r:xz") as bundle:
+        for member in bundle:
+            safe_name(member.name)
+            if (
+                not member.isfile()
+                or member.name not in expected
+                or member.name in objects
+            ):
+                raise ValueError("unexpected object member")
+            row = expected[member.name]
+            require_equal(member.size, row["bytes"], member.name + " size")
+            data = bundle.extractfile(member).read()
+            require_equal(
+                hash_bytes(data), row["sha256"], member.name + " decoded hash"
+            )
+            objects[member.name] = data
+    require_equal(set(objects), set(expected), "complete decoded object membership")
+    return objects
+
+
 def require_equal(actual, expected, label):
     if actual != expected:
         raise ValueError("restored calculation mismatch: " + label)
 
 
-def reproduce_readiness(index, result):
-    def original_path(name):
-        return Path(index["original_files"][name]["path"])
+def reproduce_readiness(index, result, objects):
+    def original_data(name):
+        return objects[index["original_files"][name]["path"]]
 
     for original, digest in result["input_hashes"].items():
-        require_equal(sha(original_path(original)), digest, original)
+        require_equal(hash_bytes(original_data(original)), digest, original)
     groups = {r["dataset"]: r for r in result["supplemental_groups"]}
     raw_count, table_count = 0, 0
     for group in index["raw_groups"]:
@@ -41,7 +72,7 @@ def reproduce_readiness(index, result):
             else "free"
         )
         expected = groups[name]
-        manifest = read(original_path(group["manifest"]))
+        manifest = json.loads(original_data(group["manifest"]))
         require_equal(
             len(group["files"]),
             len(manifest["items"]),
@@ -49,9 +80,11 @@ def reproduce_readiness(index, result):
         )
         for entry, recorded in zip(group["files"], manifest["items"]):
             require_equal(entry["file"], recorded["file"], name + " archive order")
-            require_equal(sha(entry["path"]), recorded["sha256"], entry["file"])
             require_equal(
-                Path(entry["path"]).stat().st_size,
+                hash_bytes(objects[entry["path"]]), recorded["sha256"], entry["file"]
+            )
+            require_equal(
+                len(objects[entry["path"]]),
                 recorded["bytes"],
                 entry["file"] + " bytes",
             )
@@ -68,14 +101,14 @@ def reproduce_readiness(index, result):
             "data_quality.json" if name == "free" else "primary_data_quality.json"
         )
         require_equal(
-            read(original_path(group["root"] + "/results/" + quality_name)),
+            json.loads(original_data(group["root"] + "/results/" + quality_name)),
             expected["raw_rows_and_gaps"],
             name + " quality",
         )
         actual_tables = []
         for table in expected["usable_saved_forecasts"]:
             frame = pd.read_parquet(
-                original_path(group["root"] + "/artifacts/" + table["file"])
+                io.BytesIO(original_data(group["root"] + "/artifacts/" + table["file"]))
             )
             good = frame.dropna()
             actual_tables.append(
@@ -100,10 +133,12 @@ def reproduce_readiness(index, result):
     for coin, kinds in index["hyperliquid_history"].items():
         for kind, entry in kinds.items():
             require_equal(
-                sha(entry["path"]), hl["raw"][coin][kind]["sha256"], coin + kind
+                hash_bytes(objects[entry["path"]]),
+                hl["raw"][coin][kind]["sha256"],
+                coin + kind,
             )
             require_equal(
-                len(read(entry["path"])),
+                len(json.loads(objects[entry["path"]])),
                 hl["raw"][coin][kind]["rows"],
                 coin + kind + " rows",
             )
@@ -112,7 +147,7 @@ def reproduce_readiness(index, result):
         for k in result["input_hashes"]
         if k.endswith("/hyperliquid/results/historical_diagnostic_forecasts.csv")
     )
-    forecasts = pd.read_csv(original_path(forecast_key))
+    forecasts = pd.read_csv(io.BytesIO(original_data(forecast_key)))
     usable = {
         coin: dict(
             rows=len(g),
@@ -128,7 +163,7 @@ def reproduce_readiness(index, result):
         for k in result["input_hashes"]
         if k.endswith("/free/forward/results/status.json")
     )
-    status = read(original_path(forward_key))
+    status = json.loads(original_data(forward_key))
     forward = groups["cancelled_binance_forward"]
     for key in [
         "prediction_batches",
@@ -141,7 +176,7 @@ def reproduce_readiness(index, result):
         status["audit"]["observations"], forward["observations"], "forward observations"
     )
     require_equal(status["generated_at"], forward["asof"], "forward snapshot clock")
-    prior = read(original_path("artifacts/v2/free-readiness-001/readiness.json"))
+    prior = json.loads(original_data("artifacts/v2/free-readiness-001/readiness.json"))
     require_equal(
         prior["datasets"], result["previous_seven_groups"], "prior seven groups"
     )
@@ -172,8 +207,11 @@ def main():
         require_equal(sha(record["path"]), record["sha256"], record["path"])
     with offline_runtime(ExecutionMode()):
         index = read(".evidence/ra-final-inputs-001/index.json")
+        objects = unpack_objects(index)
         for source in index["original_files"].values():
-            require_equal(sha(source["path"]), source["sha256"], source["path"])
+            require_equal(
+                hash_bytes(objects[source["path"]]), source["sha256"], source["path"]
+            )
         frozen = read(".evidence/ra-collector-001/frozen.json")
         collector = read(".evidence/ra-collector-001/results.json")
         derived = summarize(
@@ -194,7 +232,7 @@ def main():
             "collector snapshot",
         )
         audit = reproduce_readiness(
-            index, read(".evidence/ra-readiness-001/results.json")
+            index, read(".evidence/ra-readiness-001/results.json"), objects
         )
     config_file = Path("configs/v2/ra_capacity_frozen_v2.json")
     config = read(config_file)
@@ -214,6 +252,7 @@ def main():
             matched.append(name)
     audit.update(
         archive_members_verified=len(manifest["files"]),
+        decoded_objects_verified=len(objects),
         collector_calculated_fields_exact=len(derived),
         exact_runtime_files=matched,
         runtime_refits=runtime["model_refits"],
