@@ -1,0 +1,14 @@
+{
+  "tests": 283,
+  "new_tests": 8,
+  "lint": "pass",
+  "protected_files": 1687,
+  "changed_protected_files": 0,
+  "source_baseline": "33b6d22881fdc700a40ec36fa81bb722755074e2",
+  "usd": 0,
+  "market_requests": 0,
+  "new_model_fits": 0,
+  "schedules_changed": 0,
+  "orders": 0,
+  "complete_code_archive": "included in final EF3 bundle"
+}
