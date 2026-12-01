@@ -14,7 +14,7 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **78/126 master tasks are validated.** No candidate is promoted.
 
-**Current completed stage: [RA0–RA4 execution audit and final archive](docs/v2/RA_FINAL_CHECKPOINT.md).** **78/126 master tasks validated; 48 remain with explicit dependencies.** All fixed-model serial/two-process runtime outputs match exactly; full-cycle p99 is at most 0.211s. The fresh archive restore verifies complete readiness inputs and reproduces all 4 runtime files byte-for-byte. Models stay fixed; schedules and live trading remain disabled.
+**Current completed stage: [RA0–RA4 execution audit and final archive](docs/v2/RA_FINAL_CHECKPOINT.md).** **78/126 master tasks validated; 48 remain with explicit dependencies.** All fixed-model serial/two-process runtime outputs match exactly; full-cycle p99 is at most 0.211s. The fresh archive restore verifies complete readiness inputs and reproduces all 4 runtime files byte-for-byte. **297 offline tests pass on Python3.11 and3.12.** Models stay fixed; schedules and live trading remain disabled.
 
 - [x] RA0–RA2: freeze scope and audit historical fees, rules and all 12,946 orders.
 - [x] RA3: complete readiness/collector measurements and serial/parallel comparison.

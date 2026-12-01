@@ -15,7 +15,7 @@
   "full_package_market_requests": 7,
   "full_package_market_bytes": 1195609,
   "local_targeted_tests_passed": 14,
-  "full_ci": "Pending exact-head GitHub Actions; local full suite retains original6GB durability requirements, unchanged by RA3GB envelope.",
+  "full_ci": "297 offline tests pass on Python3.11 and3.12; both head workflows pass. See ci.json for exact tested head/job/run IDs; final documentation head is rechecked before merge.",
   "archive_restored": true,
   "source_reproduction": "All calculated collector/readiness fields and four deterministic runtime files match",
   "canonical_validated": 78,

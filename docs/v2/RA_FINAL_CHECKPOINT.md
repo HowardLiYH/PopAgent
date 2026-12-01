@@ -23,3 +23,5 @@ The public closing receipts under `artifacts/v2/ra4-final-001/` record actual ar
 ## Operational and scientific boundaries
 
 Schedules and paper/live/test transport remain disabled. The pre-existing separately authorized data collector is neither stopped nor reconfigured. The synthetic runtime benchmark's temporary processes exit at completion. Parallel inference offers no useful benefit at this scale, so serial operation remains the recommendation. Hardware capacity, forecast skill and financial execution are separate gates; the final archive certifies reproducibility, not alpha, exact historical tradability or a large-scale production deployment.
+
+Final implementation verification: **297 offline tests pass on Python3.11 and3.12**, plus lint, format and artifact-policy checks. [Exact CI receipt](../../artifacts/v2/ra4-final-001/ci.json). All1,729 protected files and126 unique canonical IDs reconcile;308 local documentation links resolve. The measured stored RA footprint is142.2MB including all archive/restore copies, below150MB; the closing inventory reserves another0.5MB for receipts. No evidence was deleted and no model or operational setting changed.

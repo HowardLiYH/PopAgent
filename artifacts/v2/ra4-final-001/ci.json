@@ -1,0 +1,39 @@
+{
+  "tested_head": "a5316714a98f67bd3ed490c3612355fa08fbd3d7",
+  "pull_request": "https://github.com/HowardLiYH/PopAgent/pull/59",
+  "workflow_runs": [
+    {
+      "id": 46767888359,
+      "event": "pull_request",
+      "conclusion": "success"
+    },
+    {
+      "id": 46767801552,
+      "event": "push",
+      "conclusion": "success"
+    }
+  ],
+  "jobs": [
+    {
+      "id": 143073379860,
+      "python": "3.11",
+      "tests_passed": 297,
+      "seconds": 12.91,
+      "conclusion": "success"
+    },
+    {
+      "id": 143073380541,
+      "python": "3.12",
+      "tests_passed": 297,
+      "seconds": 15.89,
+      "conclusion": "success"
+    }
+  ],
+  "checks": [
+    "offline full suite",
+    "ruff lint",
+    "ruff format",
+    "forward-only artifact policy"
+  ],
+  "closing_commit": "Only receipt and documentation changes follow this tested implementation/receipt head; final PR head is checked again before merge."
+}
