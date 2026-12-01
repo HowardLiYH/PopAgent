@@ -1,0 +1,314 @@
+[
+  {
+    "file": "cross-native_trade_proxy-P0-cash-c1.json.gz",
+    "actions": 15889,
+    "chain": "e4ac76abce19e36323e01a22e2e6d07521ccf47f75fb0a641a30c316dd718a71",
+    "equity": "10000.0000000000000",
+    "internal_error": "0",
+    "status": "exact"
+  },
+  {
+    "file": "cross-native_trade_proxy-P1-R0-c1.json.gz",
+    "actions": 17986,
+    "chain": "456be85bcadac55618c7b0ff663237e6a7453d50204418ddd36a64bdda182d06",
+    "equity": "10166.21867802695940170000000",
+    "internal_error": "7E-35",
+    "status": "exact"
+  },
+  {
+    "file": "cross-native_trade_proxy-P1-R0-c2.json.gz",
+    "actions": 17986,
+    "chain": "8e4088e354d95a6bab246b79571ef7f8f573844198e378a4a3c92bf8ec0bda4f",
+    "equity": "10144.72048422039538480000000",
+    "internal_error": "4E-35",
+    "status": "exact"
+  },
+  {
+    "file": "cross-native_trade_proxy-P1-R1-c1.json.gz",
+    "actions": 17982,
+    "chain": "834841c7accf3fdb1f8c6369d3d674da38396b9db3085c53afffad03754342be",
+    "equity": "10192.41950162890317880000000",
+    "internal_error": "1.4E-34",
+    "status": "exact"
+  },
+  {
+    "file": "cross-native_trade_proxy-P1-R1-c2.json.gz",
+    "actions": 17982,
+    "chain": "147d082e01f2a2354548bf0dfac2177b789306164878f9691480fb38e80961aa",
+    "equity": "10099.08714891180416050000000",
+    "internal_error": "5E-35",
+    "status": "exact"
+  },
+  {
+    "file": "cross-native_trade_proxy-P1-R2-c1.json.gz",
+    "actions": 17981,
+    "chain": "c7c9acff5acdfd4ead8e52053bf4a1b892e2646264292ad8ce29b33aa0abfe6f",
+    "equity": "10179.56366626101327000000000",
+    "internal_error": "6E-35",
+    "status": "exact"
+  },
+  {
+    "file": "cross-native_trade_proxy-P1-R2-c2.json.gz",
+    "actions": 17981,
+    "chain": "7cfb72069239f09624bb90df6f7d8f9a1d5b45a886f439dde9824056f57481ed",
+    "equity": "10084.90760194449178620000000",
+    "internal_error": "1.1E-34",
+    "status": "exact"
+  },
+  {
+    "file": "cross-native_trade_proxy-P2-R0-c1.json.gz",
+    "actions": 17261,
+    "chain": "699796e78c8b4b02ce85ce9762e81d2be6b50997e57609d944cce7b6b0153409",
+    "equity": "9889.994629522929874600000000",
+    "internal_error": "4.2E-35",
+    "status": "exact"
+  },
+  {
+    "file": "cross-native_trade_proxy-P2-R0-c2.json.gz",
+    "actions": 17261,
+    "chain": "32edd7566a528c298c3ef552a18429d64a5aec8a560320b437c3190ab9a8bd2c",
+    "equity": "9754.289040864414565600000000",
+    "internal_error": "2.2E-35",
+    "status": "exact"
+  },
+  {
+    "file": "cross-native_trade_proxy-P2-R1-c1.json.gz",
+    "actions": 17375,
+    "chain": "de092a0d0f5c3ca2c89cc03bbfeb05ef8f36ec1abcc6e197fa8bc3524a396f9b",
+    "equity": "10111.19483208850997450000000",
+    "internal_error": "3E-35",
+    "status": "exact"
+  },
+  {
+    "file": "cross-native_trade_proxy-P2-R1-c2.json.gz",
+    "actions": 17375,
+    "chain": "0d5f99ce83a2244ef289af03553d8bddd760db71b3481f264999f6a5f2c8e622",
+    "equity": "9921.031450236412607000000000",
+    "internal_error": "2E-35",
+    "status": "exact"
+  },
+  {
+    "file": "cross-native_trade_proxy-P2-R2-c1.json.gz",
+    "actions": 17388,
+    "chain": "26f6d085911b9733482715ddc847e211cb6ab4ca51d62730abf1abf17c15ec4f",
+    "equity": "10064.23811296604456340000000",
+    "internal_error": "2E-35",
+    "status": "exact"
+  },
+  {
+    "file": "cross-native_trade_proxy-P2-R2-c2.json.gz",
+    "actions": 17388,
+    "chain": "f8f9c83a142bea1af0f4dfb7879456f462ce54edfcba8ea00a2002b890dd9c95",
+    "equity": "9867.532539022055955300000000",
+    "internal_error": "1.5E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-native_trade_proxy-P0-cash-c1.json.gz",
+    "actions": 12412,
+    "chain": "35345b881d242bb6da2b4a3c7918f4fdb47bc9457801e5ea077eb5fdd507cd50",
+    "equity": "10000.000000000000",
+    "internal_error": "0",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-native_trade_proxy-P1-R0-c1.json.gz",
+    "actions": 13839,
+    "chain": "e9cc5d70573c04aa0e55c5457781d0ffdbfbb075b6ecb3d5fa0b3c51b01397da",
+    "equity": "9937.983677313787002400000000",
+    "internal_error": "7E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-native_trade_proxy-P1-R0-c2.json.gz",
+    "actions": 13839,
+    "chain": "e98d1348b853c1f93eb8e7774f20a7a1d24319a8d033b79a71dedb39126de0da",
+    "equity": "9925.763739412873289000000000",
+    "internal_error": "5E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-native_trade_proxy-P1-R1-c1.json.gz",
+    "actions": 13862,
+    "chain": "821546ba686aa01ff7a1b81e660b06a64056677472a975794561532066e2c49c",
+    "equity": "9792.949865878261940800000000",
+    "internal_error": "7E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-native_trade_proxy-P1-R1-c2.json.gz",
+    "actions": 13862,
+    "chain": "82ef1e99c74a8c67ad8007fe87a80aca8afa0ddde9a081ae1d234754276a9e6b",
+    "equity": "9734.710111633994895700000000",
+    "internal_error": "1.0E-34",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-native_trade_proxy-P1-R2-c1.json.gz",
+    "actions": 13862,
+    "chain": "821546ba686aa01ff7a1b81e660b06a64056677472a975794561532066e2c49c",
+    "equity": "9792.949865878261940800000000",
+    "internal_error": "7E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-native_trade_proxy-P1-R2-c2.json.gz",
+    "actions": 13862,
+    "chain": "82ef1e99c74a8c67ad8007fe87a80aca8afa0ddde9a081ae1d234754276a9e6b",
+    "equity": "9734.710111633994895700000000",
+    "internal_error": "1.0E-34",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-native_trade_proxy-P2-R0-c1.json.gz",
+    "actions": 13845,
+    "chain": "9f6905abb3f1c6c88106fb119b02bb7a978bab53d81ec0b55ac67980fce32203",
+    "equity": "10428.81336452180263330000000",
+    "internal_error": "3E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-native_trade_proxy-P2-R0-c2.json.gz",
+    "actions": 13845,
+    "chain": "847c323bc861559a5287c5e441a1477519f17db5e54d5345a072e456c35df652",
+    "equity": "10324.00641551381980340000000",
+    "internal_error": "2E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-native_trade_proxy-P2-R1-c1.json.gz",
+    "actions": 13868,
+    "chain": "ee8864ee3a95501f3e97768102966d3131679f6bfe857032f4ffa87fcc83c812",
+    "equity": "10448.46868999874134870000000",
+    "internal_error": "4E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-native_trade_proxy-P2-R1-c2.json.gz",
+    "actions": 13868,
+    "chain": "4aa8f0147bc137f712cb17ba436f88551f80b0d7f6f1ff966227724997cefa27",
+    "equity": "10297.13951638736375220000000",
+    "internal_error": "3E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-native_trade_proxy-P2-R2-c1.json.gz",
+    "actions": 13868,
+    "chain": "ee8864ee3a95501f3e97768102966d3131679f6bfe857032f4ffa87fcc83c812",
+    "equity": "10448.46868999874134870000000",
+    "internal_error": "4E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-native_trade_proxy-P2-R2-c2.json.gz",
+    "actions": 13868,
+    "chain": "4aa8f0147bc137f712cb17ba436f88551f80b0d7f6f1ff966227724997cefa27",
+    "equity": "10297.13951638736375220000000",
+    "internal_error": "3E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-verified_funding_trade_valuation-P0-cash-c1.json.gz",
+    "actions": 12412,
+    "chain": "f99f5c394207904f505b05e644a18317537bfff8470758904edeb29d99741ec1",
+    "equity": "10000.0000000000000000",
+    "internal_error": "0",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-verified_funding_trade_valuation-P1-R0-c1.json.gz",
+    "actions": 13839,
+    "chain": "3bcf85b6174ea2122d46f8c02e2950b3ca167c52117e9882387c80ff8a866391",
+    "equity": "9937.986527400490311207434700",
+    "internal_error": "6E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-verified_funding_trade_valuation-P1-R0-c2.json.gz",
+    "actions": 13839,
+    "chain": "cbbb88fbe9507ebc9a161c4538e0720070bf5a2ced06d7df43360dee72434bd8",
+    "equity": "9925.751997449359292202100800",
+    "internal_error": "3.2E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-verified_funding_trade_valuation-P1-R1-c1.json.gz",
+    "actions": 13862,
+    "chain": "95e8cb32831df0d5ba4c9d524e2adc6f56001773a05b4902ec1e78ab86f41e25",
+    "equity": "9792.946897981930731799606900",
+    "internal_error": "7E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-verified_funding_trade_valuation-P1-R1-c2.json.gz",
+    "actions": 13862,
+    "chain": "12d7f4f60acc3e45380d9118597028d88bb188fa4ff2d97adc3e1a69a14c4b59",
+    "equity": "9734.700121854079388503641000",
+    "internal_error": "7E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-verified_funding_trade_valuation-P1-R2-c1.json.gz",
+    "actions": 13862,
+    "chain": "95e8cb32831df0d5ba4c9d524e2adc6f56001773a05b4902ec1e78ab86f41e25",
+    "equity": "9792.946897981930731799606900",
+    "internal_error": "7E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-verified_funding_trade_valuation-P1-R2-c2.json.gz",
+    "actions": 13862,
+    "chain": "12d7f4f60acc3e45380d9118597028d88bb188fa4ff2d97adc3e1a69a14c4b59",
+    "equity": "9734.700121854079388503641000",
+    "internal_error": "7E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-verified_funding_trade_valuation-P2-R0-c1.json.gz",
+    "actions": 13845,
+    "chain": "161d7795b9cb67a8d7288301805193ec288393a4b0699a37b669c012ab979ca1",
+    "equity": "10428.79925212249380957386320",
+    "internal_error": "4E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-verified_funding_trade_valuation-P2-R0-c2.json.gz",
+    "actions": 13845,
+    "chain": "d800db9ca2c570752476b5e85248b36aa41b084133c02b3e68291f1d8e7a16f6",
+    "equity": "10323.99343159618716835277230",
+    "internal_error": "2E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-verified_funding_trade_valuation-P2-R1-c1.json.gz",
+    "actions": 13868,
+    "chain": "2f1868f48f08036bb4de015e6c37cd830ab15d7694f88d48d514966d9c44c9c8",
+    "equity": "10448.45404233056855285072870",
+    "internal_error": "4E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-verified_funding_trade_valuation-P2-R1-c2.json.gz",
+    "actions": 13868,
+    "chain": "0d80bce00822a3f7ed3e499fe4c43f4c50a2deb47ac5eb3028608ff397e87c87",
+    "equity": "10297.12112458285733943466900",
+    "internal_error": "7.1E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-verified_funding_trade_valuation-P2-R2-c1.json.gz",
+    "actions": 13868,
+    "chain": "2f1868f48f08036bb4de015e6c37cd830ab15d7694f88d48d514966d9c44c9c8",
+    "equity": "10448.45404233056855285072870",
+    "internal_error": "4E-35",
+    "status": "exact"
+  },
+  {
+    "file": "crypto2025-verified_funding_trade_valuation-P2-R2-c2.json.gz",
+    "actions": 13868,
+    "chain": "0d80bce00822a3f7ed3e499fe4c43f4c50a2deb47ac5eb3028608ff397e87c87",
+    "equity": "10297.12112458285733943466900",
+    "internal_error": "7.1E-35",
+    "status": "exact"
+  }
+]

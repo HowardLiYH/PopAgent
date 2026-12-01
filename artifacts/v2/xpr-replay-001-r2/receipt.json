@@ -1,0 +1,1188 @@
+{
+  "run_id": "xpr-replay-001-r2",
+  "source_commit": "2aec56e03d277e00bff60cc88c7f63e785b15444",
+  "config_sha256": "7d4d9d7ff5c07e34a263f7ad39815d89293758047025b385ed8c171636b33f4f",
+  "source_admission_sha256": "2be30f082f341be6bdfdb29f4721bd22f0dc3a3f6ed03a7758dec75ab69094de",
+  "seconds": 182.03057000000263,
+  "runs": 39,
+  "failures": [],
+  "new_market_requests": 0,
+  "usd": 0,
+  "files": [
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P0-cash-c1-daily.parquet",
+      "sha256": "243dc16530a7826855ba863b411ea29663de8293ac3d77c2c7ebdfff4bb6adf9",
+      "bytes": 4473
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P0-cash-c1-decisions.parquet",
+      "sha256": "e9f5d14948a30b62d977095a9584beb0a886bd0c2ea0840d35b2979a6ec394e7",
+      "bytes": 4106
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P0-cash-c1-funding.parquet",
+      "sha256": "5e8f29b220c0d97308e64f660939769e78d9ad2c29b48d53edbf64b57aac0d49",
+      "bytes": 883687
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P0-cash-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P0-cash-c1-states.parquet",
+      "sha256": "acf37bf772bbb47f59220b7ffcd429a4cc234a5d4dbbe7f8ffcb06e10af81105",
+      "bytes": 850731
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P0-cash-c1.json.gz",
+      "sha256": "176732dda1b9e0df285229985c1e5978b14a2abf52f27d181950d8722527bb25",
+      "bytes": 2029409
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R0-c1-daily.parquet",
+      "sha256": "899b8307f282d4ac46b8898ff620dee9aa2289bd8d7741e8aa6be2f66de0cb9b",
+      "bytes": 10089
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R0-c1-decisions.parquet",
+      "sha256": "b5b8739ce082957509ccbbe0d38081f86ae9888c1791c34ef992e24d0a17d6cd",
+      "bytes": 152131
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R0-c1-funding.parquet",
+      "sha256": "fd8d6505a5697d16376b574f30cd4b028652f4c626fa9106b4cfa4d7cb53d298",
+      "bytes": 1088481
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R0-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R0-c1-states.parquet",
+      "sha256": "0aaba05fce193278cfbf48b6267bd73889848ada9b732ce4f987a5be84ef814b",
+      "bytes": 1678441
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R0-c1.json.gz",
+      "sha256": "db82dc1ec0fe6ba5169a15b778e33f4d91f08bf2b6dde9c03646424313786f32",
+      "bytes": 2755874
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R0-c2-daily.parquet",
+      "sha256": "e0296e06eb9aeaec53086d98e012889c07a7067f4860c29afa45e3e11b5a7157",
+      "bytes": 10089
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R0-c2-decisions.parquet",
+      "sha256": "122dd201ce6807546db03f3ed4e9dc1427b1c4f7e3cc3e1c273cd152bc39bc88",
+      "bytes": 157021
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R0-c2-funding.parquet",
+      "sha256": "edcd49bdbd09cafcc642c2602c521999cce6e825f33777038816b9a57991819b",
+      "bytes": 1087960
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R0-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R0-c2-states.parquet",
+      "sha256": "103627f9ada651e973e8a564bddfcf804c3a9171392feb664780ab8ae8e59c61",
+      "bytes": 1677754
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R0-c2.json.gz",
+      "sha256": "00bc455753de49066aa512a9b1b07c2f6e12319eb931eceb6cfc18ac29a77730",
+      "bytes": 2754910
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R1-c1-daily.parquet",
+      "sha256": "c222d2c28ea520f71d8f96d2d32f2571187bdbf85b5ed6d9963c72023f1ccde1",
+      "bytes": 10089
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R1-c1-decisions.parquet",
+      "sha256": "99e03488828eec24824ce5dc80124d02469808f5d3c4577bc3fd04dd6a61d077",
+      "bytes": 147439
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R1-c1-funding.parquet",
+      "sha256": "83a8bdf87877d50f70131e307926bf648a0d35954f0907cc530c864bb45d51a5",
+      "bytes": 1087921
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R1-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R1-c1-states.parquet",
+      "sha256": "9273947e7a96bb9edb5e98c15964c9d87cc378aaaeae809c08a61dc8184872b0",
+      "bytes": 1685306
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R1-c1.json.gz",
+      "sha256": "3cd3ce60930b9b4d717dba4e3244a8907a3df058ce6549f2c9308157157b04e0",
+      "bytes": 2758077
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R1-c2-daily.parquet",
+      "sha256": "cf40ff6db0375f21ae0891689da422d8c039aab8daa61b183357d79884f96b43",
+      "bytes": 10089
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R1-c2-decisions.parquet",
+      "sha256": "b2a8d20cb7afa25bcd64d52f720819f6d793e44c65204a46295c32c6a537d41a",
+      "bytes": 154460
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R1-c2-funding.parquet",
+      "sha256": "caba3c89b32bacc8b1384033e2614c571ccaa73ec90a428596d87169c2dc0e7b",
+      "bytes": 1087954
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R1-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R1-c2-states.parquet",
+      "sha256": "eccb474bc4552153c5905ffa25b555be3d3fb0b05867e486b9d64d405d5010db",
+      "bytes": 1684922
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R1-c2.json.gz",
+      "sha256": "a53a44d3fe26768423059096497a5982557742d95e441662bb8e57de2b47f486",
+      "bytes": 2758062
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R2-c1-daily.parquet",
+      "sha256": "a2aa6b86db2856e6f4101a43515e20f1c7d8804c78aee62f80de837bb9de7e5e",
+      "bytes": 10089
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R2-c1-decisions.parquet",
+      "sha256": "edb2c39c7ecdb7f42d070ea9185fda0b88421763c0c311729f22d0aebeb32d59",
+      "bytes": 153276
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R2-c1-funding.parquet",
+      "sha256": "adc2c72ac432f92d0635e36652fe92f34fefbd4735f3fe5c09859f42db4e73b7",
+      "bytes": 1087927
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R2-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R2-c1-states.parquet",
+      "sha256": "8021d47ca9f65765d44b561422a522a276062bee542074ede0a376ca95d25a14",
+      "bytes": 1686269
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R2-c1.json.gz",
+      "sha256": "e28c613d30971a47f745036c22aec808480ec38b6f72bf8be71a2590cf422544",
+      "bytes": 2758251
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R2-c2-daily.parquet",
+      "sha256": "facc42e2dd5f2da448707be4e75fcbd612dc90c5c21386104499471777797b23",
+      "bytes": 10089
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R2-c2-decisions.parquet",
+      "sha256": "82b460b088957be07826efb56f0ca2bc8d33f8214681a4e67bfc4d007e96e356",
+      "bytes": 153086
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R2-c2-funding.parquet",
+      "sha256": "c1931e33b1f9b9f2d5bb89c44cbe2d0c933a69c05e7d15d10ef8d654395a6d36",
+      "bytes": 1087585
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R2-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R2-c2-states.parquet",
+      "sha256": "5fefd04cb2fb58a5b5d5239d9a8a9d33e25dbdbfcaeb9f52b693535429c2d028",
+      "bytes": 1686308
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P1-R2-c2.json.gz",
+      "sha256": "41a4e4815d0ff65b95ef444452f7d0a25e31a954e94d104106d1656bb78fd061",
+      "bytes": 2757833
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R0-c1-daily.parquet",
+      "sha256": "ad8650f031b3fc9f10322659f098c171be63f82c193085ec72e5bac430ef4cb4",
+      "bytes": 10089
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R0-c1-decisions.parquet",
+      "sha256": "62d6c4f09ca55c9f370355a57b14f7bea827e019c90f187f932e938fbf37a144",
+      "bytes": 102719
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R0-c1-funding.parquet",
+      "sha256": "8f31034ea01bc7c0fd541bbd9ab4321cb68d829c0798f0c157f08df069288b62",
+      "bytes": 1083572
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R0-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R0-c1-states.parquet",
+      "sha256": "7e4763204479a70e2a8a9520222cc5f5b887418c24339bee6dda6eb905cd4a34",
+      "bytes": 1579186
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R0-c1.json.gz",
+      "sha256": "a3134f39d538eb6c34f2268f9ff3d25eab43170809a5e63489663e41acca2343",
+      "bytes": 2559846
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R0-c2-daily.parquet",
+      "sha256": "851cde631c47334d0e200d27208a17624e425382240beab6205775bfe3a03f83",
+      "bytes": 10089
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R0-c2-decisions.parquet",
+      "sha256": "bc8d11521355482a1235d53ed01c133b600138b09cb22e7c1e35a13c928a4468",
+      "bytes": 103691
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R0-c2-funding.parquet",
+      "sha256": "9b2f3902553f5e5d7d49e95f360b828c455f2378eb31a2d74202cc647240c879",
+      "bytes": 1084586
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R0-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R0-c2-states.parquet",
+      "sha256": "c5231dc717af4a5113f804d18353fc14a157ab6fafb60d681414272556a66ef5",
+      "bytes": 1578622
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R0-c2.json.gz",
+      "sha256": "a013537b3ab3d2c9b9e2e8b845ccb30da1ab19ff5690636014e2f5846b7a77f2",
+      "bytes": 2560075
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R1-c1-daily.parquet",
+      "sha256": "db5cfb4b35c3af024f65f1f949724bafbd5898dd7812e757a458981a7a083b56",
+      "bytes": 10089
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R1-c1-decisions.parquet",
+      "sha256": "346936c2c251f302cf02ab19c7066faac956247b59577d726aa263f8125ffaa4",
+      "bytes": 110231
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R1-c1-funding.parquet",
+      "sha256": "4f1506e6f73f87baa51d8be3a64e200e0c29e590ff50485ad39c8e80c726d73f",
+      "bytes": 1085373
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R1-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R1-c1-states.parquet",
+      "sha256": "81f394fe401b2cba735b00336ce77371699a0a3e8626c446ebae63a3b8511c56",
+      "bytes": 1594936
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R1-c1.json.gz",
+      "sha256": "90d0c6c94fa985ec0a481e45080a50b41c573ef6b2d09dc24ccbdf57a5a5955e",
+      "bytes": 2592405
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R1-c2-daily.parquet",
+      "sha256": "6b8f416fbc1ecc69c873079579060d39c482c405ed1b21d5893de79784aceb8a",
+      "bytes": 10089
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R1-c2-decisions.parquet",
+      "sha256": "521db0ea0bd268bc38675cab69c9465954fc7fac86c61155514186b29bedcd2b",
+      "bytes": 114997
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R1-c2-funding.parquet",
+      "sha256": "ea1705280338a7e46d14e5f9eaf6d131e6a1dc145f79d46515a5faac6bc90af6",
+      "bytes": 1085468
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R1-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R1-c2-states.parquet",
+      "sha256": "f7f4c0003db5f6928a0f7c0d9d552cc094c055223e5090be66c52a12a3558c07",
+      "bytes": 1594664
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R1-c2.json.gz",
+      "sha256": "53e8cd625044d6d4a8adfcf570a41cf56d5b6dee3fc5d1117f0c3f787fc7529f",
+      "bytes": 2591847
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R2-c1-daily.parquet",
+      "sha256": "0407eb8cf3394ddbb2dbc26427ad8a25cb03d67b0defd2801acaba4038b3c6fe",
+      "bytes": 10089
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R2-c1-decisions.parquet",
+      "sha256": "3590603000a80895e1a88faa3247acca1d0f252539b664a3363e334340b23276",
+      "bytes": 111250
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R2-c1-funding.parquet",
+      "sha256": "b20b94c17d08c8e3c467844524868c00ca826f682f9f68c325bf25dee14daac6",
+      "bytes": 1085701
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R2-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R2-c1-states.parquet",
+      "sha256": "548d75324f32363b98c10124e0a9ae61ae1d8597db800db0ac2c40425258b545",
+      "bytes": 1597769
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R2-c1.json.gz",
+      "sha256": "bca74ba20cdd06188472c29e58037dbc95266f75effbd5c5a90fa4ea99b5862a",
+      "bytes": 2596715
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R2-c2-daily.parquet",
+      "sha256": "ac1ddecbdc61917cd0e7c007f1b7dcb6bd7ee170b5a081908210b849b85ba3bb",
+      "bytes": 10089
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R2-c2-decisions.parquet",
+      "sha256": "e8d9dfd914bd75f165ddb5891bed1e662705406e3629da7d04cefc52ffc7d09f",
+      "bytes": 112365
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R2-c2-funding.parquet",
+      "sha256": "14ae04e8c518da9538d0acaab6aa8181acd6f6b8a62c5eb4b34729713dd4861e",
+      "bytes": 1085533
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R2-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R2-c2-states.parquet",
+      "sha256": "c259507fea3663bb0664139eca2bad922d439a6a5fc6f8e9eef87efd622c854b",
+      "bytes": 1597467
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/cross-native_trade_proxy-P2-R2-c2.json.gz",
+      "sha256": "9fdf9d8e6562ffa87824197adbb298b62d1486d949f155106ae475c806180c6d",
+      "bytes": 2596488
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P0-cash-c1-daily.parquet",
+      "sha256": "c8cd238534850fc3717e61cb26f4095cf83e084eecd536f5166fd2af747ee3ab",
+      "bytes": 5625
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P0-cash-c1-decisions.parquet",
+      "sha256": "eb5cfff2df060338719bbb86ba3dccda83a714d2ecc8026ce69390717b1a7ef1",
+      "bytes": 5081
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P0-cash-c1-funding.parquet",
+      "sha256": "1dbd555500ae94643bdb25eff01d36a62f4684da9352204f46a3a1cd4df27925",
+      "bytes": 293357
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P0-cash-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P0-cash-c1-states.parquet",
+      "sha256": "c744739c8a53471b8ac3e13bbba9485691089dd50f0e24f13048b9b324947ed4",
+      "bytes": 447008
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P0-cash-c1.json.gz",
+      "sha256": "a756c8edb2c03643879126fe689b0750a797d641764f47f2dbaa8ebaa417ad50",
+      "bytes": 1434818
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R0-c1-daily.parquet",
+      "sha256": "f00137ec76e3451bdf1abbfb75d6683077fbb7e121ea9386cbd452e76a5350b8",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R0-c1-decisions.parquet",
+      "sha256": "608647b085e69b82f1af2ff1b3c5a22f1599ceae387673dd2b7c635e384f0815",
+      "bytes": 88133
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R0-c1-funding.parquet",
+      "sha256": "ed836864806d8fb08ddf0ca56b14560e6bde597acb8ca2e34bde808362a44468",
+      "bytes": 463819
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R0-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R0-c1-states.parquet",
+      "sha256": "00fe4a293f7a166d01f3f4d93a80d323318ce3a10eec83976c414c7855b291e2",
+      "bytes": 1187980
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R0-c1.json.gz",
+      "sha256": "78e4a7e7b602231897ca7f6cc0dfbb213039a52b5bd1b87f9b634040217183e1",
+      "bytes": 1852383
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R0-c2-daily.parquet",
+      "sha256": "cc02b5c6ae5f1c52df130bb3d48e8c83ebe4910aa054a80b30d9b1ef77b0f24b",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R0-c2-decisions.parquet",
+      "sha256": "03220741d7838451f1c9c892bdd9dfecbad49b7eaccdf3d6e1bb3969878094d8",
+      "bytes": 89743
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R0-c2-funding.parquet",
+      "sha256": "d6cca1e7b15c042497c7abab4247f0a22a65aa90a9dfe54fd68c4414004836b9",
+      "bytes": 463901
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R0-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R0-c2-states.parquet",
+      "sha256": "6051c23a429e353ef732b478807757654bc74d981f9ab280eb9e222c11f925ae",
+      "bytes": 1187804
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R0-c2.json.gz",
+      "sha256": "bb4f31dacb7a1d906ab6faa6e011313ec7a85aff487af0ecf71aa4d141c8cc9a",
+      "bytes": 1852579
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R1-c1-daily.parquet",
+      "sha256": "65a8f5c693ce98f8071879c3bd275eec40fcf914f796d5d977a0c7dd2cc89c40",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R1-c1-decisions.parquet",
+      "sha256": "4de8465976fb8271a14aced853abd0a4dc698a5cc9bd75235adf520ff10d898e",
+      "bytes": 93811
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R1-c1-funding.parquet",
+      "sha256": "0cd4f82ce7bd0e074accd1d9546185c8863a2d69794a34a1c79512653d85417e",
+      "bytes": 464368
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R1-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R1-c1-states.parquet",
+      "sha256": "66d29ffddabe4a2cd5af3dd15614f4a32ecb901aed338f8317e396906c21a1f3",
+      "bytes": 1195139
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R1-c1.json.gz",
+      "sha256": "289219b86c1cafd61b6f8c346a37c17a4621d22e8972b49ab6e1fbe5c6934432",
+      "bytes": 1860974
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R1-c2-daily.parquet",
+      "sha256": "7b46f9c22ac05f59dd2415900112d5735fdd050a3f6e0d58122f8fda99d949a2",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R1-c2-decisions.parquet",
+      "sha256": "9d15d151a462b4d50391ab763d7161050e5216d8d53823727582dd2a2795d8cf",
+      "bytes": 90392
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R1-c2-funding.parquet",
+      "sha256": "c8ed81f771a9c7d4fe50a2d31aa638f8221a30a30d2813fc4c01eb709b7309bb",
+      "bytes": 464155
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R1-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R1-c2-states.parquet",
+      "sha256": "cdcee87a1f32dc603cfa0b96ae935375d28a591526348f1d536fde55ae3c7f8e",
+      "bytes": 1194685
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R1-c2.json.gz",
+      "sha256": "39da375f10a7cf782c09ef0fa2e64f78a62061fcb984cf7de45ae8ea019a16c2",
+      "bytes": 1861093
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R2-c1-daily.parquet",
+      "sha256": "65a8f5c693ce98f8071879c3bd275eec40fcf914f796d5d977a0c7dd2cc89c40",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R2-c1-decisions.parquet",
+      "sha256": "4de8465976fb8271a14aced853abd0a4dc698a5cc9bd75235adf520ff10d898e",
+      "bytes": 93811
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R2-c1-funding.parquet",
+      "sha256": "0cd4f82ce7bd0e074accd1d9546185c8863a2d69794a34a1c79512653d85417e",
+      "bytes": 464368
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R2-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R2-c1-states.parquet",
+      "sha256": "66d29ffddabe4a2cd5af3dd15614f4a32ecb901aed338f8317e396906c21a1f3",
+      "bytes": 1195139
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R2-c1.json.gz",
+      "sha256": "fd7658450b50f9658f828ef54d63c00650a8663d369b6b695a0246c36e486936",
+      "bytes": 1860974
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R2-c2-daily.parquet",
+      "sha256": "7b46f9c22ac05f59dd2415900112d5735fdd050a3f6e0d58122f8fda99d949a2",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R2-c2-decisions.parquet",
+      "sha256": "9d15d151a462b4d50391ab763d7161050e5216d8d53823727582dd2a2795d8cf",
+      "bytes": 90392
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R2-c2-funding.parquet",
+      "sha256": "c8ed81f771a9c7d4fe50a2d31aa638f8221a30a30d2813fc4c01eb709b7309bb",
+      "bytes": 464155
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R2-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R2-c2-states.parquet",
+      "sha256": "cdcee87a1f32dc603cfa0b96ae935375d28a591526348f1d536fde55ae3c7f8e",
+      "bytes": 1194685
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P1-R2-c2.json.gz",
+      "sha256": "0036948ca2e07fcf02fd543d570a1896eba74cdf1f0bc325719bfcf8b5bcb362",
+      "bytes": 1861093
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R0-c1-daily.parquet",
+      "sha256": "6953f487e421377dc24bc21fca2b670643ea1b031e5074b2c490f0e8982a9054",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R0-c1-decisions.parquet",
+      "sha256": "397fb10633e857b784c0921fe570b124f3ec0d89a6abbfb975be17ca4af00a12",
+      "bytes": 92715
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R0-c1-funding.parquet",
+      "sha256": "b22504b6a0d0003816d885d180ae6cb073ee476a7dd777cbfd8ca88f26c9d134",
+      "bytes": 465206
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R0-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R0-c1-states.parquet",
+      "sha256": "a938f6872de3429fb98812a06ac9600e967d6741375175d411c5e04f281cf652",
+      "bytes": 1188932
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R0-c1.json.gz",
+      "sha256": "1228b9ad24fec7fdf14a006638c482ed290da21943107791db889bda330403e5",
+      "bytes": 1855132
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R0-c2-daily.parquet",
+      "sha256": "5738af7fb0c14c057cddc56bb9ecae59099bed2dd297fbc3896929e6dc5baad2",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R0-c2-decisions.parquet",
+      "sha256": "c1e57c0bc7eaa898096c369b73e85b5d92f9d28af50cc7a7ad96baedb4494834",
+      "bytes": 92714
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R0-c2-funding.parquet",
+      "sha256": "5a15ee16725167c5fb19b9ccf9026b88e10bbccc15da860af382962a904d73de",
+      "bytes": 465020
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R0-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R0-c2-states.parquet",
+      "sha256": "cfd6183e4843a77375f6de9f0e2cf791e2bfb2f249c68a64f6bca8034f6bd1f6",
+      "bytes": 1188640
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R0-c2.json.gz",
+      "sha256": "8d20fb671ae882f4d948ca9b7753c91653b1a4f2d34f76e8b8617f26138d60f7",
+      "bytes": 1855108
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R1-c1-daily.parquet",
+      "sha256": "ae21a04eeec37fe079ff9e6dc300b7e599bc6ca1f5d6b2b1fb7efd4518440029",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R1-c1-decisions.parquet",
+      "sha256": "97b6b89092cf9e80b3fb7c65ab0166072eca426c7a5284f2f328484ac16366bc",
+      "bytes": 94122
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R1-c1-funding.parquet",
+      "sha256": "0f9173641d39dbb167e0bf3bef40b22bc8eebd449e1ac8b17a4f5f6f51cf8ef9",
+      "bytes": 465639
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R1-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R1-c1-states.parquet",
+      "sha256": "0ff9742990bd6e7129ef8b4ac23c04d845258b88fe0e5e776b4300c571071321",
+      "bytes": 1195816
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R1-c1.json.gz",
+      "sha256": "d76b9e5195c0f8bad4119805a8fba184d3c6ca682406f1102f38ba7dac853ca3",
+      "bytes": 1863877
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R1-c2-daily.parquet",
+      "sha256": "273c921dd479b2ba1bb98af8cb59837b702d6e5f9647cf4dfc1437249beed976",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R1-c2-decisions.parquet",
+      "sha256": "d8e4c168246dbe4a2d2f25ea1e899cba70a1070f6764ab8d546336d9ab14073f",
+      "bytes": 89938
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R1-c2-funding.parquet",
+      "sha256": "89a351f0b035f3ab873d9b3c036bc1ee0baac085728901d4300345422b357e86",
+      "bytes": 465721
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R1-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R1-c2-states.parquet",
+      "sha256": "48dac37ecebccb6aa58a5a3ff85a72b5aa777b16d8c7c36c96f9b2a37fa0fda0",
+      "bytes": 1196428
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R1-c2.json.gz",
+      "sha256": "7e3661d6c0bbc36ed95963d5c3b5fd0eda8f4b385b6a6d074e9abd7e103a44aa",
+      "bytes": 1863788
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R2-c1-daily.parquet",
+      "sha256": "ae21a04eeec37fe079ff9e6dc300b7e599bc6ca1f5d6b2b1fb7efd4518440029",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R2-c1-decisions.parquet",
+      "sha256": "97b6b89092cf9e80b3fb7c65ab0166072eca426c7a5284f2f328484ac16366bc",
+      "bytes": 94122
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R2-c1-funding.parquet",
+      "sha256": "0f9173641d39dbb167e0bf3bef40b22bc8eebd449e1ac8b17a4f5f6f51cf8ef9",
+      "bytes": 465639
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R2-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R2-c1-states.parquet",
+      "sha256": "0ff9742990bd6e7129ef8b4ac23c04d845258b88fe0e5e776b4300c571071321",
+      "bytes": 1195816
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R2-c1.json.gz",
+      "sha256": "78764317cfb59f529e7f46fddfe78b5b503c365ef7721ccef247b1d3cc87f778",
+      "bytes": 1863877
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R2-c2-daily.parquet",
+      "sha256": "273c921dd479b2ba1bb98af8cb59837b702d6e5f9647cf4dfc1437249beed976",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R2-c2-decisions.parquet",
+      "sha256": "d8e4c168246dbe4a2d2f25ea1e899cba70a1070f6764ab8d546336d9ab14073f",
+      "bytes": 89938
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R2-c2-funding.parquet",
+      "sha256": "89a351f0b035f3ab873d9b3c036bc1ee0baac085728901d4300345422b357e86",
+      "bytes": 465721
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R2-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R2-c2-states.parquet",
+      "sha256": "48dac37ecebccb6aa58a5a3ff85a72b5aa777b16d8c7c36c96f9b2a37fa0fda0",
+      "bytes": 1196428
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-native_trade_proxy-P2-R2-c2.json.gz",
+      "sha256": "8818b2603e3941819ffd896fd3d84e1f17e0e0e49d185dbfd18034d7310476b5",
+      "bytes": 1863788
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P0-cash-c1-daily.parquet",
+      "sha256": "c8cd238534850fc3717e61cb26f4095cf83e084eecd536f5166fd2af747ee3ab",
+      "bytes": 5625
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P0-cash-c1-decisions.parquet",
+      "sha256": "eb5cfff2df060338719bbb86ba3dccda83a714d2ecc8026ce69390717b1a7ef1",
+      "bytes": 5081
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P0-cash-c1-funding.parquet",
+      "sha256": "2c61696152c49123e508e178ed809defa182afd5efdd4b6bd94a4e58928c9639",
+      "bytes": 303255
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P0-cash-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P0-cash-c1-states.parquet",
+      "sha256": "362ad2e12512124a3cf9cd085ad0309832d8275b44b77743e986546ee816ea1b",
+      "bytes": 447023
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P0-cash-c1.json.gz",
+      "sha256": "cfd3f06039b170236bc85cfb996947249321cbd22f4d09411b528fc62ce92827",
+      "bytes": 1435323
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c1-daily.parquet",
+      "sha256": "67d4967ceb9d7c4e92b8d33d5e424cdec5bd595e1b731e37226ae94dcca9d5a6",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c1-decisions.parquet",
+      "sha256": "4c57abd58b92d2c0d12a7b5a46a5857f45f43d3131fa29e9dfb584b3bd504960",
+      "bytes": 87891
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c1-funding.parquet",
+      "sha256": "25924d709945d53f9ebca251d7033bc0d302ce3cd0d7ef51059e53a98ce79433",
+      "bytes": 483873
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c1-states.parquet",
+      "sha256": "ba1b59d830f6b874a516339f71f42938cfcd017dcf0aba354f92f1291474ad77",
+      "bytes": 1213800
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c1.json.gz",
+      "sha256": "d2b5e483e7a64437e241930d130404fb938a0bdf7e55e6e24f9488f7be75535d",
+      "bytes": 1852566
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c2-daily.parquet",
+      "sha256": "159de4d26b38cad71dc214882d3f0372482e96f95c250bff899ad313a36fd86d",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c2-decisions.parquet",
+      "sha256": "9b0c7b7dbba2cb899decbdbcb80a42be3d167e1a76e75b9a04eed81fd7240114",
+      "bytes": 90446
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c2-funding.parquet",
+      "sha256": "db81a932f14d544aefea8484dacaccb7f281befd478e22a9e28caef3aa8e2850",
+      "bytes": 483986
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c2-states.parquet",
+      "sha256": "0377d8d4c4763315c0a3289e8019a52ee451e74cbe2cc8ec6c8a97a07ed36d75",
+      "bytes": 1213005
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c2.json.gz",
+      "sha256": "15ba0920b71a57e8f732eb7c3c3aaa392d1fbd3ec6d55f7113e9cfa2b804a5b3",
+      "bytes": 1852733
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c1-daily.parquet",
+      "sha256": "19a5cea32af40c255b8a16e9971d218d2ec62d0c9e9a1fa7877218d5ef15f657",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c1-decisions.parquet",
+      "sha256": "2d544630f556a9a84bc278f8a4a9f54acc697495055738c31991ae8937af67c0",
+      "bytes": 90853
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c1-funding.parquet",
+      "sha256": "1c82eca31e9eb3a8c4d93e09a70e1c83f39137c96204e04e2e04abc229aaab81",
+      "bytes": 484486
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c1-states.parquet",
+      "sha256": "019ba337cf75c598c47f2aa80afb8af7519eb123971aff0b5df714c4e45b5b26",
+      "bytes": 1221642
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c1.json.gz",
+      "sha256": "31a61a1962d999faf8482a77c4f7d941af688eb635fdd1b0f6439779aada0170",
+      "bytes": 1861473
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c2-daily.parquet",
+      "sha256": "4c27a6377fb7c70dabe9cc3fe670b436cee6987c0fa55e0b52479e154323cc2e",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c2-decisions.parquet",
+      "sha256": "034835ecaad548eb8dcf091d3b9e60ccf494fad95c51c026cbda47ad5e45fcde",
+      "bytes": 93623
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c2-funding.parquet",
+      "sha256": "f9ee38a96a92ecb6ed1721e824ef5b20a242b3f824390856b437c8ea5b1be3a1",
+      "bytes": 484316
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c2-states.parquet",
+      "sha256": "3dcdde06d59ac46294fc76046d4ac33205a9e4e7ab409b6a0a61d601fd49c53a",
+      "bytes": 1221397
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c2.json.gz",
+      "sha256": "162221a6fa402ef3bcbf848ca4f314d1229f6927c8be3d052a7c808dbe0c5150",
+      "bytes": 1861596
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c1-daily.parquet",
+      "sha256": "19a5cea32af40c255b8a16e9971d218d2ec62d0c9e9a1fa7877218d5ef15f657",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c1-decisions.parquet",
+      "sha256": "2d544630f556a9a84bc278f8a4a9f54acc697495055738c31991ae8937af67c0",
+      "bytes": 90853
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c1-funding.parquet",
+      "sha256": "1c82eca31e9eb3a8c4d93e09a70e1c83f39137c96204e04e2e04abc229aaab81",
+      "bytes": 484486
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c1-states.parquet",
+      "sha256": "019ba337cf75c598c47f2aa80afb8af7519eb123971aff0b5df714c4e45b5b26",
+      "bytes": 1221642
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c1.json.gz",
+      "sha256": "0e11ebfa4080f1b0e6956f68fd37d99facc1b8e067fe05a2364f39d477b138e3",
+      "bytes": 1861473
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c2-daily.parquet",
+      "sha256": "4c27a6377fb7c70dabe9cc3fe670b436cee6987c0fa55e0b52479e154323cc2e",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c2-decisions.parquet",
+      "sha256": "034835ecaad548eb8dcf091d3b9e60ccf494fad95c51c026cbda47ad5e45fcde",
+      "bytes": 93623
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c2-funding.parquet",
+      "sha256": "f9ee38a96a92ecb6ed1721e824ef5b20a242b3f824390856b437c8ea5b1be3a1",
+      "bytes": 484316
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c2-states.parquet",
+      "sha256": "3dcdde06d59ac46294fc76046d4ac33205a9e4e7ab409b6a0a61d601fd49c53a",
+      "bytes": 1221397
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c2.json.gz",
+      "sha256": "ca14a8a9ec64a562adaafb9218569167cc8f87b764933c2806cdfb13081b4993",
+      "bytes": 1861596
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c1-daily.parquet",
+      "sha256": "d1ce465b5badb8c366fb39dbedd14cc5580a20716b73ef56bbb4acdb1d9bce15",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c1-decisions.parquet",
+      "sha256": "94c5237844f8019ef1006015463b1cd468e34e258a37bb12a1559c9b31143c7e",
+      "bytes": 88602
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c1-funding.parquet",
+      "sha256": "a544e5a20ce71151921c6949be5347fc6e003cb0af882a2d63974c937c7a5eb9",
+      "bytes": 485157
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c1-states.parquet",
+      "sha256": "edc074211e21c9946f405bac9cf9c37f9da52b260dd9e18ce72d48028548cc76",
+      "bytes": 1214696
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c1.json.gz",
+      "sha256": "703aba067e84efe04ef8ebad52075211f0a5a75d77d21edc745133e9eb7e1a2c",
+      "bytes": 1855653
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c2-daily.parquet",
+      "sha256": "491860036c9f8fc951f0cbc47f2ad9882c013b96a32c413d565ca3fe1e1dc89f",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c2-decisions.parquet",
+      "sha256": "9ce89b67b0a929ee6be09e82f1a1bcccf2d77bc77b52885c6307e12d7229c18d",
+      "bytes": 91026
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c2-funding.parquet",
+      "sha256": "85bb45ef6fc991a1df84a60e0a8f564ed4dc5559d2a951ed9097e314bdd52ed0",
+      "bytes": 485168
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c2-states.parquet",
+      "sha256": "69cc20478436cc78be67c1a077c2806430f75c1bb2f8eb8be5f6ae8a445219af",
+      "bytes": 1214467
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c2.json.gz",
+      "sha256": "f3f51b7a3a4ab7cafe40167fc7e5291a6bfa44540cee40adc39a10c0d3c8983d",
+      "bytes": 1855527
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c1-daily.parquet",
+      "sha256": "3d6d6a0860cfddad44f47ceab6dea5a23c39c487eec98e9643a1d402b21cca98",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c1-decisions.parquet",
+      "sha256": "cfea722a273814b358f0ee98174fb49037d76d4383813e4fb7184f2bb9666f55",
+      "bytes": 89330
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c1-funding.parquet",
+      "sha256": "8ed1337145adda97abc38f754e0b949bb5a5ac6cb5d34f11151511deb3758886",
+      "bytes": 485901
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c1-states.parquet",
+      "sha256": "deebcf580fbb9719aee27b27ff857694173684ac0e74e8440f2d82e58550d6e0",
+      "bytes": 1222441
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c1.json.gz",
+      "sha256": "35fc1a93174ffda583fc032039e33976418612940988082dd2291bd5878ce027",
+      "bytes": 1863858
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c2-daily.parquet",
+      "sha256": "199a4729d612147e13a1c1c93f66b1d9fabde894ed79a10fe2095bc2013f62e3",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c2-decisions.parquet",
+      "sha256": "7f1a868c55699b16efaf69986fff7db4437cfdc036329444bc8bb546e46a4b89",
+      "bytes": 89856
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c2-funding.parquet",
+      "sha256": "da1c5399ad3c1a58ecf1788707662dd3abbdd42772b536d76d36ab523815c5e5",
+      "bytes": 485921
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c2-states.parquet",
+      "sha256": "ad1667dc2d4b49d20a02182d04633043f2d646585394b0fbdb514d8085ca643a",
+      "bytes": 1222066
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c2.json.gz",
+      "sha256": "c9c71c94de279940dded5ef406b6f627b3f706cf71b97df8652fefb48b72f113",
+      "bytes": 1863840
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c1-daily.parquet",
+      "sha256": "3d6d6a0860cfddad44f47ceab6dea5a23c39c487eec98e9643a1d402b21cca98",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c1-decisions.parquet",
+      "sha256": "cfea722a273814b358f0ee98174fb49037d76d4383813e4fb7184f2bb9666f55",
+      "bytes": 89330
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c1-funding.parquet",
+      "sha256": "8ed1337145adda97abc38f754e0b949bb5a5ac6cb5d34f11151511deb3758886",
+      "bytes": 485901
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c1-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c1-states.parquet",
+      "sha256": "deebcf580fbb9719aee27b27ff857694173684ac0e74e8440f2d82e58550d6e0",
+      "bytes": 1222441
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c1.json.gz",
+      "sha256": "e4c6c02fd63dbbdd0a23ab9b4ecc2a37a4cdccc99957778ba76e893b3bd36981",
+      "bytes": 1863858
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c2-daily.parquet",
+      "sha256": "199a4729d612147e13a1c1c93f66b1d9fabde894ed79a10fe2095bc2013f62e3",
+      "bytes": 15635
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c2-decisions.parquet",
+      "sha256": "7f1a868c55699b16efaf69986fff7db4437cfdc036329444bc8bb546e46a4b89",
+      "bytes": 89856
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c2-funding.parquet",
+      "sha256": "da1c5399ad3c1a58ecf1788707662dd3abbdd42772b536d76d36ab523815c5e5",
+      "bytes": 485921
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c2-skips.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c2-states.parquet",
+      "sha256": "ad1667dc2d4b49d20a02182d04633043f2d646585394b0fbdb514d8085ca643a",
+      "bytes": 1222066
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c2.json.gz",
+      "sha256": "b7108fe28bc4168ae32d3414f6ea1d55a82e85f8fbb1684b0b7407336bf5f32e",
+      "bytes": 1863840
+    },
+    {
+      "path": ".evidence/xpr-replay-001-r2/natural_common_coverage.parquet",
+      "sha256": "55082af9996ca35fdec53c0dd726a398b264fe1f160ba05170c4153a69034d0d",
+      "bytes": 10280
+    }
+  ]
+}
