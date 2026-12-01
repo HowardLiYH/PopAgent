@@ -1,0 +1,85 @@
+{
+  "scope": "January5,2026 published contract specification; cannot certify2023rows",
+  "facts": [
+    {
+      "field": "multiplier",
+      "value": 1,
+      "assets": [
+        "BTCUSDT",
+        "ETHUSDT"
+      ],
+      "family": "all",
+      "effective_from_ms": 1767571200000,
+      "effective_to_ms": null,
+      "published_ms": 1767571200000,
+      "received_ms": 1796152685918,
+      "source_hash": "443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be",
+      "source_url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be.pdf",
+      "support": "primary_dated"
+    },
+    {
+      "field": "exercise",
+      "value": "European",
+      "assets": [
+        "BTCUSDT",
+        "ETHUSDT"
+      ],
+      "family": "all",
+      "effective_from_ms": 1767571200000,
+      "effective_to_ms": null,
+      "published_ms": 1767571200000,
+      "received_ms": 1796152685918,
+      "source_hash": "443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be",
+      "source_url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be.pdf",
+      "support": "primary_dated"
+    },
+    {
+      "field": "premium_currency",
+      "value": "USDT",
+      "assets": [
+        "BTCUSDT",
+        "ETHUSDT"
+      ],
+      "family": "all",
+      "effective_from_ms": 1767571200000,
+      "effective_to_ms": null,
+      "published_ms": 1767571200000,
+      "received_ms": 1796152685918,
+      "source_hash": "443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be",
+      "source_url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be.pdf",
+      "support": "primary_dated"
+    },
+    {
+      "field": "settlement_currency",
+      "value": "USDT",
+      "assets": [
+        "BTCUSDT",
+        "ETHUSDT"
+      ],
+      "family": "all",
+      "effective_from_ms": 1767571200000,
+      "effective_to_ms": null,
+      "published_ms": 1767571200000,
+      "received_ms": 1796152685918,
+      "source_hash": "443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be",
+      "source_url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be.pdf",
+      "support": "primary_dated"
+    }
+  ],
+  "historical_unresolved": [
+    "multiplier",
+    "expiry_time_utc",
+    "premium_currency_at_event",
+    "greek_derivative_basis",
+    "OI_unit",
+    "OI_asof",
+    "original_publication",
+    "full_chain_universe"
+  ],
+  "sample_hash": "6f746b2350b93ba0dbdba58d4f6a53bdd9215217755949eb7fa1cbbb320fa73c",
+  "sample_path": ".evidence/full-o1-001/chains.parquet",
+  "study": "metadata/quality only; no forecasts or efficacy",
+  "sample_dates": [
+    "2023-10-23"
+  ]
+}
