@@ -10,7 +10,7 @@ their exact definitions, prior evidence and route. Original denominator remains1
 - [x] C1: actual eligible options sample/series, typed features and one frozen O1 comparison if feasible.
 - [x] C2: exact funding/event/source clarification and conditional accounting fixtures.
 - [x] C3: one fixed flow-risk information test plus bounded real microstructure feasibility; liquidation/cross-market blockers preserved.
-- [ ] C4: capability registry, integrated XP-R runtime, faults, reporting and measured capacity.
+- [x] C4: capability registry, integrated XP-R runtime, faults, reporting and measured capacity.
 - [ ] C5: conditional learning disposition; no expansion without complementary evidence.
 - [ ] C6: integrated engineering release, candidate/ablation disposition and research report draft.
 - [ ] C7: prospective readiness only; logger and schedules remain disabled.
@@ -88,3 +88,7 @@ decisions; do not wait for future observations or launch another study automatic
 ## C3 checkpoint
 
 [Flow-risk/source report](FLOW_RISK_AND_SOURCE_RESULTS.md):365 dates,7,656 fits,small improvements but all primary intervals cross zero; candidate closed. Real one-day depth/OI sample is descriptive only.188 cumulative requests,75.19MB,$0.235V2 tests; exact repeated output and archive restore. C4 engineering proceeds independently.
+
+## C4 checkpoint
+
+[Runtime/capacity](FULL_RUNTIME_AND_CAPACITY.md): additive six-domain registry, mandatory XP risk/ledger, durable queue/restart, proper-score interfaces and static reports. Frozen C0 serial benchmark passes; C1 serial workload measured, full C1 tier partial. No workers/services or trading capacity claim. C5–7 remain.

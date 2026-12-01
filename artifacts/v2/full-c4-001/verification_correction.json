@@ -1,0 +1,28 @@
+{
+  "supersedes_interpretation_of": "verification.json local_full_suite field",
+  "earlier_guarded_suite": {
+    "passed": 249,
+    "failed": 1,
+    "reason": "offline guard rejects subprocess launch, as intended"
+  },
+  "accepted_guarded_suite": {
+    "passed": 251,
+    "failed": 0,
+    "seconds": 9.99
+  },
+  "process_drill": {
+    "synthetic_child_returncode": -9,
+    "committed_events_lost": 0,
+    "checkpoint_exact": true,
+    "pending_partial_files_retained": 1,
+    "recovery_seconds": 0.4026609160064254,
+    "source_commit": "443a33af1b3f0eae4709b5f5590caaa4a0c15e13",
+    "checkpoint_hash": "a5df77d1a20b9717fa1aaead70a988dc157f662cf873d2e783b68d95471a7ff2",
+    "child_network_guard": true,
+    "parent_role": "bounded test supervisor only; no daemon or collector action",
+    "external_usd": 0
+  },
+  "guard_modified": false,
+  "source_repair_commit": "443a33a",
+  "scientific_results_changed": false
+}

@@ -1,0 +1,10 @@
+{
+  "run": "full-capacity-001",
+  "status": "failed; preserved",
+  "reason": "three-asset simultaneous fills delivered in unsorted ID order after watermark commit",
+  "repair_commit": "c727f84",
+  "accepted_replacement": "full-capacity-001-r2",
+  "thresholds_changed": false,
+  "failure_log_sha256": "3cef402ab9b5ba7ae438b153a622d0699c28062dbc6f457c9549116978cc8bd3",
+  "earlier_development_failure": "optional-domain removal changed anonymous fixture event IDs; switched to stable kind/time/symbol identities before accepted benchmarking"
+}
