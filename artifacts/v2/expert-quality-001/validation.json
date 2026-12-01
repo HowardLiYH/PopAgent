@@ -1,0 +1,16 @@
+{
+  "direct_numerical_audit": {
+    "direct_point_statistics_checked": 108,
+    "pass": true,
+    "residual_correlations_checked": 36
+  },
+  "external_network_requests_during_diagnostic": 0,
+  "focused_diagnostic_tests": 3,
+  "format": "69 files PASS",
+  "independent_research_replication": false,
+  "lint": "PASS",
+  "new_data_downloads": 0,
+  "protected_files_unchanged": 964,
+  "source_guard_launch_fix": "First invocation failed before reading data; 0e6c0a2 uses existing ExecutionMode().",
+  "tests_v2_passed": 142
+}
