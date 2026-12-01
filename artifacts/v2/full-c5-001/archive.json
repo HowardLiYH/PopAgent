@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "run_id": "full-c5-001",
+  "source_commit": "bda25f1b2b09d24d8a7b0714795357268c18b40b",
+  "dataset_permission": "Local decision and compact previously published summaries only",
+  "archive_file": "full-c5-001.tar.gz",
+  "archive_sha256": "ed0c0b321a2bbb0598f544dd51323e314e712fa991c1c246579687cca91b3ddf",
+  "archive_bytes": 3547,
+  "uncompressed_bytes": 6882,
+  "files": [
+    {
+      "path": "artifacts/v2/full-c5-001/decision.json",
+      "bytes": 667,
+      "sha256": "6921b581050e63bbe57c07e4383125cd593458ce85955314063b376f927858a1"
+    },
+    {
+      "path": "artifacts/v2/full-flow-001/decision.json",
+      "bytes": 677,
+      "sha256": "4e15e2869730f63be58033ad6a3e1e857ca4365ed87ef09c6536cbbb6883b7af"
+    },
+    {
+      "path": "artifacts/v2/full-o1-001/decision.json",
+      "bytes": 812,
+      "sha256": "4f5e2d1d3773dfa7e98133b49cd10a7b008db0cc24eba6720a0c31ec719289b7"
+    },
+    {
+      "path": "configs/v2/full_envelope.json",
+      "bytes": 1197,
+      "sha256": "5f070f0eb19bd23608a67759918999ffef2dd4497ad247c5d2b196517e4681d1"
+    },
+    {
+      "path": "docs/v2/FULL_LEARNING_DISPOSITION.md",
+      "bytes": 3529,
+      "sha256": "876cc0b4990d1023e906f3c595b88d048e574a27f816cf52e09fcaafb46719fe"
+    }
+  ],
+  "publication": "local only; no upload authorization implied"
+}
