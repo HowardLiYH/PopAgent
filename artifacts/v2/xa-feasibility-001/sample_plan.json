@@ -1,0 +1,110 @@
+{
+  "run_id": "xa-feasibility-001",
+  "frozen_at": "2026-12-01T05:47:10.814722+00:00",
+  "enabled_for_efficacy": false,
+  "date_utc": "2026-10-01",
+  "interval": "1h",
+  "selection": "One fixed non-reserved pre-2027 weekday after observed onboarding of five primary references; independent of price/returns. No alternative date search on failure.",
+  "licensed_use": "Non-commercial academic native trade-bar schema check under Binance Vision Dataset Terms 1.0 (Aug 26, 2026); CC BY-NC-SA 4.0. Third-party reference/mark data excluded pending clarification.",
+  "excluded": "No OI, mark/index history, special funding, underlying cash feed or held-out outcomes",
+  "budget": {
+    "new_requests_max": 10,
+    "cumulative_requests_max": 25,
+    "new_response_caps_sum": 5005000,
+    "cumulative_received_max": 50000000,
+    "usd_max": 0,
+    "phase_minutes_max": 45
+  },
+  "requests": [
+    {
+      "name": "vision_BTCUSDT_bars",
+      "phase": "XA2",
+      "url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1h/BTCUSDT-1h-2026-10-01.zip",
+      "max_response_bytes": 1000000,
+      "purpose": "Fixed one-day native trade-bar schema/coverage only; no return, forecast, rank or PnL computation",
+      "source_document": "https://github.com/binance/binance-public-data/blob/master/README.md",
+      "license_source": "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md"
+    },
+    {
+      "name": "vision_BTCUSDT_checksum",
+      "phase": "XA2",
+      "url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1h/BTCUSDT-1h-2026-10-01.zip.CHECKSUM",
+      "max_response_bytes": 1000,
+      "purpose": "Fixed one-day native trade-bar schema/coverage only; no return, forecast, rank or PnL computation",
+      "source_document": "https://github.com/binance/binance-public-data/blob/master/README.md",
+      "license_source": "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md"
+    },
+    {
+      "name": "vision_XAUUSDT_bars",
+      "phase": "XA2",
+      "url": "https://data.binance.vision/data/futures/um/daily/klines/XAUUSDT/1h/XAUUSDT-1h-2026-10-01.zip",
+      "max_response_bytes": 1000000,
+      "purpose": "Fixed one-day native trade-bar schema/coverage only; no return, forecast, rank or PnL computation",
+      "source_document": "https://github.com/binance/binance-public-data/blob/master/README.md",
+      "license_source": "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md"
+    },
+    {
+      "name": "vision_XAUUSDT_checksum",
+      "phase": "XA2",
+      "url": "https://data.binance.vision/data/futures/um/daily/klines/XAUUSDT/1h/XAUUSDT-1h-2026-10-01.zip.CHECKSUM",
+      "max_response_bytes": 1000,
+      "purpose": "Fixed one-day native trade-bar schema/coverage only; no return, forecast, rank or PnL computation",
+      "source_document": "https://github.com/binance/binance-public-data/blob/master/README.md",
+      "license_source": "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md"
+    },
+    {
+      "name": "vision_XAGUSDT_bars",
+      "phase": "XA2",
+      "url": "https://data.binance.vision/data/futures/um/daily/klines/XAGUSDT/1h/XAGUSDT-1h-2026-10-01.zip",
+      "max_response_bytes": 1000000,
+      "purpose": "Fixed one-day native trade-bar schema/coverage only; no return, forecast, rank or PnL computation",
+      "source_document": "https://github.com/binance/binance-public-data/blob/master/README.md",
+      "license_source": "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md"
+    },
+    {
+      "name": "vision_XAGUSDT_checksum",
+      "phase": "XA2",
+      "url": "https://data.binance.vision/data/futures/um/daily/klines/XAGUSDT/1h/XAGUSDT-1h-2026-10-01.zip.CHECKSUM",
+      "max_response_bytes": 1000,
+      "purpose": "Fixed one-day native trade-bar schema/coverage only; no return, forecast, rank or PnL computation",
+      "source_document": "https://github.com/binance/binance-public-data/blob/master/README.md",
+      "license_source": "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md"
+    },
+    {
+      "name": "vision_NVDAUSDT_bars",
+      "phase": "XA2",
+      "url": "https://data.binance.vision/data/futures/um/daily/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-10-01.zip",
+      "max_response_bytes": 1000000,
+      "purpose": "Fixed one-day native trade-bar schema/coverage only; no return, forecast, rank or PnL computation",
+      "source_document": "https://github.com/binance/binance-public-data/blob/master/README.md",
+      "license_source": "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md"
+    },
+    {
+      "name": "vision_NVDAUSDT_checksum",
+      "phase": "XA2",
+      "url": "https://data.binance.vision/data/futures/um/daily/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-10-01.zip.CHECKSUM",
+      "max_response_bytes": 1000,
+      "purpose": "Fixed one-day native trade-bar schema/coverage only; no return, forecast, rank or PnL computation",
+      "source_document": "https://github.com/binance/binance-public-data/blob/master/README.md",
+      "license_source": "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md"
+    },
+    {
+      "name": "vision_SPYUSDT_bars",
+      "phase": "XA2",
+      "url": "https://data.binance.vision/data/futures/um/daily/klines/SPYUSDT/1h/SPYUSDT-1h-2026-10-01.zip",
+      "max_response_bytes": 1000000,
+      "purpose": "Fixed one-day native trade-bar schema/coverage only; no return, forecast, rank or PnL computation",
+      "source_document": "https://github.com/binance/binance-public-data/blob/master/README.md",
+      "license_source": "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md"
+    },
+    {
+      "name": "vision_SPYUSDT_checksum",
+      "phase": "XA2",
+      "url": "https://data.binance.vision/data/futures/um/daily/klines/SPYUSDT/1h/SPYUSDT-1h-2026-10-01.zip.CHECKSUM",
+      "max_response_bytes": 1000,
+      "purpose": "Fixed one-day native trade-bar schema/coverage only; no return, forecast, rank or PnL computation",
+      "source_document": "https://github.com/binance/binance-public-data/blob/master/README.md",
+      "license_source": "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md"
+    }
+  ]
+}

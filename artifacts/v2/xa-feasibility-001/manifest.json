@@ -1,0 +1,54 @@
+{
+  "run_id": "xa-feasibility-001",
+  "source_commit": "9c32548dc5135ab81f53072d0590ae4da49d550a",
+  "phase_started_at": "2026-12-01T05:46:39+00:00",
+  "phase_completed_at": "2026-12-01T05:52:00.075759+00:00",
+  "phase_elapsed_seconds": 321.075759,
+  "files": [
+    {
+      "path": "artifacts/v2/xa-feasibility-001/terms_receipt.json",
+      "bytes": 506,
+      "sha256": "f6f3e5da841e5115991cf70acd633ca2c4b14e76cb8791d11bb4524ff2811336"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/sample_plan.json",
+      "bytes": 6377,
+      "sha256": "d132abcf932860697d782ba65e52eafd9921097f5ab0b0659b69a25da78b2c4f"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/DATA_LICENSE.md",
+      "bytes": 1254,
+      "sha256": "cab8e78be9b608f3c748d8a608e1b5868700f84ce6adce893e8e8525b83c8aad"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/audit_sample.py",
+      "bytes": 4144,
+      "sha256": "7456b52fbc555a75a0c47490fe24807d19ccf3d9f0d2f79d1876bd17b0a72dbb"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/request_receipts.json",
+      "bytes": 17228,
+      "sha256": "3e2ea442ab8889e8f235f6bcce42abc7373e510450c733060e8b2d33f8f9ab5b"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/candidate_panel.json",
+      "bytes": 1927,
+      "sha256": "c841d1228665d5606110907b0dd1686880af5d3e4ee3841a13f81e712dc7af3e"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/coverage.json",
+      "bytes": 129361,
+      "sha256": "19f203526adef187f3e74bd91ee63d0f16eab8ade19a8ba3614f7dec55fec140"
+    },
+    {
+      "path": "artifacts/v2/xa-feasibility-001/sample_audit.json",
+      "bytes": 5106,
+      "sha256": "507ff9ce96281856e0feca896713faf4f1e70f57e31d432474f45b6a78ce4170"
+    }
+  ],
+  "raw_retention": ".evidence/xa-20261201; ignored, no deletion or external backup claim",
+  "requests": 15,
+  "received_bytes": 1507068,
+  "external_cost_usd": 0,
+  "no_efficacy": true
+}

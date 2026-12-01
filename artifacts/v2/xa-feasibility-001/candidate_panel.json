@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "kind": "design_only_candidate_panel",
+  "enabled": false,
+  "allow_fit": false,
+  "allow_replay": false,
+  "allow_orders": false,
+  "primary_candidate": [
+    {
+      "venue": "binance",
+      "market": "usdsm",
+      "native_id": "BTCUSDT",
+      "role": "crypto",
+      "admitted_for_financial_study": false
+    },
+    {
+      "venue": "binance",
+      "market": "usdsm",
+      "native_id": "XAUUSDT",
+      "role": "gold",
+      "admitted_for_financial_study": false
+    },
+    {
+      "venue": "binance",
+      "market": "usdsm",
+      "native_id": "XAGUSDT",
+      "role": "silver",
+      "admitted_for_financial_study": false
+    },
+    {
+      "venue": "binance",
+      "market": "usdsm",
+      "native_id": "NVDAUSDT",
+      "role": "individual_US_equity",
+      "admitted_for_financial_study": false
+    },
+    {
+      "venue": "binance",
+      "market": "usdsm",
+      "native_id": "SPYUSDT",
+      "role": "broad_US_equity_ETF",
+      "admitted_for_financial_study": false
+    }
+  ],
+  "etf_alternate": "QQQUSDT; no performance-based substitution",
+  "hyperliquid_alternative": [
+    "BTC",
+    "xyz:GOLD",
+    "xyz:SILVER",
+    "xyz:NVDA",
+    "xyz:SP500"
+  ],
+  "hyperliquid_last_role": "licensed index-linked fallback; NOT SPY or ETF",
+  "admission": "Exact unit/spec versions, licensed causal history and independent sample/power required; one-day bar availability only qualifies schema work",
+  "excluded_energy": "Deferred due scope and unresolved exact reference/roll; not selected by returns",
+  "confirmation": "No new reservation; 2027Q1 existing reserve disabled and untouched",
+  "first_question": "Does a fixed group of past cross-asset trade-variance features improve next-day native trade-price variance forecasts beyond equal-capacity own-history controls?",
+  "target_limitation": "Trade variance is not continuous mark variance, liquidation risk or directional alpha"
+}

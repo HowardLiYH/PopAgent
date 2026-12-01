@@ -19,7 +19,9 @@ verify actual contracts and free historical-data readiness for crypto, metals an
 US equity/ETF/index exposures, then write conditional architecture/study plans.
 XA1 [catalog audit](docs/v2/CROSS_ASSET_UNIVERSE.md) is complete: 24 verified current
 identifiers, three absent aliases; historical study eligibility remains unestablished.
-XA2 feasibility is next. No new efficacy backtest or MoE implementation.
+XA2 [feasibility](docs/v2/CROSS_ASSET_DATA_FEASIBILITY.md) verified 120 hourly native
+trade bars across BTC/gold/silver/NVDA/SPY on one fixed day. Full replay remains
+blocked; XA3–XA6 are design only. No new efficacy backtest or MoE implementation.
 [Additive roadmap](docs/v2/CROSS_ASSET_ROADMAP.md).
 
 [Scope decision](docs/v2/SCOPE_DECISION_20261201.md) ·
