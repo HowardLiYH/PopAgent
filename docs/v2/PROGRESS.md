@@ -2,7 +2,7 @@
 
 **Updated December 1, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **66 tasks validated; 60 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.
 
-**Latest bounded package:** [XA checkpoint](CROSS_ASSET_CHECKPOINT.md) is complete at its audit/design boundary. Free native-bar schema checks passed; new financial replay remains blocked, designs are not implementations, and work is stopped pending a new instruction.
+**Latest bounded package:** [XA checkpoint](CROSS_ASSET_CHECKPOINT.md) is complete at its audit/design boundary. Free native-bar schema checks passed; new financial replay remains blocked, designs are not implementations, and its scope is closed. The newly authorized [XC clarification](CONTRACT_HISTORY_WORK_PACKAGE.md) is now active.
 
 ## How to read and maintain this register
 
@@ -694,3 +694,7 @@ promotion. Final package checkpoint remains to publish.
 ## XA final disposition
 
 [Final checkpoint](CROSS_ASSET_CHECKPOINT.md): all authorized XA audit/design tasks complete; no canonical task promotion. Fifteen market requests, 1,507,068 bytes, $0. No source-lock/core/report change, primary sample or schedule. Next prerequisite is free contract/history clarification. STOP.
+
+## XC continuation authorized
+
+[Contract/history clarification](CONTRACT_HISTORY_WORK_PACKAGE.md) for BTCUSDT/XAUUSDT/XAGUSDT/NVDAUSDT/SPYUSDT is newly authorized after XA. Current source/rule/coverage questions only; no wider data/scientific gate or master-task promotion. Main reconciles to `b12a9ab396b67eb920ae0ebb07378a3ffebff824`, CI passes, app schedules remain absent.

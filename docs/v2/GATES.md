@@ -4,7 +4,7 @@
 
 **Updated December 1, 2026.** Source: [master roadmap](MASTER_ROADMAP.md); execution checklist: [PROGRESS](PROGRESS.md). **G0–G3 pass within their documented engineering/control scope; no scientific promotion or capacity tier is certified.** Existing pilot reports are prior evidence, not acceptance of a new V2 protocol.
 
-**Current disposition:** [XA checkpoint](CROSS_ASSET_CHECKPOINT.md) completes the authorized audit/design package. XA3–XA6 implementation remains deferred and XA7 locked. No wider GD/G6/G7 or scientific promotion. All cancelled schedules stay cancelled; work stops pending a new instruction.
+**Current disposition:** [XA checkpoint](CROSS_ASSET_CHECKPOINT.md) completes the authorized audit/design package. XA3–XA6 implementation remains deferred and XA7 locked. No wider GD/G6/G7 or scientific promotion. All cancelled schedules stay cancelled. The newly authorized [XC clarification](CONTRACT_HISTORY_WORK_PACKAGE.md) now investigates the named source/contract blockers without changing these gates.
 
 ## Bounded-package disposition (December 1 UTC)
 
@@ -158,3 +158,7 @@ promotion. Final package checkpoint remains to publish.
 ## XA final gate record
 
 Catalog/current schema: PASS for the inspected identifiers. Five native trade-bar files: PASS for one-day schema/integrity use. Predictive readiness: PARTIAL/UNKNOWN; full new financial replay BLOCKED. Statistical power: UNKNOWN. XA3–XA6 design complete, implementation/F1 DEFERRED; XA7 LOCKED; liquidation original-source/mark blockers retained. [Closing evidence](CROSS_ASSET_CHECKPOINT.md).
+
+## XC continuation authorized
+
+[Contract/history clarification](CONTRACT_HISTORY_WORK_PACKAGE.md) for BTCUSDT/XAUUSDT/XAGUSDT/NVDAUSDT/SPYUSDT is newly authorized after XA. Current source/rule/coverage questions only; no wider data/scientific gate or master-task promotion. Main reconciles to `b12a9ab396b67eb920ae0ebb07378a3ffebff824`, CI passes, app schedules remain absent.
