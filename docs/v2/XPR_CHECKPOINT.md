@@ -68,7 +68,9 @@ are preserved. Verified crypto funding does not validate TradFi corporate accoun
   checkout, populated from fresh archive extraction, regenerated a full 13-instrument
   case: all 43 scientific/account fields and the 17,388-state ledger chain match;
   runtime metadata is excluded from equality. This is automated reproduction, not
-  independent human replication.
+  independent human replication. The full risk-score JSON and all forecast/score/exclusion
+  parquet files also reproduce byte-for-byte; planning scientific fields match exactly.
+  [Receipt](../../artifacts/v2/xpr-final-001/risk_planning_reproduction.json).
 - [Final evidence directory](../../artifacts/v2/xpr-final-001/) contains logs, source
   restoration, integrity, publication, documentation-source and budget receipts.
   [Restore instructions](XPR_REPRODUCE.md) distinguish complete inputs, saved command
@@ -105,7 +107,7 @@ data attribution/CC BY-NC-SA terms are retained; no vendor marks/index data acqu
 | XP3 | [35](https://github.com/HowardLiYH/PopAgent/pull/35) | `d11bcaebcc79f899790138301e6deadd42c198c1` | 46689009151 / 46688986177 |
 | XP5 | [36](https://github.com/HowardLiYH/PopAgent/pull/36) | `dec8588bb2a6a59acfeae7a85ae9696899299a66` | 46691389194 / 46691365227 |
 | XP6 | [37](https://github.com/HowardLiYH/PopAgent/pull/37) | `57f0fcaa0c582ad2d267679c1bcca48cde89f04f` | 46692363966 / 46692339625 |
-| XP7 | Final checkpoint PR on `codex/xpr7-final-checkpoint` | GitHub records final reviewed head/merge | Require both Python 3.11/3.12 checks before merge |
+| XP7 | [38](https://github.com/HowardLiYH/PopAgent/pull/38) | Source/result commits `96690a7`, `6704068`, `c01c140`, `e3eee62`; final head/merge recorded by GitHub | Require final-head Python 3.11/3.12 checks before merge; [workflow history](https://github.com/HowardLiYH/PopAgent/actions) |
 
 ## Remaining work and stopping decision
 

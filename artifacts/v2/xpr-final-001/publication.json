@@ -80,5 +80,9 @@
   ],
   "final_stage_branch": "codex/xpr7-final-checkpoint",
   "final_stage_policy": "merge only after both Python3.11/3.12 final-head CI pass; GitHub records final SHA",
-  "large_local_bundles_uploaded": false
+  "large_local_bundles_uploaded": false,
+  "final_stage_pr": 38,
+  "final_stage_url": "https://github.com/HowardLiYH/PopAgent/pull/38",
+  "tested_implementation_head": "e3eee62b460c336db81bb2dd27d30ff67951e787",
+  "self_reference_note": "Final publication-only commit, merge SHA and final CI are recorded by GitHub PR38 to avoid self-referential commit hashes."
 }

@@ -73,6 +73,7 @@ old implementation; current guards intentionally reproduce only accepted r2.
 | `.evidence/xpr-weekend-001.tar.gz` | `artifacts/v2/xpr-weekend-001/archive.json` | Both weekend executions, full rows/exclusions and all statistics |
 | `.evidence/xpr-logger-001.tar.gz` | `artifacts/v2/xpr-logger-001-r2/archive.json` | Synthetic journal, exact repeat and source fixtures |
 | `.evidence/xpr-planning-001.tar.gz` | `artifacts/v2/xpr-planning-001-r2/archive.json` | Development loss input, code, tests and both planning outputs |
+| `.evidence/xpr-final-001.tar.gz` | `artifacts/v2/xpr-final-001/archive.json` | Final reports/tests and fresh-source reproduction rows; depends on the input bundles above |
 
 Each can be checked/extracted independently, with a **different new directory**:
 
