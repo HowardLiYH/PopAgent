@@ -14,7 +14,9 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **74/126 master tasks are validated.** No candidate is promoted.
 
-**Current stage: [RA free execution audit and roadmap continuation](docs/v2/FREE_ROADMAP_CONTINUATION.md).** Fee/rule history and liquidity first; then remaining feasible fixed-model engineering. No spending, schedules or live trading. RA1 source audit complete:286 tests,7 requests/$0. SOL rule postponement and missing2025bookTicker verified; all-case order/liquidity diagnostics follow. Canonical74/126 unchanged.
+**Current stage: [RA free execution audit and roadmap continuation](docs/v2/FREE_ROADMAP_CONTINUATION.md).** Fee/rule history and liquidity first; then remaining feasible fixed-model engineering. No spending, schedules or live trading. RA2 all-case diagnostics complete; dated minimum-size scenarios flag many orders. Historical execution remains uncertified. 7 source requests/$0; further engineering continues. Canonical74/126 unchanged.
+
+**RA2 complete:** [All-case execution audit](docs/v2/FROZEN_EXECUTION_AUDIT_RESULTS.md):12,946 orders, exact fee/inventory reconciliation; material minimum-size/step scenario gaps. Prior-hour volume is small but spread/impact unverified. No model changes or trading promotion; RA3 engineering continues.
 
 **Previous completed stage: [EF0–EF3 crypto execution-fidelity upgrade completed](docs/v2/EXECUTION_FIDELITY_RESULTS.md).** All 13 frozen 2025 BTC/ETH/SOL cases ran and reproduced exactly from restored source evidence. **283 offline tests pass; $0 spent; no model refits.** Native marks now value inventory and size orders; native trades supply fills; actual event references supply funding. The master remains **74/126 validated, 52 unchecked**. Schedules/loggers/live trading remain disabled.
 
@@ -30,7 +32,7 @@ implementation deferred. **74/126 master tasks are validated.** No candidate is 
 
 R2 repeats HAR on mature crypto. Cash returns zero; all long-only cases lose money. For P2/HAR at base cost, BTC contributes +275.95 USDT, ETH +532.27 and SOL −387.07; the portfolio gain is not a gain in every asset. The largest final-equity change from the original trade-valued benchmark is only **$0.19 per $10,000**. [All 13 cases, cost components and equity charts](artifacts/v2/ef3-replay-001/RESULTS.md) · [Archive reproduction](docs/v2/EXECUTION_FIDELITY_REPRODUCE.md).
 
-This supports the result's stability to hourly mark valuation, not robust alpha or exact venue execution. Historical fees/filters, depth/liquidity and intrahour liquidation remain unvalidated. The next useful free step is a dated execution-rule/liquidity evidence audit under a new frozen scope; no new acquisition or operation starts automatically.
+This supports the result's stability to hourly mark valuation, not robust alpha or exact venue execution. Historical fees/filters, depth/liquidity and intrahour liquidation remain unvalidated. The completed RA audit identifies material order-size assumptions; see its results before interpreting these returns as executable performance.
 
 ```mermaid
 flowchart LR

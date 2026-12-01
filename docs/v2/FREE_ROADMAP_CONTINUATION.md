@@ -4,7 +4,7 @@ The owner authorized the free historical fee, execution-rule and liquidity audit
 
 - [x] RA0: freeze the starting inventory, audit definitions, exact bounded source manifest and roadmap disposition procedure.
 - [x] RA1: check primary fee/rule/history sources and free catalog availability; distinguish dated facts, current settings, unknown intervals and assumptions.
-- [ ] RA2: implement/test source-aware rule diagnostics and audit every frozen 2025 case against available liquidity evidence; preserve original results.
+- [x] RA2: implement/test source-aware rule diagnostics and audit every frozen 2025 case against available liquidity evidence; preserve original results.
 - [ ] RA3: complete further eligible fixed-model/free roadmap engineering: full readiness inventory, read-only collector/capacity evidence, and miniature serial/parallel comparison if its frozen scope fits available resources. Do not enable workers or learning merely to check a box.
 - [ ] RA4: verify all completed acceptance evidence, reconcile every remaining canonical task, archive/restore, publish and merge. Continue independent feasible work until all remaining items have a concrete external/evidence/constraint dependency.
 

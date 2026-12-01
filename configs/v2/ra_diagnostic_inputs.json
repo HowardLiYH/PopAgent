@@ -1,0 +1,8 @@
+{
+  "inputs": {
+    "configs/v2/ra_rule_scenarios.json": "c3bcc566c4d884463734ed55b5d503f599cfe8501429c8c4750a555ed11b4e82",
+    "artifacts/v2/ra1-sources-001/sources.json": "38779771ee653e6dd6e7faa99005f4f7d4e76256f606c6e0aadb6885282cf8b1"
+  },
+  "mark_basis": "Latest strictly available hourly native mark close at order creation; proxy for instantaneous submission mark, not exact exchange rejection proof",
+  "no_new_backtest": true
+}
