@@ -32,7 +32,7 @@ At the initial documentation snapshot, PRs were unmerged. Subsequent merges and 
 3. **M1 / F10–F18:** fixture → ledger/golden tests → causal replay → risk/OMS → two-run tiny BTC acceptance. Reach G0 then G1; no profitability requirement.
 4. **Parallel when prerequisites hold:** D0 source/retention planning and GS measurement, M3 synthetic controls, then M2 four-expert slice. Begin M7 on stable M2 interfaces; do not delay M4 for liquidation/options or multi-asset completion.
 
-**Active publication stage: 20 — all 54 longer portfolio trials audited and reported.** [Report](M7_LONG_UTILITY_REPORT.md), [publication audit](M7_LONG_PUBLICATION_REVIEW.md): 433,512 independent hourly reconciliations, all repeats/restores exact, hierarchy 0/8 required continuation contrasts. L46/P75 are validated comparisons; no scientific promotion. **66/126 tasks** are checked. The 384-case memory follow-up completed serially after the historical study; its result audit is pending.
+**Active publication stage: 21 — all 384 memory follow-up cases audited and reported.** [Report](M5_MEMORY_RESOURCE_REPORT.md): 7,680 original episodes, 1,536 additional identity/metric reproductions; exact original/fast semantics. CPU −17.14% versus original, but 2.1865× discounted and remapped-context protection fail. No promotion. The [54-trial portfolio report](M7_LONG_UTILITY_REPORT.md) remains complete. **66/126 tasks** are checked; L56/P76 remain open.
 
 **Active continuation:** Foundation, local fixture and scoped G1 engineering validation complete on [PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). M2/G2 and M3/G3 now have scoped acceptance. M4 forecast and longer utility comparisons are complete with no hierarchy promotion. M5 synthetic comparisons are complete without promotion; real confirmation remains open. Main integration and longer utility are complete. Continue the memory follow-up and data/systems tasks; Binance remains authorized.
 
@@ -254,7 +254,7 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 ## M4 — Flat versus hierarchical adaptation
 
-**Dependency:** M2 expert sandbox and M3 controls; no M6/M7 prerequisite for BTC forecast tests. **Owner:** Codex; draft PR #7.
+**Dependency:** M2 expert sandbox and M3 controls; no M6/M7 prerequisite for BTC forecast tests. **Owner:** Codex; integrated into main (historical delivery: PR #7).
 
 - [x] <a id="l40"></a> **L40** — `VALIDATED` — Freeze common expert registry, domain membership and target(s).
   - **Evidence / decision:** [M4 report](M4_HIERARCHY_ABLATION.md), Stage 7 / PR #7; 96 synthetic cases, 12,039 matched market origins, 15 repeated financial controls, 69 tests and manifest-verified logs. Frozen hierarchy not supported; no promotion.
@@ -292,7 +292,7 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 ## M5 — Continual specialization
 
-**Dependency:** M4 strongest validated aggregator, which may be flat; synthetic recurrence can proceed independently. **Owner:** Codex; draft PR #7.
+**Dependency:** M4 strongest validated aggregator, which may be flat; synthetic recurrence can proceed independently. **Owner:** Codex; integrated into main (historical delivery: PR #7).
 
 - [x] <a id="l50"></a> **L50** — `VALIDATED` — Establish the strongest M4 aggregator as the common base; run the same experiments even if that base is flat.
   - **Evidence / decision:** [M5 completed synthetic report](M5_CONTINUAL_LEARNING_REPORT.md), Stage 13 / PR #7; 192 predeclared cases, paired uncertainty, 16 deterministic repeats and complete log audit. No component meets all promotion criteria; negative findings retained.
@@ -319,7 +319,7 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Next:** Retain simple controls; real-market confirmation requires a separately justified untouched recurrence sample.
 
 - [ ] <a id="l56"></a> **L56** — `IN_PROGRESS` — Run primary synthetic recurrence tests, then frozen BTC walk-forward confirmation where enough independent recurring episodes exist.
-  - **Evidence / decision:** [M5 report](M5_CONTINUAL_LEARNING_REPORT.md): primary synthetic studies complete, real BTC recurrence confirmation unavailable. Examined historical windows are not untouched evidence.
+  - **Evidence / decision:** [M5 report](M5_CONTINUAL_LEARNING_REPORT.md): primary synthetic studies complete, real BTC recurrence confirmation unavailable. [Stage 21 follow-up](M5_MEMORY_RESOURCE_REPORT.md) adds 384 fresh synthetic cases: faster equivalent implementation, but resource/context criteria fail. Examined historical windows are not untouched evidence.
   - **Next:** Freeze a separate eligible confirmation protocol/sample; do not infer market recurrence from synthetic gains.
 
 - [ ] <a id="l57"></a> **L57** — `DEFERRED` — Add optional bounded candidate admission/retirement experiment only after a fixed registry comparison.
@@ -450,7 +450,7 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 ## M7 — Joint multi-asset portfolio
 
-**Dependency:** G1 plus stable M2 interfaces; begins independently of M4–M6. **Owner:** Codex; draft PR #7.
+**Dependency:** G1 plus stable M2 interfaces; begins independently of M4–M6. **Owner:** Codex; integrated into main (historical delivery: PR #7).
 
 - [ ] <a id="p70"></a> **P70** — `IN_PROGRESS` — Generalize instrument keys, metadata, mark/oracle/funding streams, signed quantity and state accounting to ETH/SOL.
   - **Evidence / decision:** [Joint replay validation](M7_PORTFOLIO_VALIDATION.md), Stage 9 / PR #7; 21 repeated trials and restored shared-account checkpoints, 81 tests, complete target/risk/cost logs and funding bridges. Conservative 1× cross scope; no efficacy or venue liquidation claim. Non-USDT conversion/dynamic universe remain unsupported.

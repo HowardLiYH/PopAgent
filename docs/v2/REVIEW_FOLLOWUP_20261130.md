@@ -46,9 +46,9 @@ These 26 review actions are a working priority list, not 26 additional master ta
 
 - [x] Profile memory's computational overhead — L50/L56/GS; [Stage 18 diagnosis](M5_MEMORY_IMPLEMENTATION_VALIDATION.md), instrumented development only.
 - [ ] Measure learning, validation, hashing and logging separately, retaining full cost — L56/GS.
-- [x] Implement the equivalent candidate with exact semantic checks — L50/L56; [Stage 18](M5_MEMORY_IMPLEMENTATION_VALIDATION.md). Speedup still requires fresh timing.
+- [x] Implement the equivalent candidate with exact semantic checks — L50/L56; [Stage 18](M5_MEMORY_IMPLEMENTATION_VALIDATION.md). [Stage 21](M5_MEMORY_RESOURCE_REPORT.md) confirms 17.14% lower CPU versus original; overall continuation criteria fail.
 - [x] Freeze fresh resource/accuracy comparisons with fixed-share and discounted controls — L56; [384-case protocol](M5_MEMORY_RESOURCE_PROTOCOL.md).
-- [ ] Test irrelevant, noisy and changing contexts under that new protocol — L56.
+- [x] Test irrelevant, noisy and changing contexts under that new protocol — L56; [384-case report](M5_MEMORY_RESOURCE_REPORT.md), all conditions retained and remapped-context failure recorded. Real confirmation remains open.
 
 ### P1: financial expert quality
 

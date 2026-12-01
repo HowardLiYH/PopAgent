@@ -1,0 +1,20 @@
+{
+  "v2_tests": 129,
+  "all_passed": true,
+  "frozen_candidate_protocol_commit": "c1ac914f0f2661b79758a57f4ac23a540a64d370",
+  "frozen_files_sha256": {
+    "trading_agents/v2/fast_memory.py": "9d7b50f329adc37350bf11afd886a345bf6726348fa7a769e4d34e521befd00f",
+    "trading_agents/v2/competence.py": "933251201750c67c28079d75c3239cb339a385f38d619785ba8ca5651ef26eff",
+    "trading_agents/v2/learning.py": "ca9b16576486c52cd5571f2683123de2e6e6047a61318bc60e42baee2477054d",
+    "trading_agents/v2/synthetic.py": "81ff6f8e0caded658988ba35a2ce9f854f8c7714de60cea6f370f95b4826bcd4",
+    "tools/v2/run_memory_resource.py": "9277a40b45898de51553219271cb52db84ddbd4a09af40cf85d2ea43f81da352",
+    "docs/v2/M5_MEMORY_RESOURCE_PROTOCOL.md": "d75181936370a426aa2c8b4dd8d7f90ab5ec21e7255a30b201241c8519e3bcee"
+  },
+  "task_count": 126,
+  "checked_tasks": 66,
+  "stage20_main_ci": {
+    "run_id": 46564652703,
+    "conclusion": "success",
+    "commit": "97d261371d6b48b123d3f377184dbb27dd3127b4"
+  }
+}

@@ -2,22 +2,22 @@
 
 PopAgent tests whether combining predictive experts, adapting their weights, and preserving specialist knowledge improves decisions in perpetual-futures markets. The target is a modular research system with causal evaluation, a reconciled derivatives ledger, joint portfolio allocation and independent risk controls.
 
-**Status: December 1, 2026.** Free-data pilots and an independent Hyperliquid collector exist. The V2 contracts, learning controls and single/joint-asset offline simulator pass 123 tests, deterministic replay and accounting checks. M3 synthetic controls include 240 cases; cached BTC/ETH/SOL four-expert comparisons also completed without a robust equal-weight gain. The frozen M4 hierarchy failed its promotion rule. M5 completed 192 synthetic cases: some memory/transfer error gains, but no component passed all resource/protected-data criteria. The 54-trial longer portfolio comparison is complete: no hierarchy promotion or robust ensemble trading advantage. Generalization and broader portfolio scope remain open. Pilot results have **not established a robust trading advantage** and do not test the full PopAgent learning mechanism.
+**Status: December 1, 2026.** Free-data pilots and an independent Hyperliquid collector exist. The V2 contracts, learning controls and single/joint-asset offline simulator pass 129 tests, deterministic replay and accounting checks. M3 synthetic controls include 240 cases; cached BTC/ETH/SOL four-expert comparisons also completed without a robust equal-weight gain. The frozen M4 hierarchy failed its promotion rule. M5 completed 192 original synthetic cases and a 384-case memory follow-up: some error/speed gains, but no candidate passed all resource/protected-data criteria. The 54-trial longer portfolio comparison is complete: no hierarchy promotion or robust ensemble trading advantage. Generalization and broader portfolio scope remain open. Pilot results have **not established a robust trading advantage** and do not test the full PopAgent learning mechanism.
 
 **Canonical plan:** [V2.2 master roadmap](docs/v2/MASTER_ROADMAP.md) · [All task checkboxes and evidence](docs/v2/PROGRESS.md) · [Acceptance gates and data readiness](docs/v2/GATES.md). V2.2 supersedes the earlier phase ordering. Historical reports and frozen protocols remain intact.
 
 ## Where we are now
 
-**Publication Stage 20 — longer portfolio study audited; memory follow-up awaiting audit.**
-**Roadmap focus: M7 longer portfolio evaluation and a bounded M5 memory follow-up.** These stage
+**Publication Stage 21 — longer portfolio and memory follow-up results audited.**
+**Roadmap focus: eligible data/experts, untouched generalization and measured systems work.** These stage
 numbers describe incremental GitHub deliveries; they are separate from roadmap
 milestones M0–M9.
 
-- **Latest completed delivery:** [54-trial longer portfolio report](docs/v2/M7_LONG_UTILITY_REPORT.md): exact repeats/restores and 433,512 independently reconciled hourly states. Hierarchy passes 0/8 continuation contrasts; no promotion.
-- **Current work:** [frozen memory resource/context study](docs/v2/M5_MEMORY_RESOURCE_PROTOCOL.md): 384 synthetic cases, four methods and five repeats completed after the historical run and audit; result audit pending.
-- **Next:** audit the completed memory follow-up, then continue expert/data eligibility and measured systems work. Independent scientific replication and untouched confirmation remain open.
+- **Latest completed delivery:** [384-case memory follow-up](docs/v2/M5_MEMORY_RESOURCE_REPORT.md): 7,680 measured episodes, exact semantic equivalence and complete audit. CPU improves 17.14% versus original memory, but discounted-control cost and remapped-context protection fail. No promotion.
+- **Portfolio evidence:** [54 longer trials](docs/v2/M7_LONG_UTILITY_REPORT.md), exact repeats/restores and 433,512 independently reconciled hourly states. Hierarchy passes 0/8 continuation contrasts; no robust ensemble trading advantage.
+- **Next:** continue expert/data eligibility and measured systems work. Independent scientific replication, real recurrence confirmation and untouched generalization remain open. Failed candidates stay fixed in the evidence archive.
 - **Task register:** **66 of 126 tasks validated**, 60 unchecked. This counts documented deliverables; it is not a percentage of production readiness.
-- **Validation:** **123 V2 offline tests pass.** G0–G3 have scoped engineering/control acceptance; M4/M5 candidates earn no scientific promotion. No capacity tier is certified.
+- **Validation:** **129 V2 offline tests pass.** G0–G3 have scoped engineering/control acceptance; M4/M5 candidates earn no scientific promotion. No capacity tier is certified.
 - **Implementation location:** `main` now contains V2 and the pilots through [merged PR #9](https://github.com/HowardLiYH/PopAgent/pull/9). PRs #4–#9 are all merged. Existing live pilot worktrees, settings and calendars are preserved; code integration does not promote an experimental mechanism.
 
 | Delivery stages | Completed evidence | Remaining boundary |
@@ -31,9 +31,10 @@ milestones M0–M9.
 | 15 | Complete funding cache verified; longer utility protocol frozen | Completed |
 | 16 | Longer runner validated; compact records and reversible checkpoints | Completed |
 | 17 | Integration candidate and financial auditor validated | Integrated in Stage 19 |
-| 18 | Equivalent memory implementation and fresh protocol validated | Fresh resource evaluation completed; audit pending |
+| 18 | Equivalent memory implementation and fresh protocol validated | Fresh resource result published in Stage 21 |
 | 19 | All implementation/pilot PRs integrated into main | Completed |
-| **20 — active** | All 54 longer trials audited and reported | No hierarchy promotion; memory follow-up awaiting audit |
+| 20 | All 54 longer trials audited and reported | No hierarchy promotion |
+| **21 — latest** | All 384 memory/context cases audited and reported | Faster implementation; resource/context criteria fail |
 
 ```mermaid
 flowchart LR
@@ -65,7 +66,7 @@ flowchart LR
 | Historical pilots | Matched price/funding/flow comparison, BTC/ETH/SOL replication and liquidation feasibility reports published; evidence and limitations below. |
 | Hyperliquid | Public collection active at the **21:20 UTC operational checkpoint**. Last published checkpoint: **15:39 UTC**, zero usable complete flow hours, zero forward predictions and zero simulated trades. Raw incoming trades do not establish usable training coverage. |
 | Binance | Frozen runner exists; access returned HTTP 451 earlier. The user explicitly authorized access on November 30; time/BTC mark/book probes returned HTTP 200. Source/state integrity passed; manual refresh on December 1 at 02:03 UTC recorded 4,605 observations and five missed decisions. Original hourly schedule configured ACTIVE; automatic execution after resumption not yet verified. No predictions/fills yet; no orders or credentials. |
-| V2 implementation | Isolated `trading_agents/v2/` foundation implemented on `main`: 123 V2 tests pass; G1/G2/G3 scoped engineering/control gates pass. Four-expert BTC integration, matched forecasting, 21 joint engineering replays and 54 longer trials complete; no alpha promotion. No scientific or scale promotion is claimed. |
+| V2 implementation | Isolated `trading_agents/v2/` foundation implemented on `main`: 129 V2 tests pass; G1/G2/G3 scoped engineering/control gates pass. Four-expert BTC integration, matched forecasting, 21 joint engineering replays and 54 longer trials complete; no alpha promotion. No scientific or scale promotion is claimed. |
 | Integration | PRs #4–#9 are merged into main through consolidation. [Preservation receipt](artifacts/v2/integration-complete-001/merge.json): 115 pilot files and all 20 frozen source entries match. Independent scientific review remains open. |
 | Cost and operation | Pilot external data/API/cloud spend: $0. Local compute/storage and existing Codex capacity are still resources. Preserve the existing 5 GB collection cap; the health-check schedule was cancelled at the user’s request; no new paid source or order execution is enabled. |
 
@@ -326,7 +327,7 @@ Check a box only when its scoped acceptance evidence is recorded in [PROGRESS](d
 
 **M0 main integration, scoped M1/M2 engineering and M3 control benchmarks are complete. M4/M5 original candidates have no scientific promotion. The longer-utility study is complete; continue the frozen memory-resource study, then eligible data, expert-quality and systems work.**
 
-Scoped G0/G1 engineering and F07 main integration evidence are available. The next acceptance work is **P76 untouched generalization**, **M5 memory resource/context follow-up**, and **GS capacity/recovery**. M5 real recurrence confirmation remains open. Preserve the validated contracts, causal replay, quantity-based ledger, deterministic risk and simulated OMS as learning and joint allocation are added. G1 requires accounting and timing correctness, not positive returns. Keep the minimal BTC configuration runnable as the system grows.
+Scoped G0/G1 engineering and F07 main integration evidence are available. The next acceptance work is **data/expert eligibility**, **P76 untouched generalization**, and **GS capacity/recovery**. M5 real recurrence confirmation remains open. Preserve the validated contracts, causal replay, quantity-based ledger, deterministic risk and simulated OMS as learning and joint allocation are added. G1 requires accounting and timing correctness, not positive returns. Keep the minimal BTC configuration runnable as the system grows.
 
 After M0, synthetic work can proceed independently. M2 connects four genuinely distinct experts across two domains; M4 compares learning mechanisms as soon as M2/M3 are ready. M7 develops the joint portfolio early, with G7 required before definitive joint financial claims.
 
