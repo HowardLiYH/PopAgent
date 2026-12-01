@@ -1,0 +1,264 @@
+{
+  "version": "xpr-001",
+  "frozen_at": "2026-12-01T15:35:48.328967+00:00",
+  "checkpoint": "906f6a55b5322a4884c92cf445a291d131c5df2a",
+  "mode": "retrospective_exploratory_no_orders",
+  "samples": {
+    "cross": [
+      "2026-04-07",
+      "2026-10-31"
+    ],
+    "crypto2025": [
+      "2025-01-01",
+      "2025-12-31"
+    ]
+  },
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "XAUUSDT",
+    "XAGUSDT",
+    "NVDAUSDT",
+    "SPYUSDT",
+    "QQQUSDT",
+    "AAPLUSDT",
+    "TSMUSDT",
+    "TSLAUSDT",
+    "CLUSDT",
+    "BZUSDT"
+  ],
+  "baskets": {
+    "all13": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT",
+      "XAUUSDT",
+      "XAGUSDT",
+      "NVDAUSDT",
+      "SPYUSDT",
+      "QQQUSDT",
+      "AAPLUSDT",
+      "TSMUSDT",
+      "TSLAUSDT",
+      "CLUSDT",
+      "BZUSDT"
+    ],
+    "core5": [
+      "BTCUSDT",
+      "XAUUSDT",
+      "XAGUSDT",
+      "NVDAUSDT",
+      "SPYUSDT"
+    ],
+    "crypto3": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ]
+  },
+  "forecasts": {
+    "R0": "V0ewma",
+    "R1": "V1",
+    "R2": "V3 below verified 120 days; V1 thereafter; unknown-launch crypto V1 after 120 observed eligible days"
+  },
+  "fallback": null,
+  "target": "trade_log_rv_24h",
+  "variance_floor": 1e-12,
+  "clock": {
+    "decision": "00:00 UTC",
+    "feature_offset_hours": 1,
+    "bar_delay_ms": 300000,
+    "target_hours": 24,
+    "expiry_hours": 24,
+    "fill_offset_hours": 1,
+    "order_expiry_hours": 2,
+    "funding_knowledge_delay_ms": 300000,
+    "funding_quantity": "strictly before effective event; funding before fill on exact tie",
+    "event_tie_priority": [
+      "funding",
+      "valuation",
+      "decision",
+      "fill",
+      "expiry"
+    ],
+    "funding_proxy": "last complete eligible close with boundary+5min strictly before effective event"
+  },
+  "correlation": {
+    "window": 60,
+    "minimum": 30,
+    "shrink_identity": 0.2,
+    "strict_maturity": true,
+    "fallback": null,
+    "operational_universe": "common R0/R1/R2 individually eligible and >=30 mature own matrices; require joint >=30; if held asset ineligible hold whole book"
+  },
+  "direction": {
+    "P0": "cash",
+    "P1": "long",
+    "P2": "sign log(close(t-1h)/close(t-1h-60d)); all 1441 endpoints valid else zero"
+  },
+  "allocation": {
+    "annual_target": 0.1,
+    "days_year": 365,
+    "gross_max": 1,
+    "single_weight_cap": 0.25,
+    "weights": "inverse volatility then min(1,tau/q), clip concentration; no redistribution",
+    "quantity_step": "0.000001",
+    "price_tick": "0.00000001",
+    "minimum_notional": "1",
+    "margin_fraction": "1",
+    "gap_reserve_fraction": "0.02",
+    "initial_collateral": "10000",
+    "currency": "USDT",
+    "rules_basis": "supplied conservative research proxy; not historical exchange filters"
+  },
+  "costs": {
+    "base_fee_bps": "5",
+    "base_slip_bps": "1",
+    "multipliers": [
+      1,
+      2
+    ],
+    "funding_price_sensitivity": [
+      -0.05,
+      -0.01,
+      0.01,
+      0.05
+    ],
+    "sensitivity_basis": "identical quantities/events, no adaptive reallocation"
+  },
+  "runs": {
+    "risk": "xpr-risk-001",
+    "engineering": "xpr-engineering-001",
+    "funding": "xpr-funding-001",
+    "replay": "xpr-replay-001",
+    "weekend": "xpr-weekend-001",
+    "logger": "xpr-logger-001",
+    "planning": "xpr-planning-001"
+  },
+  "statistics": {
+    "bootstrap_draws": 2000,
+    "seed": 20261201,
+    "blocks_days": [
+      7,
+      14,
+      28
+    ],
+    "primary_block_days": 14,
+    "minimum_blocks": 4,
+    "minimum_dates": 20,
+    "threshold_variance_multiples": [
+      1,
+      2,
+      4
+    ],
+    "pairs": [
+      [
+        "R1",
+        "R0"
+      ],
+      [
+        "R2",
+        "R0"
+      ],
+      [
+        "R2",
+        "R1"
+      ]
+    ],
+    "individual_age_groups": [
+      "all",
+      "0-60",
+      "60-120",
+      "120+",
+      "unknown_history"
+    ],
+    "fixed_basket_weights": [
+      "equal_long",
+      "signed_60d"
+    ],
+    "cash_qlike": false
+  },
+  "weekend": {
+    "symbols": [
+      "NVDAUSDT",
+      "SPYUSDT",
+      "QQQUSDT",
+      "AAPLUSDT",
+      "TSMUSDT",
+      "TSLAUSDT"
+    ],
+    "timezone": "America/New_York",
+    "weekend_start": "Friday20:00",
+    "signal": "Sunday20:00 close plus5min",
+    "entry": "Sunday21:00 open",
+    "exit": "Monday10:00 open",
+    "regression_primary": "Monday10:00 close",
+    "regression_secondary": "Monday16:00 close",
+    "threshold": 0.005,
+    "holiday_rule": "Friday and following Monday must both be full 09:30-16 sessions; all endpoints within frozen sample",
+    "closed_2026": [
+      "2026-01-01",
+      "2026-01-19",
+      "2026-02-16",
+      "2026-04-03",
+      "2026-05-25",
+      "2026-06-19",
+      "2026-07-03",
+      "2026-09-07",
+      "2026-11-26",
+      "2026-12-25"
+    ],
+    "early_2026": [
+      "2026-11-27",
+      "2026-12-24"
+    ],
+    "bootstrap_weekends": [
+      1,
+      2,
+      4
+    ],
+    "primary_block_weekends": 2,
+    "metals_energy": "deferred"
+  },
+  "prospective": {
+    "enabled": false,
+    "fixtures_only": true,
+    "proposed_schedule": "daily 23:59 UTC for next 00:00 UTC target; missed if actual completion not strictly before target",
+    "new_listings": "Binance usdsm linear USDT native verified listing after prospective freeze; same 5 classes; no return-based inclusion; >=30 eligible daily feature history; selected model min training and 30 mature synchronous covariance days; preserve delisted rows and shared-underlying clusters; fixed source permission; separate study approval required"
+  },
+  "planning": {
+    "candidate": "V3",
+    "control": "V1",
+    "effects": [
+      "3pct_baseline_Q",
+      "half_observed_V3",
+      "observed_V3"
+    ],
+    "sd_multipliers": [
+      1,
+      1.5,
+      2
+    ],
+    "decision_boundaries": [
+      "zero",
+      "3pct_baseline_Q"
+    ],
+    "alpha": 0.05,
+    "power": 0.8,
+    "primary_opened": false
+  },
+  "budget": {
+    "phase_minutes_max": 45,
+    "phase_evidence_bytes_max": 2000000000,
+    "market_requests_max": 200,
+    "market_bytes_max": 200000000,
+    "usd_max": 0,
+    "retries": 0,
+    "redirects": false,
+    "artifact_file_bytes_max": 1000000,
+    "artifact_run_bytes_max": 5000000
+  },
+  "utility": "omitted; external utility conventions not independently reproduced",
+  "scheduled_tasks": "cancelled"
+}
