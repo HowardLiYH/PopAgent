@@ -1,5 +1,7 @@
 # V2.2 task progress
 
+**Current C0–C7 final checkpoint:** [Completed bounded package](FULL_PIPELINE_CHECKPOINT.md),257 V2 tests,73/126 canonical tasks validated. Five synthetic readiness scenarios pass; actual logging remains disabled and schedules cancelled. G8 partial, G9 blocked; no model promotion.
+
 **C6 checkpoint:** [Integrated offline release](M8_INTEGRATED_EVALUATION.md):17 synthetic cases,252 V2 tests, exact accounting/restore;7 scoped tasks newly validated,73/126 total. G8 remains partial; scientific R11 and confirmation deferred. [Every remaining task](FULL_REMAINING_TASKS.md).
 
 **C5 checkpoint:** [Learning disposition](FULL_LEARNING_DISPOSITION.md): conditional expansion deferred; no new study, no reserved outcomes, no advanced module enablement.
@@ -13,7 +15,7 @@
 **C1 checkpoint:** [Actual options/O1 result](OPTIONS_INTELLIGENCE_RESULTS.md): 231V2 tests, 176 requests/$0, 98 evaluation dates; candidate closed without promotion. Chain history/metadata/OI clocks remain partial. Canonical66/126 unchanged.
 
 **Current authorization:** [Full-pipeline C0–C7](FULL_PIPELINE_EXECUTION.md) adopted by
-owner; [all remaining task IDs](task_crosswalk.json) reconciled. C0–C6 complete; C7 readiness verification pending. Canonical73/126; no data gate, model or prospective promotion.
+owner; [all remaining task IDs](task_crosswalk.json) reconciled. C0–C7 complete within limits. Canonical73/126; no data gate, model or prospective promotion.
 
 
 **Updated December 1, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **73 tasks validated; 53 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.

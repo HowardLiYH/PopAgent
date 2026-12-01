@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-01",
+  "queries": [
+    "site.duke.edu Patton 2011 volatility forecast comparison imperfect volatility proxies QLIKE",
+    "site.oup.com Corsi 2009 Simple Approximate Long-Memory Model Realized Volatility"
+  ],
+  "sources": [
+    "https://public.econ.duke.edu/~ap172/Patton_vol_proxies_JoE_2011.pdf",
+    "https://academic.oup.com/jfec/article-abstract/7/2/174/856522"
+  ],
+  "documentation_received_bytes": null,
+  "reason": "web tool does not expose response byte accounting",
+  "market_requests": 0
+}

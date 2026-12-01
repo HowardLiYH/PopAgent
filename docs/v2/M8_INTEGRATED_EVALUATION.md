@@ -9,24 +9,24 @@ feed activation, actual option positions or orders follow from this release.
 ## Frozen engineering replay
 
 `full-release-001`, protocol `configs/v2/full_release_frozen.json`, accepted run
-`.evidence/full-release-001-r2` from `c54a5ab`:17cases,5.301seconds,1,987,664bytes before
-summary,0marketrequests,$0. [Receipt](../../artifacts/v2/full-c6-001/integration.json).
+`.evidence/full-release-001-r2` from `c54a5ab`:17 cases,5.301 seconds,1,987,664 bytes before
+summary,0 market requests,$0. [Receipt](../../artifacts/v2/full-c6-001/integration.json).
 The first invocation stopped before creating its output directory because available
-disk was below6GB; its log is preserved. The owner subsequently allowed3GBreserve and
-100MBtotalnewC6–C7evidence including archive/restore; free space recovered to10.70GB,
-so the accepted run retained the stricter6GBguard. No files were deleted by this task.
+disk was below6GB; its log is preserved. The owner subsequently allowed3 GB reserve and
+100 MB totalnewC6–C7evidence including archive/restore; free space recovered to10.70GB,
+so the accepted run retained the stricter 6 GB guard. No files were deleted by this task.
 
 | Cases | Result and interpretation |
 |---|---|
-| 1/3/5/13instruments × cash/fixed reference,8cases | Cash produces no fills; fixed synthetic directions traverse risk, later fills, partial fill, fee/funding, expiry and mature outcome. All reconcile exactly. |
-| 3instruments ×6missing domains | Missing price blocks new risk. Removing any optional synthetic domain leaves the complete execution/account state identical; optional outputs are not enabled as directional alpha. |
+| 1/3/5/13 instruments × cash/fixed reference,8 cases | Cash produces no fills; fixed synthetic directions traverse risk, later fills, partial fill, fee/funding, expiry and mature outcome. All reconcile exactly. |
+| 3 instruments ×6 missing domains | Missing price blocks new risk. Removing any optional synthetic domain leaves the complete execution/account state identical; optional outputs are not enabled as directional alpha. |
 | Doubled costs; quadrupled risk variance | Fee increases retained; higher variance reduces gross exposure. Both reconcile; this is known-truth sensitivity, not market robustness. |
 | Minimal price-only vs full3instrument fixture | Identical engine state and execution assumptions. Full version adds explicitly synthetic feature mappings and evidence only. |
 
 Every case uses unchanged XP allocation, independent risk, simulated OMS and quantity
 cashbook. Checkpoints restore by replaying their input journal, not trusting balances.
 The new wrapper keeps source/model/horizon/units compatible and feature clocks causal.
-All17cases have zero independent cashbook error. These are synthetic market-event
+All17 cases have zero independent cashbook error. These are synthetic market-event
 fixtures, not17historical backtests or venue-accurate P&L. Existing39XP financial
 replays and all585,232states remain unchanged. No additional financial efficacy replay.
 
@@ -34,16 +34,16 @@ replays and all585,232states remain unchanged. No additional financial efficacy 
 
 | Component | Actual evidence | Release disposition |
 |---|---|---|
-| EWMA price risk | Existing XV control; scalar .94/.06 dailyRV,30complete daily inputs,24h variance target in squared log returns | Enabled only as research risk control; default cash; no directional forecast. Measured CPUcost retained in versioned registry. |
-| Local HAR / simple pooling | Frozen XV/XP exploratory evidence: all13joint QLIKE .401833/.401046(age-switched) versusEWMA .456574 over123common dates | Useful research references, no established incremental joint gain for age switch; archived comparisons unchanged. |
-| BTC options index O1 | 98dates/196assetdates,7complete14dayblocks; local info-minus-price QLIKE+.02930,CI[-.06311,.18793]; pooled+.01745,CI[-.01790,.06781] | Fixed candidate closed. Actual chain sample has unresolved multiplier/Greek/OI timing; no GEX evidence or options trading. |
-| Native taker-flow risk | 365dates/730assetdates,26complete14dayblocks; local info-minus-price−.00700,CI[-.03294,.01254]; pooled−.00667,CI[-.03063,.01179] | Inconclusive small gain; fixed candidate closed. No post-result source/window tuning or learning expansion. |
+| EWMA price risk | Existing XV control; scalar .94/.06 dailyRV,30 complete daily inputs,24-hour variance target in squared log returns | Enabled only as research risk control; default cash; no directional forecast. Measured CPUcost retained in versioned registry. |
+| Local HAR / simple pooling | Frozen XV/XP exploratory evidence: all-13 joint QLIKE .401833/.401046(age-switched) versusEWMA .456574 over123 common dates | Useful research references, no established incremental joint gain for age switch; archived comparisons unchanged. |
+| BTC options index O1 | 98 dates / 196 asset dates,7 complete 14-day blocks; local info-minus-price QLIKE+.02930,CI[-.06311,.18793]; pooled+.01745,CI[-.01790,.06781] | Fixed candidate closed. Actual chain sample has unresolved multiplier/Greek/OI timing; no GEX evidence or options trading. |
+| Native taker-flow risk | 365 dates/730 asset dates,26 complete 14-day blocks; local info-minus-price−.00700,CI[-.03294,.01254]; pooled−.00667,CI[-.03063,.01179] | Inconclusive small gain; fixed candidate closed. No post-result source/window tuning or learning expansion. |
 | Liquidation, cross-market, learned distributions, hierarchy/memory/routing | No new eligible/promoted source or mechanism | Disabled/deferred; compatible contracts and mathematical fixtures are not real predictive validation. |
 
 Each information study also compares its own-lag and applicable static controls;
 [O1 full tables](OPTIONS_INTELLIGENCE_RESULTS.md) and [flow full tables](FLOW_RISK_AND_SOURCE_RESULTS.md)
 retain every contrast, interval and attempted variant. Cross-asset rows are dependent:
-196assetdates are98dates, not196independent observations. Date blocks are a dependence
+196 asset dates are 98 dates, not 196 independent observations. Date blocks are a dependence
 sensitivity device, not proof of independent block count. No evidence of a clear new
 complementary signal justifies scientific R11 or additional learning search this cycle.
 
@@ -61,7 +61,7 @@ PopAgent invention ([Corsi,2009](https://academic.oup.com/jfec/article-abstract/
 QLIKE evaluates variance forecasts against a realized proxy; ranking robustness needs
 assumptions about that proxy, including conditional unbiasedness, and does not imply
 tradable returns ([Patton,2011](https://public.econ.duke.edu/~ap172/Patton_vol_proxies_JoE_2011.pdf)).
-For positive targety and forecastf, normalized loss isy/f−log(y/f)−1; rawlog(f)+y/f
+For positive target y and forecast f, normalized loss isy/f−log(y/f)−1; rawlog(f) + y/f
 differs only by a target-specific constant, so paired rankings on identical targets
 agree. Runtime records raw loss; O1/flow comparisons report normalized loss. Independent
 scalar arithmetic and finite-difference option gamma checks verify implementation,
@@ -79,7 +79,7 @@ is retained locally in the complete C6bundle, **not published as a paper**.
 
 Registry: `configs/v2/full_release_registry.json`, priceEWMAonly research enablement;
 optional failed/unavailable sources disabled, promotedfalse. All acquisition manifests
-remain closed:188requests/75,189,197bytes/$0. This release itself has no external
+remain closed:188 requests/75,189,197bytes/$0. This release itself has no external
 endpoints or transport. Confirmatory sample/meaningful effect/power remain unapproved;
 Jan–Mar2027 andMPP9400–9411 remain untouched. [Prospective proposal](FULL_PROSPECTIVE_PROPOSAL.md)
 is disabled and unapproved. [Reviewer commands](FULL_REVIEWER_COMMANDS.md) reproduce
@@ -87,6 +87,6 @@ engineering without network and explain local-only data archive access requireme
 
 G8 cannot pass from CI: R11 is deferred, full target capacity and independent
 confirmation remain missing. The [60-task reconciliation](FULL_REMAINING_TASKS.md)
-checks7new scoped engineering/planning tasks, yielding73/126;53remain unchecked.
+checks7 new scoped engineering/planning tasks, yielding73/126;53remain unchecked.
 P85/P86/P87/P94 remain partial; G9 remains blocked on actual prospective evidence.
-C7 will finish readiness tests and the final bounded checkpoint, then this package stops.
+C7 subsequently completed readiness tests; see the [final bounded checkpoint](FULL_PIPELINE_CHECKPOINT.md). This package is stopped after its authorized delivery.

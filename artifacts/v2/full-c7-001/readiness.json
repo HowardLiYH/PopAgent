@@ -1,0 +1,79 @@
+{
+  "run_id": "full-readiness-001",
+  "source_commit": "b58a39730fa41e99378a2c451d8c6c19bb807b2e",
+  "scope": "synthetic only; no collection, actual predictions or account",
+  "cases": {
+    "on_time": {
+      "kind": "forecast_slot",
+      "reasons": [],
+      "original_prediction_hash": "0174cf51de90bc02dd5b1699156b8f774c236ee557621852c133444d0cfeddc5"
+    },
+    "late_disclosure": {
+      "kind": "missed_slot",
+      "reasons": [
+        "late_disclosure_or_receipt",
+        "unavailable_forecast_provenance"
+      ],
+      "original_prediction_hash": "2e2c8cc37dce3cf5ab31d831be98b0819334f4f509e98a1668537f7dcdf31cef"
+    },
+    "late_processing": {
+      "kind": "missed_slot",
+      "reasons": [
+        "invalid_or_late_forecast:unavailable forecast/feature/model clock",
+        "mandatory_price_absent",
+        "missed_deadline"
+      ],
+      "original_prediction_hash": "12ab272de188143823a866a78ef9a180074dcbb5b975442d13ba6c9b5de41ddf"
+    },
+    "missing_price": {
+      "kind": "missed_slot",
+      "reasons": [
+        "mandatory_price_absent",
+        "missing_inputs"
+      ],
+      "original_prediction_hash": "11d66b5b071544000cd38bf3745f1e1a047ef4b57dffccc2c29c65750907fb59"
+    },
+    "modeled_clock": {
+      "kind": "missed_slot",
+      "reasons": [
+        "unavailable_forecast_provenance",
+        "unverified_source_clock_or_rights"
+      ],
+      "original_prediction_hash": "a717065a4592f75542d1c026ee75393907cf8d85934ef6d2d48b3db130dc3e81"
+    }
+  },
+  "actual_activation_denied": true,
+  "duplicate_score_applied": false,
+  "prediction_mutated": false,
+  "restart_exact": true,
+  "new_market_requests": 0,
+  "external_usd": 0,
+  "seconds": 0.018227791995741427,
+  "files": [
+    {
+      "path": "late_disclosure.jsonl",
+      "bytes": 1840,
+      "sha256": "8ec3149380138dd9ea707a43e848b61c42160e6868e1933ab4630c6ad8e35d7b"
+    },
+    {
+      "path": "late_processing.jsonl",
+      "bytes": 963,
+      "sha256": "620e2ad78604fb43bdfac24cd17f58dffeec606184aad2a6d3b79312389a95d1"
+    },
+    {
+      "path": "missing_price.jsonl",
+      "bytes": 894,
+      "sha256": "6904abad5e1a1a1e65c1f9b957d90862938a3bfd47ddb9c0e5289acd6ccffd33"
+    },
+    {
+      "path": "modeled_clock.jsonl",
+      "bytes": 1858,
+      "sha256": "5bf04d545df8cdcb590e1e71483b5de4c5fd7f088bf830dfb1c9170275365716"
+    },
+    {
+      "path": "on_time.jsonl",
+      "bytes": 2292,
+      "sha256": "5c305198c3356169bf95177f3e768aed1ed12795336998f1d256be241b78aa44"
+    }
+  ]
+}

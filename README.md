@@ -14,13 +14,13 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **73/126 master tasks are validated.** No candidate is promoted.
 
-**Current stage: [C0–C7 full-pipeline package in progress](docs/v2/FULL_PIPELINE_EXECUTION.md).**
+**Current stage: [C0–C7 completed within scope](docs/v2/FULL_PIPELINE_CHECKPOINT.md).**
 C0 reconciled all 60 remaining canonical tasks and froze the free-data envelope.
 C1 acquired actual options data and completed a [frozen comparison](docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md):
-98 dates, no incremental risk information; tested candidate disabled. [Settlement clarification](docs/v2/FULL_SETTLEMENT_READINESS.md) preserves exact-data blockers.
+98 dates, no established incremental risk information; tested candidate disabled. [Settlement clarification](docs/v2/FULL_SETTLEMENT_READINESS.md) preserves exact-data blockers.
 [C3 flow-risk comparison](docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md) is inconclusive across365 dates;
 no learning expansion. [C4 runtime and recovery](docs/v2/FULL_RUNTIME_AND_CAPACITY.md) are implemented;
-C0 serial capacity passes its frozen workload, full C1 remains partial. [C5 defers learning expansion](docs/v2/FULL_LEARNING_DISPOSITION.md); [C6 offline release](docs/v2/M8_INTEGRATED_EVALUATION.md) passes 17 synthetic integration cases and 252 V2 tests. C7 prospective readiness follows; activation remains blocked.
+C0 serial capacity passes its frozen workload, full C1 remains partial. [C5 defers learning expansion](docs/v2/FULL_LEARNING_DISPOSITION.md); [C6 offline release](docs/v2/M8_INTEGRATED_EVALUATION.md) passes 17 synthetic integration cases and 252 V2 tests. C7 readiness checks pass; the final suite has **257 passing tests**. Logger activation remains blocked.
 [All 60 original remaining-task dispositions](docs/v2/FULL_REMAINING_TASKS.md) · [Task crosswalk](docs/v2/task_crosswalk.json). No schedules, orders or holdout opening.
 
 ### Implemented route and target architecture

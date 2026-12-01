@@ -62,3 +62,5 @@ acquisition/scoring. Preserve all 1,532 protected pre-C files except the five cu
 status documents. Source rights and denial are hard stops for the affected branch.
 Continue independent permitted work, publish/merge after CI, preserve cancelled
 schedules/disabled logger and untouched reservations, and stop after the C7 checkpoint.
+
+- **C0–C7 closed checkpoint:** [Final bounded delivery](docs/v2/FULL_PIPELINE_CHECKPOINT.md) completes the adopted scope:73/126canonical tasks validated; no financial model promoted. The acquisition batch is closed at188requests/$0. Keep all schedules cancelled and loggers disabled. Do not automatically reopen failed candidates, collect new data, access reservations or activate operations; future work needs a new scoped instruction.

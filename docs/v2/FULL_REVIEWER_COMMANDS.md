@@ -14,6 +14,7 @@ python -m ruff format --check trading_agents/v2 tests/v2 tools/v2
 python tools/v2/full_pipeline.py --assets 1 --registry configs/v2/full_release_registry.json --output .evidence/reviewer-btc
 python tools/v2/full_pipeline.py --assets 3 --reference-fixture --output .evidence/reviewer-three
 python tools/v2/run_full_release.py --output .evidence/reviewer-integration
+python tools/v2/run_full_readiness.py --output .evidence/reviewer-readiness
 ```
 
 The17-case release asserts independent cashbook equality, exact checkpoint replay,

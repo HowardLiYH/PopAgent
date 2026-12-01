@@ -1,6 +1,6 @@
 # All60 original open tasks: C0–C7 reconciliation
 
-Canonical total remains126. **73validated,53unchecked** after7new scoped acceptances: D07,P80,P84,P89,S01,S03,S17. Neither a deferred field nor a closed narrower candidate is checked as completion of its broader task. Exact full master wording and baseline evidence remain in [machine crosswalk](task_crosswalk.json).
+Canonical total remains126. **73validated,53 unchecked** after7 new scoped acceptances: D07,P80,P84,P89,S01,S03,S17. Neither a deferred field nor a closed narrower candidate is checked as completion of its broader task. Exact full master wording and baseline evidence remain in [machine crosswalk](task_crosswalk.json).
 
 | Task | Disposition | Evidence and exact remaining condition |
 |---|---|---|

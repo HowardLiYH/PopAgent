@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-01T18:58:36.388187+00:00",
+  "source_commit": "b58a39730fa41e99378a2c451d8c6c19bb807b2e",
+  "tests_passed": 257,
+  "protected_unchanged": 1532,
+  "market_requests": 188,
+  "received_bytes": 75189197,
+  "external_usd": 0,
+  "automation_configs": 0,
+  "automation_mutations": 0,
+  "logger": "disabled; new wrapper rejects real activation",
+  "reserved_outcomes_opened": false,
+  "old_scientific_runs_reopened": false,
+  "free_disk_bytes": 9134600192,
+  "canonical_validated": 73,
+  "canonical_total": 126,
+  "readiness_scenarios": 5,
+  "source_ledger_sha256": "3418beedf44622156c29e7c8c6100e61dc225ca698f15a2486534c598760e6c3"
+}
