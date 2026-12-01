@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "missing_bar_rejected",
+    "duplicate_bar_rejected",
+    "nan_price_rejected",
+    "impossible_taker_volume_rejected",
+    "two_same_hour_funding_events_preserved",
+    "negative_funding_accepted",
+    "synthetic_cash_dividend_sign_and_no_double_count",
+    "ET_dividend_clock_respects_DST"
+  ],
+  "passed": 8,
+  "actual_financial_replay": false
+}

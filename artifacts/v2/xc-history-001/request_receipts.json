@@ -1,0 +1,449 @@
+{
+  "plan_sha256": "085b28b588c66776626388809ed18224d09f5e82c887eba804f15db3bc0cc3cf",
+  "started_at": "2026-12-01T12:38:08.334279+00:00",
+  "requests": [
+    {
+      "name": "BTCUSDT_klines",
+      "symbol": "BTCUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-09.zip",
+      "max_response_bytes": 2000000,
+      "requested_at": "2026-12-01T12:38:08.348333+00:00",
+      "status": "success",
+      "budget_bytes": 36887,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "36887",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Fri, 02 Oct 2026 09:36:21 GMT",
+        "ETag": "\"3b6b80f00fdc6ac0eb47b712905b3557\"",
+        "Date": "Tue, 01 Dec 2026 12:38:08 GMT"
+      },
+      "received_at": "2026-12-01T12:38:09.270600+00:00",
+      "bytes": 36887,
+      "sha256": "07ab960882feb6d3120673a851f2a654c4c3f31f3a74d1f3fc4b0351a8ee1483"
+    },
+    {
+      "name": "BTCUSDT_klines_checksum",
+      "symbol": "BTCUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000,
+      "requested_at": "2026-12-01T12:38:09.272411+00:00",
+      "status": "success",
+      "budget_bytes": 89,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "89",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Fri, 02 Oct 2026 09:36:21 GMT",
+        "ETag": "\"d0d45e98ce1b603639bc0ca1af20bcfd\"",
+        "Date": "Tue, 01 Dec 2026 12:38:09 GMT"
+      },
+      "received_at": "2026-12-01T12:38:09.812537+00:00",
+      "bytes": 89,
+      "sha256": "bc1fc3f46795e080751c1a910c8367f5d1bba8c773c6d6e5194e217594bcc2f4"
+    },
+    {
+      "name": "BTCUSDT_fundingRate",
+      "symbol": "BTCUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-09.zip",
+      "max_response_bytes": 2000000,
+      "requested_at": "2026-12-01T12:38:09.814330+00:00",
+      "status": "success",
+      "budget_bytes": 924,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "924",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Thu, 01 Oct 2026 08:47:54 GMT",
+        "ETag": "\"09e62b3d2e0520d0286d060ff61192e8\"",
+        "Date": "Tue, 01 Dec 2026 12:38:09 GMT"
+      },
+      "received_at": "2026-12-01T12:38:10.358346+00:00",
+      "bytes": 924,
+      "sha256": "913cd31b8f924a06717a2fac17f3df6132c24ccded209eb3e4ae7d83e1b247f2"
+    },
+    {
+      "name": "BTCUSDT_fundingRate_checksum",
+      "symbol": "BTCUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000,
+      "requested_at": "2026-12-01T12:38:10.359667+00:00",
+      "status": "success",
+      "budget_bytes": 98,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "98",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Thu, 01 Oct 2026 08:47:54 GMT",
+        "ETag": "\"5a0c73b332caac3d613617620de380e5\"",
+        "Date": "Tue, 01 Dec 2026 12:38:10 GMT"
+      },
+      "received_at": "2026-12-01T12:38:10.961646+00:00",
+      "bytes": 98,
+      "sha256": "e2087ea6fbbff16a0458aeaf64c1edd5169abb9f2ef82560d2a0cdb5e35fdb4f"
+    },
+    {
+      "name": "XAUUSDT_klines",
+      "symbol": "XAUUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-09.zip",
+      "max_response_bytes": 2000000,
+      "requested_at": "2026-12-01T12:38:10.962410+00:00",
+      "status": "success",
+      "budget_bytes": 35682,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "35682",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Fri, 02 Oct 2026 09:37:58 GMT",
+        "ETag": "\"6b10a7954d94e6ffc2bceb7cb0a4243b\"",
+        "Date": "Tue, 01 Dec 2026 12:38:11 GMT"
+      },
+      "received_at": "2026-12-01T12:38:11.717160+00:00",
+      "bytes": 35682,
+      "sha256": "e4a05d7fd016981206d117e20ef13af203aad33b304833d40671c992b3c18e81"
+    },
+    {
+      "name": "XAUUSDT_klines_checksum",
+      "symbol": "XAUUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000,
+      "requested_at": "2026-12-01T12:38:11.721832+00:00",
+      "status": "success",
+      "budget_bytes": 89,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "89",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Fri, 02 Oct 2026 09:37:58 GMT",
+        "ETag": "\"f71c9af25bd6005cc7c2ed3144664216\"",
+        "Date": "Tue, 01 Dec 2026 12:38:11 GMT"
+      },
+      "received_at": "2026-12-01T12:38:12.260266+00:00",
+      "bytes": 89,
+      "sha256": "12e66ea5f3e39f18fc64f556ac37bd340b3c91a2c580c6a8526ce769369376a8"
+    },
+    {
+      "name": "XAUUSDT_fundingRate",
+      "symbol": "XAUUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-09.zip",
+      "max_response_bytes": 2000000,
+      "requested_at": "2026-12-01T12:38:12.262241+00:00",
+      "status": "success",
+      "budget_bytes": 1370,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "1370",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Thu, 01 Oct 2026 08:48:00 GMT",
+        "ETag": "\"0bd576f809728a796e8a05573ffbd214\"",
+        "Date": "Tue, 01 Dec 2026 12:38:12 GMT"
+      },
+      "received_at": "2026-12-01T12:38:12.788248+00:00",
+      "bytes": 1370,
+      "sha256": "d445025c0749d0428afc07c1f8251c5c66da65ec53cc2f982fa79b82ca2ffc5c"
+    },
+    {
+      "name": "XAUUSDT_fundingRate_checksum",
+      "symbol": "XAUUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000,
+      "requested_at": "2026-12-01T12:38:12.790269+00:00",
+      "status": "success",
+      "budget_bytes": 98,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "98",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Thu, 01 Oct 2026 08:48:00 GMT",
+        "ETag": "\"951bdcb91aafd2cdf905000cfd7f9aa7\"",
+        "Date": "Tue, 01 Dec 2026 12:38:12 GMT"
+      },
+      "received_at": "2026-12-01T12:38:13.428111+00:00",
+      "bytes": 98,
+      "sha256": "967cac7bf6098e14f2557f2335545ae300158e8b5635b46959b03df47a0a80b6"
+    },
+    {
+      "name": "XAGUSDT_klines",
+      "symbol": "XAGUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-09.zip",
+      "max_response_bytes": 2000000,
+      "requested_at": "2026-12-01T12:38:13.430320+00:00",
+      "status": "success",
+      "budget_bytes": 34394,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "34394",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Fri, 02 Oct 2026 09:37:57 GMT",
+        "ETag": "\"7796b5d8bd14f9e300cf7da032c23690\"",
+        "Date": "Tue, 01 Dec 2026 12:38:13 GMT"
+      },
+      "received_at": "2026-12-01T12:38:14.264524+00:00",
+      "bytes": 34394,
+      "sha256": "7b6c2f1bb6ea3c0349b93e7702c183c638e6d41b29cf9a68fbb4006aa358130f"
+    },
+    {
+      "name": "XAGUSDT_klines_checksum",
+      "symbol": "XAGUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000,
+      "requested_at": "2026-12-01T12:38:14.267259+00:00",
+      "status": "success",
+      "budget_bytes": 89,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "89",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Fri, 02 Oct 2026 09:37:58 GMT",
+        "ETag": "\"0a247366aa23e16b45674c4e9238c9c4\"",
+        "Date": "Tue, 01 Dec 2026 12:38:14 GMT"
+      },
+      "received_at": "2026-12-01T12:38:14.869352+00:00",
+      "bytes": 89,
+      "sha256": "4b77a0e37d116b6d8a027fff52710b129424aed3c00f298aba58de63625868c0"
+    },
+    {
+      "name": "XAGUSDT_fundingRate",
+      "symbol": "XAGUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-09.zip",
+      "max_response_bytes": 2000000,
+      "requested_at": "2026-12-01T12:38:14.873323+00:00",
+      "status": "success",
+      "budget_bytes": 1286,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "1286",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Thu, 01 Oct 2026 08:48:00 GMT",
+        "ETag": "\"e49e2cdc5d926ca59b754850f53f27c8\"",
+        "Date": "Tue, 01 Dec 2026 12:38:14 GMT"
+      },
+      "received_at": "2026-12-01T12:38:15.401195+00:00",
+      "bytes": 1286,
+      "sha256": "0942591614195343872ad921ff2c163b416f5429774e10233be025be40256558"
+    },
+    {
+      "name": "XAGUSDT_fundingRate_checksum",
+      "symbol": "XAGUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000,
+      "requested_at": "2026-12-01T12:38:15.403801+00:00",
+      "status": "success",
+      "budget_bytes": 98,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "98",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Thu, 01 Oct 2026 08:48:00 GMT",
+        "ETag": "\"46a35178c339dddcc879a176997221ed\"",
+        "Date": "Tue, 01 Dec 2026 12:38:15 GMT"
+      },
+      "received_at": "2026-12-01T12:38:15.952488+00:00",
+      "bytes": 98,
+      "sha256": "95ba09e59b3f5c869b42320f25d4bbc5a9f5b9a71e046bab00af792b1d7e8266"
+    },
+    {
+      "name": "NVDAUSDT_klines",
+      "symbol": "NVDAUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-09.zip",
+      "max_response_bytes": 2000000,
+      "requested_at": "2026-12-01T12:38:15.953668+00:00",
+      "status": "success",
+      "budget_bytes": 32345,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "32345",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Fri, 02 Oct 2026 09:37:17 GMT",
+        "ETag": "\"a0e0700b1c9298ac7e950c9026690b3b\"",
+        "Date": "Tue, 01 Dec 2026 12:38:16 GMT"
+      },
+      "received_at": "2026-12-01T12:38:16.674203+00:00",
+      "bytes": 32345,
+      "sha256": "4b42dba810b0e3b3775b5a4d3f61066f692336468a0c7ad1f937760f372100e1"
+    },
+    {
+      "name": "NVDAUSDT_klines_checksum",
+      "symbol": "NVDAUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000,
+      "requested_at": "2026-12-01T12:38:16.675959+00:00",
+      "status": "success",
+      "budget_bytes": 90,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "90",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Fri, 02 Oct 2026 09:37:17 GMT",
+        "ETag": "\"07fed7733f42e95ea7d4113a0bdaaec8\"",
+        "Date": "Tue, 01 Dec 2026 12:38:16 GMT"
+      },
+      "received_at": "2026-12-01T12:38:17.314207+00:00",
+      "bytes": 90,
+      "sha256": "01a524d68dd80349aa1ae1957ae91919d0de0d771eaa26801b608059513724c6"
+    },
+    {
+      "name": "NVDAUSDT_fundingRate",
+      "symbol": "NVDAUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-09.zip",
+      "max_response_bytes": 2000000,
+      "requested_at": "2026-12-01T12:38:17.315834+00:00",
+      "status": "success",
+      "budget_bytes": 883,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "883",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Thu, 01 Oct 2026 08:47:58 GMT",
+        "ETag": "\"d9cfd43360df94e5f07ba87f76416dec\"",
+        "Date": "Tue, 01 Dec 2026 12:38:17 GMT"
+      },
+      "received_at": "2026-12-01T12:38:17.842201+00:00",
+      "bytes": 883,
+      "sha256": "1b328cd097923f9cd1051aed71e938261ee1158289f62e213f2c93109b247ba2"
+    },
+    {
+      "name": "NVDAUSDT_fundingRate_checksum",
+      "symbol": "NVDAUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000,
+      "requested_at": "2026-12-01T12:38:17.889542+00:00",
+      "status": "success",
+      "budget_bytes": 99,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "99",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Thu, 01 Oct 2026 08:47:58 GMT",
+        "ETag": "\"404f0f0f672f802d740d87aac1f3bea7\"",
+        "Date": "Tue, 01 Dec 2026 12:38:17 GMT"
+      },
+      "received_at": "2026-12-01T12:38:18.418869+00:00",
+      "bytes": 99,
+      "sha256": "c05ef6bdf2260992f2ba2d30750e4e95554379dc4b6a8bb4ff9574c66b867330"
+    },
+    {
+      "name": "SPYUSDT_klines",
+      "symbol": "SPYUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-09.zip",
+      "max_response_bytes": 2000000,
+      "requested_at": "2026-12-01T12:38:18.421715+00:00",
+      "status": "success",
+      "budget_bytes": 31233,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "31233",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Fri, 02 Oct 2026 09:37:40 GMT",
+        "ETag": "\"4215d3cc77afb6d18894877098aa26f0\"",
+        "Date": "Tue, 01 Dec 2026 12:38:18 GMT"
+      },
+      "received_at": "2026-12-01T12:38:19.167501+00:00",
+      "bytes": 31233,
+      "sha256": "b55b69d0486115a7bc084ff1e086c4f9114164b13fba1781cc26e390e0cdc4f7"
+    },
+    {
+      "name": "SPYUSDT_klines_checksum",
+      "symbol": "SPYUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000,
+      "requested_at": "2026-12-01T12:38:19.168899+00:00",
+      "status": "success",
+      "budget_bytes": 89,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "89",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Fri, 02 Oct 2026 09:37:40 GMT",
+        "ETag": "\"165986bdebdf8d955636e525e99edb9f\"",
+        "Date": "Tue, 01 Dec 2026 12:38:19 GMT"
+      },
+      "received_at": "2026-12-01T12:38:19.696955+00:00",
+      "bytes": 89,
+      "sha256": "fbba7ba2c841b1072da073f3ba1b7bc7c2f651f5dc362d827a14682d1423ff36"
+    },
+    {
+      "name": "SPYUSDT_fundingRate",
+      "symbol": "SPYUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-09.zip",
+      "max_response_bytes": 2000000,
+      "requested_at": "2026-12-01T12:38:19.698192+00:00",
+      "status": "success",
+      "budget_bytes": 809,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "809",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Thu, 01 Oct 2026 08:47:59 GMT",
+        "ETag": "\"6568baaf611a2ecc4f4801053f3e3f79\"",
+        "Date": "Tue, 01 Dec 2026 12:38:19 GMT"
+      },
+      "received_at": "2026-12-01T12:38:20.247475+00:00",
+      "bytes": 809,
+      "sha256": "bee729f942eb412ee6f7c3f2908b37dc11b42622310162d71dcae6059f417b2c"
+    },
+    {
+      "name": "SPYUSDT_fundingRate_checksum",
+      "symbol": "SPYUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000,
+      "requested_at": "2026-12-01T12:38:20.248896+00:00",
+      "status": "success",
+      "budget_bytes": 98,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "98",
+        "Content-Type": "binary/octet-stream",
+        "Last-Modified": "Thu, 01 Oct 2026 08:47:59 GMT",
+        "ETag": "\"c3724fd99ed1bd421f2faabdd20582e5\"",
+        "Date": "Tue, 01 Dec 2026 12:38:20 GMT"
+      },
+      "received_at": "2026-12-01T12:38:20.771420+00:00",
+      "bytes": 98,
+      "sha256": "d44d44feb3b34b590bfa13f5270e3fe3dd0932245153be52ee0d4dec92da9404"
+    },
+    {
+      "name": "BTCUSDT_funding_rest",
+      "symbol": "BTCUSDT",
+      "feed": "funding_rest",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1788220800000&endTime=1790812799999&limit=1000",
+      "max_response_bytes": 1000000,
+      "requested_at": "2026-12-01T12:38:20.776983+00:00",
+      "status": "success",
+      "budget_bytes": 11346,
+      "http_status": 200,
+      "headers": {
+        "Content-Length": "11346",
+        "Content-Type": "application/json;charset=UTF-8",
+        "Last-Modified": null,
+        "ETag": null,
+        "Date": "Tue, 01 Dec 2026 12:38:21 GMT"
+      },
+      "received_at": "2026-12-01T12:38:21.677948+00:00",
+      "bytes": 11346,
+      "sha256": "9db5961214b35723119fa6d125577de01286cc9bdb9308fe46fd21c367dd4480"
+    }
+  ],
+  "usd": 0,
+  "completed_at": "2026-12-01T12:38:21.679306+00:00"
+}

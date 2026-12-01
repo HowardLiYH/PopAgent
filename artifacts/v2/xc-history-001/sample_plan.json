@@ -1,0 +1,171 @@
+{
+  "run_id": "xc-history-001",
+  "frozen_at": "2026-12-01T12:37:54.995719+00:00",
+  "period_utc": [
+    "2026-09-01T00:00:00Z",
+    "2026-10-01T00:00:00Z"
+  ],
+  "end_exclusive": true,
+  "selection": "One fixed full month after all five launches and August 31 mark-rule change, with quarter-end for corporate-funding schema inspection. Independent of returns; no alternative-month search. Development/engineering only.",
+  "purpose": "Native bar and exchange funding-record coverage, integrity, schema and duplicate/event identity; BTC REST/archive cross-check. No returns, fitted models or PnL.",
+  "permission_assessment": "Non-commercial native exchange archive records under Vision dataset terms v1.0 CC BY-NC-SA4.0; funding is exchange-generated settlement-rate history, not constituent vendor quotes. No TradFi index, mark, cash reference or vendor reconstruction acquired. BTC public funding REST is associated market-data research, no TradFi vendor data.",
+  "budget": {
+    "requests_max": 25,
+    "planned_requests": 21,
+    "received_bytes_max": 50000000,
+    "usd_max": 0,
+    "phase_minutes_max": 45,
+    "auto_retries": 0,
+    "redirects": false
+  },
+  "stop": "Stop all on access denial, payment or size cap. A missing object stops its paired checksum; no replacement dates or pagination. Do not resume attempted names.",
+  "requests": [
+    {
+      "name": "BTCUSDT_klines",
+      "symbol": "BTCUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-09.zip",
+      "max_response_bytes": 2000000
+    },
+    {
+      "name": "BTCUSDT_klines_checksum",
+      "symbol": "BTCUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000
+    },
+    {
+      "name": "BTCUSDT_fundingRate",
+      "symbol": "BTCUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-09.zip",
+      "max_response_bytes": 2000000
+    },
+    {
+      "name": "BTCUSDT_fundingRate_checksum",
+      "symbol": "BTCUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000
+    },
+    {
+      "name": "XAUUSDT_klines",
+      "symbol": "XAUUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-09.zip",
+      "max_response_bytes": 2000000
+    },
+    {
+      "name": "XAUUSDT_klines_checksum",
+      "symbol": "XAUUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAUUSDT/1h/XAUUSDT-1h-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000
+    },
+    {
+      "name": "XAUUSDT_fundingRate",
+      "symbol": "XAUUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-09.zip",
+      "max_response_bytes": 2000000
+    },
+    {
+      "name": "XAUUSDT_fundingRate_checksum",
+      "symbol": "XAUUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT_klines",
+      "symbol": "XAGUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-09.zip",
+      "max_response_bytes": 2000000
+    },
+    {
+      "name": "XAGUSDT_klines_checksum",
+      "symbol": "XAGUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/XAGUSDT/1h/XAGUSDT-1h-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000
+    },
+    {
+      "name": "XAGUSDT_fundingRate",
+      "symbol": "XAGUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-09.zip",
+      "max_response_bytes": 2000000
+    },
+    {
+      "name": "XAGUSDT_fundingRate_checksum",
+      "symbol": "XAGUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000
+    },
+    {
+      "name": "NVDAUSDT_klines",
+      "symbol": "NVDAUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-09.zip",
+      "max_response_bytes": 2000000
+    },
+    {
+      "name": "NVDAUSDT_klines_checksum",
+      "symbol": "NVDAUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000
+    },
+    {
+      "name": "NVDAUSDT_fundingRate",
+      "symbol": "NVDAUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-09.zip",
+      "max_response_bytes": 2000000
+    },
+    {
+      "name": "NVDAUSDT_fundingRate_checksum",
+      "symbol": "NVDAUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/NVDAUSDT/NVDAUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000
+    },
+    {
+      "name": "SPYUSDT_klines",
+      "symbol": "SPYUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-09.zip",
+      "max_response_bytes": 2000000
+    },
+    {
+      "name": "SPYUSDT_klines_checksum",
+      "symbol": "SPYUSDT",
+      "feed": "klines",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/SPYUSDT/1h/SPYUSDT-1h-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000
+    },
+    {
+      "name": "SPYUSDT_fundingRate",
+      "symbol": "SPYUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-09.zip",
+      "max_response_bytes": 2000000
+    },
+    {
+      "name": "SPYUSDT_fundingRate_checksum",
+      "symbol": "SPYUSDT",
+      "feed": "fundingRate",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SPYUSDT/SPYUSDT-fundingRate-2026-09.zip.CHECKSUM",
+      "max_response_bytes": 2000
+    },
+    {
+      "name": "BTCUSDT_funding_rest",
+      "symbol": "BTCUSDT",
+      "feed": "funding_rest",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1788220800000&endTime=1790812799999&limit=1000",
+      "max_response_bytes": 1000000
+    }
+  ]
+}

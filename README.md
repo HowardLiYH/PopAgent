@@ -85,7 +85,8 @@ expensive inference; masking precomputed forecasts does not demonstrate compute 
 - [x] **XA-LIQ:** documentary clarification and unsent provider questions; source/timing block retained.
 - [x] **XA-FINAL:** publish the [checkpoint](docs/v2/CROSS_ASSET_CHECKPOINT.md), update evidence/checklists and stop.
 - [x] **XC1:** clarify [contract units and dated rules](docs/v2/CONTRACT_RULES_XC.md), including unresolved historical parameters.
-- [ ] **XC2–XC3:** check free history and publish the backtest-readiness decision.
+- [x] **XC2:** verify [September native history](docs/v2/HISTORY_AUDIT_XC.md): 3,600 matched-panel bars and 640 funding records; event/mark limitations retained.
+- [ ] **XC3:** publish the minimal backtest route and final readiness decision.
 
 These are completed **audit/design** deliverables, separate from the unchanged
 66/126 master implementation count. Total market requests: **15**, received **1.507 MB**,

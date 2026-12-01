@@ -1,0 +1,42 @@
+{
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "8b142a4f093dbc900c935f0ac40a7a72e419a13e174c6c59e83eb146888f32c8",
+      "local_links_checked": 35
+    },
+    {
+      "path": "docs/v2/HISTORY_AUDIT_XC.md",
+      "sha256": "b7c50bfef41cbe3ff5b146328de1d7e6514ffbac0b790bfbba03336c267b4ed4",
+      "local_links_checked": 6
+    },
+    {
+      "path": "docs/v2/CONTRACT_HISTORY_WORK_PACKAGE.md",
+      "sha256": "11342605adab70698c20701010df582fa9eb29b7987a42173a9dd342e2d11960",
+      "local_links_checked": 1
+    },
+    {
+      "path": "docs/v2/PROGRESS.md",
+      "sha256": "fd849ff4d610b7caf0c8ea3207130ceeacb14fe08297170179cc506af2841f7d",
+      "local_links_checked": 105
+    },
+    {
+      "path": "docs/v2/GATES.md",
+      "sha256": "64c914f4d960cc73c7dfd2d764878eade7c786c04411b9d18ab3b6bbfccb2566",
+      "local_links_checked": 58
+    },
+    {
+      "path": "docs/v2/EVIDENCE.md",
+      "sha256": "987aa98e655078f48335eba3a738b2ba88bb76313ca3f3d87daa6e5a328448b8",
+      "local_links_checked": 40
+    }
+  ],
+  "protected_original_files_unchanged": 1307,
+  "canonical_tasks": 126,
+  "canonical_complete": 66,
+  "new_source_tests_required": false,
+  "scope": "Documentation and offline source audit verification; acquisition is separately recorded in frozen plan and 21-request receipt ledger. No returns, efficacy, orders, schedules or primary holdout read.",
+  "source_audit": "Exact offline rerun matches sample_audit.json",
+  "edge_case_checks_passed": 8,
+  "ruff": "All three new scripts check/format pass"
+}

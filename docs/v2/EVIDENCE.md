@@ -98,3 +98,7 @@ promotion. Final package checkpoint remains to publish.
 ## XC1 contract clarification
 
 [Contract report](CONTRACT_RULES_XC.md): quantity units and exact BTC/spot-gold/spot-silver/NVIDIA-share/SPY-ETF identities resolved. Initial specs, launch dates, corporate funding and historical changes documented. Gold amendment inconsistency and historical availability remain explicit; no new financial gate. Seven public PDFs retained locally with hashes; no market requests or schedules. XC0 merged as PR #21 (`ff4e8b2c4158e16387e4be5f9fe8d9f56a9286ab`), both head CI runs passed.
+
+## XC2 history checkpoint
+
+[September audit](HISTORY_AUDIT_XC.md): ten provider checksums pass; 3,600 bars, 720 matched hourly slots, zero gaps; 640 funding records, including two same-hour equity-event pairs preserved. BTC archive/REST rates and timestamps match exactly across 90 events. Eight offline edge cases pass. The fixed batch closes at 21 requests / 188,096 bytes / $0. TradFi marks/type history and historical execution rules remain prerequisites; no financial promotion. XC1 merged as PR #22 (`5a1aa3789092da0584fc5b9f41bc47fa319db3dc`), both head CI runs passed.
