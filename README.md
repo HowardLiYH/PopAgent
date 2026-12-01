@@ -14,8 +14,9 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **66/126 master tasks are validated.** No candidate is promoted.
 
-**Latest completed work:** [cross-asset feasibility (XA)](docs/v2/CROSS_ASSET_CHECKPOINT.md),
-finished at its bounded audit/design endpoint. Work is stopped pending a new instruction.
+**Current work:** [free contract/history clarification (XC)](docs/v2/CONTRACT_HISTORY_WORK_PACKAGE.md)
+for BTC, gold, silver, NVDA and SPY, explicitly authorized after the completed
+[XA checkpoint](docs/v2/CROSS_ASSET_CHECKPOINT.md). Schedules remain cancelled.
 XA1 [catalog audit](docs/v2/CROSS_ASSET_UNIVERSE.md) is complete: 24 verified current
 identifiers, three absent aliases; historical study eligibility remains unestablished.
 XA2 [feasibility](docs/v2/CROSS_ASSET_DATA_FEASIBILITY.md) verified 120 hourly native
@@ -83,6 +84,7 @@ expensive inference; masking precomputed forecasts does not demonstrate compute 
 - [x] **XA3–XA6:** write instrument/account, risk-study, solver and shared/sparse designs; implementation remains deferred.
 - [x] **XA-LIQ:** documentary clarification and unsent provider questions; source/timing block retained.
 - [x] **XA-FINAL:** publish the [checkpoint](docs/v2/CROSS_ASSET_CHECKPOINT.md), update evidence/checklists and stop.
+- [ ] **XC:** complete the newly authorized free contract/history clarification and backtest-readiness decision.
 
 These are completed **audit/design** deliverables, separate from the unchanged
 66/126 master implementation count. Total market requests: **15**, received **1.507 MB**,

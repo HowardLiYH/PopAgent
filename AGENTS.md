@@ -28,3 +28,5 @@
 - Publish and merge each checked stage under standing authorization. Stop after the final XA checkpoint; design deliverables do not authorize their implementation.
 
 - **XA closed checkpoint:** [CROSS_ASSET_CHECKPOINT.md](docs/v2/CROSS_ASSET_CHECKPOINT.md) completes the authorized audit/design scope. Fifteen market requests are closed; do not spend unused request budget or start the proposed study/implementation without a new instruction. All original frozen artifacts and no-schedule boundaries remain.
+
+- **New XC authorization (December 1):** The user explicitly authorized [free contract/history clarification](docs/v2/CONTRACT_HISTORY_WORK_PACKAGE.md) for the five Binance candidates and stage-by-stage push/merge. This supersedes XA's stop only for that scope. All schedules stay cancelled; no provider messages, paid access, efficacy run or reserved outcomes. Use a distinct bounded request ledger, not XA's remaining budget.

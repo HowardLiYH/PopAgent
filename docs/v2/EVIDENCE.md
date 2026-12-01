@@ -90,3 +90,7 @@ promotion. Final package checkpoint remains to publish.
 ## XA final checkpoint
 
 [Closing report](CROSS_ASSET_CHECKPOINT.md) links merged stage commits/CI and all compact evidence. Current identifiers: 24 verified, three exact aliases absent; native schema sample: five instruments × 24 hours, one date. No admitted financial study or power claim. Twenty independent design arithmetic checks and 1,199 preserved-file hashes pass. Request batch closed at 15 / 1,507,068 bytes / $0. Designs complete; no new runtime, fit, paid acquisition, schedule or confirmation.
+
+## XC continuation authorized
+
+[Contract/history clarification](CONTRACT_HISTORY_WORK_PACKAGE.md) for BTCUSDT/XAUUSDT/XAGUSDT/NVDAUSDT/SPYUSDT is newly authorized after XA. Current source/rule/coverage questions only; no wider data/scientific gate or master-task promotion. Main reconciles to `b12a9ab396b67eb920ae0ebb07378a3ffebff824`, CI passes, app schedules remain absent.
