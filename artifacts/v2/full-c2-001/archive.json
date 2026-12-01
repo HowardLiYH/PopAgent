@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "run_id": "full-c2-001",
+  "source_commit": "cca5493005ac20c5e32f82a1d200c835c88717ba",
+  "dataset_permission": "Local only; cached native funding research inputs, no new marks",
+  "archive_file": "full-c2-001.tar.gz",
+  "archive_sha256": "eadb7dcc0beb881bcafa5d2702dd9bae81042157ac2098ef35db04e3105ff071",
+  "archive_bytes": 849656,
+  "uncompressed_bytes": 1258637,
+  "files": [
+    {
+      "path": ".evidence/full-c2-tests.log",
+      "bytes": 340,
+      "sha256": "6880fe445efb6e5148cfb0ac9a76e3a2636827b3e6a7fc32cc94c1a293b791fc"
+    },
+    {
+      "path": ".evidence/xpr-funding-001/events.parquet",
+      "bytes": 1225325,
+      "sha256": "07e6fddc655d3d4f1d2cebdd574a3050a07825421354174098fe05170af012aa"
+    },
+    {
+      "path": "artifacts/v2/full-c2-001/readiness.json",
+      "bytes": 20325,
+      "sha256": "da3915b71184f613f5826afcd26556f7521ab9b787a2e31761c1ba5066cc14d8"
+    },
+    {
+      "path": "artifacts/v2/full-c2-001/verification.json",
+      "bytes": 200,
+      "sha256": "fdf7554d02ea5dbc29810e4ae92a31bac40137c27d03fb837a7cc4b0c106995a"
+    },
+    {
+      "path": "docs/v2/FULL_SETTLEMENT_READINESS.md",
+      "bytes": 4799,
+      "sha256": "9e17c139c6734f3b2a3d152e45a20315901e5fe2cc636e618d1a33a6b8c8d073"
+    },
+    {
+      "path": "tests/v2/test_full_readiness.py",
+      "bytes": 1735,
+      "sha256": "6a55aab4c3dd94dc4c9ab146300a947117b9fd86d0c6238c8b1ae33a7864cfd2"
+    },
+    {
+      "path": "tools/v2/audit_full_settlement.py",
+      "bytes": 2515,
+      "sha256": "0230e6d40938f3564de02476f97a642381ccdef0d5ba762ff61efac210c6db2a"
+    },
+    {
+      "path": "trading_agents/v2/full_pipeline/readiness.py",
+      "bytes": 3398,
+      "sha256": "745c6c880f5ceebc0f39b32292db63ae57f93ba66f5a746744b0e187790fef25"
+    }
+  ],
+  "publication": "local only; no upload authorization implied"
+}
