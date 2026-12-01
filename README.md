@@ -14,37 +14,35 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **66/126 master tasks are validated.** No candidate is promoted.
 
-**Current stage: [XV exploratory pilot completed](docs/v2/XV_VOLATILITY_RESULTS.md).**
-The free native-price study used **229,739 hourly bars across 13 contracts**.
-On 383 matched genuinely young-contract observations, V4 reduced normalized QLIKE
-by **22.50% versus local HAR**, but its **0.46% increment over simpler V3 pooling
-was inconclusive**. The 28-day uncertainty sensitivity also weakens the local-HAR
-comparison. Prefer simple pooling as the research baseline; retain local HAR for
-mature crypto. This is a variance-forecast result, not profitability or confirmation.
+**Current stage: [XP-R integration in progress](docs/v2/XPR_WORK_PACKAGE.md).**
+XV completed 229,739 hourly bars, 13 contracts and 4,730 fits. Simple pooling is an
+exploratory young-contract lead; local HAR is the mature-crypto reference. The tested
+V4 incremental specialist is closed for this cycle; no model earned promotion.
 
-- [x] XV0: freeze the exploratory scope/settings and preserve prior evidence.
-- [x] XV1: acquire and verify native hourly histories; 152 requests, $0.
-- [x] XV2: implement causal models and inference; 179 offline tests pass.
-- [x] XV3: complete 4,730 fits and all four history-cap diagnostics.
-- [x] XV4: publish all comparisons, uncertainty, exclusions and the decision.
-- [ ] Independent confirmation: design-only draft deferred on precision/feasibility.
-- [ ] Specialist/MoE expansion and financial efficacy: not promoted by this pilot.
+- [x] XP0: reconcile archives, source rights and fixed research settings.
+- [ ] XP1: reusable risk forecasts and matched joint-risk results.
+- [ ] XP2: N-asset allocator, independent risk and 5/13-asset accounting fixtures.
+- [ ] XP3/XP4: historical fixed-policy replay and exact/proxy funding audit.
+- [ ] XP5: one fixed weekend signal diagnostic.
+- [ ] XP6: disabled prospective logger, synthetic tests only.
+- [ ] XP7: planning sensitivity, evidence and final bounded checkpoint.
 
 ```mermaid
 flowchart LR
- H[13 native price histories] --> T[Past-only monthly risk forecasts]
- T --> E[Matched exploratory comparisons]
- E --> P[Simple pooling: promising for young contracts]
- E --> L[Local HAR: strong mature-crypto baseline]
- E --> D[Extra specialist slopes: inconclusive]
- P --> G[Independent design gate remains closed]
+ H[Pinned native prices and funding] --> F[Archived EWMA / local HAR / simple pooling]
+ F --> C[Past-only covariance and fixed direction]
+ C --> W[N-asset target proposal]
+ W --> R[Independent account risk]
+ R --> X[Later simulated fills]
+ X --> L[Explicit proxy or verified-funding accounting]
+ L --> E[Reconciliation and matched evidence]
+ E --> G[Independent confirmation remains locked]
 ```
 
-[Coverage and source rights](docs/v2/XV_DATA_COVERAGE.md) ·
-[Implementation and restore procedure](docs/v2/XV_ENGINEERING.md) ·
-[Completed XV checklist](docs/v2/XV_WORK_PACKAGE.md).
-**66/126 canonical tasks remain validated. Schedules stay cancelled.** XV stops here;
-there is no automatic new data purchase, confirmation run or model search.
+[Completed XV results](docs/v2/XV_VOLATILITY_RESULTS.md) ·
+[Source coverage](docs/v2/XV_DATA_COVERAGE.md) ·
+[XP-R frozen protocol](configs/v2/xpr_frozen.json).
+**66/126 canonical tasks remain validated. Schedules stay cancelled.**
 
 The earlier [XA audit/design package](docs/v2/CROSS_ASSET_CHECKPOINT.md) is complete:
 24 verified current identifiers, three absent aliases; [architecture](docs/v2/CROSS_ASSET_ARCHITECTURE.md),
@@ -113,7 +111,8 @@ expensive inference; masking precomputed forecasts does not demonstrate compute 
 - [x] **XC1:** clarify [contract units and dated rules](docs/v2/CONTRACT_RULES_XC.md), including unresolved historical parameters.
 - [x] **XC2:** verify [September native history](docs/v2/HISTORY_AUDIT_XC.md): 3,600 matched-panel bars and 640 funding records; event/mark limitations retained.
 - [x] **XC3:** publish the [minimal backtest route and readiness decision](docs/v2/BACKTEST_READINESS_XC.md).
-- [ ] **Next implementation:** causal five-contract panel and target fixtures; then preregister a study. This is a separate work package.
+- [x] **XV implementation:** causal 13-contract panel and frozen exploratory forecasts completed.
+- [ ] **XP-R integration:** bounded risk-to-portfolio implementation underway; see checklist above.
 
 These are completed **audit/design** deliverables, separate from the unchanged
 66/126 master implementation count. XA: **15 requests / 1,507,068 bytes**; XC:
@@ -126,15 +125,13 @@ flowchart LR
     Catalog["DONE: native instrument catalog"] --> Sample["DONE: five-contract September history audit"]
     Sample --> Plans["DONE: architecture and research designs"]
     Plans --> Clarify["DONE: contract clarification and readiness decision"]
-    Clarify --> Approval["NEXT: causal panel and target fixtures"]
-    Approval --> Future["LATER: frozen protocol and authorized study"]
+    Clarify --> Approval["DONE: XV native panel and risk study"]
+    Approval --> Future["NOW: XP-R bounded offline integration"]
 ```
 
-The next prerequisite is a free authoritative answer on exact contract units,
-reference definitions, historical rule versions and mark/index/funding use and
-completeness. No purchase, collector, schedule, fitting or implementation follows
-automatically. The native trade-variance draft remains non-runnable until its causal
-coverage and precision prerequisites are resolved.
+XV resolved the native trade-price panel prerequisites. XP-R now connects those
+forecasts to explicit exploratory accounting. Exact TradFi settlement references,
+exceptional-event completeness and dated account rules remain unresolved.
 
 ## Completed bounded checkpoint
 

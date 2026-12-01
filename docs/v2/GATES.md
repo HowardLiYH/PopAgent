@@ -198,3 +198,14 @@ XV30–XV32 complete: independent three-crypto legacy check, 13-contract native 
 ### XV4 completed — exploratory result, no promotion
 
 [XV results and decision](XV_VOLATILITY_RESULTS.md): V4 vs local HAR normalized Q reduction 22.50%, absolute paired difference −0.196286 (14-day CI [−0.454687, −0.008811]) on 383 genuine young rows / 10 instruments / six listing dates. V4 vs V3 improves only 0.46%, CI crosses zero; 28-day local comparison also crosses zero. Favor simpler pooling as the research baseline; retain local HAR on mature crypto. All 29 cells × 36 model pairs and 32 byte-identical restored aggregate files preserved. XV00–XV40 completed; master stays 66/126. [Future confirmation draft](XV_CONFIRMATION_DRAFT.md) remains deferred on design precision; no untouched sample, source-lock change, schedule or financial gate. Model evidence PR #29 merged after both CI runs passed. STOP.
+
+## XP-R current checkpoint — December 1, 2026
+
+- [x] XP0: [scope and frozen specification](XPR_WORK_PACKAGE.md), protected hashes,
+  canonical archive integrity and source budget reconciled.
+- [ ] XP1–XP7: implementation and results pending.
+
+Current authorized priority is XP-R, superseding older next-step notes. Native panel
+implementation is complete in XV; exact TradFi financial accounting still blocked.
+Master **66/126** unchanged; schedules cancelled and reservations untouched.
+[Reconciliation receipt](../../artifacts/v2/xpr-scope-001/reconciliation.json).

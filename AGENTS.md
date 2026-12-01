@@ -38,3 +38,15 @@
 The user explicitly adopted [XV](docs/v2/XV_WORK_PACKAGE.md). It supersedes the XC stop for this bounded implementation/acquisition/exploratory package. Engineering requires deterministic provenance/chronology; exploratory fitting/scoring of eligible native prices is authorized with frozen assumptions and complete reporting. Missing financial settlement or observed historical receipt clocks do not automatically block this retrospective price-only tier. Confirmatory untouched outcomes still need frozen precision/power and explicit approval; financial efficacy is not authorized. Do not demand another checkpoint between XV ordinary stages. Preserve source permissions and stop denied access. No new schedules, collector changes, VPN bypass, paid access, provider messages, orders or reserved outcomes.
 
 - **XV closed checkpoint:** [XV results](docs/v2/XV_VOLATILITY_RESULTS.md) completes the authorized price-only exploratory package. Simple sharing is a lead; extra specialist slopes are not established. Stop after this checkpoint. Future confirmation, spending, new data/model search, financial efficacy or services require new scope. Retain cancelled schedules and untouched reservations.
+
+## XP-R authorization (December 1, 2026)
+
+The user adopted [XP-R](docs/v2/XPR_WORK_PACKAGE.md). Execute XP0–XP7 with frozen
+[settings](configs/v2/xpr_frozen.json), additive code and actual bounded exploratory
+results. This supersedes XV's stop only within XP-R. Preserve 1,399 protected files;
+README/AGENTS/PROGRESS/GATES/EVIDENCE are current-status exceptions. No refit/search,
+no new marks/vendor data, no holdout opening, scheduling, collector changes or orders.
+Funding-only acquisition has its own fixed request manifest; no retries/redirects.
+Proxy contracts must not weaken old mark/oracle guards. Merge each stage after scoped
+CI. Close tested V4 increment this cycle. Canonical 66/126 stays unchanged unless an
+original gate truly passes. Stop after the XP-R result checkpoint.
