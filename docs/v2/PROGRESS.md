@@ -710,3 +710,7 @@ promotion. Final package checkpoint remains to publish.
 ## XC final readiness
 
 [Readiness and next procedure](BACKTEST_READINESS_XC.md): XC0–XC3 audit complete. Five-contract September price panel is ready for causal engineering; BTC funding matches across sources; full TradFi financial replay remains incomplete on settlement marks/event types and historical-rule evidence. No efficacy/power claim, canonical promotion or new runtime. Twenty-one requests / 188,096 bytes / $0; schedules remain cancelled. Canonical checklist stays 66/126. Next panel/target implementation and a frozen study protocol are separately scoped work.
+
+## XV authorized exploratory continuation
+
+[XV work package](XV_WORK_PACKAGE.md) authorizes bounded free native-price acquisition, additive causal panel/models and exploratory forecast comparisons. XV00–XV01 complete; separate from 66/126 master tasks. Main/CI reconciled; reviewer reference script absent. Frozen financial/confirmatory boundaries and cancelled schedules remain.

@@ -1,0 +1,12 @@
+{
+  "base_sha": "20d52bb4ab37571c74cb69e860a9874d3a9814f9",
+  "baseline_ci": 46650172981,
+  "source_instruction_sha256": "acd6419f57c68e9f7628015e127385b51dcbbdb989517616c1e988475be5282d",
+  "source_instruction_file": "PopAgent_CODEX_XV_Results_First_Reconciled_2026-12-01.md",
+  "accepted_at": "2026-12-01T13:54:48.404901+00:00",
+  "reviewer_script_found": false,
+  "master_complete": 66,
+  "master_tasks": 126,
+  "schedules": 0,
+  "prior_evidence_protected": 1327
+}
