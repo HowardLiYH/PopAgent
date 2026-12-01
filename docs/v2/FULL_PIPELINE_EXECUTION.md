@@ -8,7 +8,7 @@ their exact definitions, prior evidence and route. Original denominator remains1
 
 - [x] C0: reconcile source/archives, task crosswalk, hardware and resource envelope.
 - [x] C1: actual eligible options sample/series, typed features and one frozen O1 comparison if feasible.
-- [ ] C2: exact funding/event/source clarification and conditional accounting fixtures.
+- [x] C2: exact funding/event/source clarification and conditional accounting fixtures.
 - [ ] C3: one fixed flow-risk information test plus bounded real microstructure feasibility; liquidation/cross-market blockers preserved.
 - [ ] C4: capability registry, integrated XP-R runtime, faults, reporting and measured capacity.
 - [ ] C5: conditional learning disposition; no expansion without complementary evidence.
@@ -80,3 +80,7 @@ decisions; do not wait for future observations or launch another study automatic
 ## C1 checkpoint
 
 [Actual options and negative O1 result](OPTIONS_INTELLIGENCE_RESULTS.md):176 requests,74.2MB,$0; 98 dates,882 fits, no increment over price/own-lag controls. Candidate closed. 231V2 tests, exact reproduction and fresh archive restore. Historical chain metadata/OI timing block O2. C0 merged PR39 at9ba02b5; CI46703447733/46703639200 passed.
+
+## C2 checkpoint
+
+[Settlement readiness](FULL_SETTLEMENT_READINESS.md): independently confirmed four June24 gaps and ten pairs across five assets. No eligible new exact references; rights/type/inventory blockers preserved, no39-trial rerun. 233V2 tests.

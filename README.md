@@ -17,8 +17,8 @@ implementation deferred. **66/126 master tasks are validated.** No candidate is 
 **Current stage: [C0–C7 full-pipeline package in progress](docs/v2/FULL_PIPELINE_EXECUTION.md).**
 C0 reconciled all 60 remaining canonical tasks and froze the free-data envelope.
 C1 acquired actual options data and completed a [frozen comparison](docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md):
-98 dates, no incremental risk information; tested candidate disabled. Settlement and
-modular offline integration are next.
+98 dates, no incremental risk information; tested candidate disabled. [Settlement clarification](docs/v2/FULL_SETTLEMENT_READINESS.md) preserves exact-data blockers.
+Cached flow-risk comparison and modular offline integration are next.
 [Task crosswalk](docs/v2/task_crosswalk.json). No schedules, orders or holdout opening.
 
 **Completed baseline: [XP-R bounded offline integration](docs/v2/XPR_CHECKPOINT.md).**

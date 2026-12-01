@@ -1,5 +1,7 @@
 # PopAgent evidence register
 
+**C2 checkpoint:** [Settlement clarification](FULL_SETTLEMENT_READINESS.md), 233V2 tests; no new requests or financial replay; exact TradFi source rights/reference/type gates remain blocked.
+
 **C1 checkpoint:** [Actual options/O1 result](OPTIONS_INTELLIGENCE_RESULTS.md): 231V2 tests, 176 requests/$0, 98 evaluation dates; candidate closed without promotion. Chain history/metadata/OI clocks remain partial. Canonical66/126 unchanged.
 
 **Current authorization:** [Full-pipeline C0–C7](FULL_PIPELINE_EXECUTION.md) adopted by
