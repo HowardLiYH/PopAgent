@@ -1,0 +1,42 @@
+{
+  "run_id": "full-capacity-001",
+  "basis": "development profile full-capacity-profile-001; p99 .0143s BTC and .0378s three assets, peakRSS103MB; conservative hourly deadlines, no measured worker bottleneck",
+  "development_profile_sha256": "b33c6002fb57171e17769165d194a07487d8e1d6116c6226c62c9e6195b6f30c",
+  "implementation_commit": "0767f1094349094ad5b938a300cc0f4f302c15e0",
+  "seed": 20261201,
+  "cycles": 30,
+  "workloads": [
+    [
+      1,
+      false
+    ],
+    [
+      1,
+      true
+    ],
+    [
+      3,
+      true
+    ]
+  ],
+  "limits": {
+    "decision_deadline_seconds": 60,
+    "decision_p99_seconds": 1,
+    "rss_bytes": 1000000000,
+    "restore_seconds": 300,
+    "checkpoint_bytes": 16000000,
+    "phase_seconds": 2700,
+    "complete_evidence_bytes": 2000000000,
+    "minimum_free_disk_bytes": 6000000000,
+    "queue_capacity": 64,
+    "committed_event_loss": 0,
+    "independent_equity_error": 0
+  },
+  "units": "seconds and decimal bytes",
+  "source_profile": "fixed synthetic daily price/context/funding trace,30 decisions per workload; no real feed-rate or trading-capacity claim",
+  "forecast_workload": "C0 oneEWMA24h; C1 four unchangedM2 four-hour experts plusEWMA24h, separate targets; no cross-target aggregation",
+  "acceptance": "C0 scoped serial profile; C1 serial workload evidence only until parallel/deployment profile justified; no C2/C3/C4 certification",
+  "deployment": "offline bounded process; no installed services/schedules",
+  "workers": "one; defer bounded worker implementation absent measured bottleneck",
+  "stopping": "retain failures; no post-result threshold change; C2requires12-24eligibleexperts/concurrentprofile,C3requirespriorcapacityplus20-25assets/soak"
+}
