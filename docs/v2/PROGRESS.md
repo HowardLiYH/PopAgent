@@ -27,12 +27,12 @@ At the initial documentation snapshot, PRs were unmerged. Subsequent merges and 
 
 ## Current priority and handoff
 
-1. **PR-00 audit/migration preparation completed within scope:** F00/F01/F09 validated; [component map](MIGRATION.md) complete. F07 integration remains open; F08 actual V2 runtime separation now passes foundation tests. [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6) has merged into the HL development branch; main integration remains open. Existing legacy test failure remains explicit.
+1. **PR-00 audit/migration preparation completed within scope:** F00/F01/F09 validated; [component map](MIGRATION.md) complete. F07 main integration now passes [preservation and ancestry checks](INTEGRATION_REVIEW.md); F08 runtime separation passes foundation tests. [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6) has merged through the development stack into main via PR #9. Existing legacy test failure remains explicit.
 2. **PR-01 / F02–F06 complete:** immutable contracts, offline run-mode guards, timing rules, manifests and ADRs validated. M3 synthetic work is now enabled.
 3. **M1 / F10–F18:** fixture → ledger/golden tests → causal replay → risk/OMS → two-run tiny BTC acceptance. Reach G0 then G1; no profitability requirement.
 4. **Parallel when prerequisites hold:** D0 source/retention planning and GS measurement, M3 synthetic controls, then M2 four-expert slice. Begin M7 on stable M2 interfaces; do not delay M4 for liquidation/options or multi-asset completion.
 
-**Active publication stage: 18 — equivalent memory candidate and fresh follow-up protocol frozen.** [Validation](M5_MEMORY_IMPLEMENTATION_VALIDATION.md): 123 V2 tests and exact development predictions/evidence. Original M5 remains unpromoted. The 54-trial historical study continues; the 384-case synthetic memory study will run serially afterward. [Integration candidate](INTEGRATION_REVIEW.md) is ready for review. Task count remains 63/126.
+**Active publication stage: 19 — all pilot and V2 implementation PRs merged into main.** [Merge/preservation receipt](../../artifacts/v2/integration-complete-001/merge.json): PRs #4–#9 included, 115 unchanged pilot files, both frozen locks and 123 V2 tests/CI. F07 is validated; **64/126 tasks** are checked. Historical utility and the separately frozen memory follow-up still need their final results.
 
 **Active continuation:** Foundation, local fixture and scoped G1 engineering validation complete on [PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). M2/G2 and M3/G3 now have scoped acceptance. M4 core comparison is complete with no hierarchy promotion; longer utility remains open. M5 synthetic comparisons are complete without promotion; real confirmation remains open. Continue longer M7 utility, integration and data/systems tasks; Binance is authorized and working.
 
@@ -106,10 +106,10 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Owner / evidence:** Codex; `foundation-20261130`, [foundation validation](FOUNDATION_VALIDATION.md): 28 offline V2 tests and 21 migration tests pass; lint/format pass.
   - **Next:** Preserve contracts and invariants through fixture, accounting and learning integration.
 
-- [ ] <a id="f07"></a> **F07** — `IN_PROGRESS` — Review pilot PRs against their actual bases and preserve frozen evidence through integration.
-  - **Owner / run:** Codex / `m0-audit-20261130`; [PR #6](https://github.com/HowardLiYH/PopAgent/pull/6).
-  - **Evidence / decision:** [PR review](../../artifacts/v2/m0-audit-20261130/baseline/pr_review.json), [source audit](AUDIT.md): current base/head/test review done; both merge simulations clean. PRs #5–#7 later merged into development bases; the open #4 head lacks V2. See the [updated integration snapshot](REVIEW_FOLLOWUP_20261130.md#integration-snapshot).
-  - **Next:** [PR #9](https://github.com/HowardLiYH/PopAgent/pull/9) prepares propagation; [Stage 17](INTEGRATION_REVIEW.md) verifies main-content and frozen-source preservation. Complete independent review and approved main integration. No live worktree change or main merge has occurred.
+- [x] <a id="f07"></a> **F07** — `VALIDATED` — Review pilot PRs against their actual bases and preserve frozen evidence through integration.
+  - **Owner / run:** Codex / `integration-complete-001`, Stage 19; [merged PR #9](https://github.com/HowardLiYH/PopAgent/pull/9).
+  - **Evidence / decision:** [Integration review](INTEGRATION_REVIEW.md), [ancestry and preservation receipt](../../artifacts/v2/integration-complete-001/merge.json). User explicitly authorized merging; PRs #4–#9 are merged. Main tree equals validated Stage 18; all 115 pilot files and 20 frozen source entries match. V2 123, pilots 44 and migration 21 tests pass; the original legacy failure stays documented.
+  - **Next:** Preserve source locks and evidence through subsequent main deliveries. Independent scientific replication remains separate and outstanding.
 
 - [x] <a id="f08"></a> **F08** — `VALIDATED` — Map every pilot module/artifact family to a destination contract and verify runtime separation.
   - **Owner / evidence:** Codex; `foundation-20261130`, [foundation validation](FOUNDATION_VALIDATION.md): 28 offline V2 tests and 21 migration tests pass; lint/format pass.

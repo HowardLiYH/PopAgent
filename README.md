@@ -8,21 +8,21 @@ PopAgent tests whether combining predictive experts, adapting their weights, and
 
 ## Where we are now
 
-**Publication Stage 18 — memory follow-up frozen; full portfolio study and audit running.**
+**Publication Stage 19 — V2 and all pilot PRs merged into main; experiments continue.**
 **Roadmap focus: M7 longer portfolio evaluation and a bounded M5 memory follow-up.** These stage
 numbers describe incremental GitHub deliveries; they are separate from roadmap
 milestones M0–M9.
 
-- **Latest completed delivery:** [Stage 18 memory validation](docs/v2/M5_MEMORY_IMPLEMENTATION_VALIDATION.md): 123 V2 tests, exact development equivalence, and a fresh resource/context protocol. No new mechanism is promoted.
+- **Latest completed delivery:** [Main integration](docs/v2/INTEGRATION_REVIEW.md): PRs #4–#9 merged, all frozen pilot files preserved, 123 V2 tests and integration CI pass.
 - **Current work:** [longer joint utility protocol](docs/v2/M7_LONG_UTILITY_PROTOCOL.md), two chronological periods, nine policies and three cost/latency profiles. The frozen 54-trial run is in progress; all trials and audits must complete before comparative conclusions.
-- **Next:** finish and audit the 54 historical trials, then run the [frozen memory follow-up](docs/v2/M5_MEMORY_RESOURCE_PROTOCOL.md) serially. Continue the [review priorities](docs/v2/REVIEW_FOLLOWUP_20261130.md): integration review, expert quality and measured scale.
-- **Task register:** **63 of 126 tasks validated**, 63 unchecked. This counts documented deliverables; it is not a percentage of production readiness.
+- **Next:** finish and audit the 54 historical trials, then run the [frozen memory follow-up](docs/v2/M5_MEMORY_RESOURCE_PROTOCOL.md) serially. Continue the [review priorities](docs/v2/REVIEW_FOLLOWUP_20261130.md): independent scientific replication, expert quality and measured scale.
+- **Task register:** **64 of 126 tasks validated**, 62 unchecked. This counts documented deliverables; it is not a percentage of production readiness.
 - **Validation:** **123 V2 offline tests pass.** G0–G3 have scoped engineering/control acceptance; M4/M5 candidates earn no scientific promotion. No capacity tier is certified.
-- **Branch boundary:** PRs #7 and #6 merged V2 into the Hyperliquid development branch. PR #5 merged an earlier revision, so the open [PR #4](https://github.com/HowardLiYH/PopAgent/pull/4) still lacks V2. [PR #9](https://github.com/HowardLiYH/PopAgent/pull/9) prepares consolidated integration into main; [PR #8](https://github.com/HowardLiYH/PopAgent/pull/8) carries the ongoing study. See the [verified integration map](docs/v2/REVIEW_FOLLOWUP_20261130.md#integration-snapshot). Main documentation does not imply code integration.
+- **Implementation location:** `main` now contains V2 and the pilots through [merged PR #9](https://github.com/HowardLiYH/PopAgent/pull/9). PRs #4–#9 are all merged. Existing live pilot worktrees, settings and calendars are preserved; code integration does not promote an experimental mechanism.
 
 | Delivery stages | Completed evidence | Remaining boundary |
 |---|---|---|
-| 1–3 | Contracts, replay/accounting, baseline and synthetic infrastructure | Integration/release review |
+| 1–3 | Contracts, replay/accounting, baseline and synthetic infrastructure | Integrated into main |
 | 4–5 | Binance access restored; corrected cached comparisons and full four-expert BTC loop | Historical availability/execution are modeled |
 | 6–7 | Frozen hierarchy controls and M4 results | Candidate rejected; longer utility still open |
 | 8–9 | Shared BTC/ETH/SOL account, risk admission and 21 joint engineering replays | Longer comparative and generalization tests |
@@ -30,12 +30,13 @@ milestones M0–M9.
 | 14 | Bounded historical downloader validated; eight architecture diagrams published | Completed |
 | 15 | Complete funding cache verified; longer utility protocol frozen | Completed |
 | 16 | Longer runner validated; compact records and reversible checkpoints | Completed |
-| 17 | Integration candidate and financial auditor validated | Main integration review open |
-| **18 — active** | Equivalent memory implementation and fresh protocol validated | Finish historical study, then serial memory evaluation |
+| 17 | Integration candidate and financial auditor validated | Integrated in Stage 19 |
+| 18 | Equivalent memory implementation and fresh protocol validated | Fresh resource evaluation queued |
+| **19 — active** | All implementation/pilot PRs integrated into main | Finish historical audit and serial memory evaluation |
 
 ```mermaid
 flowchart LR
-    M0["M0: contracts and audit pass<br/>integration open"] --> M1["M1-M2: causal miniature<br/>engineering accepted"]
+    M0["M0: contracts and audit pass<br/>integration complete"] --> M1["M1-M2: causal miniature<br/>engineering accepted"]
     M1 --> M7["M7: joint replay passes<br/>longer evaluation ACTIVE"]
     M0 --> M3["M3: synthetic controls pass"]
     M3 --> M4["M4: comparison complete<br/>hierarchy not promoted"]
@@ -63,8 +64,8 @@ flowchart LR
 | Historical pilots | Matched price/funding/flow comparison, BTC/ETH/SOL replication and liquidation feasibility reports published; evidence and limitations below. |
 | Hyperliquid | Public collection active at the **21:20 UTC operational checkpoint**. Last published checkpoint: **15:39 UTC**, zero usable complete flow hours, zero forward predictions and zero simulated trades. Raw incoming trades do not establish usable training coverage. |
 | Binance | Frozen runner exists; access returned HTTP 451 earlier. The user explicitly authorized access on November 30; time/BTC mark/book probes returned HTTP 200. Source/state integrity passed; manual refresh on December 1 at 02:03 UTC recorded 4,605 observations and five missed decisions. Original hourly schedule configured ACTIVE; automatic execution after resumption not yet verified. No predictions/fills yet; no orders or credentials. |
-| V2 implementation | Isolated `trading_agents/v2/` foundation implemented through `codex/v2-long-utility-2026-11-30`: 123 V2 tests pass; G1/G2/G3 scoped engineering/control gates pass. Four-expert BTC integration, matched forecasting and 21 shared BTC/ETH/SOL replays complete; no alpha promotion. No scientific or scale promotion is claimed. |
-| Integration | PRs #5–#7 merged into development bases; #4 remains open with an earlier tree. [PR #9](https://github.com/HowardLiYH/PopAgent/pull/9) prepares the full integration, preserving all 115 pilot files and both frozen locks. Main merge and independent review remain open. |
+| V2 implementation | Isolated `trading_agents/v2/` foundation implemented on `main`: 123 V2 tests pass; G1/G2/G3 scoped engineering/control gates pass. Four-expert BTC integration, matched forecasting and 21 shared BTC/ETH/SOL replays complete; no alpha promotion. No scientific or scale promotion is claimed. |
+| Integration | PRs #4–#9 are merged into main through consolidation. [Preservation receipt](artifacts/v2/integration-complete-001/merge.json): 115 pilot files and all 20 frozen source entries match. Independent scientific review remains open. |
 | Cost and operation | Pilot external data/API/cloud spend: $0. Local compute/storage and existing Codex capacity are still resources. Preserve the existing 5 GB collection cap; the health-check schedule was cancelled at the user’s request; no new paid source or order execution is enabled. |
 
 The [dated evidence snapshot](docs/v2/status/2026-11-30.json) records pre-documentation branch heads and local observations. [Published Hyperliquid status](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/status.json) may lag the local collector. This README is a checkpoint, not a live dashboard.
@@ -121,7 +122,7 @@ interchangeable numbers. No LLM can authorize orders, leverage or risk exception
 
 ### 2. Current runnable V2 offline path
 
-This is the implemented research path on PR #7, rather than the full target system.
+This is the implemented research path on main, with the full target system still incomplete.
 The same accounting and risk boundaries serve the BTC slice and the three-asset replay.
 
 ```mermaid
@@ -278,7 +279,7 @@ requirements. More assets or models do not imply more trading capacity or an edg
 
 ## Implementation todo list
 
-**M0 audit and migration preparation completed:** [source audit](docs/v2/AUDIT.md) · [32-component migration map](docs/v2/MIGRATION.md) · [experiment identities](docs/v2/EXPERIMENT_IDENTITIES.md) · [merged PR #6](https://github.com/HowardLiYH/PopAgent/pull/6). Baseline: 84 passed / one pre-existing legacy failure; 21 new isolation/migration tests pass. F00/F01/F09 are complete on the audit branch; F07 and M0 integration remain open; G0 scoped engineering and F08 runtime separation pass V2 tests.
+**M0 audit and migration preparation completed:** [source audit](docs/v2/AUDIT.md) · [32-component migration map](docs/v2/MIGRATION.md) · [experiment identities](docs/v2/EXPERIMENT_IDENTITIES.md) · [merged PR #6](https://github.com/HowardLiYH/PopAgent/pull/6). Baseline: 84 passed / one pre-existing legacy failure; 21 new isolation/migration tests pass. F00–F09 and M0 integration are validated; [F07 merge/preservation evidence](docs/v2/INTEGRATION_REVIEW.md) records all included heads and unchanged frozen pilots. G0 remains scoped engineering acceptance.
 
 Check a box only when its scoped acceptance evidence is recorded in [PROGRESS](docs/v2/PROGRESS.md) and [GATES](docs/v2/GATES.md). Partial pilot components leave V2 milestone boxes unchecked. A completed scientific comparison can report a negative result; enabling its mechanism needs a separate promotion decision.
 
@@ -287,7 +288,7 @@ Check a box only when its scoped acceptance evidence is recorded in [PROGRESS](d
 - [x] **F01 — Preserve and isolate legacy behavior:** explicit synthetic reproduction opt-in for CLI/backtest library routes, with labeled output.
 - [x] **F09 — Separate experiment identities:** disabled engineering/development/confirmation/shadow reservations and unchanged frozen-pilot references.
 - [x] **F02–F06 / F08 — V2 foundation:** immutable contracts, offline modes, target/timing rules, manifests, CI and runtime separation. [Validation](docs/v2/FOUNDATION_VALIDATION.md).
-- [ ] **M0 — Foundation audit:** review and map existing components; isolate legacy behavior; add typed contracts, target/timing rules, manifests and replay/shadow guards. **G0**.
+- [x] **M0 — Foundation audit and main integration:** review and map existing components; isolate legacy behavior; add typed contracts, target/timing rules, manifests and replay/shadow guards. **G0**.
 - [x] **M1 — Tiny reliable BTC replay (scoped engineering):** cash and one price policy; golden accounting, conservative fills, risk/OMS and two reproducible reconciled runs. **G1**; [validation and limitations](docs/v2/M1_SIMULATOR_VALIDATION.md).
 - [x] **M2 — Miniature PopAgent (scoped engineering):** BTC, two domains × two distinct compatible experts, conventional aggregation and complete decision-to-feedback loop; 12 cost/latency controls. [Validation](docs/v2/M2_BASELINE_REPORT.md). **G2**.
 - [x] **M3 — Synthetic mechanism benchmark:** recurring regimes, delayed feedback, known controls and paired seeds. 240 declared control/sensitivity cases; [results](docs/v2/M3_SYNTHETIC_REPORT.md). **G3 engineering/control pass; synthetic only.**
@@ -305,9 +306,9 @@ Check a box only when its scoped acceptance evidence is recorded in [PROGRESS](d
 
 ### Next acceptance milestones and procedure
 
-**Foundation and scoped M1 engineering complete on [merged PR #7](https://github.com/HowardLiYH/PopAgent/pull/7). M2/G2 and M3/G3 also pass scoped acceptance. M4 core comparison complete without promotion. M5 synthetic comparisons complete without promotion. Active continuation: longer portfolio utility, integration and data/systems work.** PR-00 audit/migration preparation is in [merged PR #6](https://github.com/HowardLiYH/PopAgent/pull/6); the map does not mean components have been ported. F07 remains open for approved integration, while F08 runtime checks now pass. PRs #5–#7 merged into development bases; propagation into main remains open.
+**M0 main integration, scoped M1/M2 engineering and M3 control benchmarks are complete. M4/M5 original candidates have no scientific promotion. Continue the frozen longer-utility and memory-resource studies, then eligible data, expert-quality and systems work.**
 
-Scoped G0/G1 engineering evidence is available; F07 integration remains open. The next acceptance work is **M7/G7 longer portfolio comparisons**, **F07 integration review**, and **GS capacity/recovery**. M5 real recurrence confirmation remains open. Preserve the validated contracts, causal replay, quantity-based ledger, deterministic risk and simulated OMS as learning and joint allocation are added. G1 requires accounting and timing correctness, not positive returns. Keep the minimal BTC configuration runnable as the system grows.
+Scoped G0/G1 engineering and F07 main integration evidence are available. The next acceptance work is **M7/G7 longer portfolio comparisons**, **M5 memory resource/context follow-up**, and **GS capacity/recovery**. M5 real recurrence confirmation remains open. Preserve the validated contracts, causal replay, quantity-based ledger, deterministic risk and simulated OMS as learning and joint allocation are added. G1 requires accounting and timing correctness, not positive returns. Keep the minimal BTC configuration runnable as the system grows.
 
 After M0, synthetic work can proceed independently. M2 connects four genuinely distinct experts across two domains; M4 compares learning mechanisms as soon as M2/M3 are ready. M7 develops the joint portfolio early, with G7 required before definitive joint financial claims.
 
@@ -346,7 +347,7 @@ After M0, synthetic work can proceed independently. M2 connects four genuinely d
 - [x] **Repair the research backtest in a separate implementation.** Added signed-quantity accounting, fees/funding, chronological feature construction, matured labels, matched comparisons and reproducible artifacts. The primary flow-addition evidence gate did not pass. [Matched experiment](https://github.com/HowardLiYH/PopAgent/blob/codex/free-pilot-2026-11-29/pilots/free/results/STAGE2_RESULTS.md).
 - [x] **Check other periods and ETH/SOL.** The original encouraging BTC equal-forecast window reproduced, but broader cross-asset replication failed and results were sensitive to costs/delay. This does not establish a transferable strategy. [Robustness report](https://github.com/HowardLiYH/PopAgent/blob/codex/free-pilot-2026-11-29/pilots/free/equal_robustness/results/FINAL_ROBUSTNESS.md).
 - [x] **Audit free liquidation data before spending.** Thirteen sparse position-snapshot dates supported aggregate-map prototypes. Missing precise cutoff/availability evidence and sparse coverage prevented a credible daily predictive backtest. [Liquidation feasibility](https://github.com/HowardLiYH/PopAgent/blob/codex/free-pilot-2026-11-29/pilots/free/results/STAGE3_LIQUIDATION.md).
-- [x] **Build the frozen Binance forward runner.** Implemented source locks, audit journals, prediction-before-fill ordering and simulated-trade exports. Setup validation recorded 28 passing tests across the relevant pilot suites. The feed was initially blocked. Public access is restored, frozen integrity passed and the original hourly automation is configured ACTIVE; automatic execution after resumption is not yet verified and no forward performance is claimed. [Setup evidence](https://github.com/HowardLiYH/PopAgent/blob/codex/free-pilot-2026-11-29/pilots/free/forward/results/SETUP_REPORT.md). That report records the original setup; the latest checkpoint is [the operational evidence](artifacts/v2/operations-20261130-2120/checkpoint.json).
+- [x] **Build the frozen Binance forward runner.** Implemented source locks, audit journals, prediction-before-fill ordering and simulated-trade exports. Setup validation recorded 28 passing tests across the relevant pilot suites. The feed was initially blocked. Public access is restored, frozen integrity passed and the original hourly automation is configured ACTIVE; automatic execution after resumption is not yet verified and no forward performance is claimed. [Setup evidence](https://github.com/HowardLiYH/PopAgent/blob/codex/free-pilot-2026-11-29/pilots/free/forward/results/SETUP_REPORT.md). That report records the original setup; the latest checkpoint is [the operational evidence](artifacts/v2/operations-20261201-0203/checkpoint.json).
 - [x] **Build an independent Hyperliquid feasibility pilot.** Public mainnet/testnet information access succeeded. The initial frozen sample contains 4,987 closed hourly candles and 4,989 funding events per asset, without internal hourly gaps. Continuous public trades/contexts, deduplication, integrity checks and coverage reconciliation are implemented. Sixteen deterministic tests passed. A sampled complete minute matched official trade counts and volumes for all three assets. [Setup evidence](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/SETUP_REPORT.md).
 - [x] **Run an immediate Hyperliquid price/funding diagnostic.** Across 359 matched four-hour decisions per asset in October–November 2026, all tested models had slightly higher mean squared forecast error than predicting zero return. All six adjusted pairwise improvement intervals included zero. [Diagnostic results](https://github.com/HowardLiYH/PopAgent/blob/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid/results/diagnostic_results.json).
 
@@ -354,10 +355,10 @@ The Hyperliquid diagnostic uses a separately declared **3,000-row** training min
 
 ## Operating the current pilots
 
-The newest pilot code is on `codex/hyperliquid-pilot-2026-11-30`, not necessarily on `main`. For a new checkout:
+The integrated code and preserved pilots are available on `main`. For a new checkout:
 
 ```sh
-git clone --branch codex/hyperliquid-pilot-2026-11-30 https://github.com/HowardLiYH/PopAgent.git
+git clone https://github.com/HowardLiYH/PopAgent.git
 cd PopAgent
 python3 -m venv .venv
 . .venv/bin/activate
@@ -395,7 +396,7 @@ The current collector records trades and asset contexts; it is not a complete li
 | [`pilots/free/equal_robustness/`](https://github.com/HowardLiYH/PopAgent/tree/codex/free-pilot-2026-11-29/pilots/free/equal_robustness) | Frozen period/asset robustness and sensitivity tests. |
 | [`pilots/free/forward/`](https://github.com/HowardLiYH/PopAgent/tree/codex/free-pilot-2026-11-29/pilots/free/forward) | Frozen Binance paper runner; original schedule resumed. |
 | [`pilots/hyperliquid/`](https://github.com/HowardLiYH/PopAgent/tree/codex/hyperliquid-pilot-2026-11-30/pilots/hyperliquid) | Independent free collector, data gates, exploratory forecast diagnostic and paper-ledger primitives. |
-| `trading_agents/v2/` | Implemented isolated contracts, experts, learning controls, ledger, risk/OMS and joint offline replay on the V2 development branch; propagation into main remains open. |
+| `trading_agents/v2/` | Implemented isolated contracts, experts, learning controls, ledger, risk/OMS and joint offline replay on main; advanced domains and scale acceptance remain open. |
 | `trading_agents/`, `data_pipeline/`, `configs/`, `tests/` | Legacy application and reusable infrastructure; require component-level audit before V2 reuse. |
 | `dashboard/`, `docs/ARCHITECTURE.md`, `paper/` | Existing UI and historical design/paper material; not evidence that the V2 roadmap is complete. |
 

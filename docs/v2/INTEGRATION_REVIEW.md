@@ -1,4 +1,11 @@
-# Integration preservation and audit readiness — Stage 17
+# Main integration completed — Stage 19
+
+At the user's explicit instruction, PRs **#4–#9 are merged**. Main commit [`6cda2eb`](https://github.com/HowardLiYH/PopAgent/commit/6cda2ebf0c1a4a09cacd0fe34aa310bea2c45891) contains every inspected PR head and has the exact validated Stage 18 source tree. [Merge/preservation evidence](../../artifacts/v2/integration-complete-001/merge.json) rechecks all 115 pilot files and both source locks. Integration CI [46560756414](https://github.com/HowardLiYH/PopAgent/actions/runs/46560756414) passes; V2 now has 123 tests. F07 and scoped M0 are complete; the live pilot worktrees remain unchanged.
+
+Code integration is separate from scientific promotion. The original M4/M5 decisions, existing legacy test failure, running historical experiment, queued memory study and independent-replication requirement remain explicit.
+
+## Historical Stage 17 preparation record
+
 
 [Draft integration PR #9](https://github.com/HowardLiYH/PopAgent/pull/9) prepares a complete V2 tree against main. It preserves both main and development ancestry; no main merge, live worktree switch, collector change or deployment occurred. The current study continues in [PR #8](https://github.com/HowardLiYH/PopAgent/pull/8).
 

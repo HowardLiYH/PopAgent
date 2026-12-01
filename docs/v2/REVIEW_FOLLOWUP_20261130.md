@@ -8,6 +8,8 @@ The three-asset grid is an auditable reference, explicitly unsuitable for naïve
 
 ## Integration snapshot
 
+**Stage 19 update:** The user authorized integration; PRs #4–#9 are now merged into main. [Final receipt](INTEGRATION_REVIEW.md) supersedes the earlier open-boundary status below. F07 is complete; independent scientific replication remains open.
+
 Verified using GitHub PR metadata and fetched Git trees on November 30, 2026:
 
 | Boundary | Verified status | Consequence |
@@ -35,9 +37,9 @@ These 26 review actions are a working priority list, not 26 additional master ta
 
 ### P0: integration and review
 
-- [ ] Review all stacked PR diffs against actual merged bases — F07; merge-tree map above is the first step.
+- [x] Review stacked PR integration against actual bases — F07; main changes, exact ancestry, pilot preservation and fresh tests are recorded in [Stage 19](INTEGRATION_REVIEW.md).
 - [ ] Obtain independent reproduction of accounting and learning evidence — F07/M9; same-agent reruns do not fulfill independent review.
-- [ ] Integrate stable V2 infrastructure and preserve frozen evidence — F07/M8.
+- [x] Integrate stable V2 infrastructure and preserve frozen evidence — F07; [Stage 19](INTEGRATION_REVIEW.md). Full M8 research acceptance remains open.
 - [x] Correct current README namespace and branch-status inconsistencies — DOC/F07; dated historical snapshots retain their original meaning.
 
 ### P1: competence memory
