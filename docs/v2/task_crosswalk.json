@@ -74,10 +74,11 @@
       "evidence": [
         "docs/v2/PROGRESS.md#d05",
         "docs/v2/FULL_SETTLEMENT_READINESS.md",
-        "docs/v2/M8_INTEGRATED_EVALUATION.md"
+        "docs/v2/M8_INTEGRATED_EVALUATION.md",
+        "docs/v2/FREE_READINESS_CHECKPOINT.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [initial data matrix](GATES.md#data-readiness). Initial readiness matrix recorded; usable rows, mature/effective counts, lineage/license and per-source manifests remain incomplete.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Dataset matrix now records rows/windows/blocks/unknowns; exact effective sample sizes, older usable lineage and unavailable-source clocks remain unresolved.",
+      "next_decision": "Current branch per-asset usable lineage and contrast-specific dependence diagnostics audited; earlier pilot lineage remains incomplete and unavailable clocks/rights unresolved. Estimates are not exact independent counts.",
       "owner": "Codex within C0-C7; future operations unassigned",
       "validated": false
     },
@@ -691,16 +692,18 @@
       "task": "P94",
       "canonical_definition": "Prepare research paper: describe task, theory assumptions, mechanism, literature positioning, synthetic and market results, data provenance, ablations, constraints, limitations, artifacts and negative findings. Separate learning contribution from application engineering and any exploratory market mechanisms.",
       "baseline_status": "TODO",
-      "disposition": "partial",
-      "stage": "C6",
+      "disposition": "validated",
+      "stage": "SF3",
       "evidence": [
         "docs/v2/PROGRESS.md#p94",
-        "docs/v2/M8_INTEGRATED_EVALUATION.md"
+        "docs/v2/M8_INTEGRATED_EVALUATION.md",
+        "docs/v2/RESEARCH_MANUSCRIPT_DRAFT.md",
+        "docs/v2/FREE_READINESS_CHECKPOINT.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Local reproducible manuscript scaffold prepared with negative findings/prior art; final claims, independent human reproduction and publication decision remain open.",
+      "next_decision": "Manuscript preparation complete; external reproduction, authorship and submission remain separate decisions; no scientific gate promotion.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false
+      "validated": true
     },
     {
       "task": "P95",
@@ -913,6 +916,6 @@
       "validated": true
     }
   ],
-  "current_validated": 73,
-  "remaining_unchecked": 53
+  "current_validated": 74,
+  "remaining_unchecked": 52
 }

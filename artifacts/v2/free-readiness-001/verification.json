@@ -1,0 +1,23 @@
+{
+  "verified_at_utc": "2026-12-01T19:47:12.057062+00:00",
+  "tested_code_commit": "817d743688ca62ff28611c872b11ba4c908c3705",
+  "v2_tests": 271,
+  "test_seconds": 11.9,
+  "ruff_lint": "pass",
+  "ruff_format_files": 159,
+  "canonical_tasks": 126,
+  "validated": 74,
+  "unchecked": 52,
+  "protected_files": 1641,
+  "changed_protected_files": [],
+  "nondegenerate_diagnostics_unchanged": true,
+  "automation_inventory_files": 0,
+  "automation_inventory_path": "/Users/yuhaoli/.codex/automations/*/automation.toml",
+  "scheduler_changes": 0,
+  "live_test_orders": 0,
+  "new_fits": 0,
+  "new_backtests": 0,
+  "external_usd": 0,
+  "market_requests": 8,
+  "received_market_bytes": 5641
+}

@@ -1,5 +1,7 @@
 # V2.2 acceptance gates and research decisions
 
+**Current SF3 checkpoint:** [Free follow-up completed](FREE_READINESS_CHECKPOINT.md),271 V2 tests,74/126 validated. P94 manuscript preparation complete; D05 remains partial. [Remaining52 conditions](FREE_REMAINING_TASKS.md). All8 market requests closed/$0; schedules/loggers/live trading disabled.
+
 **SF2 free follow-up:** [Settlement clarification](FREE_SETTLEMENT_CLARIFICATION.md),267 tests; refreshed archives unchanged, published rules conflict, exact TradFi gate remains blocked.73/126 unchanged.
 
 **SF1 free follow-up:** [Options metadata audit](FREE_OPTIONS_CLARIFICATION.md),261 tests; dated2026 facts cannot certify2023chains.73/126 unchanged; settlement clarification continues.
@@ -69,6 +71,8 @@ Each gate evaluation must record: **gate ID; protocol version/hash; dataset mani
 | **GS / [scaling](PROGRESS.md#gs)** | Per-tier frozen workload, hard safety/chronology/accounting invariants, latency/coverage/resource/recovery targets and tested backup/restore. | **INCONCLUSIVE — not evaluated.** No C0–C4 certification. Local health observations are not a sustained capacity benchmark. |
 
 ## Data readiness
+
+**Historical table below is the original checkpoint, not current operations.** The [SF3 matrix](FREE_READINESS_CHECKPOINT.md) supersedes options/flow/price availability counts. All schedules are now cancelled and no logger is active; old ACTIVE entries below are historical.
 
 Statuses apply to the named use, not to every possible experiment. `PARTIAL` can support a prototype; it does not certify a predictive study. For every dataset still record source/version, raw and usable rows after masks/warm-up, common period, mature labels, effective sample count, units/gaps, observed vs estimated availability, license, cost, manifest hash and retention/recovery. **Unknown fields below remain unknown.** The initial documentation stage did not reverify providers/licenses. The later B−1 disposition above adds public-source verification without certifying the full dataset.
 

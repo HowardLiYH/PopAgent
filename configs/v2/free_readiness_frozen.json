@@ -1,0 +1,44 @@
+{
+  "version": "sf3-readiness-v1",
+  "purpose": "descriptive readiness only; no efficacy test, fit, tuning, new p-value, promotion or power claim",
+  "inputs": {
+    ".evidence/full-o1-001/predictions.parquet": "4c9ee5ade4cd304ebd2e7e18038690075908b7acd698d62025424e99e8c9d2bd",
+    ".evidence/full-flow-001/predictions.parquet": "612758ba0cce74fc97b5a4af460fb8705c3fe4a74c2f71fc6eddeeb66e233a2e",
+    ".evidence/xv-model-001/daily_examples.parquet": "f170b270ba68600e97a3b1fb00e400667016ae1d4d70a924456e91b0c9ed3d68",
+    ".evidence/xv-model-001/normalized.parquet": "f6d9c5c35a1ab80dd6931fa1a25cea1a2c97d63e6c0bb1d7849493cece05494f",
+    "artifacts/v2/full-c6-001/dataset_readiness.json": "5b285f2f2a3ef7fe5aea0dcd60e861b016dd494373b43c9467a0a1350fd20af2",
+    "artifacts/v2/free-options-001/results.json": "c58c1c69664c9711e218adfd417be6cbfd7b39c323db7d63ffa5ca682395c820",
+    "artifacts/v2/free-settlement-001/results.json": "a97c31176dd470d75758bef19fec316d5abd51b24e527ef0428032a07b57146f",
+    "artifacts/v2/xv-data-001/coverage.json": "1c91b848cad6976969b9d0e3e60717e3ba28d7a3fd7560271d900b9172d2bcd2",
+    "artifacts/v2/full-flow-001/microstructure_sample.json": "62e7b4d5631c465392abe92b8d6580bb92dfa410ceb5572c46aea4011f6a5f30"
+  },
+  "as_of_ms": 1796083200000,
+  "dependence": {
+    "loss": "Q",
+    "baseline": "price",
+    "scopes": [
+      "local",
+      "pooled"
+    ],
+    "variants": {
+      "options": [
+        "information",
+        "own_lag"
+      ],
+      "flow": [
+        "information",
+        "own_lag",
+        "static"
+      ]
+    },
+    "unit": "equal-weight paired loss difference per calendar date, BTC and ETH both required",
+    "lag": 13,
+    "kernel": "Bartlett: 1-k/(lag+1)",
+    "autocovariance": "demeaned, denominator N at every lag",
+    "effective_count": "N*gamma0/long_run_variance; uncapped diagnostic; N is dates, never multiplied by assets",
+    "assumptions": "weak stationarity, finite second moments and adequate truncation; estimates are contrast-specific and not exact independent evidence",
+    "reject": "duplicate/missing asset-model cells, irregular daily dates, nonfinite loss; zero variance gives undefined, never infinite confidence"
+  },
+  "market_requests": 0,
+  "external_usd": 0
+}

@@ -1,0 +1,9 @@
+{
+  "exact_non_runtime_equality": true,
+  "excluded_fields": [
+    "seconds"
+  ],
+  "restored_files_verified": 217,
+  "source_path": ".evidence/free-readiness-001-r2/readiness.json",
+  "reproduction_path": ".evidence/restores/free-readiness-001/.evidence/reproduced-readiness/readiness.json"
+}

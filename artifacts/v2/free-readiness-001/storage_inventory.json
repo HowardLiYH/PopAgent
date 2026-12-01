@@ -1,0 +1,3566 @@
+{
+  "snapshot_utc": "2026-12-01T19:48:27.760772+00:00",
+  "measured_complete_new_evidence_bytes": 51022928,
+  "extra_receipt_and_final_metadata_allowance_bytes": 500000,
+  "cap_bytes": 100000000,
+  "free_disk_bytes": 8882343936,
+  "required_free_disk_bytes": 6000000000,
+  "paths": [
+    {
+      "path": ".evidence/archives/free-options-001.tar.gz",
+      "bytes": 3062927,
+      "sha256": "68a3728cb2c8e68a26de77255d3955c9f397e859c9d97c167a8190ae5693cd24"
+    },
+    {
+      "path": ".evidence/archives/free-readiness-001.tar.gz",
+      "bytes": 7717004,
+      "sha256": "7d4eb188449bcfe59887cd1d3f2066c75c0d972a9e05faccfc494e9f6c5cb616"
+    },
+    {
+      "path": ".evidence/archives/free-settlement-001.tar.gz",
+      "bytes": 2852959,
+      "sha256": "4fe2192a8138114c019dbf4f66933b938001cd442bb4301cd21b6b7590c42f3c"
+    },
+    {
+      "path": ".evidence/free-options-001/result.json",
+      "bytes": 2027,
+      "sha256": "e40a6b30bb6e5b195a032ba6fc71b921e6367f605fb9b391bfed435b63494c89"
+    },
+    {
+      "path": ".evidence/free-options-001/rows.jsonl",
+      "bytes": 7015356,
+      "sha256": "9ef62420a1375c9dd1cf27cdb52242dc09cf65effeb4e62809e4c1e23ca6b2ff"
+    },
+    {
+      "path": ".evidence/free-options-001-r2/result.json",
+      "bytes": 2027,
+      "sha256": "c58c1c69664c9711e218adfd417be6cbfd7b39c323db7d63ffa5ca682395c820"
+    },
+    {
+      "path": ".evidence/free-options-001-r2/rows.jsonl.gz",
+      "bytes": 84876,
+      "sha256": "996b4b84c807f1148eec791f57b51acd2230e0d72505251c220ac95ecd3c6d7e"
+    },
+    {
+      "path": ".evidence/free-options-001-r2.log",
+      "bytes": 2718,
+      "sha256": "ed05700478bd7db838660777919e02bb193e37b4526b94cc47e1adb007093b97"
+    },
+    {
+      "path": ".evidence/free-options-001.log",
+      "bytes": 2718,
+      "sha256": "f459989940554480b2881cc360c739433336bf7d6c0ff58c0c045cf3f54222d6"
+    },
+    {
+      "path": ".evidence/free-options-tests.log",
+      "bytes": 341,
+      "sha256": "80911cc7f24cb222f73a30d3c95f6c29d6bf9bac14acbf7f22213a4f4640c219"
+    },
+    {
+      "path": ".evidence/free-readiness-001/readiness.json",
+      "bytes": 36971,
+      "sha256": "b99780e4518da9ce90ce4512c432dddac09e2fe8ccaf9b17ea025f4a0c8afe2b"
+    },
+    {
+      "path": ".evidence/free-readiness-001-r2/readiness.json",
+      "bytes": 36886,
+      "sha256": "73f53247363c6cb14a047b7b6937279d95d9d054c11b3288548e7815237af772"
+    },
+    {
+      "path": ".evidence/free-settlement-001/result.json",
+      "bytes": 3741,
+      "sha256": "a97c31176dd470d75758bef19fec316d5abd51b24e527ef0428032a07b57146f"
+    },
+    {
+      "path": ".evidence/free-settlement-source-001/BZUSDT-fundingRate-2026-06.zip",
+      "bytes": 1273,
+      "sha256": "7f21d857a1c7c5ca1e0713ec11600e9c65d5cbdb7375daa43ff2f5ce5dcbbb89"
+    },
+    {
+      "path": ".evidence/free-settlement-source-001/BZUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "bytes": 97,
+      "sha256": "be78149acd4e7820ceba665a472b810bd29c66b70c541fd704a9f9a3693b3520"
+    },
+    {
+      "path": ".evidence/free-settlement-source-001/CLUSDT-fundingRate-2026-06.zip",
+      "bytes": 1374,
+      "sha256": "66803d4557057c662bb36327e63ad9e4c0a7728a43f989908fac3a1dc7baf607"
+    },
+    {
+      "path": ".evidence/free-settlement-source-001/CLUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "bytes": 97,
+      "sha256": "1d548dbb68a1cb34bfee277a435643f2841e33ebbb2a15931fe7736c67e771e9"
+    },
+    {
+      "path": ".evidence/free-settlement-source-001/XAGUSDT-fundingRate-2026-06.zip",
+      "bytes": 1319,
+      "sha256": "1484c82dfc3a3de5a2d6ec5319061548aafbba4d929b4b921a20a38c20dedc0f"
+    },
+    {
+      "path": ".evidence/free-settlement-source-001/XAGUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "bytes": 98,
+      "sha256": "a4444119df899c58899e18be13bfb84f8ca4cc5afdd1f09961b493f28e5243f9"
+    },
+    {
+      "path": ".evidence/free-settlement-source-001/XAUUSDT-fundingRate-2026-06.zip",
+      "bytes": 1285,
+      "sha256": "29467081b6ab8c784fd8da6dd775958af61b27a093c877c1f8ccb765061b5b14"
+    },
+    {
+      "path": ".evidence/free-settlement-source-001/XAUUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "bytes": 98,
+      "sha256": "33e384636b0e195e5465fb28ce79e2a9b26e6b120de5b93069eb1d5669b0f60f"
+    },
+    {
+      "path": ".evidence/free-settlement-source-001/requests.json",
+      "bytes": 4521,
+      "sha256": "3b213923b596a5978eb9192f544c284f929c0ef0e3798ab448a81efdfa8bf97d"
+    },
+    {
+      "path": ".evidence/free-source-docs/receipts.json",
+      "bytes": 423,
+      "sha256": "59496bf4b0d7e111f8ac186b2012bb12b17f2c462648d5a960d80db238e0fc02"
+    },
+    {
+      "path": ".evidence/free-source-docs-ca/clearing-current.pdf",
+      "bytes": 666270,
+      "sha256": "a86691f40d8155992c622715ce727d608d7f972ebb93ce90fa0106830e8a0a36"
+    },
+    {
+      "path": ".evidence/free-source-docs-ca/clearing-current.txt",
+      "bytes": 129322,
+      "sha256": "8479a0ebde0a89bf8468f8963849c32b839f33334a0c85541e8c5bf4a335bcf1"
+    },
+    {
+      "path": ".evidence/free-source-docs-ca/clearing-page27.png",
+      "bytes": 221325,
+      "sha256": "b80330ca1b2f2fafcddd3ec3e290c7aafb6087e00b03421ef87532747475cd84"
+    },
+    {
+      "path": ".evidence/free-source-docs-ca/clearing-prior-linked.pdf",
+      "bytes": 740671,
+      "sha256": "10a764d88875977486e0dc0c203d1f9e4c1917290b0e7254cf9ad8c4497dba9a"
+    },
+    {
+      "path": ".evidence/free-source-docs-ca/clearing-prior-linked.txt",
+      "bytes": 127760,
+      "sha256": "e284838693dfa901ed23021fac01847827e94c2ba998c5f505f47200b856d5f7"
+    },
+    {
+      "path": ".evidence/free-source-docs-ca/options-page2.png",
+      "bytes": 200157,
+      "sha256": "73205bac5b0249566549095aa62cde079862c902af61ccfa68363f9a4aa7fad6"
+    },
+    {
+      "path": ".evidence/free-source-docs-ca/options-spec-20260105.pdf",
+      "bytes": 186353,
+      "sha256": "443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be"
+    },
+    {
+      "path": ".evidence/free-source-docs-ca/receipts.json",
+      "bytes": 1221,
+      "sha256": "4ee6ab572e40cbabafe5e9b877bea6365258c72cbddee3e5d532cae4ba6ec91e"
+    },
+    {
+      "path": ".evidence/free-source-docs-ca/vision-terms.md",
+      "bytes": 9808,
+      "sha256": "e0e663011b5aca448b0076fd09724491352a5dec6bcd50d8059c9cc1bf0cdedd"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-options-001/result.json",
+      "bytes": 2027,
+      "sha256": "e40a6b30bb6e5b195a032ba6fc71b921e6367f605fb9b391bfed435b63494c89"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-options-001/rows.jsonl",
+      "bytes": 7015356,
+      "sha256": "9ef62420a1375c9dd1cf27cdb52242dc09cf65effeb4e62809e4c1e23ca6b2ff"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-options-001-r2/result.json",
+      "bytes": 2027,
+      "sha256": "c58c1c69664c9711e218adfd417be6cbfd7b39c323db7d63ffa5ca682395c820"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-options-001-r2/rows.jsonl.gz",
+      "bytes": 84876,
+      "sha256": "996b4b84c807f1148eec791f57b51acd2230e0d72505251c220ac95ecd3c6d7e"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-options-001-r2.log",
+      "bytes": 2718,
+      "sha256": "ed05700478bd7db838660777919e02bb193e37b4526b94cc47e1adb007093b97"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-options-001.log",
+      "bytes": 2718,
+      "sha256": "f459989940554480b2881cc360c739433336bf7d6c0ff58c0c045cf3f54222d6"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-options-tests.log",
+      "bytes": 341,
+      "sha256": "80911cc7f24cb222f73a30d3c95f6c29d6bf9bac14acbf7f22213a4f4640c219"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-source-docs/receipts.json",
+      "bytes": 423,
+      "sha256": "59496bf4b0d7e111f8ac186b2012bb12b17f2c462648d5a960d80db238e0fc02"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-source-docs-ca/clearing-current.pdf",
+      "bytes": 666270,
+      "sha256": "a86691f40d8155992c622715ce727d608d7f972ebb93ce90fa0106830e8a0a36"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-source-docs-ca/clearing-current.txt",
+      "bytes": 129322,
+      "sha256": "8479a0ebde0a89bf8468f8963849c32b839f33334a0c85541e8c5bf4a335bcf1"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-source-docs-ca/clearing-page27.png",
+      "bytes": 221325,
+      "sha256": "b80330ca1b2f2fafcddd3ec3e290c7aafb6087e00b03421ef87532747475cd84"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-source-docs-ca/clearing-prior-linked.pdf",
+      "bytes": 740671,
+      "sha256": "10a764d88875977486e0dc0c203d1f9e4c1917290b0e7254cf9ad8c4497dba9a"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-source-docs-ca/clearing-prior-linked.txt",
+      "bytes": 127760,
+      "sha256": "e284838693dfa901ed23021fac01847827e94c2ba998c5f505f47200b856d5f7"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-source-docs-ca/options-page2.png",
+      "bytes": 200157,
+      "sha256": "73205bac5b0249566549095aa62cde079862c902af61ccfa68363f9a4aa7fad6"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-source-docs-ca/options-spec-20260105.pdf",
+      "bytes": 186353,
+      "sha256": "443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/free-source-docs-ca/receipts.json",
+      "bytes": 1221,
+      "sha256": "4ee6ab572e40cbabafe5e9b877bea6365258c72cbddee3e5d532cae4ba6ec91e"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/.evidence/full-o1-001/chains.parquet",
+      "bytes": 1025126,
+      "sha256": "6f746b2350b93ba0dbdba58d4f6a53bdd9215217755949eb7fa1cbbb320fa73c"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/artifacts/v2/free-options-001/documentation_receipts.json",
+      "bytes": 1221,
+      "sha256": "4ee6ab572e40cbabafe5e9b877bea6365258c72cbddee3e5d532cae4ba6ec91e"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/artifacts/v2/free-options-001/results.json",
+      "bytes": 2027,
+      "sha256": "c58c1c69664c9711e218adfd417be6cbfd7b39c323db7d63ffa5ca682395c820"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/artifacts/v2/free-options-001/verification.json",
+      "bytes": 242,
+      "sha256": "25cb7768b0c52f04c657fe6fa89606a447f8dd9520a5baab39e0b33610b81de9"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/artifact_policy.json",
+      "bytes": 458,
+      "sha256": "d89e34cbf8115f0e04460cec3227f5b93bc1d27b4b5d4d4775238440ac996894"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/experiments/confirmation_reservation.json",
+      "bytes": 684,
+      "sha256": "d1ecdb211e8c5f8a131c6637910879a222785820d0e9c61ff053b5d6e9ec9776"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/experiments/mpp_control.json",
+      "bytes": 2158,
+      "sha256": "52e9a8a1b65ead986dded877385fd7e4359ee478c62b0b31e4b058f606428220"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/experiments/run_registry.json",
+      "bytes": 6404,
+      "sha256": "24313bdb40469a8eaf55d6e24b49b54211bce3d3a065f41459acd130f7048bc8"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/free_document_manifest.json",
+      "bytes": 925,
+      "sha256": "ad2a7e70e7178abb0730555529cd0b4733e0a122337d24a8ec1a132d76226699"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/free_document_manifest_ca.json",
+      "bytes": 1217,
+      "sha256": "3d4dcc9897b730e8773adebef585be40b2b0db6c97367ff33a77817162034ae3"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/free_followup_envelope.json",
+      "bytes": 954,
+      "sha256": "ead81489aa5ae4a05e2b5d50a1179ee163d9287540349bdeac1376dbf88f7759"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/free_options_facts.json",
+      "bytes": 3037,
+      "sha256": "5d058b83bbd626d53ffbff86f1900f1564dd02a7578e244bc94da2fefa2f190d"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/full_envelope.json",
+      "bytes": 1197,
+      "sha256": "5f070f0eb19bd23608a67759918999ffef2dd4497ad247c5d2b196517e4681d1"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/full_flow_frozen.json",
+      "bytes": 2090,
+      "sha256": "29c16648c4f4963cd8b9e237fe5b467e38615856d2d2b8d02c7eb2d033575d7c"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/full_micro_catalog_001.json",
+      "bytes": 1388,
+      "sha256": "acbab244522af5de3ea255e5ca13d2ef062630e4e37dcc1221ccff6ca4a13a55"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/full_micro_sample_001.json",
+      "bytes": 2678,
+      "sha256": "bad548553619cfc5732b15e752501965742c5f0972ff231d46b1a5baaeae4767"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/full_o1_frozen.json",
+      "bytes": 2928,
+      "sha256": "7faaf28c6f17cc4bed1ae38dd8e0e57078030fe3153647baedfd444500f6f067"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/full_options_catalog_001.json",
+      "bytes": 954,
+      "sha256": "bc54854161f4a2370910ae5a5fb54b2592c933690636d4a47271ebccd36460e1"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/full_options_catalog_002.json",
+      "bytes": 968,
+      "sha256": "a931a7af0f5ec93795518b7ee46c8e5d3012bebfa82528ef3641e28dd6ff0bc1"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/full_options_catalog_003.json",
+      "bytes": 1544,
+      "sha256": "e85b7c356d5cf6068fd0f357242cc7695e5db1c635cda6a4cef7328c68b7e558"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/full_options_catalog_004.json",
+      "bytes": 1020,
+      "sha256": "f1cdf354a1dc86b1bbc7d22cdcccba5dfe94767fc7834ffbd733eb8cdb4f55bc"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/full_options_history_001.json",
+      "bytes": 49171,
+      "sha256": "b8e664cd233935c670973d0d5f41023b6f11e9c4c7f3985ac6082c6b46c4bbdd"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/full_options_sample_001.json",
+      "bytes": 2368,
+      "sha256": "38a287752dfc3d01323d887698d9af6c982d86e0d70c42a392130efad8af0101"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/full_release_frozen.json",
+      "bytes": 2888,
+      "sha256": "1fff2363b881f6cbfbdb736ad989b91ea485871fde9939351a63fd4a1364bb76"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/full_release_registry.json",
+      "bytes": 4402,
+      "sha256": "2a21a2e0a1833a4b3f6c1ec0afe9136519cc4498a503b1c209ba3d7576c461d9"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/full_remaining_storage.json",
+      "bytes": 416,
+      "sha256": "76dee293521af9d4e858d7937a3eec41887b6df5647557959513419a72b5dec1"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/requirements.txt",
+      "bytes": 87,
+      "sha256": "d223993fe629c684bfbafdc2702692194082ada58750f104e21c40d99ef34373"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/scaling/full_c01.json",
+      "bytes": 1713,
+      "sha256": "2c4e0e95927ae5815005c638e208b3200ee3b0e1794b2d9879baf39994be7c1f"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/xpr_frozen.json",
+      "bytes": 6292,
+      "sha256": "7d4d9d7ff5c07e34a263f7ad39815d89293758047025b385ed8c171636b33f4f"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/xpr_replay_sources.json",
+      "bytes": 2040,
+      "sha256": "2be30f082f341be6bdfdb29f4721bd22f0dc3a3f6ed03a7758dec75ab69094de"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/configs/v2/xv_frozen.json",
+      "bytes": 1312,
+      "sha256": "0191e865aecec14b2ea3aa098f002e3acfb4d09b2e938902376c7a72f7d83bf9"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/docs/v2/FREE_FOLLOWUP_EXECUTION.md",
+      "bytes": 2267,
+      "sha256": "91f61577a8c8ff07c19485fecc57f333d54147f94da28f639f350c72b68afb8a"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/docs/v2/FREE_OPTIONS_CLARIFICATION.md",
+      "bytes": 5173,
+      "sha256": "fe9d8f6d6cd9ad84180196fb9016308d3d3d84b992ec9d36592036cbfd3eb44f"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/pyproject.toml",
+      "bytes": 963,
+      "sha256": "f1aec633effbe43d54dd907d8bbe63eb0075a223ea50ad044e6dee8169075123"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_cached.py",
+      "bytes": 2545,
+      "sha256": "e804f97d0276cea4f23452809616fc7adc6f7bf2fd1b41ff08a2e50d460be095"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_competence.py",
+      "bytes": 5225,
+      "sha256": "3edefc3f3844bd187ad0249307c9dcdf2907fe3d49a7897a7038edbf890d957e"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_evidence_policy.py",
+      "bytes": 4736,
+      "sha256": "2f21d22ae66cc264c02a4af49a9ecb9b6051fc6dedd0fae1db397b740a92c384"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_expert_diagnostic.py",
+      "bytes": 2324,
+      "sha256": "2e293b3012f8913c3bc1403ac8b42f1880a5645088742345e63f10fdc002ea5f"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_experts.py",
+      "bytes": 1647,
+      "sha256": "070961b599c5a32318193749399075cb6df54258a6c08582980f9154c61dce2c"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_fast_memory.py",
+      "bytes": 5903,
+      "sha256": "e641ad4362182c44ae2dae839f18f3d47d05d7cbc95adfbe30d456deab320ca1"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_foundation.py",
+      "bytes": 9099,
+      "sha256": "47fe466c228556ae2fd32f4b0788c2e94c8ab0a0adc9cbe1a69b922fc935f927"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_full_acquisition.py",
+      "bytes": 1392,
+      "sha256": "939db00d9b1830d9b8f1c720ec92de2ecde7741f99fa8c04603ce0a0cb3433ea"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_full_distributions.py",
+      "bytes": 1514,
+      "sha256": "846858389a6a79d9c1381e06a2a14cb664de233fe0d272d41ed5d4ea61cf39e7"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_full_microstructure.py",
+      "bytes": 1201,
+      "sha256": "dd5038d1dcd88e9bff502dbe724441d665ffd1d8ed295af6ae83b1258be822b7"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_full_pipeline.py",
+      "bytes": 12044,
+      "sha256": "bb4a83d3ae23b0b423e7901d5f1369f561271eb41f5c753bced091385f459e83"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_full_process_recovery.py",
+      "bytes": 473,
+      "sha256": "f5e825c03236cc96743c92eb6e75f573ec41850f9de34721850df7113ccf10a7"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_full_prospective.py",
+      "bytes": 5054,
+      "sha256": "e217e126462aff9aa47e04dbeb26f62f6598b142fa217d6711e02d6628b00327"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_full_readiness.py",
+      "bytes": 1735,
+      "sha256": "6a55aab4c3dd94dc4c9ab146300a947117b9fd86d0c6238c8b1ae33a7864cfd2"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_hierarchy.py",
+      "bytes": 3517,
+      "sha256": "34b84bb0f37eb82a5d0575f4e87235e07820eee55e9a8d59446cb90ca5e918a3"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_information_study.py",
+      "bytes": 2351,
+      "sha256": "440c6e43b46691a9efa4a34771a0f97a5959042c775f0e2499af1836bb022ed7"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_integration.py",
+      "bytes": 3033,
+      "sha256": "9eb242aee7c846e4ea4cd6de12094f2785a1339c18e91b0e0677e8f6ae97d4a0"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_joint.py",
+      "bytes": 15677,
+      "sha256": "b750de4378dd6067db5853191776d870d039c2ad877ad77082fc036cb69dd907"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_learning.py",
+      "bytes": 3791,
+      "sha256": "5e592ea8523ae8a20bf52da26d23822dac5cab8435997a65e3189f690002350d"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_ledger_execution.py",
+      "bytes": 8627,
+      "sha256": "0b5f5f8adbfda45bd407a0c19aa458616f7748a3cc4aa1c074a4e71857d810ea"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_memory_resource_audit.py",
+      "bytes": 3344,
+      "sha256": "4b23bf0fe8be2ba3073f85758e24fb184969dac86d3868a86d699831c982121c"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_metrics.py",
+      "bytes": 1299,
+      "sha256": "08967beb454783c1ca552247a31359382973a19e6c02337d7f04fb130472f767"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_mpp.py",
+      "bytes": 6271,
+      "sha256": "dc5bc356049108492cc9b433f6e67a8a43ce78c4b6911e3f17ff95ad06929c63"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_mpp_runner.py",
+      "bytes": 2542,
+      "sha256": "3e130a64c98b61f5f9599308534556da988e62ae2573aad43da3e2af042b7160"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_options_intelligence.py",
+      "bytes": 7284,
+      "sha256": "80929bba323eefc5de8397b4bc60b90380c3809ceda4819bd0ebb18f7fdfbd34"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_public_data.py",
+      "bytes": 2713,
+      "sha256": "724c36d3663f341f8238ac8c1ffbebac64e87077b086aa8d358ef9235536762e"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_replay.py",
+      "bytes": 1723,
+      "sha256": "a0230201014a16dc6f58d242e2b6b989d2db8ff17677b4b4daf51b68151b21c6"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_retention.py",
+      "bytes": 7505,
+      "sha256": "329902b19c91fb13faaa404155a49e98ccbb2b0a21eb980bf987c2715d7730b7"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_source_metadata.py",
+      "bytes": 2775,
+      "sha256": "ef6ddf7a8db453661244ad1efa5ca4a548d1f1397c155886d06a9f910b10509e"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_utility_audit.py",
+      "bytes": 2510,
+      "sha256": "074438591549473534eda8144fd89881fa8696230a133d581c52a36b3be68db3"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_xpr_account.py",
+      "bytes": 6106,
+      "sha256": "e1ce08382255b1cc22a64a0462865da02014c4a7a4a4b7bb3c32ad6f8fdbeaf4"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_xpr_data.py",
+      "bytes": 2055,
+      "sha256": "f98ff85a88f3f25538a90d4c2d67869876dc58af29a47e82fdcf1e0a93d08487"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_xpr_forward.py",
+      "bytes": 3534,
+      "sha256": "27a935887eb42d3881f991cdc53a1e321c9209c212823bf12a1804aa797856ff"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_xpr_historical.py",
+      "bytes": 1126,
+      "sha256": "944251a960686ac853776662a0d76fcaf1fa345369ab36e1ad0f47e93144af8f"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_xpr_planning.py",
+      "bytes": 1222,
+      "sha256": "54351a06a9835d5788f4c583f2f7265018e249e0b2017b0fcc566ae513630e83"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_xpr_restore_inputs.py",
+      "bytes": 716,
+      "sha256": "45487b6dd073216e914f456724904b5b7f221af798c706e49ee62a720d906abf"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_xpr_risk.py",
+      "bytes": 5332,
+      "sha256": "d34a41bf5bb0f52015c345bcb4885f69aa65a5802d5439fb70a6c484cedcbe0f"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_xpr_weekend.py",
+      "bytes": 2102,
+      "sha256": "3028af02090ae7e7831305e314ac09709bee415eecfddd20ead31fe5f32dfe33"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tests/v2/test_xv.py",
+      "bytes": 8616,
+      "sha256": "9778d16d241d90f3b673f468007555dab708de1ed36ee0ed699c7f97f3118790"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/analyze_xv.py",
+      "bytes": 9768,
+      "sha256": "ebf8771ddb207eb5f02c9ba7508467948f95e09d1d9a888059022aa88bb67822"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/artifact_policy.py",
+      "bytes": 3759,
+      "sha256": "a846cbfd54558b54495cae210812fc5285c1ad6de5162e8184b768b46cdec6ec"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/audit_continual.py",
+      "bytes": 10054,
+      "sha256": "aff4d9b3f8bae298a458e01ba9637f6d8e4aedba7aa678d5e87d02afec52bd6d"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/audit_free_options.py",
+      "bytes": 4668,
+      "sha256": "ced36cc94b040779675957e0b03d38d67a363fb3f0bdd6ad5855f0938fdef731"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/audit_full_micro_sample.py",
+      "bytes": 3541,
+      "sha256": "527c7c50ae5298b04f24fb627f495b694ca499b16851cbd7e781d157be77a068"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/audit_full_settlement.py",
+      "bytes": 2515,
+      "sha256": "0230e6d40938f3564de02476f97a642381ccdef0d5ba762ff61efac210c6db2a"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/audit_long_utility.py",
+      "bytes": 17372,
+      "sha256": "58e5912f429bc8dda42110ef96b8efcb93189524098936fbe497dcfed8638df7"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/audit_memory_resource.py",
+      "bytes": 11418,
+      "sha256": "7c27d05452bb3dd6528d2b10b10f7cd2d81ce6fcd24f1dd9717bebe94b0e999d"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/audit_mpp.py",
+      "bytes": 5712,
+      "sha256": "a781275358dca5b27ea8bc40e970a6437e3ec4495cfaa866e527aed990bfe65d"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/audit_result_logs.py",
+      "bytes": 7145,
+      "sha256": "2fc6edadc55daf85945123a0c37196d19fd3fdb743974fdc176d3a6f3b51851d"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/audit_xpr_funding.py",
+      "bytes": 2926,
+      "sha256": "625e9149c79c359ec10c0100fec0cc6284eda28ec95e9dbd7468b9a7c225d0f6"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/benchmark_full_pipeline.py",
+      "bytes": 3834,
+      "sha256": "8d23b1996a5d08123bbffda1b3da6774462bb7091af33ed11e72bee6e85349c8"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/check.py",
+      "bytes": 533,
+      "sha256": "dcf03a39020fca7d00f470a95c92410e29086c28f556515e2a110b69d8f9f14e"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/diagnose_experts.py",
+      "bytes": 13056,
+      "sha256": "e70e0a1e4933c5e2283d66613dee2be911f908c9b5b88e67c07396cb015f2ad7"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/download_funding.py",
+      "bytes": 6816,
+      "sha256": "1d944470beebb13d8578229102ae62f212d9fd729d91637ef633f41dc7cf6bf5"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/drill_full_process_recovery.py",
+      "bytes": 2779,
+      "sha256": "139c2846b0e27bcc56e7af5e27cb4b9adee798b416567a0f6b694992bd59731b"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/evidence_archive.py",
+      "bytes": 6681,
+      "sha256": "b5d4def016fed81d6d2b3d4330dcf21912342b579044841e18dccfd2b7e0b541"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/extract_fixture.py",
+      "bytes": 8128,
+      "sha256": "5701a894c0fdca4abdea31540f2bb1e6448313f0159cae0a4476f702e8ec55a9"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/fetch_full_batch.py",
+      "bytes": 8126,
+      "sha256": "f49065f0be11925a5daf139b0f6bc11ae2d84210da57d25b2c3af0ad60f1c64e"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/fetch_xpr_funding.py",
+      "bytes": 4904,
+      "sha256": "c1bd5a1d22635317a110c80244fa8163395da62cb462c2b8b174bc1278b0190a"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/full_pipeline.py",
+      "bytes": 1596,
+      "sha256": "a67e67025fa20a8a81c1ba4a771931b75b73a8960e2938ef42bd1b1b1d887232"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/plan_xpr_confirmation.py",
+      "bytes": 7525,
+      "sha256": "7c7b50822e03a0b24636cbc11645a495fdfc00fffe13d353f56cf0fbfc319609"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/profile_memory.py",
+      "bytes": 4237,
+      "sha256": "f49c29d49fca2219ba0c190b0f3d5a0e42e503b75d8924d0b09fae48dadaa818"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/report_long_utility.py",
+      "bytes": 13808,
+      "sha256": "f2ef1c2126051bb30a2fb169bd3e9f29e5c43b397e9ec1be26966e328c3be3d6"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/report_memory_resource.py",
+      "bytes": 11212,
+      "sha256": "543d8c066e408138188e912f0662e7e40c15e198dd20309bdfe1943f8236e10a"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/report_mpp.py",
+      "bytes": 1446,
+      "sha256": "d1c80f013121779af488a20391653e19d0a999c4da5b83701e42e90c45757098"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/restore_xpr_inputs.py",
+      "bytes": 3896,
+      "sha256": "5cfbf566d6b69bd8c42aa4ebbcc3fe132e7cdd4668bca3ec5e2acaa3c7139ff9"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/restore_xpr_replay.py",
+      "bytes": 1744,
+      "sha256": "24f266c6e732660deb7aa61d2d438da62edc07f8b69ecd6f3ad1f8a0bf9dcac2"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/restore_xv_fits.py",
+      "bytes": 1754,
+      "sha256": "48c6db8bc4dc1a05eaf0756aa20df5247c2baaeb07a92a55f32ca4b1668ade4b"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_cached.py",
+      "bytes": 12503,
+      "sha256": "3a850173c52f4dd0615708c47a4367a76f2d6338f37ac567af820e89d781b33f"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_continual.py",
+      "bytes": 11163,
+      "sha256": "864fcbd42258396433f899d6b0ebd4b206233eec55b5ca8fabbd9dcfea1aa916"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_full_flow.py",
+      "bytes": 4886,
+      "sha256": "c2f8b5b8c4ffaf0dc93559fa6aee5da658efba42e99cf7986b5a445f31f5b360"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_full_options.py",
+      "bytes": 7144,
+      "sha256": "6c457adb322f10d2fa8c8cbcb41891e5f989eb33f3d2a992bd550235668e8ed3"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_full_readiness.py",
+      "bytes": 4956,
+      "sha256": "2ca48dc2d16980a806aadf3437ce1b8a0d0ef5ff599370965f5b787caef2bb23"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_full_release.py",
+      "bytes": 4233,
+      "sha256": "58a9043303baa7838a5f464fc367f8478ce0906ad19ce8e34de88947d59e73f5"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_hierarchy.py",
+      "bytes": 14270,
+      "sha256": "f8dd1c02ed0732d35546a745a314e3cd0cdd6365400e1d57f7a30c230d975796"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_joint.py",
+      "bytes": 26660,
+      "sha256": "b771e8b2f73121f658f4a5ea25702b729b00f88283677e911e62d9b311ff0c02"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_long_utility.py",
+      "bytes": 16378,
+      "sha256": "cf7c7a22198f10b6237eca9bac342fda3bed747a4d72654df59d089c693a7407"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_memory_resource.py",
+      "bytes": 13508,
+      "sha256": "9277a40b45898de51553219271cb52db84ddbd4a09af40cf85d2ea43f81da352"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_mpp.py",
+      "bytes": 23337,
+      "sha256": "e62719b90cbe3090bb9c74a88ebd48485b3fa066da6be90293460efaead4c083"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_replay.py",
+      "bytes": 3785,
+      "sha256": "eac4fee4e01b2f42f4f1a15f6a0e8ef2c48513bfdd8a7062987b04015eac3101"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_sweep.py",
+      "bytes": 2628,
+      "sha256": "d6ea4f11f792723b764318225d8287b924079fd882c525e44f7ce826ea357e8f"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_synthetic.py",
+      "bytes": 3870,
+      "sha256": "a1ca401075d1df2348b11220a02aa80045a1d6e1b3707a976ca847b1faf970ca"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_vertical.py",
+      "bytes": 10882,
+      "sha256": "21f9d36fce10ee9a1eb8f0ccada3fa7a52d1bbb747eb9b37c4a38d5c0bc0ba36"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_xpr_fixtures.py",
+      "bytes": 2382,
+      "sha256": "7a71c07ff38d6135a73c0532b86bf7d039f56e05dae3440a712881fa7f4052bc"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_xpr_replay.py",
+      "bytes": 5707,
+      "sha256": "948350c5106ec9aa4d3fc6a3cd0f42d29cd7044de9662c3f866be85f6b99cd74"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_xpr_risk.py",
+      "bytes": 7641,
+      "sha256": "da7de62e3b22ea77f1a327a535ae32c3d0bb28d7c0aea017a87ac9c4f7bea999"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_xpr_weekend.py",
+      "bytes": 8742,
+      "sha256": "3894cf7339f8636d8d9a2b30d8146c0c4b1b865c46fae4984644f0550657a969"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/run_xv.py",
+      "bytes": 7236,
+      "sha256": "7f68fe67811f16e5b8f2531cc9cc58f762770865d426ee47eb8a81653e310a64"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/sample_funding.py",
+      "bytes": 1322,
+      "sha256": "ca20de9c51a7ff9ac33bb9257c7d7f9eb9436871d4527485db62cd6697bb9394"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/tools/v2/xpr_forward_log.py",
+      "bytes": 3385,
+      "sha256": "515014dddd23e2978859d1f0e404c0876a33b25c686b396cc8b69615b6b3fe3f"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/__init__.py",
+      "bytes": 102,
+      "sha256": "ba5586878ca5b0c406b97e3ddcb3e61999723eb65b6eb28d5c947c3232952efc"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/__main__.py",
+      "bytes": 884,
+      "sha256": "2d72272f23b553d715f8e02b66b5f33b9c7202d92360c8bf20f0f82b3254ca35"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cached.py",
+      "bytes": 4200,
+      "sha256": "a677afb282021dad8bc93db978f9677f4e66d3699ecf793630b6e5832b6a56ac"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/competence.py",
+      "bytes": 12405,
+      "sha256": "933251201750c67c28079d75c3239cb339a385f38d619785ba8ca5651ef26eff"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/config.py",
+      "bytes": 4716,
+      "sha256": "256e960a97f7e50d8a335c13dc01b497960a120bb927ec72c785ee48f7ea3f3c"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/continual_study.py",
+      "bytes": 7663,
+      "sha256": "6d29e27ce1b87ae776874cecf258bbf8375dd30fed47be5d0b3a9874ed082ecb"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/contracts.py",
+      "bytes": 9242,
+      "sha256": "c4f54743098d4c7c7db81c64d7f5b0432d1991da48e5485216d8ab00537c06f5"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cross_asset/__init__.py",
+      "bytes": 83,
+      "sha256": "d1aa01d0a94dd001fe0a476a957bcac1375e65c52c186fd5a11e6218b4ab10ca"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cross_asset/models.py",
+      "bytes": 4373,
+      "sha256": "cab52d5a3baaf0c071ad2a302880ea7f23e369c74b1fa7e405d15c3462c43613"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cross_asset/panel.py",
+      "bytes": 7709,
+      "sha256": "10b19834e8d83dd9edc187bd96f35cdfe2c35124c541ce2d96bff659d85774ee"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cross_asset/runner.py",
+      "bytes": 5725,
+      "sha256": "35ed7ef2a8997033487a3759b895101226bfae3cbac79dc59451b55714704768"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cross_asset/statistics.py",
+      "bytes": 5197,
+      "sha256": "53e40054eec474f6e581b424be50be044655f7a5b1223d6a2624de8564453a2f"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cross_asset/xpr/__init__.py",
+      "bytes": 84,
+      "sha256": "d1e765c13e59e7ff0bc06b62cc8807ecba7ce757592642ea7435459b437d599e"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cross_asset/xpr/account.py",
+      "bytes": 10401,
+      "sha256": "db1c34a63768a3f34e01979064df7bb68309484b3d660e7e543059d55c8c3876"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cross_asset/xpr/allocation.py",
+      "bytes": 13645,
+      "sha256": "6535b7746be4acd233dd281d8a940759275cb162b0feba82f5528b846c411ad9"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cross_asset/xpr/data.py",
+      "bytes": 11804,
+      "sha256": "7e6d74a6b16491bceee7e811806664cb8a60f4eb1d2c1e8d4c0c0dc35bff180f"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cross_asset/xpr/fixtures.py",
+      "bytes": 6348,
+      "sha256": "7b390f96fd3ff4a6bcae71ca2e9fa101eb1bcc3ed1312033098a84b62c354220"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cross_asset/xpr/forward.py",
+      "bytes": 10750,
+      "sha256": "951d23254b6ce64591087d4f947976f9f5efd80f072039f92c41d5ef176e2224"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cross_asset/xpr/historical.py",
+      "bytes": 20424,
+      "sha256": "2535dec92e32e3a17feafb390b25803ca91746fb7255d0be72c1a0c36dcac761"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cross_asset/xpr/risk.py",
+      "bytes": 9377,
+      "sha256": "b2295e933d55dab1438ed2375c0c4b1c4568d2a701364079d9df7a99bed6e15e"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cross_asset/xpr/scoring.py",
+      "bytes": 3976,
+      "sha256": "f5fbb8f94482a344b6d2de2940cda67519efaac521aad99cabc8331a2c802ffc"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/cross_asset/xpr/weekend.py",
+      "bytes": 5451,
+      "sha256": "e1510753f7fa90b3bb18e1f0753215d5c0f7c4ad6e45627328fe52da471c1846"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/data.py",
+      "bytes": 1209,
+      "sha256": "c5134fdf13cf8eff36199cdde1e6e443f31df027285ce3eef1463700d497e112"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/execution.py",
+      "bytes": 15206,
+      "sha256": "4f4e26d2b2de48b7009766c68db0fca9813c46bfbb7813725ac8cd5d6fb0536c"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/experts.py",
+      "bytes": 4816,
+      "sha256": "4f4cc5623dc7a198442b9aff0988a26aa78181ae9feb7cc1ddc44dd2c09a99dc"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/fast_memory.py",
+      "bytes": 6200,
+      "sha256": "9d7b50f329adc37350bf11afd886a345bf6726348fa7a769e4d34e521befd00f"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/full_pipeline/__init__.py",
+      "bytes": 77,
+      "sha256": "e3a2fdf202c180e1daa03150a91c8c24a8e62999b7bf2f69475e03d357415f55"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/full_pipeline/adapters.py",
+      "bytes": 2633,
+      "sha256": "ebc90a3368b80eed734d45f59fea2026b64abb1daf63000a721b47d7badc52a7"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/full_pipeline/benchmark.py",
+      "bytes": 8942,
+      "sha256": "0080e55b10866a90c8237f39c5d5a26f337b4a6c851c6f277768ea8f972078d9"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/full_pipeline/capabilities.py",
+      "bytes": 6408,
+      "sha256": "8c7f66eea1f05409d9fed6b5920e0611e300e310c39bff5e7ac6e222e0d2b78e"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/full_pipeline/distributions.py",
+      "bytes": 2983,
+      "sha256": "5ef53ded781c2f4491906b0d97c899e3fed6d1e89e0f9660b15f8b2392fab523"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/full_pipeline/durable.py",
+      "bytes": 4656,
+      "sha256": "1286ac29ef929ac2a1187f0aebfb1ddd1008a0667a1427a51fdf9d479a4afac7"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/full_pipeline/fixtures.py",
+      "bytes": 7371,
+      "sha256": "dd5c171d8e71d122bb0c43d3cdb000a61f45ed99fd0307cf695ffa3601cffe12"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/full_pipeline/microstructure.py",
+      "bytes": 2917,
+      "sha256": "47ed8084a89f70b66708aa661fd113d8c647ee9cdfca99c74d0fff6a96dca4de"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/full_pipeline/prospective.py",
+      "bytes": 7359,
+      "sha256": "623b2df12214603acfa9a6d2d090b51bf3da4dd6dd64249e43c93fc48a8da757"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/full_pipeline/readiness.py",
+      "bytes": 3398,
+      "sha256": "745c6c880f5ceebc0f39b32292db63ae57f93ba66f5a746744b0e187790fef25"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/full_pipeline/report.py",
+      "bytes": 3951,
+      "sha256": "e134af99a43bf61533964fa9e426d9d54656ec8e722ce02115b12edaf9f95240"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/full_pipeline/runtime.py",
+      "bytes": 12446,
+      "sha256": "c2d33d6c7380ba99654b3c210d28377105fae1048b7a5f827bfe47fddea34db8"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/guards.py",
+      "bytes": 2087,
+      "sha256": "3ed180a62fc098f66ea2ccd006dbebf69927f045b0bea4f363cd6d7cfe88c5c2"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/hierarchy.py",
+      "bytes": 6103,
+      "sha256": "53ffcfaab33be070fd2cd9aec6c1a01140da4f7320d4adfea0d52c083b0f2008"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/integration.py",
+      "bytes": 2591,
+      "sha256": "6263969ecaffdcaf68f3dc93763ca9b3dbede78eb2df9e29fca392025598eaaf"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/joint.py",
+      "bytes": 19181,
+      "sha256": "68fcdd7ee23bfd7ae4a48fc5305e24972a6e8a68a733bdabb5e18bc2312e5ea3"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/learning.py",
+      "bytes": 8574,
+      "sha256": "ca9b16576486c52cd5571f2683123de2e6e6047a61318bc60e42baee2477054d"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/ledger.py",
+      "bytes": 9933,
+      "sha256": "04ce5e9c182959d6dc7d344036e30d7e631352d8a0683b5b4eb79d4ceb30e653"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/metrics.py",
+      "bytes": 2210,
+      "sha256": "74980b4757d3117e01215f1115cccd9c8c69468311adcdb9c89c2a28c6242b2c"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/mpp.py",
+      "bytes": 7022,
+      "sha256": "066344b313fb7cba9cfbe3b46c39ee7124d3d95079327c60d8a0dcb4aad70285"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/options_intelligence/__init__.py",
+      "bytes": 78,
+      "sha256": "02926d59bb01a894fc43177ef5752392b031fa9223e12d2d5e95499db2f03bc8"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/options_intelligence/contracts.py",
+      "bytes": 6662,
+      "sha256": "d446d3e82da43daa232f12067ba5b6a6705ca2470cad24532d41c2c5b002a22e"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/options_intelligence/data.py",
+      "bytes": 5859,
+      "sha256": "aaf87b2f29c2c12359e66d38beda67c6c09c6be676f65631cc182a59ec1a0fe7"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/options_intelligence/features.py",
+      "bytes": 3701,
+      "sha256": "c2d68d51e631879a0b4ea3e4ec7ceccd82c9850f3ccd0f6ac5a6d7f11382f92e"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/options_intelligence/study.py",
+      "bytes": 6246,
+      "sha256": "84df6df84668414463bda150d0e02f2a8e6065ceb19bd3e50b27d197c37873a6"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/portfolio.py",
+      "bytes": 5039,
+      "sha256": "2b8ed3d531c61d62def1d47e9c8a73c2f4af50837ee546a5709bb8a31acf6c08"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/provenance.py",
+      "bytes": 1421,
+      "sha256": "19c37b24fa3d909e4b663a205d47c57152c68d94f61368323a402160b82ae998"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/public_data.py",
+      "bytes": 3912,
+      "sha256": "485365a6dced63d17dffdbe1e21ee6b69e576141f3b777864fe469a9da66761a"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/replay.py",
+      "bytes": 9302,
+      "sha256": "6e082fa5d17262b9ac4a31223ed83db4e86c6a134d57bf938c6ffafb5b6b742d"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/retention.py",
+      "bytes": 15659,
+      "sha256": "cba851b896c31b8638efb00cbd334a465850ad15879964bbd20730485d9b40ac"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/source_clarification/__init__.py",
+      "bytes": 84,
+      "sha256": "da3d72b01a81b876927325020751f6b44e9e00ddbe4fba891f5172b524afb293"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/source_clarification/metadata.py",
+      "bytes": 4193,
+      "sha256": "a287b628a4723837db7a5574169e7c4f68b1cbd9f077630baaed1ef9012cce57"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/structural_study.py",
+      "bytes": 5965,
+      "sha256": "d7f1098b6231b0ccba141297b6761c996fbe68ed551a2e4c4d32517c458f5088"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/synthetic.py",
+      "bytes": 9299,
+      "sha256": "81ff6f8e0caded658988ba35a2ce9f854f8c7714de60cea6f370f95b4826bcd4"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/timing.py",
+      "bytes": 4747,
+      "sha256": "7d312201edf692978d9176c96183d61e0cb94046c2e64729290ab160c20b8364"
+    },
+    {
+      "path": ".evidence/restores/free-options-001/trading_agents/v2/utility.py",
+      "bytes": 4896,
+      "sha256": "9bb37f46d46f854b1401170a693cba67a20acef176276b652dea98ab03185839"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/.evidence/free-readiness-001/readiness.json",
+      "bytes": 36971,
+      "sha256": "b99780e4518da9ce90ce4512c432dddac09e2fe8ccaf9b17ea025f4a0c8afe2b"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/.evidence/free-readiness-001-r2/readiness.json",
+      "bytes": 36886,
+      "sha256": "73f53247363c6cb14a047b7b6937279d95d9d054c11b3288548e7815237af772"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/.evidence/full-flow-001/predictions.parquet",
+      "bytes": 469559,
+      "sha256": "612758ba0cce74fc97b5a4af460fb8705c3fe4a74c2f71fc6eddeeb66e233a2e"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/.evidence/full-o1-001/predictions.parquet",
+      "bytes": 102796,
+      "sha256": "4c9ee5ade4cd304ebd2e7e18038690075908b7acd698d62025424e99e8c9d2bd"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/.evidence/reproduced-readiness/readiness.json",
+      "bytes": 36887,
+      "sha256": "e0364362c61fa7af338460e150ef271b9b7d2581a441ddef4a4fea1996bea265"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/.evidence/xv-model-001/daily_examples.parquet",
+      "bytes": 981855,
+      "sha256": "f170b270ba68600e97a3b1fb00e400667016ae1d4d70a924456e91b0c9ed3d68"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/.evidence/xv-model-001/normalized.parquet",
+      "bytes": 8288918,
+      "sha256": "f6d9c5c35a1ab80dd6931fa1a25cea1a2c97d63e6c0bb1d7849493cece05494f"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/AGENTS.md",
+      "bytes": 11485,
+      "sha256": "7fa6926c52a4cbb1f484c11dc5fa948de9e43dfc2019c4b61b9fb99d63a8d6f5"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/README.md",
+      "bytes": 21692,
+      "sha256": "e419b828543e12e27a93377118fbb67c82ff5c6ceeb9433093f113b08964c9b3"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/artifacts/v2/free-options-001/results.json",
+      "bytes": 2027,
+      "sha256": "c58c1c69664c9711e218adfd417be6cbfd7b39c323db7d63ffa5ca682395c820"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/artifacts/v2/free-readiness-001/DATA_LICENSE.md",
+      "bytes": 797,
+      "sha256": "a9fbb8c9fc9bc2ebe97d3a1a19f0e1a011344ca244194f2f86bee2b78eb24d8d"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/artifacts/v2/free-readiness-001/literature_receipts.json",
+      "bytes": 993,
+      "sha256": "882cf0a50ae6e64530c01fcd5cac61b4327f9eae012d1045e5852541a2491770"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/artifacts/v2/free-readiness-001/manuscript_acceptance.json",
+      "bytes": 744,
+      "sha256": "6b0d6290972217f4eb928498d6a6577dd57b7ce67f2b839c729ab1c38158dec7"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/artifacts/v2/free-readiness-001/readiness.json",
+      "bytes": 36886,
+      "sha256": "73f53247363c6cb14a047b7b6937279d95d9d054c11b3288548e7815237af772"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/artifacts/v2/free-readiness-001/verification.json",
+      "bytes": 682,
+      "sha256": "24f0cf157dfa757be3d74933dc769e047730324d7b30fd7fcc2b41d0163a85c0"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/artifacts/v2/free-settlement-001/results.json",
+      "bytes": 3741,
+      "sha256": "a97c31176dd470d75758bef19fec316d5abd51b24e527ef0428032a07b57146f"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/artifacts/v2/full-c6-001/dataset_readiness.json",
+      "bytes": 6139,
+      "sha256": "5b285f2f2a3ef7fe5aea0dcd60e861b016dd494373b43c9467a0a1350fd20af2"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/artifacts/v2/full-flow-001/microstructure_sample.json",
+      "bytes": 4491,
+      "sha256": "62e7b4d5631c465392abe92b8d6580bb92dfa410ceb5572c46aea4011f6a5f30"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/artifacts/v2/xv-data-001/coverage.json",
+      "bytes": 3055,
+      "sha256": "1c91b848cad6976969b9d0e3e60717e3ba28d7a3fd7560271d900b9172d2bcd2"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/artifact_policy.json",
+      "bytes": 458,
+      "sha256": "d89e34cbf8115f0e04460cec3227f5b93bc1d27b4b5d4d4775238440ac996894"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/experiments/confirmation_reservation.json",
+      "bytes": 684,
+      "sha256": "d1ecdb211e8c5f8a131c6637910879a222785820d0e9c61ff053b5d6e9ec9776"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/experiments/mpp_control.json",
+      "bytes": 2158,
+      "sha256": "52e9a8a1b65ead986dded877385fd7e4359ee478c62b0b31e4b058f606428220"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/experiments/run_registry.json",
+      "bytes": 6404,
+      "sha256": "24313bdb40469a8eaf55d6e24b49b54211bce3d3a065f41459acd130f7048bc8"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/free_document_manifest.json",
+      "bytes": 925,
+      "sha256": "ad2a7e70e7178abb0730555529cd0b4733e0a122337d24a8ec1a132d76226699"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/free_document_manifest_ca.json",
+      "bytes": 1217,
+      "sha256": "3d4dcc9897b730e8773adebef585be40b2b0db6c97367ff33a77817162034ae3"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/free_followup_envelope.json",
+      "bytes": 954,
+      "sha256": "ead81489aa5ae4a05e2b5d50a1179ee163d9287540349bdeac1376dbf88f7759"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/free_options_facts.json",
+      "bytes": 3037,
+      "sha256": "5d058b83bbd626d53ffbff86f1900f1564dd02a7578e244bc94da2fefa2f190d"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/free_readiness_frozen.json",
+      "bytes": 2245,
+      "sha256": "5a1789829a4a7604494295299bcfeb58def6768745a40fabbb9c5001e12743f7"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/free_readiness_numerical.json",
+      "bytes": 2423,
+      "sha256": "64818c8a5a6da44d340f54c2a36c7460ebb825b4324c519bc0befae7165dd1a8"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/free_settlement_manifest.json",
+      "bytes": 2477,
+      "sha256": "99e3b58b65e4bd2c69c5ce7adacb238e2c3eeb48168a17904e8fe948730c8dd3"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/full_envelope.json",
+      "bytes": 1197,
+      "sha256": "5f070f0eb19bd23608a67759918999ffef2dd4497ad247c5d2b196517e4681d1"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/full_flow_frozen.json",
+      "bytes": 2090,
+      "sha256": "29c16648c4f4963cd8b9e237fe5b467e38615856d2d2b8d02c7eb2d033575d7c"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/full_micro_catalog_001.json",
+      "bytes": 1388,
+      "sha256": "acbab244522af5de3ea255e5ca13d2ef062630e4e37dcc1221ccff6ca4a13a55"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/full_micro_sample_001.json",
+      "bytes": 2678,
+      "sha256": "bad548553619cfc5732b15e752501965742c5f0972ff231d46b1a5baaeae4767"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/full_o1_frozen.json",
+      "bytes": 2928,
+      "sha256": "7faaf28c6f17cc4bed1ae38dd8e0e57078030fe3153647baedfd444500f6f067"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/full_options_catalog_001.json",
+      "bytes": 954,
+      "sha256": "bc54854161f4a2370910ae5a5fb54b2592c933690636d4a47271ebccd36460e1"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/full_options_catalog_002.json",
+      "bytes": 968,
+      "sha256": "a931a7af0f5ec93795518b7ee46c8e5d3012bebfa82528ef3641e28dd6ff0bc1"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/full_options_catalog_003.json",
+      "bytes": 1544,
+      "sha256": "e85b7c356d5cf6068fd0f357242cc7695e5db1c635cda6a4cef7328c68b7e558"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/full_options_catalog_004.json",
+      "bytes": 1020,
+      "sha256": "f1cdf354a1dc86b1bbc7d22cdcccba5dfe94767fc7834ffbd733eb8cdb4f55bc"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/full_options_history_001.json",
+      "bytes": 49171,
+      "sha256": "b8e664cd233935c670973d0d5f41023b6f11e9c4c7f3985ac6082c6b46c4bbdd"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/full_options_sample_001.json",
+      "bytes": 2368,
+      "sha256": "38a287752dfc3d01323d887698d9af6c982d86e0d70c42a392130efad8af0101"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/full_release_frozen.json",
+      "bytes": 2888,
+      "sha256": "1fff2363b881f6cbfbdb736ad989b91ea485871fde9939351a63fd4a1364bb76"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/full_release_registry.json",
+      "bytes": 4402,
+      "sha256": "2a21a2e0a1833a4b3f6c1ec0afe9136519cc4498a503b1c209ba3d7576c461d9"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/full_remaining_storage.json",
+      "bytes": 416,
+      "sha256": "76dee293521af9d4e858d7937a3eec41887b6df5647557959513419a72b5dec1"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/requirements.txt",
+      "bytes": 87,
+      "sha256": "d223993fe629c684bfbafdc2702692194082ada58750f104e21c40d99ef34373"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/scaling/full_c01.json",
+      "bytes": 1713,
+      "sha256": "2c4e0e95927ae5815005c638e208b3200ee3b0e1794b2d9879baf39994be7c1f"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/xpr_frozen.json",
+      "bytes": 6292,
+      "sha256": "7d4d9d7ff5c07e34a263f7ad39815d89293758047025b385ed8c171636b33f4f"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/xpr_replay_sources.json",
+      "bytes": 2040,
+      "sha256": "2be30f082f341be6bdfdb29f4721bd22f0dc3a3f6ed03a7758dec75ab69094de"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/configs/v2/xv_frozen.json",
+      "bytes": 1312,
+      "sha256": "0191e865aecec14b2ea3aa098f002e3acfb4d09b2e938902376c7a72f7d83bf9"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/docs/v2/EVIDENCE.md",
+      "bytes": 24792,
+      "sha256": "82f80d820adde04b3c14d8004863b37fab5dae25621f7e991b26e1412cae09e7"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/docs/v2/FREE_FOLLOWUP_EXECUTION.md",
+      "bytes": 2711,
+      "sha256": "318656cbea679fedc098a674cfb07f931475da7dd0fa132014c9b67c752572f5"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/docs/v2/FREE_OPTIONS_CLARIFICATION.md",
+      "bytes": 5173,
+      "sha256": "fe9d8f6d6cd9ad84180196fb9016308d3d3d84b992ec9d36592036cbfd3eb44f"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/docs/v2/FREE_READINESS_CHECKPOINT.md",
+      "bytes": 6726,
+      "sha256": "10c3bad63eddca0fcff2f32383a36977b3eec2d76a02db0e3a2d8be9d342e6a4"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/docs/v2/FREE_REMAINING_TASKS.md",
+      "bytes": 8888,
+      "sha256": "bcc69d8729a8f9cfeda60e21868b1e27b5e43b2fe171f2840af04fdd7a59c0ca"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/docs/v2/FREE_SETTLEMENT_CLARIFICATION.md",
+      "bytes": 6026,
+      "sha256": "47284bd4213d99fa21f55b6e664820245dba0417db277add7fee6f3909a13a17"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/docs/v2/GATES.md",
+      "bytes": 35897,
+      "sha256": "4f31bd8f74e4ca183d97384086aa7a2f374d614f373c9bc130f7f520c9159481"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/docs/v2/PROGRESS.md",
+      "bytes": 95558,
+      "sha256": "a777bdd60982985c347606c1efa43796b472977dbd863d313de866625f98ba81"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/docs/v2/RESEARCH_MANUSCRIPT_DRAFT.md",
+      "bytes": 15449,
+      "sha256": "5db80a87ce5d17ca97b20b90be52d2ce5c2f7e13b8dc3bf4aed0052b2a40d982"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/docs/v2/task_crosswalk.json",
+      "bytes": 64190,
+      "sha256": "3b81ba74b34ced5ca1e990c0c94d2b37186a06440df06c9807d97f1b6ce3d042"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_cached.py",
+      "bytes": 2545,
+      "sha256": "e804f97d0276cea4f23452809616fc7adc6f7bf2fd1b41ff08a2e50d460be095"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_competence.py",
+      "bytes": 5225,
+      "sha256": "3edefc3f3844bd187ad0249307c9dcdf2907fe3d49a7897a7038edbf890d957e"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_evidence_policy.py",
+      "bytes": 4736,
+      "sha256": "2f21d22ae66cc264c02a4af49a9ecb9b6051fc6dedd0fae1db397b740a92c384"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_expert_diagnostic.py",
+      "bytes": 2324,
+      "sha256": "2e293b3012f8913c3bc1403ac8b42f1880a5645088742345e63f10fdc002ea5f"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_experts.py",
+      "bytes": 1647,
+      "sha256": "070961b599c5a32318193749399075cb6df54258a6c08582980f9154c61dce2c"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_fast_memory.py",
+      "bytes": 5903,
+      "sha256": "e641ad4362182c44ae2dae839f18f3d47d05d7cbc95adfbe30d456deab320ca1"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_foundation.py",
+      "bytes": 9099,
+      "sha256": "47fe466c228556ae2fd32f4b0788c2e94c8ab0a0adc9cbe1a69b922fc935f927"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_full_acquisition.py",
+      "bytes": 1392,
+      "sha256": "939db00d9b1830d9b8f1c720ec92de2ecde7741f99fa8c04603ce0a0cb3433ea"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_full_distributions.py",
+      "bytes": 1514,
+      "sha256": "846858389a6a79d9c1381e06a2a14cb664de233fe0d272d41ed5d4ea61cf39e7"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_full_microstructure.py",
+      "bytes": 1201,
+      "sha256": "dd5038d1dcd88e9bff502dbe724441d665ffd1d8ed295af6ae83b1258be822b7"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_full_pipeline.py",
+      "bytes": 12044,
+      "sha256": "bb4a83d3ae23b0b423e7901d5f1369f561271eb41f5c753bced091385f459e83"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_full_process_recovery.py",
+      "bytes": 473,
+      "sha256": "f5e825c03236cc96743c92eb6e75f573ec41850f9de34721850df7113ccf10a7"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_full_prospective.py",
+      "bytes": 5054,
+      "sha256": "e217e126462aff9aa47e04dbeb26f62f6598b142fa217d6711e02d6628b00327"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_full_readiness.py",
+      "bytes": 1735,
+      "sha256": "6a55aab4c3dd94dc4c9ab146300a947117b9fd86d0c6238c8b1ae33a7864cfd2"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_hierarchy.py",
+      "bytes": 3517,
+      "sha256": "34b84bb0f37eb82a5d0575f4e87235e07820eee55e9a8d59446cb90ca5e918a3"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_information_study.py",
+      "bytes": 2351,
+      "sha256": "440c6e43b46691a9efa4a34771a0f97a5959042c775f0e2499af1836bb022ed7"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_integration.py",
+      "bytes": 3033,
+      "sha256": "9eb242aee7c846e4ea4cd6de12094f2785a1339c18e91b0e0677e8f6ae97d4a0"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_joint.py",
+      "bytes": 15677,
+      "sha256": "b750de4378dd6067db5853191776d870d039c2ad877ad77082fc036cb69dd907"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_learning.py",
+      "bytes": 3791,
+      "sha256": "5e592ea8523ae8a20bf52da26d23822dac5cab8435997a65e3189f690002350d"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_ledger_execution.py",
+      "bytes": 8627,
+      "sha256": "0b5f5f8adbfda45bd407a0c19aa458616f7748a3cc4aa1c074a4e71857d810ea"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_memory_resource_audit.py",
+      "bytes": 3344,
+      "sha256": "4b23bf0fe8be2ba3073f85758e24fb184969dac86d3868a86d699831c982121c"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_metrics.py",
+      "bytes": 1299,
+      "sha256": "08967beb454783c1ca552247a31359382973a19e6c02337d7f04fb130472f767"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_mpp.py",
+      "bytes": 6271,
+      "sha256": "dc5bc356049108492cc9b433f6e67a8a43ce78c4b6911e3f17ff95ad06929c63"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_mpp_runner.py",
+      "bytes": 2542,
+      "sha256": "3e130a64c98b61f5f9599308534556da988e62ae2573aad43da3e2af042b7160"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_options_intelligence.py",
+      "bytes": 7284,
+      "sha256": "80929bba323eefc5de8397b4bc60b90380c3809ceda4819bd0ebb18f7fdfbd34"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_public_data.py",
+      "bytes": 2713,
+      "sha256": "724c36d3663f341f8238ac8c1ffbebac64e87077b086aa8d358ef9235536762e"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_readiness_diagnostic.py",
+      "bytes": 2428,
+      "sha256": "0c866aca2917deba758909c368630efa14efe478fd66022fd435d805024cae2d"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_replay.py",
+      "bytes": 1723,
+      "sha256": "a0230201014a16dc6f58d242e2b6b989d2db8ff17677b4b4daf51b68151b21c6"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_retention.py",
+      "bytes": 7505,
+      "sha256": "329902b19c91fb13faaa404155a49e98ccbb2b0a21eb980bf987c2715d7730b7"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_settlement_clarification.py",
+      "bytes": 4182,
+      "sha256": "33f1ef43cffb4cdf4039d5aca4e4ae0cdd2f5d77b0d2e258128b2973ff74ddd0"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_source_metadata.py",
+      "bytes": 2775,
+      "sha256": "ef6ddf7a8db453661244ad1efa5ca4a548d1f1397c155886d06a9f910b10509e"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_utility_audit.py",
+      "bytes": 2510,
+      "sha256": "074438591549473534eda8144fd89881fa8696230a133d581c52a36b3be68db3"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_xpr_account.py",
+      "bytes": 6106,
+      "sha256": "e1ce08382255b1cc22a64a0462865da02014c4a7a4a4b7bb3c32ad6f8fdbeaf4"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_xpr_data.py",
+      "bytes": 2055,
+      "sha256": "f98ff85a88f3f25538a90d4c2d67869876dc58af29a47e82fdcf1e0a93d08487"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_xpr_forward.py",
+      "bytes": 3534,
+      "sha256": "27a935887eb42d3881f991cdc53a1e321c9209c212823bf12a1804aa797856ff"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_xpr_historical.py",
+      "bytes": 1126,
+      "sha256": "944251a960686ac853776662a0d76fcaf1fa345369ab36e1ad0f47e93144af8f"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_xpr_planning.py",
+      "bytes": 1222,
+      "sha256": "54351a06a9835d5788f4c583f2f7265018e249e0b2017b0fcc566ae513630e83"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_xpr_restore_inputs.py",
+      "bytes": 716,
+      "sha256": "45487b6dd073216e914f456724904b5b7f221af798c706e49ee62a720d906abf"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_xpr_risk.py",
+      "bytes": 5332,
+      "sha256": "d34a41bf5bb0f52015c345bcb4885f69aa65a5802d5439fb70a6c484cedcbe0f"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_xpr_weekend.py",
+      "bytes": 2102,
+      "sha256": "3028af02090ae7e7831305e314ac09709bee415eecfddd20ead31fe5f32dfe33"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tests/v2/test_xv.py",
+      "bytes": 8616,
+      "sha256": "9778d16d241d90f3b673f468007555dab708de1ed36ee0ed699c7f97f3118790"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/analyze_xv.py",
+      "bytes": 9768,
+      "sha256": "ebf8771ddb207eb5f02c9ba7508467948f95e09d1d9a888059022aa88bb67822"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/artifact_policy.py",
+      "bytes": 3759,
+      "sha256": "a846cbfd54558b54495cae210812fc5285c1ad6de5162e8184b768b46cdec6ec"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/audit_continual.py",
+      "bytes": 10054,
+      "sha256": "aff4d9b3f8bae298a458e01ba9637f6d8e4aedba7aa678d5e87d02afec52bd6d"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/audit_free_options.py",
+      "bytes": 4668,
+      "sha256": "ced36cc94b040779675957e0b03d38d67a363fb3f0bdd6ad5855f0938fdef731"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/audit_free_readiness.py",
+      "bytes": 7783,
+      "sha256": "a285aad949107f2092f5e16ef1f98045322d6505faf6dad70c8f2ff491d81b49"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/audit_free_settlement.py",
+      "bytes": 4131,
+      "sha256": "6650315493a86d62a9f8420eff661d05b1963de37485139266bf93b869e68114"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/audit_full_micro_sample.py",
+      "bytes": 3541,
+      "sha256": "527c7c50ae5298b04f24fb627f495b694ca499b16851cbd7e781d157be77a068"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/audit_full_settlement.py",
+      "bytes": 2515,
+      "sha256": "0230e6d40938f3564de02476f97a642381ccdef0d5ba762ff61efac210c6db2a"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/audit_long_utility.py",
+      "bytes": 17372,
+      "sha256": "58e5912f429bc8dda42110ef96b8efcb93189524098936fbe497dcfed8638df7"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/audit_memory_resource.py",
+      "bytes": 11418,
+      "sha256": "7c27d05452bb3dd6528d2b10b10f7cd2d81ce6fcd24f1dd9717bebe94b0e999d"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/audit_mpp.py",
+      "bytes": 5712,
+      "sha256": "a781275358dca5b27ea8bc40e970a6437e3ec4495cfaa866e527aed990bfe65d"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/audit_result_logs.py",
+      "bytes": 7145,
+      "sha256": "2fc6edadc55daf85945123a0c37196d19fd3fdb743974fdc176d3a6f3b51851d"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/audit_xpr_funding.py",
+      "bytes": 2926,
+      "sha256": "625e9149c79c359ec10c0100fec0cc6284eda28ec95e9dbd7468b9a7c225d0f6"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/benchmark_full_pipeline.py",
+      "bytes": 3834,
+      "sha256": "8d23b1996a5d08123bbffda1b3da6774462bb7091af33ed11e72bee6e85349c8"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/check.py",
+      "bytes": 533,
+      "sha256": "dcf03a39020fca7d00f470a95c92410e29086c28f556515e2a110b69d8f9f14e"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/diagnose_experts.py",
+      "bytes": 13056,
+      "sha256": "e70e0a1e4933c5e2283d66613dee2be911f908c9b5b88e67c07396cb015f2ad7"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/download_funding.py",
+      "bytes": 6816,
+      "sha256": "1d944470beebb13d8578229102ae62f212d9fd729d91637ef633f41dc7cf6bf5"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/drill_full_process_recovery.py",
+      "bytes": 2779,
+      "sha256": "139c2846b0e27bcc56e7af5e27cb4b9adee798b416567a0f6b694992bd59731b"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/evidence_archive.py",
+      "bytes": 6681,
+      "sha256": "b5d4def016fed81d6d2b3d4330dcf21912342b579044841e18dccfd2b7e0b541"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/extract_fixture.py",
+      "bytes": 8128,
+      "sha256": "5701a894c0fdca4abdea31540f2bb1e6448313f0159cae0a4476f702e8ec55a9"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/fetch_free_settlement.py",
+      "bytes": 4633,
+      "sha256": "30602ca4ea6fb4ef59e2e264792dfcb489a8eeeb2335583934e3e4e0e7e14cba"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/fetch_full_batch.py",
+      "bytes": 8126,
+      "sha256": "f49065f0be11925a5daf139b0f6bc11ae2d84210da57d25b2c3af0ad60f1c64e"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/fetch_xpr_funding.py",
+      "bytes": 4904,
+      "sha256": "c1bd5a1d22635317a110c80244fa8163395da62cb462c2b8b174bc1278b0190a"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/full_pipeline.py",
+      "bytes": 1596,
+      "sha256": "a67e67025fa20a8a81c1ba4a771931b75b73a8960e2938ef42bd1b1b1d887232"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/plan_xpr_confirmation.py",
+      "bytes": 7525,
+      "sha256": "7c7b50822e03a0b24636cbc11645a495fdfc00fffe13d353f56cf0fbfc319609"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/profile_memory.py",
+      "bytes": 4237,
+      "sha256": "f49c29d49fca2219ba0c190b0f3d5a0e42e503b75d8924d0b09fae48dadaa818"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/report_long_utility.py",
+      "bytes": 13808,
+      "sha256": "f2ef1c2126051bb30a2fb169bd3e9f29e5c43b397e9ec1be26966e328c3be3d6"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/report_memory_resource.py",
+      "bytes": 11212,
+      "sha256": "543d8c066e408138188e912f0662e7e40c15e198dd20309bdfe1943f8236e10a"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/report_mpp.py",
+      "bytes": 1446,
+      "sha256": "d1c80f013121779af488a20391653e19d0a999c4da5b83701e42e90c45757098"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/restore_xpr_inputs.py",
+      "bytes": 3896,
+      "sha256": "5cfbf566d6b69bd8c42aa4ebbcc3fe132e7cdd4668bca3ec5e2acaa3c7139ff9"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/restore_xpr_replay.py",
+      "bytes": 1744,
+      "sha256": "24f266c6e732660deb7aa61d2d438da62edc07f8b69ecd6f3ad1f8a0bf9dcac2"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/restore_xv_fits.py",
+      "bytes": 1754,
+      "sha256": "48c6db8bc4dc1a05eaf0756aa20df5247c2baaeb07a92a55f32ca4b1668ade4b"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_cached.py",
+      "bytes": 12503,
+      "sha256": "3a850173c52f4dd0615708c47a4367a76f2d6338f37ac567af820e89d781b33f"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_continual.py",
+      "bytes": 11163,
+      "sha256": "864fcbd42258396433f899d6b0ebd4b206233eec55b5ca8fabbd9dcfea1aa916"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_full_flow.py",
+      "bytes": 4886,
+      "sha256": "c2f8b5b8c4ffaf0dc93559fa6aee5da658efba42e99cf7986b5a445f31f5b360"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_full_options.py",
+      "bytes": 7144,
+      "sha256": "6c457adb322f10d2fa8c8cbcb41891e5f989eb33f3d2a992bd550235668e8ed3"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_full_readiness.py",
+      "bytes": 4956,
+      "sha256": "2ca48dc2d16980a806aadf3437ce1b8a0d0ef5ff599370965f5b787caef2bb23"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_full_release.py",
+      "bytes": 4233,
+      "sha256": "58a9043303baa7838a5f464fc367f8478ce0906ad19ce8e34de88947d59e73f5"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_hierarchy.py",
+      "bytes": 14270,
+      "sha256": "f8dd1c02ed0732d35546a745a314e3cd0cdd6365400e1d57f7a30c230d975796"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_joint.py",
+      "bytes": 26660,
+      "sha256": "b771e8b2f73121f658f4a5ea25702b729b00f88283677e911e62d9b311ff0c02"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_long_utility.py",
+      "bytes": 16378,
+      "sha256": "cf7c7a22198f10b6237eca9bac342fda3bed747a4d72654df59d089c693a7407"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_memory_resource.py",
+      "bytes": 13508,
+      "sha256": "9277a40b45898de51553219271cb52db84ddbd4a09af40cf85d2ea43f81da352"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_mpp.py",
+      "bytes": 23337,
+      "sha256": "e62719b90cbe3090bb9c74a88ebd48485b3fa066da6be90293460efaead4c083"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_replay.py",
+      "bytes": 3785,
+      "sha256": "eac4fee4e01b2f42f4f1a15f6a0e8ef2c48513bfdd8a7062987b04015eac3101"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_sweep.py",
+      "bytes": 2628,
+      "sha256": "d6ea4f11f792723b764318225d8287b924079fd882c525e44f7ce826ea357e8f"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_synthetic.py",
+      "bytes": 3870,
+      "sha256": "a1ca401075d1df2348b11220a02aa80045a1d6e1b3707a976ca847b1faf970ca"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_vertical.py",
+      "bytes": 10882,
+      "sha256": "21f9d36fce10ee9a1eb8f0ccada3fa7a52d1bbb747eb9b37c4a38d5c0bc0ba36"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_xpr_fixtures.py",
+      "bytes": 2382,
+      "sha256": "7a71c07ff38d6135a73c0532b86bf7d039f56e05dae3440a712881fa7f4052bc"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_xpr_replay.py",
+      "bytes": 5707,
+      "sha256": "948350c5106ec9aa4d3fc6a3cd0f42d29cd7044de9662c3f866be85f6b99cd74"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_xpr_risk.py",
+      "bytes": 7641,
+      "sha256": "da7de62e3b22ea77f1a327a535ae32c3d0bb28d7c0aea017a87ac9c4f7bea999"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_xpr_weekend.py",
+      "bytes": 8742,
+      "sha256": "3894cf7339f8636d8d9a2b30d8146c0c4b1b865c46fae4984644f0550657a969"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/run_xv.py",
+      "bytes": 7236,
+      "sha256": "7f68fe67811f16e5b8f2531cc9cc58f762770865d426ee47eb8a81653e310a64"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/sample_funding.py",
+      "bytes": 1322,
+      "sha256": "ca20de9c51a7ff9ac33bb9257c7d7f9eb9436871d4527485db62cd6697bb9394"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/tools/v2/xpr_forward_log.py",
+      "bytes": 3385,
+      "sha256": "515014dddd23e2978859d1f0e404c0876a33b25c686b396cc8b69615b6b3fe3f"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/__init__.py",
+      "bytes": 102,
+      "sha256": "ba5586878ca5b0c406b97e3ddcb3e61999723eb65b6eb28d5c947c3232952efc"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/__main__.py",
+      "bytes": 884,
+      "sha256": "2d72272f23b553d715f8e02b66b5f33b9c7202d92360c8bf20f0f82b3254ca35"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/__pycache__/__init__.cpython-311.pyc",
+      "bytes": 354,
+      "sha256": "450b8d1512ac0a98aef36e9d75938904aa4827eadd288b185415a4a3c0b22465"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/__pycache__/contracts.cpython-311.pyc",
+      "bytes": 19091,
+      "sha256": "2da02a48e518da86c748ff1095f4dbd89ae5db60bf2b65f6ffa06244893a5e83"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/__pycache__/guards.cpython-311.pyc",
+      "bytes": 3751,
+      "sha256": "54421acb45c3a4320122c4ff2617b6de81f3f62d10f0ef1ca29daa351a253068"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cached.py",
+      "bytes": 4200,
+      "sha256": "a677afb282021dad8bc93db978f9677f4e66d3699ecf793630b6e5832b6a56ac"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/competence.py",
+      "bytes": 12405,
+      "sha256": "933251201750c67c28079d75c3239cb339a385f38d619785ba8ca5651ef26eff"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/config.py",
+      "bytes": 4716,
+      "sha256": "256e960a97f7e50d8a335c13dc01b497960a120bb927ec72c785ee48f7ea3f3c"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/continual_study.py",
+      "bytes": 7663,
+      "sha256": "6d29e27ce1b87ae776874cecf258bbf8375dd30fed47be5d0b3a9874ed082ecb"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/contracts.py",
+      "bytes": 9242,
+      "sha256": "c4f54743098d4c7c7db81c64d7f5b0432d1991da48e5485216d8ab00537c06f5"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cross_asset/__init__.py",
+      "bytes": 83,
+      "sha256": "d1aa01d0a94dd001fe0a476a957bcac1375e65c52c186fd5a11e6218b4ab10ca"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cross_asset/models.py",
+      "bytes": 4373,
+      "sha256": "cab52d5a3baaf0c071ad2a302880ea7f23e369c74b1fa7e405d15c3462c43613"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cross_asset/panel.py",
+      "bytes": 7709,
+      "sha256": "10b19834e8d83dd9edc187bd96f35cdfe2c35124c541ce2d96bff659d85774ee"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cross_asset/runner.py",
+      "bytes": 5725,
+      "sha256": "35ed7ef2a8997033487a3759b895101226bfae3cbac79dc59451b55714704768"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cross_asset/statistics.py",
+      "bytes": 5197,
+      "sha256": "53e40054eec474f6e581b424be50be044655f7a5b1223d6a2624de8564453a2f"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cross_asset/xpr/__init__.py",
+      "bytes": 84,
+      "sha256": "d1e765c13e59e7ff0bc06b62cc8807ecba7ce757592642ea7435459b437d599e"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cross_asset/xpr/account.py",
+      "bytes": 10401,
+      "sha256": "db1c34a63768a3f34e01979064df7bb68309484b3d660e7e543059d55c8c3876"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cross_asset/xpr/allocation.py",
+      "bytes": 13645,
+      "sha256": "6535b7746be4acd233dd281d8a940759275cb162b0feba82f5528b846c411ad9"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cross_asset/xpr/data.py",
+      "bytes": 11804,
+      "sha256": "7e6d74a6b16491bceee7e811806664cb8a60f4eb1d2c1e8d4c0c0dc35bff180f"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cross_asset/xpr/fixtures.py",
+      "bytes": 6348,
+      "sha256": "7b390f96fd3ff4a6bcae71ca2e9fa101eb1bcc3ed1312033098a84b62c354220"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cross_asset/xpr/forward.py",
+      "bytes": 10750,
+      "sha256": "951d23254b6ce64591087d4f947976f9f5efd80f072039f92c41d5ef176e2224"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cross_asset/xpr/historical.py",
+      "bytes": 20424,
+      "sha256": "2535dec92e32e3a17feafb390b25803ca91746fb7255d0be72c1a0c36dcac761"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cross_asset/xpr/risk.py",
+      "bytes": 9377,
+      "sha256": "b2295e933d55dab1438ed2375c0c4b1c4568d2a701364079d9df7a99bed6e15e"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cross_asset/xpr/scoring.py",
+      "bytes": 3976,
+      "sha256": "f5fbb8f94482a344b6d2de2940cda67519efaac521aad99cabc8331a2c802ffc"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/cross_asset/xpr/weekend.py",
+      "bytes": 5451,
+      "sha256": "e1510753f7fa90b3bb18e1f0753215d5c0f7c4ad6e45627328fe52da471c1846"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/data.py",
+      "bytes": 1209,
+      "sha256": "c5134fdf13cf8eff36199cdde1e6e443f31df027285ce3eef1463700d497e112"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/execution.py",
+      "bytes": 15206,
+      "sha256": "4f4e26d2b2de48b7009766c68db0fca9813c46bfbb7813725ac8cd5d6fb0536c"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/experts.py",
+      "bytes": 4816,
+      "sha256": "4f4cc5623dc7a198442b9aff0988a26aa78181ae9feb7cc1ddc44dd2c09a99dc"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/fast_memory.py",
+      "bytes": 6200,
+      "sha256": "9d7b50f329adc37350bf11afd886a345bf6726348fa7a769e4d34e521befd00f"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/full_pipeline/__init__.py",
+      "bytes": 77,
+      "sha256": "e3a2fdf202c180e1daa03150a91c8c24a8e62999b7bf2f69475e03d357415f55"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/full_pipeline/adapters.py",
+      "bytes": 2633,
+      "sha256": "ebc90a3368b80eed734d45f59fea2026b64abb1daf63000a721b47d7badc52a7"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/full_pipeline/benchmark.py",
+      "bytes": 8942,
+      "sha256": "0080e55b10866a90c8237f39c5d5a26f337b4a6c851c6f277768ea8f972078d9"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/full_pipeline/capabilities.py",
+      "bytes": 6408,
+      "sha256": "8c7f66eea1f05409d9fed6b5920e0611e300e310c39bff5e7ac6e222e0d2b78e"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/full_pipeline/distributions.py",
+      "bytes": 2983,
+      "sha256": "5ef53ded781c2f4491906b0d97c899e3fed6d1e89e0f9660b15f8b2392fab523"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/full_pipeline/durable.py",
+      "bytes": 4656,
+      "sha256": "1286ac29ef929ac2a1187f0aebfb1ddd1008a0667a1427a51fdf9d479a4afac7"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/full_pipeline/fixtures.py",
+      "bytes": 7371,
+      "sha256": "dd5c171d8e71d122bb0c43d3cdb000a61f45ed99fd0307cf695ffa3601cffe12"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/full_pipeline/microstructure.py",
+      "bytes": 2917,
+      "sha256": "47ed8084a89f70b66708aa661fd113d8c647ee9cdfca99c74d0fff6a96dca4de"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/full_pipeline/prospective.py",
+      "bytes": 7359,
+      "sha256": "623b2df12214603acfa9a6d2d090b51bf3da4dd6dd64249e43c93fc48a8da757"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/full_pipeline/readiness.py",
+      "bytes": 3398,
+      "sha256": "745c6c880f5ceebc0f39b32292db63ae57f93ba66f5a746744b0e187790fef25"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/full_pipeline/report.py",
+      "bytes": 3951,
+      "sha256": "e134af99a43bf61533964fa9e426d9d54656ec8e722ce02115b12edaf9f95240"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/full_pipeline/runtime.py",
+      "bytes": 12446,
+      "sha256": "c2d33d6c7380ba99654b3c210d28377105fae1048b7a5f827bfe47fddea34db8"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/guards.py",
+      "bytes": 2087,
+      "sha256": "3ed180a62fc098f66ea2ccd006dbebf69927f045b0bea4f363cd6d7cfe88c5c2"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/hierarchy.py",
+      "bytes": 6103,
+      "sha256": "53ffcfaab33be070fd2cd9aec6c1a01140da4f7320d4adfea0d52c083b0f2008"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/integration.py",
+      "bytes": 2591,
+      "sha256": "6263969ecaffdcaf68f3dc93763ca9b3dbede78eb2df9e29fca392025598eaaf"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/joint.py",
+      "bytes": 19181,
+      "sha256": "68fcdd7ee23bfd7ae4a48fc5305e24972a6e8a68a733bdabb5e18bc2312e5ea3"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/learning.py",
+      "bytes": 8574,
+      "sha256": "ca9b16576486c52cd5571f2683123de2e6e6047a61318bc60e42baee2477054d"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/ledger.py",
+      "bytes": 9933,
+      "sha256": "04ce5e9c182959d6dc7d344036e30d7e631352d8a0683b5b4eb79d4ceb30e653"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/metrics.py",
+      "bytes": 2210,
+      "sha256": "74980b4757d3117e01215f1115cccd9c8c69468311adcdb9c89c2a28c6242b2c"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/mpp.py",
+      "bytes": 7022,
+      "sha256": "066344b313fb7cba9cfbe3b46c39ee7124d3d95079327c60d8a0dcb4aad70285"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/options_intelligence/__init__.py",
+      "bytes": 78,
+      "sha256": "02926d59bb01a894fc43177ef5752392b031fa9223e12d2d5e95499db2f03bc8"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/options_intelligence/contracts.py",
+      "bytes": 6662,
+      "sha256": "d446d3e82da43daa232f12067ba5b6a6705ca2470cad24532d41c2c5b002a22e"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/options_intelligence/data.py",
+      "bytes": 5859,
+      "sha256": "aaf87b2f29c2c12359e66d38beda67c6c09c6be676f65631cc182a59ec1a0fe7"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/options_intelligence/features.py",
+      "bytes": 3701,
+      "sha256": "c2d68d51e631879a0b4ea3e4ec7ceccd82c9850f3ccd0f6ac5a6d7f11382f92e"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/options_intelligence/study.py",
+      "bytes": 6246,
+      "sha256": "84df6df84668414463bda150d0e02f2a8e6065ceb19bd3e50b27d197c37873a6"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/portfolio.py",
+      "bytes": 5039,
+      "sha256": "2b8ed3d531c61d62def1d47e9c8a73c2f4af50837ee546a5709bb8a31acf6c08"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/provenance.py",
+      "bytes": 1421,
+      "sha256": "19c37b24fa3d909e4b663a205d47c57152c68d94f61368323a402160b82ae998"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/public_data.py",
+      "bytes": 3912,
+      "sha256": "485365a6dced63d17dffdbe1e21ee6b69e576141f3b777864fe469a9da66761a"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/replay.py",
+      "bytes": 9302,
+      "sha256": "6e082fa5d17262b9ac4a31223ed83db4e86c6a134d57bf938c6ffafb5b6b742d"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/retention.py",
+      "bytes": 15659,
+      "sha256": "cba851b896c31b8638efb00cbd334a465850ad15879964bbd20730485d9b40ac"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/source_clarification/__init__.py",
+      "bytes": 84,
+      "sha256": "da3d72b01a81b876927325020751f6b44e9e00ddbe4fba891f5172b524afb293"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/source_clarification/__pycache__/__init__.cpython-311.pyc",
+      "bytes": 353,
+      "sha256": "98577206623c5063ce0aafddcee8ede2f620757fd264f4ab538834db701e4107"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/source_clarification/__pycache__/readiness.cpython-311.pyc",
+      "bytes": 5476,
+      "sha256": "83ba5776de4300b72c4a19921a61dee736c5bb0d23335ae4c8e9b2a05a5a0d43"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/source_clarification/metadata.py",
+      "bytes": 4193,
+      "sha256": "a287b628a4723837db7a5574169e7c4f68b1cbd9f077630baaed1ef9012cce57"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/source_clarification/readiness.py",
+      "bytes": 2565,
+      "sha256": "4140b57bee59c7bc61a91bcfe3c13889de5b3fd1c10dc153d9dfa063b66ff301"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/source_clarification/settlement.py",
+      "bytes": 5358,
+      "sha256": "95b90ce8ecab5212b6145a7a67d720f872a7b4e92f564647c93d3065e1b59b95"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/structural_study.py",
+      "bytes": 5965,
+      "sha256": "d7f1098b6231b0ccba141297b6761c996fbe68ed551a2e4c4d32517c458f5088"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/synthetic.py",
+      "bytes": 9299,
+      "sha256": "81ff6f8e0caded658988ba35a2ce9f854f8c7714de60cea6f370f95b4826bcd4"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/timing.py",
+      "bytes": 4747,
+      "sha256": "7d312201edf692978d9176c96183d61e0cb94046c2e64729290ab160c20b8364"
+    },
+    {
+      "path": ".evidence/restores/free-readiness-001/trading_agents/v2/utility.py",
+      "bytes": 4896,
+      "sha256": "9bb37f46d46f854b1401170a693cba67a20acef176276b652dea98ab03185839"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-settlement-001/result.json",
+      "bytes": 3741,
+      "sha256": "a97c31176dd470d75758bef19fec316d5abd51b24e527ef0428032a07b57146f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-settlement-source-001/BZUSDT-fundingRate-2026-06.zip",
+      "bytes": 1273,
+      "sha256": "7f21d857a1c7c5ca1e0713ec11600e9c65d5cbdb7375daa43ff2f5ce5dcbbb89"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-settlement-source-001/BZUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "bytes": 97,
+      "sha256": "be78149acd4e7820ceba665a472b810bd29c66b70c541fd704a9f9a3693b3520"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-settlement-source-001/CLUSDT-fundingRate-2026-06.zip",
+      "bytes": 1374,
+      "sha256": "66803d4557057c662bb36327e63ad9e4c0a7728a43f989908fac3a1dc7baf607"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-settlement-source-001/CLUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "bytes": 97,
+      "sha256": "1d548dbb68a1cb34bfee277a435643f2841e33ebbb2a15931fe7736c67e771e9"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-settlement-source-001/XAGUSDT-fundingRate-2026-06.zip",
+      "bytes": 1319,
+      "sha256": "1484c82dfc3a3de5a2d6ec5319061548aafbba4d929b4b921a20a38c20dedc0f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-settlement-source-001/XAGUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "bytes": 98,
+      "sha256": "a4444119df899c58899e18be13bfb84f8ca4cc5afdd1f09961b493f28e5243f9"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-settlement-source-001/XAUUSDT-fundingRate-2026-06.zip",
+      "bytes": 1285,
+      "sha256": "29467081b6ab8c784fd8da6dd775958af61b27a093c877c1f8ccb765061b5b14"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-settlement-source-001/XAUUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "bytes": 98,
+      "sha256": "33e384636b0e195e5465fb28ce79e2a9b26e6b120de5b93069eb1d5669b0f60f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-settlement-source-001/requests.json",
+      "bytes": 4521,
+      "sha256": "3b213923b596a5978eb9192f544c284f929c0ef0e3798ab448a81efdfa8bf97d"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-source-docs-ca/clearing-current.pdf",
+      "bytes": 666270,
+      "sha256": "a86691f40d8155992c622715ce727d608d7f972ebb93ce90fa0106830e8a0a36"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-source-docs-ca/clearing-current.txt",
+      "bytes": 129322,
+      "sha256": "8479a0ebde0a89bf8468f8963849c32b839f33334a0c85541e8c5bf4a335bcf1"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-source-docs-ca/clearing-page27.png",
+      "bytes": 221325,
+      "sha256": "b80330ca1b2f2fafcddd3ec3e290c7aafb6087e00b03421ef87532747475cd84"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-source-docs-ca/clearing-prior-linked.pdf",
+      "bytes": 740671,
+      "sha256": "10a764d88875977486e0dc0c203d1f9e4c1917290b0e7254cf9ad8c4497dba9a"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-source-docs-ca/clearing-prior-linked.txt",
+      "bytes": 127760,
+      "sha256": "e284838693dfa901ed23021fac01847827e94c2ba998c5f505f47200b856d5f7"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-source-docs-ca/options-page2.png",
+      "bytes": 200157,
+      "sha256": "73205bac5b0249566549095aa62cde079862c902af61ccfa68363f9a4aa7fad6"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-source-docs-ca/options-spec-20260105.pdf",
+      "bytes": 186353,
+      "sha256": "443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-source-docs-ca/receipts.json",
+      "bytes": 1221,
+      "sha256": "4ee6ab572e40cbabafe5e9b877bea6365258c72cbddee3e5d532cae4ba6ec91e"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/free-source-docs-ca/vision-terms.md",
+      "bytes": 9808,
+      "sha256": "e0e663011b5aca448b0076fd09724491352a5dec6bcd50d8059c9cc1bf0cdedd"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/xpr-funding-001/BZUSDT-fundingRate-2026-06.zip",
+      "bytes": 1273,
+      "sha256": "7f21d857a1c7c5ca1e0713ec11600e9c65d5cbdb7375daa43ff2f5ce5dcbbb89"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/xpr-funding-001/CLUSDT-fundingRate-2026-06.zip",
+      "bytes": 1374,
+      "sha256": "66803d4557057c662bb36327e63ad9e4c0a7728a43f989908fac3a1dc7baf607"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/xpr-funding-001/XAGUSDT-fundingRate-2026-06.zip",
+      "bytes": 1319,
+      "sha256": "1484c82dfc3a3de5a2d6ec5319061548aafbba4d929b4b921a20a38c20dedc0f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/xpr-funding-001/XAUUSDT-fundingRate-2026-06.zip",
+      "bytes": 1285,
+      "sha256": "29467081b6ab8c784fd8da6dd775958af61b27a093c877c1f8ccb765061b5b14"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/.evidence/xpr-funding-001/events.parquet",
+      "bytes": 1225325,
+      "sha256": "07e6fddc655d3d4f1d2cebdd574a3050a07825421354174098fe05170af012aa"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/artifacts/v2/free-settlement-001/requests.json",
+      "bytes": 4521,
+      "sha256": "3b213923b596a5978eb9192f544c284f929c0ef0e3798ab448a81efdfa8bf97d"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/artifacts/v2/free-settlement-001/results.json",
+      "bytes": 3741,
+      "sha256": "a97c31176dd470d75758bef19fec316d5abd51b24e527ef0428032a07b57146f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/artifacts/v2/free-settlement-001/verification.json",
+      "bytes": 189,
+      "sha256": "e634a27f60c8fe6c0a76814ac6dd4ccc9134a84693868f08e8c5f443e9815654"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/artifact_policy.json",
+      "bytes": 458,
+      "sha256": "d89e34cbf8115f0e04460cec3227f5b93bc1d27b4b5d4d4775238440ac996894"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/experiments/confirmation_reservation.json",
+      "bytes": 684,
+      "sha256": "d1ecdb211e8c5f8a131c6637910879a222785820d0e9c61ff053b5d6e9ec9776"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/experiments/mpp_control.json",
+      "bytes": 2158,
+      "sha256": "52e9a8a1b65ead986dded877385fd7e4359ee478c62b0b31e4b058f606428220"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/experiments/run_registry.json",
+      "bytes": 6404,
+      "sha256": "24313bdb40469a8eaf55d6e24b49b54211bce3d3a065f41459acd130f7048bc8"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/free_document_manifest.json",
+      "bytes": 925,
+      "sha256": "ad2a7e70e7178abb0730555529cd0b4733e0a122337d24a8ec1a132d76226699"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/free_document_manifest_ca.json",
+      "bytes": 1217,
+      "sha256": "3d4dcc9897b730e8773adebef585be40b2b0db6c97367ff33a77817162034ae3"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/free_followup_envelope.json",
+      "bytes": 954,
+      "sha256": "ead81489aa5ae4a05e2b5d50a1179ee163d9287540349bdeac1376dbf88f7759"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/free_options_facts.json",
+      "bytes": 3037,
+      "sha256": "5d058b83bbd626d53ffbff86f1900f1564dd02a7578e244bc94da2fefa2f190d"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/free_settlement_manifest.json",
+      "bytes": 2477,
+      "sha256": "99e3b58b65e4bd2c69c5ce7adacb238e2c3eeb48168a17904e8fe948730c8dd3"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/full_envelope.json",
+      "bytes": 1197,
+      "sha256": "5f070f0eb19bd23608a67759918999ffef2dd4497ad247c5d2b196517e4681d1"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/full_flow_frozen.json",
+      "bytes": 2090,
+      "sha256": "29c16648c4f4963cd8b9e237fe5b467e38615856d2d2b8d02c7eb2d033575d7c"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/full_micro_catalog_001.json",
+      "bytes": 1388,
+      "sha256": "acbab244522af5de3ea255e5ca13d2ef062630e4e37dcc1221ccff6ca4a13a55"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/full_micro_sample_001.json",
+      "bytes": 2678,
+      "sha256": "bad548553619cfc5732b15e752501965742c5f0972ff231d46b1a5baaeae4767"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/full_o1_frozen.json",
+      "bytes": 2928,
+      "sha256": "7faaf28c6f17cc4bed1ae38dd8e0e57078030fe3153647baedfd444500f6f067"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/full_options_catalog_001.json",
+      "bytes": 954,
+      "sha256": "bc54854161f4a2370910ae5a5fb54b2592c933690636d4a47271ebccd36460e1"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/full_options_catalog_002.json",
+      "bytes": 968,
+      "sha256": "a931a7af0f5ec93795518b7ee46c8e5d3012bebfa82528ef3641e28dd6ff0bc1"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/full_options_catalog_003.json",
+      "bytes": 1544,
+      "sha256": "e85b7c356d5cf6068fd0f357242cc7695e5db1c635cda6a4cef7328c68b7e558"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/full_options_catalog_004.json",
+      "bytes": 1020,
+      "sha256": "f1cdf354a1dc86b1bbc7d22cdcccba5dfe94767fc7834ffbd733eb8cdb4f55bc"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/full_options_history_001.json",
+      "bytes": 49171,
+      "sha256": "b8e664cd233935c670973d0d5f41023b6f11e9c4c7f3985ac6082c6b46c4bbdd"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/full_options_sample_001.json",
+      "bytes": 2368,
+      "sha256": "38a287752dfc3d01323d887698d9af6c982d86e0d70c42a392130efad8af0101"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/full_release_frozen.json",
+      "bytes": 2888,
+      "sha256": "1fff2363b881f6cbfbdb736ad989b91ea485871fde9939351a63fd4a1364bb76"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/full_release_registry.json",
+      "bytes": 4402,
+      "sha256": "2a21a2e0a1833a4b3f6c1ec0afe9136519cc4498a503b1c209ba3d7576c461d9"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/full_remaining_storage.json",
+      "bytes": 416,
+      "sha256": "76dee293521af9d4e858d7937a3eec41887b6df5647557959513419a72b5dec1"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/requirements.txt",
+      "bytes": 87,
+      "sha256": "d223993fe629c684bfbafdc2702692194082ada58750f104e21c40d99ef34373"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/scaling/full_c01.json",
+      "bytes": 1713,
+      "sha256": "2c4e0e95927ae5815005c638e208b3200ee3b0e1794b2d9879baf39994be7c1f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/xpr_frozen.json",
+      "bytes": 6292,
+      "sha256": "7d4d9d7ff5c07e34a263f7ad39815d89293758047025b385ed8c171636b33f4f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/xpr_replay_sources.json",
+      "bytes": 2040,
+      "sha256": "2be30f082f341be6bdfdb29f4721bd22f0dc3a3f6ed03a7758dec75ab69094de"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/configs/v2/xv_frozen.json",
+      "bytes": 1312,
+      "sha256": "0191e865aecec14b2ea3aa098f002e3acfb4d09b2e938902376c7a72f7d83bf9"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/docs/v2/FREE_SETTLEMENT_CLARIFICATION.md",
+      "bytes": 6026,
+      "sha256": "47284bd4213d99fa21f55b6e664820245dba0417db277add7fee6f3909a13a17"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_cached.py",
+      "bytes": 2545,
+      "sha256": "e804f97d0276cea4f23452809616fc7adc6f7bf2fd1b41ff08a2e50d460be095"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_competence.py",
+      "bytes": 5225,
+      "sha256": "3edefc3f3844bd187ad0249307c9dcdf2907fe3d49a7897a7038edbf890d957e"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_evidence_policy.py",
+      "bytes": 4736,
+      "sha256": "2f21d22ae66cc264c02a4af49a9ecb9b6051fc6dedd0fae1db397b740a92c384"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_expert_diagnostic.py",
+      "bytes": 2324,
+      "sha256": "2e293b3012f8913c3bc1403ac8b42f1880a5645088742345e63f10fdc002ea5f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_experts.py",
+      "bytes": 1647,
+      "sha256": "070961b599c5a32318193749399075cb6df54258a6c08582980f9154c61dce2c"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_fast_memory.py",
+      "bytes": 5903,
+      "sha256": "e641ad4362182c44ae2dae839f18f3d47d05d7cbc95adfbe30d456deab320ca1"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_foundation.py",
+      "bytes": 9099,
+      "sha256": "47fe466c228556ae2fd32f4b0788c2e94c8ab0a0adc9cbe1a69b922fc935f927"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_full_acquisition.py",
+      "bytes": 1392,
+      "sha256": "939db00d9b1830d9b8f1c720ec92de2ecde7741f99fa8c04603ce0a0cb3433ea"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_full_distributions.py",
+      "bytes": 1514,
+      "sha256": "846858389a6a79d9c1381e06a2a14cb664de233fe0d272d41ed5d4ea61cf39e7"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_full_microstructure.py",
+      "bytes": 1201,
+      "sha256": "dd5038d1dcd88e9bff502dbe724441d665ffd1d8ed295af6ae83b1258be822b7"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_full_pipeline.py",
+      "bytes": 12044,
+      "sha256": "bb4a83d3ae23b0b423e7901d5f1369f561271eb41f5c753bced091385f459e83"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_full_process_recovery.py",
+      "bytes": 473,
+      "sha256": "f5e825c03236cc96743c92eb6e75f573ec41850f9de34721850df7113ccf10a7"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_full_prospective.py",
+      "bytes": 5054,
+      "sha256": "e217e126462aff9aa47e04dbeb26f62f6598b142fa217d6711e02d6628b00327"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_full_readiness.py",
+      "bytes": 1735,
+      "sha256": "6a55aab4c3dd94dc4c9ab146300a947117b9fd86d0c6238c8b1ae33a7864cfd2"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_hierarchy.py",
+      "bytes": 3517,
+      "sha256": "34b84bb0f37eb82a5d0575f4e87235e07820eee55e9a8d59446cb90ca5e918a3"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_information_study.py",
+      "bytes": 2351,
+      "sha256": "440c6e43b46691a9efa4a34771a0f97a5959042c775f0e2499af1836bb022ed7"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_integration.py",
+      "bytes": 3033,
+      "sha256": "9eb242aee7c846e4ea4cd6de12094f2785a1339c18e91b0e0677e8f6ae97d4a0"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_joint.py",
+      "bytes": 15677,
+      "sha256": "b750de4378dd6067db5853191776d870d039c2ad877ad77082fc036cb69dd907"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_learning.py",
+      "bytes": 3791,
+      "sha256": "5e592ea8523ae8a20bf52da26d23822dac5cab8435997a65e3189f690002350d"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_ledger_execution.py",
+      "bytes": 8627,
+      "sha256": "0b5f5f8adbfda45bd407a0c19aa458616f7748a3cc4aa1c074a4e71857d810ea"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_memory_resource_audit.py",
+      "bytes": 3344,
+      "sha256": "4b23bf0fe8be2ba3073f85758e24fb184969dac86d3868a86d699831c982121c"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_metrics.py",
+      "bytes": 1299,
+      "sha256": "08967beb454783c1ca552247a31359382973a19e6c02337d7f04fb130472f767"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_mpp.py",
+      "bytes": 6271,
+      "sha256": "dc5bc356049108492cc9b433f6e67a8a43ce78c4b6911e3f17ff95ad06929c63"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_mpp_runner.py",
+      "bytes": 2542,
+      "sha256": "3e130a64c98b61f5f9599308534556da988e62ae2573aad43da3e2af042b7160"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_options_intelligence.py",
+      "bytes": 7284,
+      "sha256": "80929bba323eefc5de8397b4bc60b90380c3809ceda4819bd0ebb18f7fdfbd34"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_public_data.py",
+      "bytes": 2713,
+      "sha256": "724c36d3663f341f8238ac8c1ffbebac64e87077b086aa8d358ef9235536762e"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_replay.py",
+      "bytes": 1723,
+      "sha256": "a0230201014a16dc6f58d242e2b6b989d2db8ff17677b4b4daf51b68151b21c6"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_retention.py",
+      "bytes": 7505,
+      "sha256": "329902b19c91fb13faaa404155a49e98ccbb2b0a21eb980bf987c2715d7730b7"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_settlement_clarification.py",
+      "bytes": 4182,
+      "sha256": "33f1ef43cffb4cdf4039d5aca4e4ae0cdd2f5d77b0d2e258128b2973ff74ddd0"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_source_metadata.py",
+      "bytes": 2775,
+      "sha256": "ef6ddf7a8db453661244ad1efa5ca4a548d1f1397c155886d06a9f910b10509e"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_utility_audit.py",
+      "bytes": 2510,
+      "sha256": "074438591549473534eda8144fd89881fa8696230a133d581c52a36b3be68db3"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_xpr_account.py",
+      "bytes": 6106,
+      "sha256": "e1ce08382255b1cc22a64a0462865da02014c4a7a4a4b7bb3c32ad6f8fdbeaf4"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_xpr_data.py",
+      "bytes": 2055,
+      "sha256": "f98ff85a88f3f25538a90d4c2d67869876dc58af29a47e82fdcf1e0a93d08487"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_xpr_forward.py",
+      "bytes": 3534,
+      "sha256": "27a935887eb42d3881f991cdc53a1e321c9209c212823bf12a1804aa797856ff"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_xpr_historical.py",
+      "bytes": 1126,
+      "sha256": "944251a960686ac853776662a0d76fcaf1fa345369ab36e1ad0f47e93144af8f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_xpr_planning.py",
+      "bytes": 1222,
+      "sha256": "54351a06a9835d5788f4c583f2f7265018e249e0b2017b0fcc566ae513630e83"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_xpr_restore_inputs.py",
+      "bytes": 716,
+      "sha256": "45487b6dd073216e914f456724904b5b7f221af798c706e49ee62a720d906abf"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_xpr_risk.py",
+      "bytes": 5332,
+      "sha256": "d34a41bf5bb0f52015c345bcb4885f69aa65a5802d5439fb70a6c484cedcbe0f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_xpr_weekend.py",
+      "bytes": 2102,
+      "sha256": "3028af02090ae7e7831305e314ac09709bee415eecfddd20ead31fe5f32dfe33"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tests/v2/test_xv.py",
+      "bytes": 8616,
+      "sha256": "9778d16d241d90f3b673f468007555dab708de1ed36ee0ed699c7f97f3118790"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/analyze_xv.py",
+      "bytes": 9768,
+      "sha256": "ebf8771ddb207eb5f02c9ba7508467948f95e09d1d9a888059022aa88bb67822"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/artifact_policy.py",
+      "bytes": 3759,
+      "sha256": "a846cbfd54558b54495cae210812fc5285c1ad6de5162e8184b768b46cdec6ec"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/audit_continual.py",
+      "bytes": 10054,
+      "sha256": "aff4d9b3f8bae298a458e01ba9637f6d8e4aedba7aa678d5e87d02afec52bd6d"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/audit_free_options.py",
+      "bytes": 4668,
+      "sha256": "ced36cc94b040779675957e0b03d38d67a363fb3f0bdd6ad5855f0938fdef731"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/audit_free_settlement.py",
+      "bytes": 4131,
+      "sha256": "6650315493a86d62a9f8420eff661d05b1963de37485139266bf93b869e68114"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/audit_full_micro_sample.py",
+      "bytes": 3541,
+      "sha256": "527c7c50ae5298b04f24fb627f495b694ca499b16851cbd7e781d157be77a068"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/audit_full_settlement.py",
+      "bytes": 2515,
+      "sha256": "0230e6d40938f3564de02476f97a642381ccdef0d5ba762ff61efac210c6db2a"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/audit_long_utility.py",
+      "bytes": 17372,
+      "sha256": "58e5912f429bc8dda42110ef96b8efcb93189524098936fbe497dcfed8638df7"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/audit_memory_resource.py",
+      "bytes": 11418,
+      "sha256": "7c27d05452bb3dd6528d2b10b10f7cd2d81ce6fcd24f1dd9717bebe94b0e999d"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/audit_mpp.py",
+      "bytes": 5712,
+      "sha256": "a781275358dca5b27ea8bc40e970a6437e3ec4495cfaa866e527aed990bfe65d"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/audit_result_logs.py",
+      "bytes": 7145,
+      "sha256": "2fc6edadc55daf85945123a0c37196d19fd3fdb743974fdc176d3a6f3b51851d"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/audit_xpr_funding.py",
+      "bytes": 2926,
+      "sha256": "625e9149c79c359ec10c0100fec0cc6284eda28ec95e9dbd7468b9a7c225d0f6"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/benchmark_full_pipeline.py",
+      "bytes": 3834,
+      "sha256": "8d23b1996a5d08123bbffda1b3da6774462bb7091af33ed11e72bee6e85349c8"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/check.py",
+      "bytes": 533,
+      "sha256": "dcf03a39020fca7d00f470a95c92410e29086c28f556515e2a110b69d8f9f14e"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/diagnose_experts.py",
+      "bytes": 13056,
+      "sha256": "e70e0a1e4933c5e2283d66613dee2be911f908c9b5b88e67c07396cb015f2ad7"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/download_funding.py",
+      "bytes": 6816,
+      "sha256": "1d944470beebb13d8578229102ae62f212d9fd729d91637ef633f41dc7cf6bf5"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/drill_full_process_recovery.py",
+      "bytes": 2779,
+      "sha256": "139c2846b0e27bcc56e7af5e27cb4b9adee798b416567a0f6b694992bd59731b"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/evidence_archive.py",
+      "bytes": 6681,
+      "sha256": "b5d4def016fed81d6d2b3d4330dcf21912342b579044841e18dccfd2b7e0b541"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/extract_fixture.py",
+      "bytes": 8128,
+      "sha256": "5701a894c0fdca4abdea31540f2bb1e6448313f0159cae0a4476f702e8ec55a9"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/fetch_free_settlement.py",
+      "bytes": 4633,
+      "sha256": "30602ca4ea6fb4ef59e2e264792dfcb489a8eeeb2335583934e3e4e0e7e14cba"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/fetch_full_batch.py",
+      "bytes": 8126,
+      "sha256": "f49065f0be11925a5daf139b0f6bc11ae2d84210da57d25b2c3af0ad60f1c64e"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/fetch_xpr_funding.py",
+      "bytes": 4904,
+      "sha256": "c1bd5a1d22635317a110c80244fa8163395da62cb462c2b8b174bc1278b0190a"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/full_pipeline.py",
+      "bytes": 1596,
+      "sha256": "a67e67025fa20a8a81c1ba4a771931b75b73a8960e2938ef42bd1b1b1d887232"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/plan_xpr_confirmation.py",
+      "bytes": 7525,
+      "sha256": "7c7b50822e03a0b24636cbc11645a495fdfc00fffe13d353f56cf0fbfc319609"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/profile_memory.py",
+      "bytes": 4237,
+      "sha256": "f49c29d49fca2219ba0c190b0f3d5a0e42e503b75d8924d0b09fae48dadaa818"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/report_long_utility.py",
+      "bytes": 13808,
+      "sha256": "f2ef1c2126051bb30a2fb169bd3e9f29e5c43b397e9ec1be26966e328c3be3d6"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/report_memory_resource.py",
+      "bytes": 11212,
+      "sha256": "543d8c066e408138188e912f0662e7e40c15e198dd20309bdfe1943f8236e10a"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/report_mpp.py",
+      "bytes": 1446,
+      "sha256": "d1c80f013121779af488a20391653e19d0a999c4da5b83701e42e90c45757098"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/restore_xpr_inputs.py",
+      "bytes": 3896,
+      "sha256": "5cfbf566d6b69bd8c42aa4ebbcc3fe132e7cdd4668bca3ec5e2acaa3c7139ff9"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/restore_xpr_replay.py",
+      "bytes": 1744,
+      "sha256": "24f266c6e732660deb7aa61d2d438da62edc07f8b69ecd6f3ad1f8a0bf9dcac2"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/restore_xv_fits.py",
+      "bytes": 1754,
+      "sha256": "48c6db8bc4dc1a05eaf0756aa20df5247c2baaeb07a92a55f32ca4b1668ade4b"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_cached.py",
+      "bytes": 12503,
+      "sha256": "3a850173c52f4dd0615708c47a4367a76f2d6338f37ac567af820e89d781b33f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_continual.py",
+      "bytes": 11163,
+      "sha256": "864fcbd42258396433f899d6b0ebd4b206233eec55b5ca8fabbd9dcfea1aa916"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_full_flow.py",
+      "bytes": 4886,
+      "sha256": "c2f8b5b8c4ffaf0dc93559fa6aee5da658efba42e99cf7986b5a445f31f5b360"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_full_options.py",
+      "bytes": 7144,
+      "sha256": "6c457adb322f10d2fa8c8cbcb41891e5f989eb33f3d2a992bd550235668e8ed3"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_full_readiness.py",
+      "bytes": 4956,
+      "sha256": "2ca48dc2d16980a806aadf3437ce1b8a0d0ef5ff599370965f5b787caef2bb23"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_full_release.py",
+      "bytes": 4233,
+      "sha256": "58a9043303baa7838a5f464fc367f8478ce0906ad19ce8e34de88947d59e73f5"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_hierarchy.py",
+      "bytes": 14270,
+      "sha256": "f8dd1c02ed0732d35546a745a314e3cd0cdd6365400e1d57f7a30c230d975796"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_joint.py",
+      "bytes": 26660,
+      "sha256": "b771e8b2f73121f658f4a5ea25702b729b00f88283677e911e62d9b311ff0c02"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_long_utility.py",
+      "bytes": 16378,
+      "sha256": "cf7c7a22198f10b6237eca9bac342fda3bed747a4d72654df59d089c693a7407"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_memory_resource.py",
+      "bytes": 13508,
+      "sha256": "9277a40b45898de51553219271cb52db84ddbd4a09af40cf85d2ea43f81da352"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_mpp.py",
+      "bytes": 23337,
+      "sha256": "e62719b90cbe3090bb9c74a88ebd48485b3fa066da6be90293460efaead4c083"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_replay.py",
+      "bytes": 3785,
+      "sha256": "eac4fee4e01b2f42f4f1a15f6a0e8ef2c48513bfdd8a7062987b04015eac3101"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_sweep.py",
+      "bytes": 2628,
+      "sha256": "d6ea4f11f792723b764318225d8287b924079fd882c525e44f7ce826ea357e8f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_synthetic.py",
+      "bytes": 3870,
+      "sha256": "a1ca401075d1df2348b11220a02aa80045a1d6e1b3707a976ca847b1faf970ca"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_vertical.py",
+      "bytes": 10882,
+      "sha256": "21f9d36fce10ee9a1eb8f0ccada3fa7a52d1bbb747eb9b37c4a38d5c0bc0ba36"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_xpr_fixtures.py",
+      "bytes": 2382,
+      "sha256": "7a71c07ff38d6135a73c0532b86bf7d039f56e05dae3440a712881fa7f4052bc"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_xpr_replay.py",
+      "bytes": 5707,
+      "sha256": "948350c5106ec9aa4d3fc6a3cd0f42d29cd7044de9662c3f866be85f6b99cd74"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_xpr_risk.py",
+      "bytes": 7641,
+      "sha256": "da7de62e3b22ea77f1a327a535ae32c3d0bb28d7c0aea017a87ac9c4f7bea999"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_xpr_weekend.py",
+      "bytes": 8742,
+      "sha256": "3894cf7339f8636d8d9a2b30d8146c0c4b1b865c46fae4984644f0550657a969"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/run_xv.py",
+      "bytes": 7236,
+      "sha256": "7f68fe67811f16e5b8f2531cc9cc58f762770865d426ee47eb8a81653e310a64"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/sample_funding.py",
+      "bytes": 1322,
+      "sha256": "ca20de9c51a7ff9ac33bb9257c7d7f9eb9436871d4527485db62cd6697bb9394"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/tools/v2/xpr_forward_log.py",
+      "bytes": 3385,
+      "sha256": "515014dddd23e2978859d1f0e404c0876a33b25c686b396cc8b69615b6b3fe3f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/__init__.py",
+      "bytes": 102,
+      "sha256": "ba5586878ca5b0c406b97e3ddcb3e61999723eb65b6eb28d5c947c3232952efc"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/__main__.py",
+      "bytes": 884,
+      "sha256": "2d72272f23b553d715f8e02b66b5f33b9c7202d92360c8bf20f0f82b3254ca35"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cached.py",
+      "bytes": 4200,
+      "sha256": "a677afb282021dad8bc93db978f9677f4e66d3699ecf793630b6e5832b6a56ac"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/competence.py",
+      "bytes": 12405,
+      "sha256": "933251201750c67c28079d75c3239cb339a385f38d619785ba8ca5651ef26eff"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/config.py",
+      "bytes": 4716,
+      "sha256": "256e960a97f7e50d8a335c13dc01b497960a120bb927ec72c785ee48f7ea3f3c"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/continual_study.py",
+      "bytes": 7663,
+      "sha256": "6d29e27ce1b87ae776874cecf258bbf8375dd30fed47be5d0b3a9874ed082ecb"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/contracts.py",
+      "bytes": 9242,
+      "sha256": "c4f54743098d4c7c7db81c64d7f5b0432d1991da48e5485216d8ab00537c06f5"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cross_asset/__init__.py",
+      "bytes": 83,
+      "sha256": "d1aa01d0a94dd001fe0a476a957bcac1375e65c52c186fd5a11e6218b4ab10ca"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cross_asset/models.py",
+      "bytes": 4373,
+      "sha256": "cab52d5a3baaf0c071ad2a302880ea7f23e369c74b1fa7e405d15c3462c43613"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cross_asset/panel.py",
+      "bytes": 7709,
+      "sha256": "10b19834e8d83dd9edc187bd96f35cdfe2c35124c541ce2d96bff659d85774ee"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cross_asset/runner.py",
+      "bytes": 5725,
+      "sha256": "35ed7ef2a8997033487a3759b895101226bfae3cbac79dc59451b55714704768"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cross_asset/statistics.py",
+      "bytes": 5197,
+      "sha256": "53e40054eec474f6e581b424be50be044655f7a5b1223d6a2624de8564453a2f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cross_asset/xpr/__init__.py",
+      "bytes": 84,
+      "sha256": "d1e765c13e59e7ff0bc06b62cc8807ecba7ce757592642ea7435459b437d599e"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cross_asset/xpr/account.py",
+      "bytes": 10401,
+      "sha256": "db1c34a63768a3f34e01979064df7bb68309484b3d660e7e543059d55c8c3876"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cross_asset/xpr/allocation.py",
+      "bytes": 13645,
+      "sha256": "6535b7746be4acd233dd281d8a940759275cb162b0feba82f5528b846c411ad9"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cross_asset/xpr/data.py",
+      "bytes": 11804,
+      "sha256": "7e6d74a6b16491bceee7e811806664cb8a60f4eb1d2c1e8d4c0c0dc35bff180f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cross_asset/xpr/fixtures.py",
+      "bytes": 6348,
+      "sha256": "7b390f96fd3ff4a6bcae71ca2e9fa101eb1bcc3ed1312033098a84b62c354220"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cross_asset/xpr/forward.py",
+      "bytes": 10750,
+      "sha256": "951d23254b6ce64591087d4f947976f9f5efd80f072039f92c41d5ef176e2224"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cross_asset/xpr/historical.py",
+      "bytes": 20424,
+      "sha256": "2535dec92e32e3a17feafb390b25803ca91746fb7255d0be72c1a0c36dcac761"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cross_asset/xpr/risk.py",
+      "bytes": 9377,
+      "sha256": "b2295e933d55dab1438ed2375c0c4b1c4568d2a701364079d9df7a99bed6e15e"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cross_asset/xpr/scoring.py",
+      "bytes": 3976,
+      "sha256": "f5fbb8f94482a344b6d2de2940cda67519efaac521aad99cabc8331a2c802ffc"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/cross_asset/xpr/weekend.py",
+      "bytes": 5451,
+      "sha256": "e1510753f7fa90b3bb18e1f0753215d5c0f7c4ad6e45627328fe52da471c1846"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/data.py",
+      "bytes": 1209,
+      "sha256": "c5134fdf13cf8eff36199cdde1e6e443f31df027285ce3eef1463700d497e112"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/execution.py",
+      "bytes": 15206,
+      "sha256": "4f4e26d2b2de48b7009766c68db0fca9813c46bfbb7813725ac8cd5d6fb0536c"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/experts.py",
+      "bytes": 4816,
+      "sha256": "4f4cc5623dc7a198442b9aff0988a26aa78181ae9feb7cc1ddc44dd2c09a99dc"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/fast_memory.py",
+      "bytes": 6200,
+      "sha256": "9d7b50f329adc37350bf11afd886a345bf6726348fa7a769e4d34e521befd00f"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/full_pipeline/__init__.py",
+      "bytes": 77,
+      "sha256": "e3a2fdf202c180e1daa03150a91c8c24a8e62999b7bf2f69475e03d357415f55"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/full_pipeline/adapters.py",
+      "bytes": 2633,
+      "sha256": "ebc90a3368b80eed734d45f59fea2026b64abb1daf63000a721b47d7badc52a7"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/full_pipeline/benchmark.py",
+      "bytes": 8942,
+      "sha256": "0080e55b10866a90c8237f39c5d5a26f337b4a6c851c6f277768ea8f972078d9"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/full_pipeline/capabilities.py",
+      "bytes": 6408,
+      "sha256": "8c7f66eea1f05409d9fed6b5920e0611e300e310c39bff5e7ac6e222e0d2b78e"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/full_pipeline/distributions.py",
+      "bytes": 2983,
+      "sha256": "5ef53ded781c2f4491906b0d97c899e3fed6d1e89e0f9660b15f8b2392fab523"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/full_pipeline/durable.py",
+      "bytes": 4656,
+      "sha256": "1286ac29ef929ac2a1187f0aebfb1ddd1008a0667a1427a51fdf9d479a4afac7"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/full_pipeline/fixtures.py",
+      "bytes": 7371,
+      "sha256": "dd5c171d8e71d122bb0c43d3cdb000a61f45ed99fd0307cf695ffa3601cffe12"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/full_pipeline/microstructure.py",
+      "bytes": 2917,
+      "sha256": "47ed8084a89f70b66708aa661fd113d8c647ee9cdfca99c74d0fff6a96dca4de"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/full_pipeline/prospective.py",
+      "bytes": 7359,
+      "sha256": "623b2df12214603acfa9a6d2d090b51bf3da4dd6dd64249e43c93fc48a8da757"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/full_pipeline/readiness.py",
+      "bytes": 3398,
+      "sha256": "745c6c880f5ceebc0f39b32292db63ae57f93ba66f5a746744b0e187790fef25"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/full_pipeline/report.py",
+      "bytes": 3951,
+      "sha256": "e134af99a43bf61533964fa9e426d9d54656ec8e722ce02115b12edaf9f95240"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/full_pipeline/runtime.py",
+      "bytes": 12446,
+      "sha256": "c2d33d6c7380ba99654b3c210d28377105fae1048b7a5f827bfe47fddea34db8"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/guards.py",
+      "bytes": 2087,
+      "sha256": "3ed180a62fc098f66ea2ccd006dbebf69927f045b0bea4f363cd6d7cfe88c5c2"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/hierarchy.py",
+      "bytes": 6103,
+      "sha256": "53ffcfaab33be070fd2cd9aec6c1a01140da4f7320d4adfea0d52c083b0f2008"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/integration.py",
+      "bytes": 2591,
+      "sha256": "6263969ecaffdcaf68f3dc93763ca9b3dbede78eb2df9e29fca392025598eaaf"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/joint.py",
+      "bytes": 19181,
+      "sha256": "68fcdd7ee23bfd7ae4a48fc5305e24972a6e8a68a733bdabb5e18bc2312e5ea3"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/learning.py",
+      "bytes": 8574,
+      "sha256": "ca9b16576486c52cd5571f2683123de2e6e6047a61318bc60e42baee2477054d"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/ledger.py",
+      "bytes": 9933,
+      "sha256": "04ce5e9c182959d6dc7d344036e30d7e631352d8a0683b5b4eb79d4ceb30e653"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/metrics.py",
+      "bytes": 2210,
+      "sha256": "74980b4757d3117e01215f1115cccd9c8c69468311adcdb9c89c2a28c6242b2c"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/mpp.py",
+      "bytes": 7022,
+      "sha256": "066344b313fb7cba9cfbe3b46c39ee7124d3d95079327c60d8a0dcb4aad70285"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/options_intelligence/__init__.py",
+      "bytes": 78,
+      "sha256": "02926d59bb01a894fc43177ef5752392b031fa9223e12d2d5e95499db2f03bc8"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/options_intelligence/contracts.py",
+      "bytes": 6662,
+      "sha256": "d446d3e82da43daa232f12067ba5b6a6705ca2470cad24532d41c2c5b002a22e"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/options_intelligence/data.py",
+      "bytes": 5859,
+      "sha256": "aaf87b2f29c2c12359e66d38beda67c6c09c6be676f65631cc182a59ec1a0fe7"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/options_intelligence/features.py",
+      "bytes": 3701,
+      "sha256": "c2d68d51e631879a0b4ea3e4ec7ceccd82c9850f3ccd0f6ac5a6d7f11382f92e"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/options_intelligence/study.py",
+      "bytes": 6246,
+      "sha256": "84df6df84668414463bda150d0e02f2a8e6065ceb19bd3e50b27d197c37873a6"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/portfolio.py",
+      "bytes": 5039,
+      "sha256": "2b8ed3d531c61d62def1d47e9c8a73c2f4af50837ee546a5709bb8a31acf6c08"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/provenance.py",
+      "bytes": 1421,
+      "sha256": "19c37b24fa3d909e4b663a205d47c57152c68d94f61368323a402160b82ae998"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/public_data.py",
+      "bytes": 3912,
+      "sha256": "485365a6dced63d17dffdbe1e21ee6b69e576141f3b777864fe469a9da66761a"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/replay.py",
+      "bytes": 9302,
+      "sha256": "6e082fa5d17262b9ac4a31223ed83db4e86c6a134d57bf938c6ffafb5b6b742d"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/retention.py",
+      "bytes": 15659,
+      "sha256": "cba851b896c31b8638efb00cbd334a465850ad15879964bbd20730485d9b40ac"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/source_clarification/__init__.py",
+      "bytes": 84,
+      "sha256": "da3d72b01a81b876927325020751f6b44e9e00ddbe4fba891f5172b524afb293"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/source_clarification/metadata.py",
+      "bytes": 4193,
+      "sha256": "a287b628a4723837db7a5574169e7c4f68b1cbd9f077630baaed1ef9012cce57"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/source_clarification/settlement.py",
+      "bytes": 5358,
+      "sha256": "95b90ce8ecab5212b6145a7a67d720f872a7b4e92f564647c93d3065e1b59b95"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/structural_study.py",
+      "bytes": 5965,
+      "sha256": "d7f1098b6231b0ccba141297b6761c996fbe68ed551a2e4c4d32517c458f5088"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/synthetic.py",
+      "bytes": 9299,
+      "sha256": "81ff6f8e0caded658988ba35a2ce9f854f8c7714de60cea6f370f95b4826bcd4"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/timing.py",
+      "bytes": 4747,
+      "sha256": "7d312201edf692978d9176c96183d61e0cb94046c2e64729290ab160c20b8364"
+    },
+    {
+      "path": ".evidence/restores/free-settlement-001/trading_agents/v2/utility.py",
+      "bytes": 4896,
+      "sha256": "9bb37f46d46f854b1401170a693cba67a20acef176276b652dea98ab03185839"
+    },
+    {
+      "path": "artifacts/v2/free-options-001/DATA_LICENSE.md",
+      "bytes": 797,
+      "sha256": "a9fbb8c9fc9bc2ebe97d3a1a19f0e1a011344ca244194f2f86bee2b78eb24d8d"
+    },
+    {
+      "path": "artifacts/v2/free-options-001/archive.json",
+      "bytes": 34594,
+      "sha256": "f3f019ecf183a3a35f77b14fd880137611ece4ee6c4f68dc5bd56bc08f154129"
+    },
+    {
+      "path": "artifacts/v2/free-options-001/documentation_receipts.json",
+      "bytes": 1221,
+      "sha256": "4ee6ab572e40cbabafe5e9b877bea6365258c72cbddee3e5d532cae4ba6ec91e"
+    },
+    {
+      "path": "artifacts/v2/free-options-001/restore.json",
+      "bytes": 112,
+      "sha256": "c6dd20efb89c3fa746570e81645ee8a00b3e88956aa81a23f89ad3a8160ef13b"
+    },
+    {
+      "path": "artifacts/v2/free-options-001/results.json",
+      "bytes": 2027,
+      "sha256": "c58c1c69664c9711e218adfd417be6cbfd7b39c323db7d63ffa5ca682395c820"
+    },
+    {
+      "path": "artifacts/v2/free-options-001/verification.json",
+      "bytes": 242,
+      "sha256": "25cb7768b0c52f04c657fe6fa89606a447f8dd9520a5baab39e0b33610b81de9"
+    },
+    {
+      "path": "artifacts/v2/free-readiness-001/DATA_LICENSE.md",
+      "bytes": 797,
+      "sha256": "a9fbb8c9fc9bc2ebe97d3a1a19f0e1a011344ca244194f2f86bee2b78eb24d8d"
+    },
+    {
+      "path": "artifacts/v2/free-readiness-001/archive.json",
+      "bytes": 37153,
+      "sha256": "39630c97830020adc9bcf3456054a2398ddea4ec9645909766ec2afbc2b8d7aa"
+    },
+    {
+      "path": "artifacts/v2/free-readiness-001/literature_receipts.json",
+      "bytes": 993,
+      "sha256": "882cf0a50ae6e64530c01fcd5cac61b4327f9eae012d1045e5852541a2491770"
+    },
+    {
+      "path": "artifacts/v2/free-readiness-001/manuscript_acceptance.json",
+      "bytes": 744,
+      "sha256": "6b0d6290972217f4eb928498d6a6577dd57b7ce67f2b839c729ab1c38158dec7"
+    },
+    {
+      "path": "artifacts/v2/free-readiness-001/readiness.json",
+      "bytes": 36886,
+      "sha256": "73f53247363c6cb14a047b7b6937279d95d9d054c11b3288548e7815237af772"
+    },
+    {
+      "path": "artifacts/v2/free-readiness-001/reproduction.json",
+      "bytes": 294,
+      "sha256": "692c796ed7abf489ac6f753cdd8abc7b12109b602f7d05b41985e1fe68173361"
+    },
+    {
+      "path": "artifacts/v2/free-readiness-001/restore.json",
+      "bytes": 112,
+      "sha256": "6c0a4609242f62a5e9f0872672e85204cf417b14eea9d8699779328148b0ade2"
+    },
+    {
+      "path": "artifacts/v2/free-readiness-001/verification.json",
+      "bytes": 682,
+      "sha256": "24f0cf157dfa757be3d74933dc769e047730324d7b30fd7fcc2b41d0163a85c0"
+    },
+    {
+      "path": "artifacts/v2/free-settlement-001/DATA_LICENSE.md",
+      "bytes": 797,
+      "sha256": "a9fbb8c9fc9bc2ebe97d3a1a19f0e1a011344ca244194f2f86bee2b78eb24d8d"
+    },
+    {
+      "path": "artifacts/v2/free-settlement-001/archive.json",
+      "bytes": 36765,
+      "sha256": "07941fed1c7c9f7dfc0b5fc81659331a9a57c6dc69776ca89705f568ad8a2380"
+    },
+    {
+      "path": "artifacts/v2/free-settlement-001/requests.json",
+      "bytes": 4521,
+      "sha256": "3b213923b596a5978eb9192f544c284f929c0ef0e3798ab448a81efdfa8bf97d"
+    },
+    {
+      "path": "artifacts/v2/free-settlement-001/restore.json",
+      "bytes": 111,
+      "sha256": "a8701b26c0242176269f5045736b978fd6b2b3ac3fbcfd856f1a01526c659b1e"
+    },
+    {
+      "path": "artifacts/v2/free-settlement-001/results.json",
+      "bytes": 3741,
+      "sha256": "a97c31176dd470d75758bef19fec316d5abd51b24e527ef0428032a07b57146f"
+    },
+    {
+      "path": "artifacts/v2/free-settlement-001/verification.json",
+      "bytes": 189,
+      "sha256": "e634a27f60c8fe6c0a76814ac6dd4ccc9134a84693868f08e8c5f443e9815654"
+    },
+    {
+      "path": "artifacts/v2/free-source-000/protected.json",
+      "bytes": 203723,
+      "sha256": "80d78300e54a32da9e9e8861539e5df912cc3f763fec028793a355d40b446933"
+    },
+    {
+      "path": "configs/v2/free_document_manifest.json",
+      "bytes": 925,
+      "sha256": "ad2a7e70e7178abb0730555529cd0b4733e0a122337d24a8ec1a132d76226699"
+    },
+    {
+      "path": "configs/v2/free_document_manifest_ca.json",
+      "bytes": 1217,
+      "sha256": "3d4dcc9897b730e8773adebef585be40b2b0db6c97367ff33a77817162034ae3"
+    },
+    {
+      "path": "configs/v2/free_followup_envelope.json",
+      "bytes": 954,
+      "sha256": "ead81489aa5ae4a05e2b5d50a1179ee163d9287540349bdeac1376dbf88f7759"
+    },
+    {
+      "path": "configs/v2/free_options_facts.json",
+      "bytes": 3037,
+      "sha256": "5d058b83bbd626d53ffbff86f1900f1564dd02a7578e244bc94da2fefa2f190d"
+    },
+    {
+      "path": "configs/v2/free_readiness_frozen.json",
+      "bytes": 2245,
+      "sha256": "5a1789829a4a7604494295299bcfeb58def6768745a40fabbb9c5001e12743f7"
+    },
+    {
+      "path": "configs/v2/free_readiness_numerical.json",
+      "bytes": 2423,
+      "sha256": "64818c8a5a6da44d340f54c2a36c7460ebb825b4324c519bc0befae7165dd1a8"
+    },
+    {
+      "path": "configs/v2/free_settlement_manifest.json",
+      "bytes": 2477,
+      "sha256": "99e3b58b65e4bd2c69c5ce7adacb238e2c3eeb48168a17904e8fe948730c8dd3"
+    },
+    {
+      "path": "docs/v2/FREE_FOLLOWUP_EXECUTION.md",
+      "bytes": 2711,
+      "sha256": "318656cbea679fedc098a674cfb07f931475da7dd0fa132014c9b67c752572f5"
+    },
+    {
+      "path": "docs/v2/FREE_OPTIONS_CLARIFICATION.md",
+      "bytes": 5173,
+      "sha256": "fe9d8f6d6cd9ad84180196fb9016308d3d3d84b992ec9d36592036cbfd3eb44f"
+    },
+    {
+      "path": "docs/v2/FREE_READINESS_CHECKPOINT.md",
+      "bytes": 6726,
+      "sha256": "10c3bad63eddca0fcff2f32383a36977b3eec2d76a02db0e3a2d8be9d342e6a4"
+    },
+    {
+      "path": "docs/v2/FREE_REMAINING_TASKS.md",
+      "bytes": 8888,
+      "sha256": "bcc69d8729a8f9cfeda60e21868b1e27b5e43b2fe171f2840af04fdd7a59c0ca"
+    },
+    {
+      "path": "docs/v2/FREE_SETTLEMENT_CLARIFICATION.md",
+      "bytes": 6026,
+      "sha256": "47284bd4213d99fa21f55b6e664820245dba0417db277add7fee6f3909a13a17"
+    },
+    {
+      "path": "docs/v2/RESEARCH_MANUSCRIPT_DRAFT.md",
+      "bytes": 15449,
+      "sha256": "5db80a87ce5d17ca97b20b90be52d2ce5c2f7e13b8dc3bf4aed0052b2a40d982"
+    },
+    {
+      "path": "tools/v2/audit_free_options.py",
+      "bytes": 4668,
+      "sha256": "ced36cc94b040779675957e0b03d38d67a363fb3f0bdd6ad5855f0938fdef731"
+    },
+    {
+      "path": "tools/v2/audit_free_readiness.py",
+      "bytes": 7783,
+      "sha256": "a285aad949107f2092f5e16ef1f98045322d6505faf6dad70c8f2ff491d81b49"
+    },
+    {
+      "path": "tools/v2/audit_free_settlement.py",
+      "bytes": 4131,
+      "sha256": "6650315493a86d62a9f8420eff661d05b1963de37485139266bf93b869e68114"
+    },
+    {
+      "path": "tools/v2/fetch_free_settlement.py",
+      "bytes": 4633,
+      "sha256": "30602ca4ea6fb4ef59e2e264792dfcb489a8eeeb2335583934e3e4e0e7e14cba"
+    },
+    {
+      "path": "trading_agents/v2/source_clarification/__init__.py",
+      "bytes": 84,
+      "sha256": "da3d72b01a81b876927325020751f6b44e9e00ddbe4fba891f5172b524afb293"
+    },
+    {
+      "path": "trading_agents/v2/source_clarification/metadata.py",
+      "bytes": 4193,
+      "sha256": "a287b628a4723837db7a5574169e7c4f68b1cbd9f077630baaed1ef9012cce57"
+    },
+    {
+      "path": "trading_agents/v2/source_clarification/readiness.py",
+      "bytes": 2565,
+      "sha256": "4140b57bee59c7bc61a91bcfe3c13889de5b3fd1c10dc153d9dfa063b66ff301"
+    },
+    {
+      "path": "trading_agents/v2/source_clarification/settlement.py",
+      "bytes": 5358,
+      "sha256": "95b90ce8ecab5212b6145a7a67d720f872a7b4e92f564647c93d3065e1b59b95"
+    }
+  ],
+  "definition": "Apparent regular-file bytes of all SF ignored evidence/archive/restore copies and public SF artifacts/configs/docs/source; pre-existing input originals excluded unless copied; receipts created after this snapshot use the separate allowance. No files deleted."
+}

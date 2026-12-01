@@ -8,7 +8,7 @@ Existing scientific outcomes, source locks and complete archives remain protecte
 
 - [x] SF1: verify dated options metadata/units/clocks; implement and run a separate cached-chain readiness audit, with any eligible acquisition frozen first.
 - [x] SF2: reconcile formal settlement rules and public FAQ/schema, test exact mathematical cases and audit historical event feasibility without guessing missing references or event types.
-- [ ] SF3: complete independent free acceptance work supported by those findings, reconcile all remaining dependencies, archive/restore and publish a final checkpoint.
+- [x] SF3: complete independent free acceptance work supported by those findings, reconcile all remaining dependencies, archive/restore and publish a final checkpoint.
 
 [Envelope](../../configs/v2/free_followup_envelope.json):$0,at most40new market requests/
 20MBpayload,45minutes per run phase,100MBcomplete new evidence and6GBfree reserve.
@@ -28,3 +28,5 @@ prior study/config/result files remain unchanged.
 SF1: [options clarification](FREE_OPTIONS_CLARIFICATION.md),261 V2 tests, actual cached11,738rows audited,0 exposure-eligible rows; no new market requests. Historical definition gaps remain explicit.
 
 SF2: [settlement clarification](FREE_SETTLEMENT_CLARIFICATION.md),267 tests; eight funding-only requests/$0, unchanged four gaps and unresolved official formulas/timing. No exact TradFi upgrade.
+
+SF3: [final checkpoint](FREE_READINESS_CHECKPOINT.md),271 tests; P94 manuscript prepared,74/126 canonical tasks. All8 new market requests closed at5,641bytes/$0. Complete archives/restores retained; schedules/loggers/live trading remain disabled.
