@@ -1,0 +1,193 @@
+{
+  "period_utc": [
+    "2026-09-01T00:00:00Z",
+    "2026-10-01T00:00:00Z"
+  ],
+  "symbols": {
+    "BTCUSDT": {
+      "bars": {
+        "rows": 720,
+        "missing_hours": 0,
+        "duplicate_hours": 0,
+        "first_open_ms": 1788220800000,
+        "last_close_ms": 1790812799999,
+        "zero_volume_rows": 0
+      },
+      "funding": {
+        "rows": 90,
+        "fields": [
+          "calc_time",
+          "funding_interval_hours",
+          "last_funding_rate"
+        ],
+        "interval_counts": {
+          "8": 90
+        },
+        "exact_timestamp_duplicates": 0,
+        "multi_event_hour_slots": {},
+        "nominal_slots_missing": 0,
+        "non_nominal_hour_slots": 0,
+        "off_hour_events_at_least_one_second": [],
+        "first_event_ms": 1788220800005,
+        "last_event_ms": 1790784000002,
+        "has_rate_type": false,
+        "has_settlement_mark": false,
+        "cashflow_completeness_certified": false
+      }
+    },
+    "XAUUSDT": {
+      "bars": {
+        "rows": 720,
+        "missing_hours": 0,
+        "duplicate_hours": 0,
+        "first_open_ms": 1788220800000,
+        "last_close_ms": 1790812799999,
+        "zero_volume_rows": 0
+      },
+      "funding": {
+        "rows": 180,
+        "fields": [
+          "calc_time",
+          "funding_interval_hours",
+          "last_funding_rate"
+        ],
+        "interval_counts": {
+          "4": 180
+        },
+        "exact_timestamp_duplicates": 0,
+        "multi_event_hour_slots": {},
+        "nominal_slots_missing": 0,
+        "non_nominal_hour_slots": 0,
+        "off_hour_events_at_least_one_second": [],
+        "first_event_ms": 1788220800001,
+        "last_event_ms": 1790798400002,
+        "has_rate_type": false,
+        "has_settlement_mark": false,
+        "cashflow_completeness_certified": false
+      }
+    },
+    "XAGUSDT": {
+      "bars": {
+        "rows": 720,
+        "missing_hours": 0,
+        "duplicate_hours": 0,
+        "first_open_ms": 1788220800000,
+        "last_close_ms": 1790812799999,
+        "zero_volume_rows": 0
+      },
+      "funding": {
+        "rows": 180,
+        "fields": [
+          "calc_time",
+          "funding_interval_hours",
+          "last_funding_rate"
+        ],
+        "interval_counts": {
+          "4": 180
+        },
+        "exact_timestamp_duplicates": 0,
+        "multi_event_hour_slots": {},
+        "nominal_slots_missing": 0,
+        "non_nominal_hour_slots": 0,
+        "off_hour_events_at_least_one_second": [],
+        "first_event_ms": 1788220800001,
+        "last_event_ms": 1790798400002,
+        "has_rate_type": false,
+        "has_settlement_mark": false,
+        "cashflow_completeness_certified": false
+      }
+    },
+    "NVDAUSDT": {
+      "bars": {
+        "rows": 720,
+        "missing_hours": 0,
+        "duplicate_hours": 0,
+        "first_open_ms": 1788220800000,
+        "last_close_ms": 1790812799999,
+        "zero_volume_rows": 0
+      },
+      "funding": {
+        "rows": 95,
+        "fields": [
+          "calc_time",
+          "funding_interval_hours",
+          "last_funding_rate"
+        ],
+        "interval_counts": {
+          "8": 89,
+          "1": 6
+        },
+        "exact_timestamp_duplicates": 0,
+        "multi_event_hour_slots": {
+          "1788998400000": 2
+        },
+        "nominal_slots_missing": 0,
+        "non_nominal_hour_slots": 4,
+        "off_hour_events_at_least_one_second": [
+          1788998401002
+        ],
+        "first_event_ms": 1788220800001,
+        "last_event_ms": 1790784000001,
+        "has_rate_type": false,
+        "has_settlement_mark": false,
+        "cashflow_completeness_certified": false
+      }
+    },
+    "SPYUSDT": {
+      "bars": {
+        "rows": 720,
+        "missing_hours": 0,
+        "duplicate_hours": 0,
+        "first_open_ms": 1788220800000,
+        "last_close_ms": 1790812799999,
+        "zero_volume_rows": 0
+      },
+      "funding": {
+        "rows": 95,
+        "fields": [
+          "calc_time",
+          "funding_interval_hours",
+          "last_funding_rate"
+        ],
+        "interval_counts": {
+          "8": 89,
+          "1": 6
+        },
+        "exact_timestamp_duplicates": 0,
+        "multi_event_hour_slots": {
+          "1789689600000": 2
+        },
+        "nominal_slots_missing": 0,
+        "non_nominal_hour_slots": 4,
+        "off_hour_events_at_least_one_second": [
+          1789689601002
+        ],
+        "first_event_ms": 1788220800001,
+        "last_event_ms": 1790784000001,
+        "has_rate_type": false,
+        "has_settlement_mark": false,
+        "cashflow_completeness_certified": false
+      }
+    }
+  },
+  "provider_checksums_passed": 10,
+  "requests": 21,
+  "received_bytes": 188096,
+  "usd": 0,
+  "financial_backtest_run": false,
+  "btc_cross_source": {
+    "events": 90,
+    "timestamps_and_rates_exact_match": true,
+    "regular_events": 90,
+    "positive_settlement_marks": 90
+  },
+  "matched_hour_slots": 720,
+  "bar_rows": 3600,
+  "funding_archive_rows": 640,
+  "limits": [
+    "30 calendar dates, not 3600 independent observations",
+    "Source checksums do not prove original availability or economic accuracy",
+    "TradFi archive events have no type or settlement mark; special classification unverified",
+    "No TradFi mark/index/vendor data acquired; no financial efficacy claim"
+  ]
+}

@@ -12,7 +12,7 @@ It does not reopen XA's unused request budget or authorize provider messages.
   unchanged research workspace and absent app automation configurations.
 - [x] XC1: clarify exact units/reference identities, listing dates, funding and
   corporate/session rule versions using primary public sources; preserve unknowns.
-- [ ] XC2: clarify historical source permissions, ordinary/special funding semantics,
+- [x] XC2: clarify historical source permissions, ordinary/special funding semantics,
   coverage and availability; perform only eligible bounded free schema/coverage checks.
 - [ ] XC3: publish a concrete backtest-readiness decision, remaining prerequisites,
   source ledger and next procedure; update README/progress/gates and stop.
