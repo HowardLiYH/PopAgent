@@ -162,3 +162,7 @@ Catalog/current schema: PASS for the inspected identifiers. Five native trade-ba
 ## XC continuation authorized
 
 [Contract/history clarification](CONTRACT_HISTORY_WORK_PACKAGE.md) for BTCUSDT/XAUUSDT/XAGUSDT/NVDAUSDT/SPYUSDT is newly authorized after XA. Current source/rule/coverage questions only; no wider data/scientific gate or master-task promotion. Main reconciles to `b12a9ab396b67eb920ae0ebb07378a3ffebff824`, CI passes, app schedules remain absent.
+
+## XC1 contract clarification
+
+[Contract report](CONTRACT_RULES_XC.md): quantity units and exact BTC/spot-gold/spot-silver/NVIDIA-share/SPY-ETF identities resolved. Initial specs, launch dates, corporate funding and historical changes documented. Gold amendment inconsistency and historical availability remain explicit; no new financial gate. Seven public PDFs retained locally with hashes; no market requests or schedules. XC0 merged as PR #21 (`ff4e8b2c4158e16387e4be5f9fe8d9f56a9286ab`), both head CI runs passed.

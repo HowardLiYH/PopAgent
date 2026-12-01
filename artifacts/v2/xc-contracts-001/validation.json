@@ -1,0 +1,39 @@
+{
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "bf1cfb341482e6a1049276ad3fa1ac22e1104f953f1575b70c96438784093e65",
+      "local_links_checked": 34
+    },
+    {
+      "path": "docs/v2/CONTRACT_RULES_XC.md",
+      "sha256": "79fe8b3b15198ab6fd76dd356460a9c5fcc35d8f7cce81652347e67c65b0ab9a",
+      "local_links_checked": 1
+    },
+    {
+      "path": "docs/v2/CONTRACT_HISTORY_WORK_PACKAGE.md",
+      "sha256": "b2b23787fd496b4e2af2d578804924556bfd660145ebcbe69c61fc397a1c1fb6",
+      "local_links_checked": 1
+    },
+    {
+      "path": "docs/v2/PROGRESS.md",
+      "sha256": "4bba5f3c1c2ba0ab27d04833466ac11015ccf3add482d61807b2a55593b08ad0",
+      "local_links_checked": 104
+    },
+    {
+      "path": "docs/v2/GATES.md",
+      "sha256": "a930e035c31c61c303b52ee7e15af2498e000e1475b6c6066240cbbc0aa04a32",
+      "local_links_checked": 57
+    },
+    {
+      "path": "docs/v2/EVIDENCE.md",
+      "sha256": "8e8e79f6adc1a00c89aa36f08e9f5b286184a50d49c3bed3302e6b452413c41c",
+      "local_links_checked": 39
+    }
+  ],
+  "protected_original_files_unchanged": 1307,
+  "canonical_tasks": 126,
+  "canonical_complete": 66,
+  "new_source_tests_required": false,
+  "scope": "Documentation/local evidence verification only; no new efficacy test, market API, paid request, collector or holdout read"
+}

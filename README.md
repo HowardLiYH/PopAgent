@@ -84,7 +84,8 @@ expensive inference; masking precomputed forecasts does not demonstrate compute 
 - [x] **XA3–XA6:** write instrument/account, risk-study, solver and shared/sparse designs; implementation remains deferred.
 - [x] **XA-LIQ:** documentary clarification and unsent provider questions; source/timing block retained.
 - [x] **XA-FINAL:** publish the [checkpoint](docs/v2/CROSS_ASSET_CHECKPOINT.md), update evidence/checklists and stop.
-- [ ] **XC:** complete the newly authorized free contract/history clarification and backtest-readiness decision.
+- [x] **XC1:** clarify [contract units and dated rules](docs/v2/CONTRACT_RULES_XC.md), including unresolved historical parameters.
+- [ ] **XC2–XC3:** check free history and publish the backtest-readiness decision.
 
 These are completed **audit/design** deliverables, separate from the unchanged
 66/126 master implementation count. Total market requests: **15**, received **1.507 MB**,
