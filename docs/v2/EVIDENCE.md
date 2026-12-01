@@ -141,3 +141,5 @@ Current authorized priority is XP-R, superseding older next-step notes. Native p
 implementation is complete in XV; exact TradFi financial accounting still blocked.
 Master **66/126** unchanged; schedules cancelled and reservations untouched.
 [Reconciliation receipt](../../artifacts/v2/xpr-scope-001/reconciliation.json).
+
+- [x] XP1: [risk adapter and matched empirical results](XPR_RISK_RESULTS.md); archived forecasts, no refits. XP2–XP7 pending; no scientific promotion.

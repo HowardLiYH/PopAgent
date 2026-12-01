@@ -8,7 +8,7 @@ precede every new outcome. No original result or master requirement is rewritten
 
 - [x] XP0: verify 1,399 protected files, both canonical archives (483 files),
   13 native identifiers, source rights and fixed request budget; freeze settings.
-- [ ] XP1: typed archived risk adapter, causal correlation and actual matched scores.
+- [x] XP1: typed archived risk adapter, causal correlation and actual matched scores.
 - [ ] XP2: N-asset allocation, independent risk and complete 5/13 synthetic accounting.
 - [ ] XP3/XP4: eligible historical replay, funding audit, every cost policy and reconciliation.
 - [ ] XP5: one fixed weekend association/strategy diagnostic with exclusions.
