@@ -1,0 +1,818 @@
+[
+  {
+    "body_sha256": "54e8e56e6a69f859165aacfc28a1df3a4f40e0637170e656bc1515577e2eec17",
+    "bytes": 72653,
+    "error": null,
+    "received": 1796052794458,
+    "request": {
+      "type": "metaAndAssetCtxs"
+    },
+    "requested": 1796052793666,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "46903b38e9238968e176d27c9eb8ff69082fd66a95a2a0fdc391d75220c843b7",
+    "bytes": 63038,
+    "error": null,
+    "received": 1796052795602,
+    "request": {
+      "type": "metaAndAssetCtxs"
+    },
+    "requested": 1796052794671,
+    "status": 200,
+    "url": "https://api.hyperliquid-testnet.xyz/info"
+  },
+  {
+    "body_sha256": "f4997c487435df1ed99223fc0572b5eb70cb5d91d30a16d0bb390d81cdd3b456",
+    "bytes": 692924,
+    "error": null,
+    "received": 1796052796734,
+    "request": {
+      "req": {
+        "coin": "BTC",
+        "endTime": 1795996799999,
+        "interval": "1h",
+        "startTime": 1776988800000
+      },
+      "type": "candleSnapshot"
+    },
+    "requested": 1796052795608,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "dcb8eb53147c24c3638bd621e3fbd4b66e4e8ceb933ac2cabd7b40ded7b708b6",
+    "bytes": 45102,
+    "error": null,
+    "received": 1796052797147,
+    "request": {
+      "coin": "BTC",
+      "endTime": 1795996799999,
+      "startTime": 1778036400000,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052796793,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "db18897074e5ee0cce4c8a760d187914e98874421145e7a328879fa7a7c7ab23",
+    "bytes": 44735,
+    "error": null,
+    "received": 1796052798070,
+    "request": {
+      "coin": "BTC",
+      "endTime": 1795996799999,
+      "startTime": 1779832800002,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052797798,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "eafe0face80ed66532cc607caecaf9d0733177f78e01d0ec1c99c62e71bc3e7f",
+    "bytes": 44810,
+    "error": null,
+    "received": 1796052799366,
+    "request": {
+      "coin": "BTC",
+      "endTime": 1795996799999,
+      "startTime": 1781632800056,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052798803,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "bd0fa4591ebed7e1083b3015da25c5e5903717395a79f26e7540197ae270cc27",
+    "bytes": 44186,
+    "error": null,
+    "received": 1796052800103,
+    "request": {
+      "coin": "BTC",
+      "endTime": 1795996799999,
+      "startTime": 1783432800065,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052799804,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "cf706f9a39d1d44e84336631eb6a3f58ec2de04bebebb0da956e27a66d74dd67",
+    "bytes": 44852,
+    "error": null,
+    "received": 1796052801223,
+    "request": {
+      "coin": "BTC",
+      "endTime": 1795996799999,
+      "startTime": 1785232800066,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052800807,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "8558a6d15bca04a1fedee41a31a216889d43d78861869b58b7e47d748efed0a9",
+    "bytes": 44227,
+    "error": null,
+    "received": 1796052802070,
+    "request": {
+      "coin": "BTC",
+      "endTime": 1795996799999,
+      "startTime": 1787032800018,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052801812,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "6493d28ffd175d1336357c233badcfa89c9882965deac85fac9258fe0f95d1d4",
+    "bytes": 44398,
+    "error": null,
+    "received": 1796052803095,
+    "request": {
+      "coin": "BTC",
+      "endTime": 1795996799999,
+      "startTime": 1788832800032,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052802817,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "1437e9db1cc019693700dc00359ab9ae5bc4cb78d39383d241162f736f6c3713",
+    "bytes": 44684,
+    "error": null,
+    "received": 1796052804400,
+    "request": {
+      "coin": "BTC",
+      "endTime": 1795996799999,
+      "startTime": 1790632800009,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052803820,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "6cd6553cb8d3c3f131fd97df7212f8c8384cd2db29812ae0bb9578de0275ff2f",
+    "bytes": 44046,
+    "error": null,
+    "received": 1796052805324,
+    "request": {
+      "coin": "BTC",
+      "endTime": 1795996799999,
+      "startTime": 1792432800140,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052804822,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "648b49cfdeaa73fd7aa6c0d0a712247cf8b20820b837408009c0e0493ce18254",
+    "bytes": 43897,
+    "error": null,
+    "received": 1796052806112,
+    "request": {
+      "coin": "BTC",
+      "endTime": 1795996799999,
+      "startTime": 1794232800040,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052805827,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2,
+    "error": null,
+    "received": 1796052807135,
+    "request": {
+      "coin": "BTC",
+      "endTime": 1795996799999,
+      "startTime": 1795993200052,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052806828,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "82a3b0b2be4a5292f79ef5c8e7f4226f3c7fc1898ad92e964afc1c28c8d21352",
+    "bytes": 671433,
+    "error": null,
+    "received": 1796052809010,
+    "request": {
+      "req": {
+        "coin": "ETH",
+        "endTime": 1795996799999,
+        "interval": "1h",
+        "startTime": 1776988800000
+      },
+      "type": "candleSnapshot"
+    },
+    "requested": 1796052807833,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "955e8e2dc90ff12b9ddab758e37446820b6a152f157df2622e406880e2cce7c4",
+    "bytes": 44617,
+    "error": null,
+    "received": 1796052809370,
+    "request": {
+      "coin": "ETH",
+      "endTime": 1795996799999,
+      "startTime": 1778036400000,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052809100,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "dea812896dfd6844908087edc45e79acfaf3695df7a284c35773b30ca57d3697",
+    "bytes": 44805,
+    "error": null,
+    "received": 1796052810677,
+    "request": {
+      "coin": "ETH",
+      "endTime": 1795996799999,
+      "startTime": 1779832800002,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052810104,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "5fec22a9c6fd1189446b785eb2ae5ff53bafd89391a9fbdb39b1b505edca7ff1",
+    "bytes": 44622,
+    "error": null,
+    "received": 1796052811409,
+    "request": {
+      "coin": "ETH",
+      "endTime": 1795996799999,
+      "startTime": 1781632800056,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052811104,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "de4cc2d6d63b135e8eddea3da6a7cdbd19c68fb6479148d1ed6ad7857fd44ad9",
+    "bytes": 43978,
+    "error": null,
+    "received": 1796052812476,
+    "request": {
+      "coin": "ETH",
+      "endTime": 1795996799999,
+      "startTime": 1783432800065,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052812110,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "d2e8ec125b0306d3aecd247dc687a8fe40e27a450c5b3866eecd51e2b4d97264",
+    "bytes": 44855,
+    "error": null,
+    "received": 1796052813585,
+    "request": {
+      "coin": "ETH",
+      "endTime": 1795996799999,
+      "startTime": 1785232800066,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052813111,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "d57cf0791bf85176dd29428347f65847350ea628f5a372ead817b0d150387522",
+    "bytes": 43999,
+    "error": null,
+    "received": 1796052814481,
+    "request": {
+      "coin": "ETH",
+      "endTime": 1795996799999,
+      "startTime": 1787032800018,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052814116,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "86d97492b2ff360c8ddf06043c9809e94cb9982b2f8ae23dcea9871cf5e86ee0",
+    "bytes": 44175,
+    "error": null,
+    "received": 1796052815690,
+    "request": {
+      "coin": "ETH",
+      "endTime": 1795996799999,
+      "startTime": 1788832800032,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052815117,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "17bc50d0601dddfa0cb79033d015692739bbe88cf736f91a33964ceb84105893",
+    "bytes": 44474,
+    "error": null,
+    "received": 1796052816532,
+    "request": {
+      "coin": "ETH",
+      "endTime": 1795996799999,
+      "startTime": 1790632800009,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052816121,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "5c2522863c6e2dd977d2696b636670b6f30d2285cb0e1cc4667495d2da64900c",
+    "bytes": 44500,
+    "error": null,
+    "received": 1796052817699,
+    "request": {
+      "coin": "ETH",
+      "endTime": 1795996799999,
+      "startTime": 1792432800140,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052817126,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "9b579418b9be2198430b5fdf5dd6b68cad478dc3a77f59e0908b456841aaf392",
+    "bytes": 44251,
+    "error": null,
+    "received": 1796052818695,
+    "request": {
+      "coin": "ETH",
+      "endTime": 1795996799999,
+      "startTime": 1794232800040,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052818128,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2,
+    "error": null,
+    "received": 1796052819477,
+    "request": {
+      "coin": "ETH",
+      "endTime": 1795996799999,
+      "startTime": 1795993200052,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052819132,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "863ef40cae37af9c7f2bfea2b4770fb0799e5eae6054576f701a7e473dc8c523",
+    "bytes": 661786,
+    "error": null,
+    "received": 1796052821198,
+    "request": {
+      "req": {
+        "coin": "SOL",
+        "endTime": 1795996799999,
+        "interval": "1h",
+        "startTime": 1776988800000
+      },
+      "type": "candleSnapshot"
+    },
+    "requested": 1796052820136,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "b4104a89db3278625b6ae968267f79fa6333b6a160b8b67f61631855516895b5",
+    "bytes": 44919,
+    "error": null,
+    "received": 1796052821591,
+    "request": {
+      "coin": "SOL",
+      "endTime": 1795996799999,
+      "startTime": 1778036400000,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052821284,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "4e8680d42384958dd50dd4d958edd5e238227d9d7a1ecf2d1862a957b4ec7eb3",
+    "bytes": 45238,
+    "error": null,
+    "received": 1796052822751,
+    "request": {
+      "coin": "SOL",
+      "endTime": 1795996799999,
+      "startTime": 1779832800002,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052822287,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "5d145f40f95563266e83570c28e3a7d0713fac9bb02ae59b8ab475bd70c096c5",
+    "bytes": 44705,
+    "error": null,
+    "received": 1796052823700,
+    "request": {
+      "coin": "SOL",
+      "endTime": 1795996799999,
+      "startTime": 1781632800056,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052823292,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "1aa7e63768a08258cd9d39e4cb842d7d3d0674814fd51c3f09f878c3144d161c",
+    "bytes": 44917,
+    "error": null,
+    "received": 1796052824562,
+    "request": {
+      "coin": "SOL",
+      "endTime": 1795996799999,
+      "startTime": 1783432800065,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052824295,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "e10f149d08c6dc114a2dadc94bfef12d312f379c60c225c39843a535c56f0306",
+    "bytes": 44903,
+    "error": null,
+    "received": 1796052825767,
+    "request": {
+      "coin": "SOL",
+      "endTime": 1795996799999,
+      "startTime": 1785232800066,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052825300,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "ee62451858b7891161c56d99d734b7758ae57ec74a5190a72cb775774b8e8be7",
+    "bytes": 44288,
+    "error": null,
+    "received": 1796052826857,
+    "request": {
+      "coin": "SOL",
+      "endTime": 1795996799999,
+      "startTime": 1787032800018,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052826302,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "97e9f5fea33c7378d6d1854ecd730e14e9c15bd09c183d25da9effb89d54e1a3",
+    "bytes": 44467,
+    "error": null,
+    "received": 1796052827723,
+    "request": {
+      "coin": "SOL",
+      "endTime": 1795996799999,
+      "startTime": 1788832800032,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052827307,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "8cfd1e75bcd764007fa794c6247474498def0184f81c5792020e911546810601",
+    "bytes": 44842,
+    "error": null,
+    "received": 1796052828773,
+    "request": {
+      "coin": "SOL",
+      "endTime": 1795996799999,
+      "startTime": 1790632800009,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052828311,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "4b6ffc7b8c52e84a0ce53910c28d2407fa778ed0e4ff419686bccc61b7d00b50",
+    "bytes": 44586,
+    "error": null,
+    "received": 1796052829825,
+    "request": {
+      "coin": "SOL",
+      "endTime": 1795996799999,
+      "startTime": 1792432800140,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052829312,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "3ffafdc01ecb90901ead181db67ddb6d4c3b5ff74a20b8b40355a255d98037a0",
+    "bytes": 44332,
+    "error": null,
+    "received": 1796052830779,
+    "request": {
+      "coin": "SOL",
+      "endTime": 1795996799999,
+      "startTime": 1794232800040,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052830317,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2,
+    "error": null,
+    "received": 1796052831582,
+    "request": {
+      "coin": "SOL",
+      "endTime": 1795996799999,
+      "startTime": 1795993200052,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052831319,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "b25d963909185bdfa4b549b478e39623cd4ac52d9920af7163e00a7e8505841e",
+    "bytes": 361,
+    "error": null,
+    "received": 1796052876282,
+    "request": {
+      "aggregateByTime": false,
+      "endTime": 1796052867071,
+      "startTime": 1796052865071,
+      "type": "userFillsByTime"
+    },
+    "requested": 1796052875711,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "287acaec4ea59e8b4b3e9cbe397af8b81d91a18c7ea4e7bd57cf6c94a13bb855",
+    "bytes": 383,
+    "error": null,
+    "received": 1796052876945,
+    "request": {
+      "aggregateByTime": false,
+      "endTime": 1796052867071,
+      "startTime": 1796052865071,
+      "type": "userFillsByTime"
+    },
+    "requested": 1796052876712,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "7f9f57c0c270e69acc37170cb89a16bb979b3f6c8673b2f56a1ca2641b12d567",
+    "bytes": 387,
+    "error": null,
+    "received": 1796052877989,
+    "request": {
+      "aggregateByTime": false,
+      "endTime": 1796052867017,
+      "startTime": 1796052865017,
+      "type": "userFillsByTime"
+    },
+    "requested": 1796052877715,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "e6b62d9bf20eff2c577fde1da63c1524e5723a0c77dabf4a97815d80e697bdcd",
+    "bytes": 8896,
+    "error": null,
+    "received": 1796052982261,
+    "request": {
+      "req": {
+        "coin": "BTC",
+        "endTime": 1796050799999,
+        "interval": "1h",
+        "startTime": 1795820400000
+      },
+      "type": "candleSnapshot"
+    },
+    "requested": 1796052981683,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "6f6639d79895cff354dce5723808a8918d44af5240fb1381a65d8250e03a442c",
+    "bytes": 5958,
+    "error": null,
+    "received": 1796052983059,
+    "request": {
+      "coin": "BTC",
+      "endTime": 1796050799999,
+      "startTime": 1795813200000,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052982688,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2,
+    "error": null,
+    "received": 1796052983959,
+    "request": {
+      "coin": "BTC",
+      "endTime": 1796050799999,
+      "startTime": 1796047200021,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052983693,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "d139974275075c3f75b9c2b8aeaf75e3670e99af98f685647041b2499d583ab5",
+    "bytes": 8602,
+    "error": null,
+    "received": 1796052985045,
+    "request": {
+      "req": {
+        "coin": "ETH",
+        "endTime": 1796050799999,
+        "interval": "1h",
+        "startTime": 1795820400000
+      },
+      "type": "candleSnapshot"
+    },
+    "requested": 1796052984696,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "13c8b82f2075feb5375e740971ab7d1f647579b0f19275f5a9c44560e5d7c2b3",
+    "bytes": 5895,
+    "error": null,
+    "received": 1796052985983,
+    "request": {
+      "coin": "ETH",
+      "endTime": 1796050799999,
+      "startTime": 1795813200000,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052985700,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2,
+    "error": null,
+    "received": 1796052986972,
+    "request": {
+      "coin": "ETH",
+      "endTime": 1796050799999,
+      "startTime": 1796047200021,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052986706,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "114afcd57c0a98b77a6fbcefdf75e951935749c1c2bc1af4f0b47697e2c9c7be",
+    "bytes": 8474,
+    "error": null,
+    "received": 1796052988046,
+    "request": {
+      "req": {
+        "coin": "SOL",
+        "endTime": 1796050799999,
+        "interval": "1h",
+        "startTime": 1795820400000
+      },
+      "type": "candleSnapshot"
+    },
+    "requested": 1796052987711,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "a4c37d0c43f9af8ede016012c874d9aecc828f46998f542eccbfc5c6e27c9333",
+    "bytes": 5961,
+    "error": null,
+    "received": 1796052989045,
+    "request": {
+      "coin": "SOL",
+      "endTime": 1796050799999,
+      "startTime": 1795813200000,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052988715,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2,
+    "error": null,
+    "received": 1796052990074,
+    "request": {
+      "coin": "SOL",
+      "endTime": 1796050799999,
+      "startTime": 1796047200021,
+      "type": "fundingHistory"
+    },
+    "requested": 1796052989716,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "7dddef7f3595bbe6a3be926121bfdba9492dc8cc53a230ef21186da00b9d3193",
+    "bytes": 137,
+    "error": null,
+    "received": 1796053051232,
+    "request": {
+      "req": {
+        "coin": "BTC",
+        "endTime": 1796052959999,
+        "interval": "1m",
+        "startTime": 1796052900000
+      },
+      "type": "candleSnapshot"
+    },
+    "requested": 1796053050880,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "403599973f7ce4cd0a9fbc1c46617c52805d7fadd57cbcd23adeb983e8a2e6ba",
+    "bytes": 133,
+    "error": null,
+    "received": 1796053052168,
+    "request": {
+      "req": {
+        "coin": "ETH",
+        "endTime": 1796052959999,
+        "interval": "1m",
+        "startTime": 1796052900000
+      },
+      "type": "candleSnapshot"
+    },
+    "requested": 1796053051885,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  },
+  {
+    "body_sha256": "440b3177d62991e2ce6966bc2f8b75512887bb6d9e23adc1a648854fe419c016",
+    "bytes": 132,
+    "error": null,
+    "received": 1796053053155,
+    "request": {
+      "req": {
+        "coin": "SOL",
+        "endTime": 1796052959999,
+        "interval": "1m",
+        "startTime": 1796052900000
+      },
+      "type": "candleSnapshot"
+    },
+    "requested": 1796053052890,
+    "status": 200,
+    "url": "https://api.hyperliquid.xyz/info"
+  }
+]

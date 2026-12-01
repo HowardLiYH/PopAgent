@@ -26,10 +26,10 @@ These 26 review actions are a working priority list, not 26 additional master ta
 
 ### P0: frozen portfolio study
 
-- [x] Implement and validate the longer runner — L46/P75; [Stage 16 evidence](https://github.com/HowardLiYH/PopAgent/blob/aa535d99c2c3cd9c6ac4a10e258123b4f1193e4a/docs/v2/M7_LONG_RUNNER_VALIDATION.md). External independent replication remains open.
+- [x] Implement and validate the longer runner — L46/P75; [Stage 16 evidence](M7_LONG_RUNNER_VALIDATION.md). External independent replication remains open.
 - [ ] Execute all 54 declared trials without outcome-driven tuning — L46/P75.
 - [ ] Audit/report net return, drawdown, realized exposure, turnover and uncertainty — L46/P75.
-- [x] Keep reused history separate from confirmation — F09; [frozen protocol](https://github.com/HowardLiYH/PopAgent/blob/aa535d99c2c3cd9c6ac4a10e258123b4f1193e4a/docs/v2/M7_LONG_UTILITY_PROTOCOL.md).
+- [x] Keep reused history separate from confirmation — F09; [frozen protocol](M7_LONG_UTILITY_PROTOCOL.md).
 
 ### P0: integration and review
 

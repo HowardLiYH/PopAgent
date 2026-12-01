@@ -1,0 +1,173 @@
+{
+  "generated_at": "2026-11-30T15:34:19.312000+00:00",
+  "role": "exploratory historical forecast test, not the original three-component strategy or a tradable P&L backtest",
+  "protocol_sha256": "f9afe328a9b827a75c557daf9dfb08465277eaa65ba13743c114381b483b1fdf",
+  "matched_decisions_per_asset": 359,
+  "metrics": [
+    {
+      "coin": "BTC",
+      "model": "A0_price",
+      "n": 359,
+      "mse": 8.641217440924316e-05,
+      "mse_skill_vs_zero": -0.005320457436430059,
+      "first": "2026-10-01 00:00:00+00:00",
+      "last": "2026-11-29 16:00:00+00:00"
+    },
+    {
+      "coin": "BTC",
+      "model": "A1_funding",
+      "n": 359,
+      "mse": 8.690101157308915e-05,
+      "mse_skill_vs_zero": -0.011007595904236167,
+      "first": "2026-10-01 00:00:00+00:00",
+      "last": "2026-11-29 16:00:00+00:00"
+    },
+    {
+      "coin": "BTC",
+      "model": "equal_two",
+      "n": 359,
+      "mse": 8.661703284795488e-05,
+      "mse_skill_vs_zero": -0.007703783405523579,
+      "first": "2026-10-01 00:00:00+00:00",
+      "last": "2026-11-29 16:00:00+00:00"
+    },
+    {
+      "coin": "BTC",
+      "model": "zero",
+      "n": 359,
+      "mse": 8.595485526037582e-05,
+      "mse_skill_vs_zero": 0.0,
+      "first": "2026-10-01 00:00:00+00:00",
+      "last": "2026-11-29 16:00:00+00:00"
+    },
+    {
+      "coin": "ETH",
+      "model": "A0_price",
+      "n": 359,
+      "mse": 0.00015353031319453764,
+      "mse_skill_vs_zero": -0.010481389569597876,
+      "first": "2026-10-01 00:00:00+00:00",
+      "last": "2026-11-29 16:00:00+00:00"
+    },
+    {
+      "coin": "ETH",
+      "model": "A1_funding",
+      "n": 359,
+      "mse": 0.00015200492340195529,
+      "mse_skill_vs_zero": -0.0004418217137647229,
+      "first": "2026-10-01 00:00:00+00:00",
+      "last": "2026-11-29 16:00:00+00:00"
+    },
+    {
+      "coin": "ETH",
+      "model": "equal_two",
+      "n": 359,
+      "mse": 0.00015258555429220703,
+      "mse_skill_vs_zero": -0.0042633257320960904,
+      "first": "2026-10-01 00:00:00+00:00",
+      "last": "2026-11-29 16:00:00+00:00"
+    },
+    {
+      "coin": "ETH",
+      "model": "zero",
+      "n": 359,
+      "mse": 0.00015193779398543102,
+      "mse_skill_vs_zero": 0.0,
+      "first": "2026-10-01 00:00:00+00:00",
+      "last": "2026-11-29 16:00:00+00:00"
+    },
+    {
+      "coin": "SOL",
+      "model": "A0_price",
+      "n": 359,
+      "mse": 0.00017263482246993123,
+      "mse_skill_vs_zero": -0.004827032084818272,
+      "first": "2026-10-01 00:00:00+00:00",
+      "last": "2026-11-29 16:00:00+00:00"
+    },
+    {
+      "coin": "SOL",
+      "model": "A1_funding",
+      "n": 359,
+      "mse": 0.00017243974496470362,
+      "mse_skill_vs_zero": -0.003691576631509985,
+      "first": "2026-10-01 00:00:00+00:00",
+      "last": "2026-11-29 16:00:00+00:00"
+    },
+    {
+      "coin": "SOL",
+      "model": "equal_two",
+      "n": 359,
+      "mse": 0.0001724777290877014,
+      "mse_skill_vs_zero": -0.003912664550112632,
+      "first": "2026-10-01 00:00:00+00:00",
+      "last": "2026-11-29 16:00:00+00:00"
+    },
+    {
+      "coin": "SOL",
+      "model": "zero",
+      "n": 359,
+      "mse": 0.000171805511752354,
+      "mse_skill_vs_zero": 0.0,
+      "first": "2026-10-01 00:00:00+00:00",
+      "last": "2026-11-29 16:00:00+00:00"
+    }
+  ],
+  "paired_loss_intervals": {
+    "BTC:A1_funding-A0": {
+      "lower": -0.024029351723229713,
+      "upper": 0.008492415311911252,
+      "mean": -0.005826096829613581,
+      "days": 60,
+      "family_size": 6,
+      "block_days": 7,
+      "draws": 5000
+    },
+    "BTC:equal_two-A0": {
+      "lower": -0.011260040644054666,
+      "upper": 0.004556383362264061,
+      "mean": -0.0024507067705406413,
+      "days": 60,
+      "family_size": 6,
+      "block_days": 7,
+      "draws": 5000
+    },
+    "ETH:A1_funding-A0": {
+      "lower": -0.0038714542363087155,
+      "upper": 0.031323766858261604,
+      "mean": 0.010042985586394142,
+      "days": 60,
+      "family_size": 6,
+      "block_days": 7,
+      "draws": 5000
+    },
+    "ETH:equal_two-A0": {
+      "lower": -0.0009280687517520667,
+      "upper": 0.017365237869153092,
+      "mean": 0.006217078658959977,
+      "days": 60,
+      "family_size": 6,
+      "block_days": 7,
+      "draws": 5000
+    },
+    "SOL:A1_funding-A0": {
+      "lower": -0.005142068857026923,
+      "upper": 0.007721671925205628,
+      "mean": 0.0011368432576215393,
+      "days": 60,
+      "family_size": 6,
+      "block_days": 7,
+      "draws": 5000
+    },
+    "SOL:equal_two-A0": {
+      "lower": -0.002327297391296076,
+      "upper": 0.004302035698103298,
+      "mean": 0.000914166570311294,
+      "days": 60,
+      "family_size": 6,
+      "block_days": 7,
+      "draws": 5000
+    }
+  },
+  "claim": "Exploratory forecast errors only; no net returns or forward profitability claim"
+}

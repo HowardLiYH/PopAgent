@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "source_sha256": {
+    "protocol.json": "24e57a10f949461f0338dde5ceefb4e4e6960f95271b1fa2925a1937475a6d1d",
+    "audit.py": "afbc426203530f264a285cf513271fa9e72b1adcb48d138dec112164439e7c0d",
+    "model.py": "1c29f609f04bb7e8d476bdcff99550f192ca327b7b4f250dfb8d16790cc6f0e3",
+    "market.py": "9725c2130700300b34cfd6bd5d791cd299920b8d2233c08c576977ab59cb0bc9",
+    "bootstrap.py": "194d2a5ddad395ab36626e3ad9af8155df27c78b2bea7c0ecb1d4f6102036bcc",
+    "paper.py": "6467627abfefc7026964a4f4a133e34650cb2a2765032488423247c24771ccf3",
+    "../core.py": "9864e2fb511df7ae560e6f5836036382f6d0fcb91702b58ebfbe20ccec2867ed",
+    "../experiment.py": "328cfd0dab648cd7c376f9ead263761229988c5b2e4a1ed47895ba416f3a7ed5",
+    "../protocol.json": "940e0941c58b28b0ac4bfb7cb2dc50acfd4ea4f9ec0cab81da47a4499437b43a",
+    "../equal_robustness/protocol.json": "8ca9781c85f15fcfc39121c66e096d924f78fe4006a280ff38e22b0d86dbca77",
+    "../equal_robustness/run.py": "bd4ba8ff99832d04d456297e65802f71f78d324cfceea88d81f78ca89bdd223b",
+    "../equal_robustness/download.py": "df0ea9641ef01d69429ee11855d67157dc36f3f86c95f0a09b8fa58ce12de7f2",
+    "../acquire.py": "9a76d8043e03bd14b4bef4b5ac2ed4ad831690bee4b33e87156f4c3331820b3e"
+  }
+}

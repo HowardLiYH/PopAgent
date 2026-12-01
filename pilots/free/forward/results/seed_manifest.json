@@ -1,0 +1,129 @@
+{
+  "role": "Historical training only; zero forward predictions or trades",
+  "source_manifest_sha256": "08926cb316d055c7195436b792be7e741456f6579b3140d547ad314a4110ee13",
+  "symbols": {
+    "BTCUSDT": {
+      "trade": {
+        "file": "BTCUSDT_trade.parquet",
+        "sha256": "82de63d6e8cb837ec9ea975552a48a47e150c8e22f74fb0f009ed2fb16d1b454",
+        "rows": 59904,
+        "first": "2020-01-01 00:00:00+00:00",
+        "last": "2026-10-31 23:00:00+00:00"
+      },
+      "mark": {
+        "file": "BTCUSDT_mark.parquet",
+        "sha256": "426edb1796dcf16de17881bd3a376b7e52c8f78c1f0859f460dc29ee362932de",
+        "rows": 59904,
+        "first": "2020-01-01 00:00:00+00:00",
+        "last": "2026-10-31 23:00:00+00:00"
+      },
+      "funding": {
+        "file": "BTCUSDT_funding.parquet",
+        "sha256": "4088294ff790fdd6afcc42d5579f39ea6854e949c57fa226078dd2f0af63815a",
+        "rows": 7488,
+        "first": "2020-01-01 00:00:00+00:00",
+        "last": "2026-10-31 16:00:00+00:00"
+      },
+      "quality": {
+        "symbol": "BTCUSDT",
+        "hours": 59904,
+        "first": "2020-01-01 00:00:00+00:00",
+        "last": "2026-10-31 23:00:00+00:00",
+        "missing_hours": 0,
+        "funding_events": 7488,
+        "funding_max_jitter_seconds": 0.047,
+        "funding_interval_hours": [
+          8
+        ],
+        "funding_interval_exceptions": [],
+        "daily_repair_files": 9,
+        "max_mark_trade_basis": 0.02462594020902409
+      }
+    },
+    "ETHUSDT": {
+      "trade": {
+        "file": "ETHUSDT_trade.parquet",
+        "sha256": "6524399e57a4752c2697af99c98fad096009acd133c6f2fc25944b011c363753",
+        "rows": 59904,
+        "first": "2020-01-01 00:00:00+00:00",
+        "last": "2026-10-31 23:00:00+00:00"
+      },
+      "mark": {
+        "file": "ETHUSDT_mark.parquet",
+        "sha256": "473ab2668fd4c23af522c09e9cf1a64cdc78dbeb3dbf362d63892738aa60c140",
+        "rows": 59904,
+        "first": "2020-01-01 00:00:00+00:00",
+        "last": "2026-10-31 23:00:00+00:00"
+      },
+      "funding": {
+        "file": "ETHUSDT_funding.parquet",
+        "sha256": "890cc2db020c3aecb0f3b262c940fba127e69cab4e615a19d2b0e669977124fe",
+        "rows": 7488,
+        "first": "2020-01-01 00:00:00+00:00",
+        "last": "2026-10-31 16:00:00+00:00"
+      },
+      "quality": {
+        "symbol": "ETHUSDT",
+        "hours": 59904,
+        "first": "2020-01-01 00:00:00+00:00",
+        "last": "2026-10-31 23:00:00+00:00",
+        "missing_hours": 0,
+        "funding_events": 7488,
+        "funding_max_jitter_seconds": 0.047,
+        "funding_interval_hours": [
+          8
+        ],
+        "funding_interval_exceptions": [],
+        "daily_repair_files": 3,
+        "max_mark_trade_basis": 0.03266831610668408
+      }
+    },
+    "SOLUSDT": {
+      "trade": {
+        "file": "SOLUSDT_trade.parquet",
+        "sha256": "b5285285f21fde25efc4c9443943a7a2c9ddcaf0e59c28e17445483646043873",
+        "rows": 53328,
+        "first": "2020-10-01 00:00:00+00:00",
+        "last": "2026-10-31 23:00:00+00:00"
+      },
+      "mark": {
+        "file": "SOLUSDT_mark.parquet",
+        "sha256": "37b45ff09e91651299c6ab1ca7e661ca018d794933b95accd1b85993493fa360",
+        "rows": 53328,
+        "first": "2020-10-01 00:00:00+00:00",
+        "last": "2026-10-31 23:00:00+00:00"
+      },
+      "funding": {
+        "file": "SOLUSDT_funding.parquet",
+        "sha256": "3b6fe504957058829b0640563b376be8a3cecfb684b5d1bc90dda9860fc5e8e7",
+        "rows": 6741,
+        "first": "2020-10-01 00:00:00+00:00",
+        "last": "2026-10-31 16:00:00+00:00"
+      },
+      "quality": {
+        "symbol": "SOLUSDT",
+        "hours": 53328,
+        "first": "2020-10-01 00:00:00+00:00",
+        "last": "2026-10-31 23:00:00+00:00",
+        "missing_hours": 0,
+        "funding_events": 6741,
+        "funding_max_jitter_seconds": 0.047,
+        "funding_interval_hours": [
+          2,
+          4,
+          8
+        ],
+        "funding_interval_exceptions": [
+          {
+            "timestamp": "2022-11-10 04:00:00+00:00",
+            "elapsed_hours": 4,
+            "reported_interval_hours": 2,
+            "note": "Documented 4h-to-2h transition; preserve actual events and archive values"
+          }
+        ],
+        "daily_repair_files": 13,
+        "max_mark_trade_basis": 0.05216958825251239
+      }
+    }
+  }
+}

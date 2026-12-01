@@ -1,0 +1,18 @@
+{
+  "suite": "forward",
+  "started_utc": "2026-11-30T16:54:02.562365+00:00",
+  "source_commit": "a1ea777ad7513c4e0ace997e17246c300791ca90",
+  "python": "3.11.1 (v3.11.1:a7a450f84a, Dec  6 2022, 15:24:06) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "seed": 20261130,
+  "network_attempts": [],
+  "command": "python tools/audit/offline_tests.py forward",
+  "tests_run": 13,
+  "passed": 13,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "failures": [],
+  "exit_code": 0,
+  "log_sha256": "0d95b526cc0f1d26f2d9fed39949141a2d4800d1b50c3b4cdf69d8c06bc39513",
+  "finished_utc": "2026-11-30T16:54:04.384914+00:00"
+}

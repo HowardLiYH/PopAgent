@@ -1,0 +1,12 @@
+{
+  "user_authorization": "Explicit permission to conduct all previously blocked Binance work on 2026-11-30",
+  "automation_id": "frozen-popagent-paper-test",
+  "status": "ACTIVE",
+  "calendar_unchanged": true,
+  "prompt_unchanged": true,
+  "notification_policy": "failed_runs_only",
+  "hyperliquid_health_schedule": "deleted; not recreated",
+  "source_lock": "verified by unchanged runner before public refresh",
+  "manual_run": "marked_without_decision",
+  "actual_orders": 0
+}

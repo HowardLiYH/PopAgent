@@ -1,0 +1,110 @@
+{
+  "revision": "6b40203b4363771c26d4b1ecfda7dca92263e3d4",
+  "files": [
+    {
+      "path": "snapshots/positions_2025-12-15.parquet",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/6b40203b4363771c26d4b1ecfda7dca92263e3d4/snapshots/positions_2025-12-15.parquet",
+      "bytes": 8202834,
+      "sha256": "4ebae7fb740d8d9edb4bd0dfea817d1390689a6225c1b0564505ccf610b9c757",
+      "provider_lfs_hash_verified": true
+    },
+    {
+      "path": "snapshots/positions_2026-01-01.parquet",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/6b40203b4363771c26d4b1ecfda7dca92263e3d4/snapshots/positions_2026-01-01.parquet",
+      "bytes": 8455312,
+      "sha256": "aade2739ae077b1a8030c88bb47f7c16511b702a08bd705fc697cc95170327a2",
+      "provider_lfs_hash_verified": true
+    },
+    {
+      "path": "snapshots/positions_2026-02-01.parquet",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/6b40203b4363771c26d4b1ecfda7dca92263e3d4/snapshots/positions_2026-02-01.parquet",
+      "bytes": 8225913,
+      "sha256": "d15270f53b4ed8c86009cb31a9789404543b4da66b0bb172325b9f5f000dc5f5",
+      "provider_lfs_hash_verified": true
+    },
+    {
+      "path": "snapshots/positions_2026-03-01.parquet",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/6b40203b4363771c26d4b1ecfda7dca92263e3d4/snapshots/positions_2026-03-01.parquet",
+      "bytes": 8935416,
+      "sha256": "06340b62a51fa97532f7ead21117fb23b3118bae07a04368ba3883f239a1d868",
+      "provider_lfs_hash_verified": true
+    },
+    {
+      "path": "snapshots/positions_2026-04-01.parquet",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/6b40203b4363771c26d4b1ecfda7dca92263e3d4/snapshots/positions_2026-04-01.parquet",
+      "bytes": 10077026,
+      "sha256": "baf6244d47f3369154026b75e10e57ddc65f84dca07705b7828cae9c8e67dca7",
+      "provider_lfs_hash_verified": true
+    },
+    {
+      "path": "snapshots/positions_2026-05-01.parquet",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/6b40203b4363771c26d4b1ecfda7dca92263e3d4/snapshots/positions_2026-05-01.parquet",
+      "bytes": 11482685,
+      "sha256": "b7774f0100cf65b18122e6ab5495358e3dc037f02735f8efbc18f92f61c89443",
+      "provider_lfs_hash_verified": true
+    },
+    {
+      "path": "snapshots/positions_2026-06-01.parquet",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/6b40203b4363771c26d4b1ecfda7dca92263e3d4/snapshots/positions_2026-06-01.parquet",
+      "bytes": 13100931,
+      "sha256": "9506c7192b51c3fe0efb19aaf144246c2553e4001d90f5d48a2d5b337d81cbce",
+      "provider_lfs_hash_verified": true
+    },
+    {
+      "path": "snapshots/positions_2026-07-01.parquet",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/6b40203b4363771c26d4b1ecfda7dca92263e3d4/snapshots/positions_2026-07-01.parquet",
+      "bytes": 13441096,
+      "sha256": "4e94de3911f5d78527ec7472412d0216cd096e7d78fb9c7c6a7a20ba840924d2",
+      "provider_lfs_hash_verified": true
+    },
+    {
+      "path": "snapshots/positions_2026-08-01.parquet",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/6b40203b4363771c26d4b1ecfda7dca92263e3d4/snapshots/positions_2026-08-01.parquet",
+      "bytes": 14548086,
+      "sha256": "2b70b41fc5678b77e07629ae020e06031b6c007b365623beb19f61c4aa5829fd",
+      "provider_lfs_hash_verified": true
+    },
+    {
+      "path": "snapshots/positions_2026-09-01.parquet",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/6b40203b4363771c26d4b1ecfda7dca92263e3d4/snapshots/positions_2026-09-01.parquet",
+      "bytes": 15780097,
+      "sha256": "8250de228e91abd5956e96e7981ebcf36c6939f733a75cf9bec7b154205bb155",
+      "provider_lfs_hash_verified": true
+    },
+    {
+      "path": "snapshots/positions_2026-10-01.parquet",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/6b40203b4363771c26d4b1ecfda7dca92263e3d4/snapshots/positions_2026-10-01.parquet",
+      "bytes": 18907678,
+      "sha256": "5434cd44fb79b4b2c699953f26198ff9488586477422fe61a0d321fbbdfda373",
+      "provider_lfs_hash_verified": true
+    },
+    {
+      "path": "snapshots/positions_2026-11-01.parquet",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/6b40203b4363771c26d4b1ecfda7dca92263e3d4/snapshots/positions_2026-11-01.parquet",
+      "bytes": 18513218,
+      "sha256": "9813de95be0ad188d5d79de13421b4841596f33cf2c8c7e7b161d48efab75d21",
+      "provider_lfs_hash_verified": true
+    },
+    {
+      "path": "snapshots/positions_2026-11-17.parquet",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/6b40203b4363771c26d4b1ecfda7dca92263e3d4/snapshots/positions_2026-11-17.parquet",
+      "bytes": 17196900,
+      "sha256": "8da7fbe1a6f390ac864e159eadc487d36d61e579d45167e94905dc81ca1507bc",
+      "provider_lfs_hash_verified": true
+    },
+    {
+      "path": "liquidations/liquidations_2025-12.parquet",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/6b40203b4363771c26d4b1ecfda7dca92263e3d4/liquidations/liquidations_2025-12.parquet",
+      "bytes": 12606128,
+      "sha256": "e57cebb596dc1c38fc8b188150df434fc3ee765c2e467d732fb0d7ce96328df8",
+      "provider_lfs_hash_verified": true
+    },
+    {
+      "path": "liquidations/liquidations_2026-11.parquet",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/6b40203b4363771c26d4b1ecfda7dca92263e3d4/liquidations/liquidations_2026-11.parquet",
+      "bytes": 22215945,
+      "sha256": "d9bc8b22991df964501d08872e53c6579291ddd0c2a9b0b886f8345637a172cd",
+      "provider_lfs_hash_verified": true
+    }
+  ]
+}

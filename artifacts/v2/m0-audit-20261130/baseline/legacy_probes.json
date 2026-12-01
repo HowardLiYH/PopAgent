@@ -1,0 +1,22 @@
+{
+  "scope": "Legacy defect reproduction; no financial acceptance claim",
+  "observed_utc": "2026-11-30T16:56:15.653601+00:00",
+  "network_attempts": [],
+  "observations": {
+    "stay_flat_reward": 0.0001,
+    "name_only_reward_increment": 0.001,
+    "real_executor_import_available": false,
+    "execution_package_exists": false,
+    "profitable_short_method_maps_to": "LONG",
+    "execution_has_symbol": false,
+    "conformal_without_residuals": {
+      "4h": 0.09000000000000001
+    },
+    "hold_fallback_direction": "SHORT",
+    "same_entry_different_closing_capital_pnl": [
+      100.0,
+      200.0
+    ],
+    "both_tp_sl_touched_close_reason": "take_profit"
+  }
+}

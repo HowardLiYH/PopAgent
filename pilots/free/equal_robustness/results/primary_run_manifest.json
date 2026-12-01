@@ -1,0 +1,29 @@
+{
+  "protocol_sha256": "8ca9781c85f15fcfc39121c66e096d924f78fe4006a280ff38e22b0d86dbca77",
+  "source_hashes": {
+    "equal_robustness/run.py": "bd4ba8ff99832d04d456297e65802f71f78d324cfceea88d81f78ca89bdd223b",
+    "equal_robustness/statistics_utils.py": "0562568cf0b85962efcf934a6d02e8675870df1023e18985203fdabe6c5ca952",
+    "equal_robustness/download.py": "df0ea9641ef01d69429ee11855d67157dc36f3f86c95f0a09b8fa58ce12de7f2",
+    "experiment.py": "328cfd0dab648cd7c376f9ead263761229988c5b2e4a1ed47895ba416f3a7ed5",
+    "core.py": "9864e2fb511df7ae560e6f5836036382f6d0fcb91702b58ebfbe20ccec2867ed",
+    "acquire.py": "9a76d8043e03bd14b4bef4b5ac2ed4ad831690bee4b33e87156f4c3331820b3e"
+  },
+  "python": "3.11.1",
+  "numpy": "2.4.0",
+  "pandas": "2.3.3",
+  "runtime_seconds": 13.901361227035522,
+  "original_btc_reproduction": {
+    "btc_saved_forecasts": "Exact within 1e-14 from 2023 onward",
+    "btc_trigger_net_return": 0.11925464300460731,
+    "btc_trigger_original_net_return": 0.1192546430046073,
+    "btc_trigger_ledger_metrics": "matched within 1e-8"
+  },
+  "future_mutation": {
+    "BTCUSDT": "feature and forecast mutation passed",
+    "ETHUSDT": "feature and forecast mutation passed",
+    "SOLUSDT": "feature and forecast mutation passed"
+  },
+  "continuous_positions": true,
+  "primary_inference": "Shared date-block bootstrap, four contrasts, Bonferroni intervals",
+  "interpretation": "Post-selection historical transfer. BTC/ETH/SOL are correlated; no prospective or independent-market claim."
+}

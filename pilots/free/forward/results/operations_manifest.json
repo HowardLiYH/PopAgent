@@ -1,0 +1,39 @@
+{
+  "setup_utc": "2026-11-30T05:21:55.648778+00:00",
+  "setup_status": "initialized_and_scheduled_but_live_feed_blocked",
+  "automation_id": "frozen-popagent-paper-test",
+  "automation_status": "ACTIVE",
+  "schedule": "Hourly at minute 1; UTC 4-hour decision cadence enforced in runner",
+  "runtime_command": "SSL_CERT_FILE=/etc/ssl/cert.pem OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /usr/local/bin/python3 pilots/free/forward/paper.py once",
+  "provider": "Official Binance public USD-M futures GET endpoints",
+  "actual_live_check": {
+    "error": {
+      "http_status": 451,
+      "message": "HTTP 451 from official public endpoint",
+      "type": "FeedError"
+    },
+    "status": "blocked"
+  },
+  "protocol_start": "2026-11-30 08:00:00+00:00",
+  "protocol_end": "2027-05-29 08:00:00+00:00",
+  "initial_accounts": 12,
+  "initial_balance_each": 10000,
+  "initial_quantity_each": 0,
+  "forward_predictions": 0,
+  "simulated_fills": 0,
+  "source_lock_sha256": "7ec96b0a291b0b30099ea735c69d52ad7f323906db724ecf224ff624bdd3402d",
+  "seed_manifest_sha256": "227b5c2ebdda0f0271bc797f36083e7c34a3cbdeecfca8a41fdd1d84b5ab6b00",
+  "audit_checkpoint": {
+    "events": 20,
+    "head_hash": "72cde07c90f55b0ba9c6453e286d093b210050131942e6db5112358a2816ee5d",
+    "observations": 0
+  },
+  "tests_passed": 28,
+  "free_data_api_cloud_spend_usd": 0,
+  "limitations": [
+    "Official feed is restricted here; no forward observation, prediction or trade was fabricated.",
+    "Local scheduled runs depend on the computer and Codex being available and can miss the fixed grace window.",
+    "Automation uses Codex app capacity; no external paid data or cloud job was provisioned.",
+    "Python required the existing system CA bundle; TLS verification remains enabled."
+  ]
+}

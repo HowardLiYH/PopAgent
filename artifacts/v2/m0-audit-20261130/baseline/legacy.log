@@ -1,0 +1,15 @@
+F........................................                                [100%]
+=================================== FAILURES ===================================
+__________ TestTransferTiming.test_should_transfer_respects_frequency __________
+tests/test_knowledge_transfer.py:25: in test_should_transfer_respects_frequency
+    assert pop.should_transfer(), "Should transfer at frequency"
+E   AssertionError: Should transfer at frequency
+E   assert False
+E    +  where False = should_transfer()
+E    +    where should_transfer = SelectorPopulation(role=analyst, size=3).should_transfer
+---------------------------- Captured stdout setup -----------------------------
+✅ Feature-aligned learning enabled (v0.9.8)
+   Fast features: update every bar | Medium: every 6 bars | Slow: every 42 bars
+=========================== short test summary info ============================
+FAILED tests/test_knowledge_transfer.py::TestTransferTiming::test_should_transfer_respects_frequency
+1 failed, 40 passed in 1.25s

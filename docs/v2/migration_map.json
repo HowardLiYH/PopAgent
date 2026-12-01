@@ -1,0 +1,479 @@
+{
+  "reviewed_commit": "a1ea777ad7513c4e0ace997e17246c300791ca90",
+  "scope": "Migration decisions, not a declaration that destination modules exist",
+  "components": [
+    {
+      "id": "MAP01",
+      "component": "HL HTTP adapter",
+      "sources": [
+        "pilots/hyperliquid/data.py"
+      ],
+      "symbols": "Info, validate_candle, funding_pages",
+      "decision": "wrap",
+      "destination_contract": "MarketEvent / InstrumentKey; data.adapters.hyperliquid",
+      "existing_evidence": "test_orders_rejected_before_network; test_candle_gate; test_pagination_does_not_stop_at_short_page",
+      "required_before_promotion": "Keep public-only allowlist and receipts; add immutable instrument metadata, exact units and event/availability/received time. No new provider requests.",
+      "tasks": "D00/F03/F10",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP02",
+      "component": "HL observation store",
+      "sources": [
+        "pilots/hyperliquid/data.py"
+      ],
+      "symbols": "Store, canonical, sha, atomic_json",
+      "decision": "port + test",
+      "destination_contract": "data.store / MarketEvent snapshot reader",
+      "existing_evidence": "test_dedup_and_conflicting_record; test_tamper_detection; test_transaction_rollback",
+      "required_before_promotion": "Expose stored receipt metadata and as-of filters, schema versions and explicit errors. Avoid importing the pilot ROOT/state defaults.",
+      "tasks": "F03/F06/F10/S03",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP03",
+      "component": "HL flow quality",
+      "sources": [
+        "pilots/hyperliquid/data.py"
+      ],
+      "symbols": "ingest_trade, flow_hours, quality",
+      "decision": "port + test",
+      "destination_contract": "FeatureSnapshot / data.quality / GD report",
+      "existing_evidence": "test_flow_reconciliation_rejects_partial_hour",
+      "required_before_promotion": "Preserve count+volume reconciliation and side evidence; add exact interval coverage/availability. quality() is a fixed feasibility status, not a forward activation state machine.",
+      "tasks": "D05/D08/D60",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP04",
+      "component": "HL collector",
+      "sources": [
+        "pilots/hyperliquid/collector.py"
+      ],
+      "symbols": "collect, start, validate_sides",
+      "decision": "retain only as pilot",
+      "destination_contract": "Existing D03 input source; future ingestion adapter",
+      "existing_evidence": "test_dedup_and_conflicting_record; setup minute/side reports",
+      "required_before_promotion": "Keep source lock, computer-local process, cap and cadence. Design bounded ingestion/retention later; no collector rewrite or new job.",
+      "tasks": "D03/D06/S00",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP05",
+      "component": "HL orchestration/probe",
+      "sources": [
+        "pilots/hyperliquid/pilot.py",
+        "pilots/hyperliquid/probe_stream.py"
+      ],
+      "symbols": "bootstrap, export_status, CLI; stream probe",
+      "decision": "retain only as pilot",
+      "destination_contract": "Historical feasibility evidence; future V2 CLI is separate",
+      "existing_evidence": "16-test HL suite; setup reports (prior operations evidence)",
+      "required_before_promotion": "Do not use pilot bootstrap as V2 replay or mutate locked artifacts. No complete forward loop exists.",
+      "tasks": "F09/P90/P91",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP06",
+      "component": "HL Ridge math",
+      "sources": [
+        "pilots/hyperliquid/diagnostic.py"
+      ],
+      "symbols": "fit, predict",
+      "decision": "wrap",
+      "destination_contract": "PredictiveExpert fit snapshot / Forecast",
+      "existing_evidence": "test_ridge_matches_augmented_least_squares",
+      "required_before_promotion": "Isolate pure fitted state and training-only centering/clipping; validate shapes/finite values/version and target compatibility.",
+      "tasks": "F21/F23",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP07",
+      "component": "HL retrospective labels/features",
+      "sources": [
+        "pilots/hyperliquid/diagnostic.py"
+      ],
+      "symbols": "inputs, features, walk_forward",
+      "decision": "port + test",
+      "destination_contract": "FeatureSnapshot / MatureOutcome / evaluation.labels",
+      "existing_evidence": "test_future_mutation_cannot_change_past_features_or_predictions; test_minimum_training_is_enforced",
+      "required_before_promotion": "Trade-open return is not mark_return_4h. Preserve old diagnostic; implement explicit target registry, availability and delayed queue for new runs.",
+      "tasks": "F05/F11/F20/F22",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP08",
+      "component": "HL diagnostic reporting",
+      "sources": [
+        "pilots/hyperliquid/diagnostic.py"
+      ],
+      "symbols": "paired_intervals, run",
+      "decision": "port + test",
+      "destination_contract": "evaluation.ablations/report",
+      "existing_evidence": "HL prior diagnostic results; robustness test_shared_resampling_preserves_cross_asset_dependence",
+      "required_before_promotion": "Parameterize declared comparison family, preserve common calendar/draws; add direct tests for the new family. No PnL inference from MSE.",
+      "tasks": "F25/F26/L45",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP09",
+      "component": "HL ledger",
+      "sources": [
+        "pilots/hyperliquid/ledger.py"
+      ],
+      "symbols": "PaperLedger",
+      "decision": "port + test",
+      "destination_contract": "execution.ledger / PortfolioState / FundingEvent",
+      "existing_evidence": "test_hourly_funding_uses_oracle_and_held_signed_quantity; test_missing_oracle_fails_closed; test_post_cost_exposure_and_cashflow_reconcile",
+      "required_before_promotion": "Reuse signed-quantity/idempotence identities, not cash as free collateral. Add entry basis, realized/unrealized PnL, external flows/margin; midpoint+fixed cost remains a simplified fill.",
+      "tasks": "F12/F13/F15/F16",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP10",
+      "component": "Free quantity ledger",
+      "sources": [
+        "pilots/free/core.py"
+      ],
+      "symbols": "Ledger",
+      "decision": "port + test",
+      "destination_contract": "execution.ledger single shared implementation",
+      "existing_evidence": "test_quantity_pnl_independent_of_leverage_and_unrelated_capital; test_basis_costs_reversal_and_post_cost_cap",
+      "required_before_promotion": "Use as independent numeric reference while building one V2 ledger; settlement mark convention is venue-specific; no duplicate ledgers by asset.",
+      "tasks": "F12/F16",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP11",
+      "component": "Simple sizing",
+      "sources": [
+        "pilots/free/core.py"
+      ],
+      "symbols": "optimal_weight",
+      "decision": "wrap",
+      "destination_contract": "PortfolioTarget / portfolio.optimizer",
+      "existing_evidence": "test_no_trades_on_unscheduled_hours_and_flatten_on_missing (replay coverage; direct optimizer oracle remains required)",
+      "required_before_promotion": "Keep identical policy across comparisons; add validation, rounding, no-risk fallback, expected funding/cost units; not a multi-asset solver.",
+      "tasks": "F14/F24/P72",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP12",
+      "component": "Fixed share",
+      "sources": [
+        "pilots/free/core.py"
+      ],
+      "symbols": "fixed_share",
+      "decision": "port + test",
+      "destination_contract": "learning.fixed_share / mature outcome queue",
+      "existing_evidence": "test_future_labels_cannot_change_past_weights",
+      "required_before_promotion": "Preserve stable exponential normalization and bounded loss; separate future loss construction from a true delayed-event interface, validate masks and parameters.",
+      "tasks": "L20/F23/F27",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP13",
+      "component": "Equity metrics",
+      "sources": [
+        "pilots/free/core.py"
+      ],
+      "symbols": "summarize_equity",
+      "decision": "port + test",
+      "destination_contract": "evaluation.metrics",
+      "existing_evidence": "test_initial_loss_and_final_exit_in_metrics",
+      "required_before_promotion": "Hourly calendar and first-entry/last-exit treatment are useful; add duplicate/short-series/missing/insolvency handling and contract validation.",
+      "tasks": "F25",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP14",
+      "component": "Free CI utility",
+      "sources": [
+        "pilots/free/core.py"
+      ],
+      "symbols": "block_ci",
+      "decision": "retain only as pilot",
+      "destination_contract": "Historical report only; prefer joint calendar implementation",
+      "existing_evidence": "Free pilot frozen report",
+      "required_before_promotion": "Scalar resampling is not enough for cross-asset/family uncertainty; no new scientific default.",
+      "tasks": "F26/L45",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP15",
+      "component": "Free bar loader/features",
+      "sources": [
+        "pilots/free/experiment.py"
+      ],
+      "symbols": "read_zips, load_market, features",
+      "decision": "port + test",
+      "destination_contract": "data.adapters.archive / FeatureSnapshot",
+      "existing_evidence": "test_information_cutoff_and_matched_training",
+      "required_before_promotion": "Remove global PROTOCOL/ROOT assumptions; carry original units, checksum and actual/estimated availability; preserve gap masks and extra delay.",
+      "tasks": "D00/F10/F20",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP16",
+      "component": "Free Ridge/replay",
+      "sources": [
+        "pilots/free/experiment.py"
+      ],
+      "symbols": "ridge, simulate",
+      "decision": "port + test",
+      "destination_contract": "PredictiveExpert / replay reference",
+      "existing_evidence": "test_ridge_matches_frozen_original_algorithm; core ledger tests",
+      "required_before_promotion": "Separate generic fitting and causal scheduling from frozen 5,000-row study. Same-slot historical open fill cannot become a production execution claim.",
+      "tasks": "F11/F13/F21",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP17",
+      "component": "Free study main",
+      "sources": [
+        "pilots/free/experiment.py"
+      ],
+      "symbols": "main",
+      "decision": "retain only as pilot",
+      "destination_contract": "Frozen historical evidence",
+      "existing_evidence": "Existing run_manifest/validation and fresh core suite",
+      "required_before_promotion": "Keep output paths/settings unchanged; new V2 runs have distinct namespaces.",
+      "tasks": "F09",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP18",
+      "component": "Archive downloaders",
+      "sources": [
+        "pilots/free/acquire.py",
+        "pilots/free/equal_robustness/download.py"
+      ],
+      "symbols": "fetch, main",
+      "decision": "retain only as pilot",
+      "destination_contract": "Cached fixture provenance only",
+      "existing_evidence": "38 saved hash checks; prior official checksum manifests",
+      "required_before_promotion": "Binance access paused, including archive URLs and curl. Reuse checksum/provenance design; do not run downloaders.",
+      "tasks": "D00/F07",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP19",
+      "component": "Joint daily statistics",
+      "sources": [
+        "pilots/free/equal_robustness/statistics_utils.py"
+      ],
+      "symbols": "daily_returns, joint_intervals, return_metrics",
+      "decision": "wrap",
+      "destination_contract": "evaluation.metrics / paired uncertainty",
+      "existing_evidence": "test_daily_compounding_and_midnight_assignment; test_shared_resampling_preserves_cross_asset_dependence (statistics suite)",
+      "required_before_promotion": "Preserve aligned complete days and joint block draws; specify estimand/family before tests and validate longer sparse/event regimes separately.",
+      "tasks": "F25/F26/L45",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP20",
+      "component": "Robustness harness",
+      "sources": [
+        "pilots/free/equal_robustness/run.py",
+        "pilots/free/equal_robustness/validate.py"
+      ],
+      "symbols": "study scheduler, independent identities",
+      "decision": "port + test",
+      "destination_contract": "evaluation.experiment runner / manifest validator",
+      "existing_evidence": "test_transfer.py; test_statistics.py; saved primary/sensitivity validation",
+      "required_before_promotion": "Keep original runs immutable. Replace assert-only checks with explicit exceptions; require fresh output namespace and input manifest.",
+      "tasks": "F06/F22/F26",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP21",
+      "component": "Historical rendering",
+      "sources": [
+        "pilots/free/render_results.py",
+        "pilots/free/equal_robustness/report.py",
+        "pilots/free/equal_robustness/render.py"
+      ],
+      "symbols": "reports and figures",
+      "decision": "retain only as pilot",
+      "destination_contract": "Prior evidence; future reporting may adapt layout",
+      "existing_evidence": "Saved output hash checks (not a fresh render)",
+      "required_before_promotion": "Do not regenerate historical narrative/figures during migration or present them as V2 results.",
+      "tasks": "F07/P89",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP22",
+      "component": "Frozen forward audit store",
+      "sources": [
+        "pilots/free/forward/audit.py"
+      ],
+      "symbols": "Store, canonical, digest, process_lock",
+      "decision": "port + test",
+      "destination_contract": "execution.evidence_store / immutable IDs",
+      "existing_evidence": "test_hash_chain_and_conflicting_duplicate_detect_corruption; test_sql_transaction_rolls_back_partial_events",
+      "required_before_promotion": "Reuse transactions/content-addressing but replace assert integrity checks, version event schemas and plan replay/checkpoint scalability.",
+      "tasks": "F06/F15/S03",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP23",
+      "component": "Frozen forward data",
+      "sources": [
+        "pilots/free/forward/market.py",
+        "pilots/free/forward/bootstrap.py"
+      ],
+      "symbols": "PublicFeed, history/seed handlers",
+      "decision": "retain only as pilot",
+      "destination_contract": "Binance source reference, inactive adapter",
+      "existing_evidence": "test_private_endpoint_never_reaches_network; test_unclosed_candle_and_missing_hour_are_rejected",
+      "required_before_promotion": "No network/resume. Seed receipts and availability policy are references for HL adapters, not interchangeable funding conventions.",
+      "tasks": "F07/D08",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP24",
+      "component": "Frozen forward model",
+      "sources": [
+        "pilots/free/forward/model.py"
+      ],
+      "symbols": "frame, fit_month, forecast",
+      "decision": "port + test",
+      "destination_contract": "PredictiveExpert / model version / Forecast",
+      "existing_evidence": "test_saved_fit_matches_historical_ridge_exactly",
+      "required_before_promotion": "Extract generic fitted math with stable target IDs and model hashes; keep frozen refit/sample protocol intact.",
+      "tasks": "F21/F23/F09",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP25",
+      "component": "Frozen forward journal ordering",
+      "sources": [
+        "pilots/free/forward/paper.py"
+      ],
+      "symbols": "record_prediction, apply_observation, tick",
+      "decision": "port + test",
+      "destination_contract": "Forecast / decision / OMS / ledger transaction",
+      "existing_evidence": "test_prediction_is_durable_before_fill_and_restart_is_idempotent; test_stale_pre_prediction_and_expired_quotes_cannot_fill; test_complete_tick_fits_commits_and_fills_with_public_schema_fixture",
+      "required_before_promotion": "Migrate state transitions through contracts, not import the network runner. Separate asset/model accounts are not joint portfolio state.",
+      "tasks": "F11/F15/P77",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP26",
+      "component": "Liquidation prototype",
+      "sources": [
+        "pilots/free/liquidation_feasibility.py"
+      ],
+      "symbols": "aggregate zone construction and feasibility",
+      "decision": "retain only as pilot",
+      "destination_contract": "D62 observed/modeled aggregate-map research",
+      "existing_evidence": "Saved liquidation_gate.json and schemas; no new predictive validation",
+      "required_before_promotion": "Preserve sparse-date/timing limitations, aggregate units and notional conservation; no daily signal, causal claim or individual targeting.",
+      "tasks": "D02/D62\u2013D65",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP27",
+      "component": "Pilot test fixtures",
+      "sources": [
+        "pilots/free/test_core.py",
+        "pilots/free/test_experiment.py",
+        "pilots/free/equal_robustness/test_transfer.py",
+        "pilots/free/equal_robustness/test_statistics.py",
+        "pilots/free/forward/test_forward.py",
+        "pilots/hyperliquid/test_pilot.py"
+      ],
+      "symbols": "independent test oracles",
+      "decision": "wrap",
+      "destination_contract": "tests/v2/golden, leakage, integration",
+      "existing_evidence": "44 existing pilot tests pass offline",
+      "required_before_promotion": "Keep original tests; adapt assertions to typed contracts and add missing cases. Do not count fixtures as live trades.",
+      "tasks": "F16/F17/F27/F28",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP28",
+      "component": "Frozen protocols/artifacts",
+      "sources": [
+        "pilots/free/protocol.json",
+        "pilots/free/equal_robustness/protocol.json",
+        "pilots/free/forward/protocol.json",
+        "pilots/hyperliquid/protocol.json"
+      ],
+      "symbols": "protocols, locks, reports, manifests, figures, aggregate CSVs",
+      "decision": "reuse unchanged",
+      "destination_contract": "Historical evidence registry only",
+      "existing_evidence": "source_snapshot.json inventories every tracked pilot artifact; locks and saved hashes match",
+      "required_before_promotion": "Never rewrite old results to reflect new model settings. Keep local raw data/checksum recovery separate from Git evidence.",
+      "tasks": "F01/F06/F07/F09",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP29",
+      "component": "Legacy rewards/execution",
+      "sources": [
+        "trading_agents/population/selector_workflow.py",
+        "trading_agents/backtesting/engine.py",
+        "trading_agents/backtesting/executor.py",
+        "trading_agents/services/order_manager.py",
+        "trading_agents/agents/trader.py"
+      ],
+      "symbols": "financial reward and order authority",
+      "decision": "reject",
+      "destination_contract": "No V2 import; archived legacy comparison only",
+      "existing_evidence": "AUDIT A01\u2013A07/A13; offline probes; new guard tests",
+      "required_before_promotion": "Retain historical code behind explicit reproduction opt-in where applicable. Reject reward, order conversion and accounting business logic as V2 foundations.",
+      "tasks": "F01/F03/F08",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP30",
+      "component": "Legacy selector/transfer/pruning",
+      "sources": [
+        "trading_agents/population/selector.py",
+        "trading_agents/optimization/inventory_pruning.py",
+        "trading_agents/population/inventories.py"
+      ],
+      "symbols": "selection mechanisms",
+      "decision": "retain only as pilot",
+      "destination_contract": "Optional labeled mechanism comparator",
+      "existing_evidence": "40 legacy tests pass; one existing test contract mismatch",
+      "required_before_promotion": "No validation-gated transfer, mature full-information scoring or reversible archive yet; do not port as established mechanisms.",
+      "tasks": "L20/L40/L50\u2013L58",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP31",
+      "component": "Legacy model proxies",
+      "sources": [
+        "trading_agents/inventory/researcher/forecasting.py",
+        "trading_agents/inventory/researcher/calibration.py"
+      ],
+      "symbols": "ARIMAX/TFT/ICP surrogate names",
+      "decision": "reject",
+      "destination_contract": "No V2 expert under those algorithm claims",
+      "existing_evidence": "AUDIT A08 and numeric probe",
+      "required_before_promotion": "Could register transparently renamed simple models in a separate future test, not as implemented named algorithms.",
+      "tasks": "F21",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    },
+    {
+      "id": "MAP32",
+      "component": "Legacy infrastructure",
+      "sources": [
+        "trading_agents/services/experiment_logger.py",
+        "trading_agents/services/events.py",
+        "trading_agents/services/metrics.py",
+        "trading_agents/api/server.py",
+        "data_pipeline/pipeline/data_pipeline.py"
+      ],
+      "symbols": "logging/UI/provider interfaces",
+      "decision": "port + test",
+      "destination_contract": "Evidence-ledger reporting and source-specific adapters",
+      "existing_evidence": "Source trace only; no V2 acceptance tests",
+      "required_before_promotion": "Reuse serialization/layout concepts selectively; avoid WorkflowEngine/notifications/keys. Replace metric/evidence semantics; validate point-in-time data independently.",
+      "tasks": "F06/F08/P89",
+      "implementation_status": "MAPPING_ONLY_NOT_PORTED"
+    }
+  ]
+}

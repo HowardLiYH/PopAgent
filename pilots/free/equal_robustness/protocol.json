@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "frozen_client_date": "2026-11-29",
+  "base_commit": "a15889b8bb3fb4e8c614dc8e263c1f0e2395d768",
+  "status": "Frozen before ETH/SOL performance or new period/robustness results are inspected. Equal forecast weighting was selected for follow-up AFTER observing the BTC April-October 2026 result. This is post-selection historical robustness, not independent prospective confirmation.",
+  "symbols": ["BTCUSDT", "ETHUSDT", "SOLUSDT"],
+  "training_data_start": {"BTCUSDT":"2020-01-01", "ETHUSDT":"2020-01-01", "SOLUSDT":"2020-10-01"},
+  "archive_end_exclusive": "2026-11-01",
+  "prediction_start": "2022-01-01",
+  "evaluation_end": "2026-10-31T00:00:00Z",
+  "horizon_hours": 4,
+  "models": ["A0_price", "A1_funding", "A2_flow", "equal"],
+  "equal_definition": "Arithmetic mean of three forecasts within each asset, followed by the original nonlinear risk/turnover policy. This is not equal capital allocation among assets or among three separately traded strategies.",
+  "fixed_settings": {"ridge_alpha":100, "minimum_training_rows":5000, "monthly_expanding_fits":true, "feature_delay_rows":2, "risk_lambda":5, "target_cap":0.5, "initial_equity":10000, "primary_cost_bps_per_side":6, "stress_cost_bps_per_side":12},
+  "unchanged_method": "Reuse the original features, train-only standardization/clipping/recentering, strictly matured labels, common complete feature rows, UTC cadence and signed-quantity ledger. Funding uses actual scheduled settlements. Fit each asset on its own history; no cross-asset parameter tuning. Fit the same feature union used in the original pilot for identical missingness discipline.",
+  "comparators": ["cash", "long_0_5", "A0_price", "A1_funding", "A2_flow"],
+  "periods": "Continuous full replay from 2022-01-01, with annual, quarterly and monthly attribution and every completed rolling 12-calendar-month window. Final 2026 year/quarter/month is explicitly partial. Also rerun independent flat-start annual periods, 2026 Q1, and the original 2026-04-01 through 2026-10-31 trigger window. Never infer independence of overlapping windows.",
+  "primary_inference": {
+    "new_assets": ["ETHUSDT", "SOLUSDT"],
+    "period": ["2022-01-01", "2026-10-31"],
+    "family": ["ETH equal versus cash", "SOL equal versus cash", "ETH equal versus A0_price", "SOL equal versus A0_price"],
+    "estimand": "Mean net daily return and paired mean difference, reported as arithmetic annual equivalents; not confidence intervals for CAGR or terminal wealth.",
+    "bootstrap": "5000 circular moving-block resamples of aligned dates; same sampled dates across all assets and contrasts preserve cross-asset dependence.",
+    "block_days": [7, 1, 14],
+    "primary_block_days": 7,
+    "seed": 20261129,
+    "multiplicity": "Report marginal 95% and Bonferroni 98.75% intervals for the four predeclared primary contrasts. BTC, subperiod and sensitivity results are descriptive, not further discovery tests.",
+    "strong_replication_gate": "Both new assets have positive net terminal return, each equal-vs-cash adjusted interval is above zero, each equal-vs-A0 adjusted interval is above zero, and each equal-vs-A0 point estimate exceeds 2 percentage points per year of arithmetic mean return. Also report all losing years and cost fragility even if the gate passes. This gate is evidence for further research, not trading deployment."
+  },
+  "predeclared_sensitivities": [
+    "12 bp rerun of the original cost-aware policy, all assets and models",
+    "12 bp repricing of the exact 6 bp equal-strategy quantities (no reoptimization); diagnostic exposure can differ",
+    "One additional hour of feature and decision-state delay (3 rows), same 4h cadence and 6 bp costs; equal and A0",
+    "Shared training-history start of 2021-01-01 for all assets, same 6 bp policy; equal and A0"
+  ],
+  "diagnostics": [
+    "Average signed/absolute exposure, long/short/flat fractions, turnover, funding/cost contribution",
+    "Daily passive-asset beta and intercept as descriptive OLS, no alpha significance claim",
+    "Cumulative return after deleting five largest positive daily strategy returns; outcome-deletion stress, not a tradable strategy",
+    "Forecast IC and MSE skill versus zero plus equal-versus-component loss, with no model reselection",
+    "Exact reproduction of original BTC flat-start 2026 trigger result"
+  ],
+  "data_policy": "Free official Binance public ZIPs with official SHA-256 verification; reuse prior BTC cache. Repair whole missing days only from separately verified official daily files. No silent price filling or outcome-based period changes. If source gaps cannot be repaired, document a coverage failure before evaluating that asset.",
+  "budget": "USD 0 data/API/cloud spend, local CPU only",
+  "limitations": "Bar replay and proxy settlement marks; no queue/impact/full margin model. ETH/SOL and BTC share market shocks, so cross-asset replication is not independent temporal validation. Previously inspected periods and post-selection are explicitly disclosed. No best asset, year, cost or sensitivity is substituted for the frozen primary result."
+}

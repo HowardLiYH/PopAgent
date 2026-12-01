@@ -1,0 +1,12 @@
+data/
+state/
+__pycache__/
+*.pyc
+!protocol.json
+!source_lock.json
+!results/
+!results/*.json
+!results/*.jsonl
+!results/*.csv
+!results/daily/
+!results/daily/*.jsonl

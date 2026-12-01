@@ -1,0 +1,12 @@
+{
+  "r3_vs_r4_identical_results": {
+    "comparisons.json": true,
+    "ETHUSDT-weights.csv.gz": true,
+    "ETHUSDT-forecasts.csv.gz": true,
+    "SOLUSDT-weights.csv.gz": true,
+    "BTCUSDT-forecasts.csv.gz": true,
+    "SOLUSDT-forecasts.csv.gz": true,
+    "BTCUSDT-weights.csv.gz": true
+  },
+  "change": "r4 adds self-contained protocol/source snapshots; settings/results unchanged"
+}
