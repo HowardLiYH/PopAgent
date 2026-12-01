@@ -69,35 +69,37 @@
       "task": "D05",
       "canonical_definition": "Maintain dataset-specific readiness matrix: raw rows, usable rows after warmup/masks, common window, mature labels, effective sample count, units, gaps, source version, observed/estimated timestamps, license and cost. Update dated checkpoint without changing frozen lock/config. Missingness stays missing, never zero flow.",
       "baseline_status": "IN_PROGRESS",
-      "disposition": "partial",
-      "stage": "C2",
+      "disposition": "validated",
+      "stage": "RA3a",
       "evidence": [
         "docs/v2/PROGRESS.md#d05",
         "docs/v2/FULL_SETTLEMENT_READINESS.md",
         "docs/v2/M8_INTEGRATED_EVALUATION.md",
         "docs/v2/FREE_READINESS_CHECKPOINT.md",
-        "docs/v2/EXECUTION_FIDELITY_RESULTS.md"
+        "docs/v2/EXECUTION_FIDELITY_RESULTS.md",
+        "docs/v2/FREE_CAPACITY_READINESS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [initial data matrix](GATES.md#data-readiness). Initial readiness matrix recorded; usable rows, mature/effective counts, lineage/license and per-source manifests remain incomplete.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Complete missing wider-source readiness/clock/rights evidence; do not treat hourly observations as independent samples.",
+      "next_decision": "Maintain the register as new lawful sources arrive; source admission still requires the separate blocked conditions.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false,
+      "validated": true,
       "ef_evidence": "The EF source audit adds complete matched 2025 native crypto trade/mark/funding lineage and modeled-versus-observed clocks. Wider source readiness and earlier pilot lineage remain incomplete."
     },
     {
       "task": "D06",
       "canonical_definition": "Measure bytes/day, peak event rate and host uptime on actual collector; plan capped retention, checksum-verified archival, recovery and capacity review (\u00a717). Preserve existing 5 GB guard until a reviewed replacement is approved. Never silently drop unrecoverable data or delete frozen evidence.",
       "baseline_status": "IN_PROGRESS",
-      "disposition": "partial",
-      "stage": "C2",
+      "disposition": "validated",
+      "stage": "RA3a",
       "evidence": [
         "docs/v2/PROGRESS.md#d06",
-        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md",
+        "docs/v2/FREE_CAPACITY_READINESS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [dated reconciliation](status/2026-11-30.json). Current bytes and the 5 GB cap recorded; bytes/day, peak rate, uptime, verified archive and recovery plan remain.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Local archive/restore measured; actual collector bytes/day, peak rates and uptime need an authorized observation window without modifying it.",
+      "next_decision": "No collector or retention changes. Independent failure-domain backup remains S02; do not treat observed rates as loss-free capacity.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false
+      "validated": true
     },
     {
       "task": "D07",
@@ -730,16 +732,17 @@
       "task": "S00",
       "canonical_definition": "Record actual machine specs, existing collector limits/health, observed event rates, storage growth and data license; keep documented operational constraints intact.",
       "baseline_status": "IN_PROGRESS",
-      "disposition": "partial",
-      "stage": "C4",
+      "disposition": "validated",
+      "stage": "RA3a",
       "evidence": [
         "docs/v2/PROGRESS.md#s00",
-        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md",
+        "docs/v2/FREE_CAPACITY_READINESS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [dated reconciliation](status/2026-11-30.json). Collector health/size/cap recorded; host specs, sustained rates/growth and source license audit remain.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Host specs/caps recorded; current actual collector rates/growth/uptime unmeasured and no collector changes authorized.",
+      "next_decision": "Continue measured review only under authorized scope; no schedule or deployment activated.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false
+      "validated": true
     },
     {
       "task": "S01",
@@ -812,7 +815,7 @@
         "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Frozen one/three-asset five-implementation serial workloads pass; no serial/parallel equivalence or operational worker workload, so full C1 remains partial.",
+      "next_decision": "Run committed corrected no-fit one/three-asset serial/parallel benchmark when6GB headroom returns or the pending3GB reserve request is answered; preserve invalid first timing run. Verify all output/checkpoint hashes and report full-cycle latency before acceptance.",
       "owner": "Codex within C0-C7; future operations unassigned",
       "validated": false
     },
@@ -842,7 +845,7 @@
         "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "C2 lacks12\u201324eligible implementations, actual peak-rate basis, completed lower-tier parallel comparison and1x/2x workload evidence.",
+      "next_decision": "Observed collector event-time peak is now measured, but C2 still lacks12\u201324 eligible distinct implementations, accepted lower-tier comparison and declared1x/2x full workload. Do not clone experts to inflate instance count.",
       "owner": "Codex within C0-C7; future operations unassigned",
       "validated": false
     },
@@ -902,7 +905,7 @@
         "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Band-depth sample cannot identify executable spread/impact/participation. Capital-capacity sweep requires eligible L2/trades and calibrated execution assumptions.",
+      "next_decision": "RA2 audits all12,946 quantities against dated/current-only rule scenarios and causal volume. Many minimum-size/step mismatches remain; hourly volume cannot verify instantaneous spread, depth, impact or capacity. Need permitted historical execution evidence and a frozen rule-aware replay.",
       "owner": "Codex within C0-C7; future operations unassigned",
       "validated": false
     },
@@ -922,6 +925,6 @@
       "validated": true
     }
   ],
-  "current_validated": 74,
-  "remaining_unchecked": 52
+  "current_validated": 77,
+  "remaining_unchecked": 49
 }

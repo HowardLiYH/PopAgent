@@ -25,3 +25,5 @@ Revisit all52 unchecked task IDs against the exact master definition and current
 The first concrete deliverable is a fee/rule timeline with provenance and uncertainty plus a complete per-asset/per-case order-size/liquidity audit. Historical gaps must not be filled with today's configuration or inferred tick granularity. Runtime/scaling work will have its own committed workload before measurement and retain the distinction between benchmark worker comparisons and operational deployment.
 
 RA1 [source audit](FREE_EXECUTION_SOURCE_AUDIT.md) complete:7requests/1,195,609bytes/$0,286tests; no2025bookTicker and no full historical rule/fee ledger. SOL postponement retained. RA2diagnostics and further roadmap work continue.
+
+RA3a: D05/D06/S00 validated with [actual read-only measurements](FREE_CAPACITY_READINESS.md). S10 corrected benchmark and final archive remain pending unchanged6GB free reserve; no resource limit lowered or evidence deleted.77/126,49unchecked.

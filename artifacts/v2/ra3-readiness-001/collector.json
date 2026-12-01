@@ -1,0 +1,163 @@
+{
+  "first_heartbeat_ms": 1796052807089,
+  "last_heartbeat_ms": 1796162815237,
+  "observed_window_hours": 30.55781888888889,
+  "heartbeats": 3247,
+  "first_local_bytes": 3115008,
+  "last_local_bytes": 444120183,
+  "endpoint_growth_bytes": 441005175,
+  "endpoint_growth_bytes_per_day": 346363863.15675455,
+  "longest_heartbeat_gap_seconds": 1970.805,
+  "heartbeat_gaps_over_120_seconds": 14,
+  "peak_unique_trade_records_per_event_second": 2332,
+  "record_groups": [
+    {
+      "kind": "candle",
+      "coin": "BTC",
+      "rows": 5002,
+      "first_event_ms": 1778043600000,
+      "last_event_ms": 1796047200000,
+      "first_received_ms": 1796052796735,
+      "last_received_ms": 1796052982266
+    },
+    {
+      "kind": "candle",
+      "coin": "ETH",
+      "rows": 5002,
+      "first_event_ms": 1778043600000,
+      "last_event_ms": 1796047200000,
+      "first_received_ms": 1796052809014,
+      "last_received_ms": 1796052985047
+    },
+    {
+      "kind": "candle",
+      "coin": "SOL",
+      "rows": 5002,
+      "first_event_ms": 1778043600000,
+      "last_event_ms": 1796047200000,
+      "first_received_ms": 1796052821200,
+      "last_received_ms": 1796052988049
+    },
+    {
+      "kind": "context",
+      "coin": "BTC",
+      "rows": 18806,
+      "first_event_ms": 1796052807108,
+      "last_event_ms": 1796162815233,
+      "first_received_ms": 1796052807108,
+      "last_received_ms": 1796162815233
+    },
+    {
+      "kind": "context",
+      "coin": "ETH",
+      "rows": 18802,
+      "first_event_ms": 1796052807244,
+      "last_event_ms": 1796162815238,
+      "first_received_ms": 1796052807244,
+      "last_received_ms": 1796162815238
+    },
+    {
+      "kind": "context",
+      "coin": "SOL",
+      "rows": 18797,
+      "first_event_ms": 1796052807246,
+      "last_event_ms": 1796162815238,
+      "first_received_ms": 1796052807246,
+      "last_received_ms": 1796162815238
+    },
+    {
+      "kind": "funding",
+      "coin": "BTC",
+      "rows": 5004,
+      "first_event_ms": 1778036400061,
+      "last_event_ms": 1796047200020,
+      "first_received_ms": 1796052807136,
+      "last_received_ms": 1796052983961
+    },
+    {
+      "kind": "funding",
+      "coin": "ETH",
+      "rows": 5004,
+      "first_event_ms": 1778036400061,
+      "last_event_ms": 1796047200020,
+      "first_received_ms": 1796052819478,
+      "last_received_ms": 1796052986975
+    },
+    {
+      "kind": "funding",
+      "coin": "SOL",
+      "rows": 5004,
+      "first_event_ms": 1778036400061,
+      "last_event_ms": 1796047200020,
+      "first_received_ms": 1796052831583,
+      "last_received_ms": 1796052990076
+    },
+    {
+      "kind": "trade",
+      "coin": "BTC",
+      "rows": 547062,
+      "first_event_ms": 1796052803501,
+      "last_event_ms": 1796162817488,
+      "first_received_ms": 1796052807094,
+      "last_received_ms": 1796162818515
+    },
+    {
+      "kind": "trade",
+      "coin": "ETH",
+      "rows": 179098,
+      "first_event_ms": 1796052796949,
+      "last_event_ms": 1796162817217,
+      "first_received_ms": 1796052807243,
+      "last_received_ms": 1796162818256
+    },
+    {
+      "kind": "trade",
+      "coin": "SOL",
+      "rows": 87674,
+      "first_event_ms": 1796052782774,
+      "last_event_ms": 1796162817957,
+      "first_received_ms": 1796052807246,
+      "last_received_ms": 1796162818991
+    }
+  ],
+  "host": {
+    "memory_bytes": 17179869184,
+    "boot_epoch_seconds": 1796051970,
+    "hardware_model": "Mac14,7",
+    "source": "Read-only sysctl hw.memsize kern.boottime hw.model; sandbox denied first request, separately permitted read succeeded",
+    "platform": "macOS-15.3.1-arm64-arm-64bit",
+    "logical_cpus": 8,
+    "observed_utc": "2026-12-01T22:07:02.404077+00:00",
+    "wall_seconds_since_boot": 110852.40420508385
+  },
+  "collector_budget": {
+    "external_spend_usd": 0,
+    "maximum_local_bytes": 5000000000,
+    "credentials": false,
+    "exchange_orders": false,
+    "paid_archives": false
+  },
+  "retention": "retain locally until 5 GB budget reached; stop rather than erase evidence",
+  "rights": "Existing collector permission only; no new collection or redistribution entitlement inferred",
+  "reliability": "Wall-time observation span and since-boot time include sleep/outages; not continuous awake/network uptime",
+  "forecasts_or_orders_enabled": false,
+  "source": "read-only SQLite transaction; numeric aggregate records only",
+  "event_counts": {
+    "acquire": 6,
+    "collector_heartbeat": 3247,
+    "collector_start": 2,
+    "collector_stop": 1,
+    "connection_gap": 25,
+    "connection_open": 27,
+    "history_frozen": 1,
+    "http": 53,
+    "initialize": 1,
+    "minute_reconciliation": 1,
+    "side_validation": 1
+  },
+  "source_lock_verified": true,
+  "max_event_seq": 3365,
+  "seconds": 3.2421196659997804,
+  "disk_free_bytes": 6000197632,
+  "frozen_input_sha256": "5b7aade4a6185424a342fd4a8ada00dc4b090a8f44915d7c2307bf0217dd63d7"
+}

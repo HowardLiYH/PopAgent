@@ -1,0 +1,21 @@
+{
+  "local_input_hashes": {
+    ".evidence/ra-collector-001/frozen.json": "5b7aade4a6185424a342fd4a8ada00dc4b090a8f44915d7c2307bf0217dd63d7",
+    ".evidence/ra-collector-001/results.json": "53f05e16753bf5e98c9a789d39e6a8b3948c05789efbfc0dbad268aa8a9a2f96",
+    ".evidence/ra-readiness-001/results.json": "2b607174df44f5dfc549c372a8cda2fa2926e7b1a60977c1f9783fb660b768d4",
+    ".evidence/ra-capacity-001/1-assets-1-workers.json": "4238cf1db2b3049cfe6fff5c351c8b6c9905851fed0e96bb99923bd08efab40f",
+    ".evidence/ra-capacity-001/1-assets-2-workers.json": "4238cf1db2b3049cfe6fff5c351c8b6c9905851fed0e96bb99923bd08efab40f"
+  },
+  "capacity_run": "First partial run invalidated by per-job audit-hook accumulation; preserved. Corrected v2 workload committed, rerun blocked before output by unchanged6GB reserve.",
+  "archive": "Pending disk headroom or answer to requested3GB reserve; no files deleted",
+  "usd": 0,
+  "new_model_fits": 0,
+  "new_market_requests": 0,
+  "source_locks_unchanged": true,
+  "local_tests": {
+    "passed": 290,
+    "failed": 4,
+    "reason": "Four existing AtomicStore tests correctly stop below their unchanged6GB plus16MB guard; no guard altered. Remote CI pending."
+  },
+  "ruff": "passed"
+}
