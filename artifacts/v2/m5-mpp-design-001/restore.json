@@ -1,0 +1,14 @@
+{
+  "verified_files": 384,
+  "verified_bytes": 117831444,
+  "restored": true,
+  "summary_report_reconstruction": {
+    "analysis_matches": true,
+    "analysis_digest": "b8fb5594533a56d2e71f45c3d5a383d0a63874020598e9afe967fb335486eb48",
+    "cases": 384,
+    "planning_matches": true,
+    "planning_digest": "8c9cf3eb1391a84aa6f154290dd879fd24030df4ed8aa7e1a40ccb51d451b479",
+    "gate": "UNDERPOWERED"
+  },
+  "no_learner_or_primary_rerun": true
+}

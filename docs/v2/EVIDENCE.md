@@ -42,3 +42,7 @@ without relabeling prior inspected windows as untouched.
 ## Package E: existing-expert diagnostic
 
 [Report](EXPERT_QUALITY_DIAGNOSTIC.md), run `expert-quality-001`: 4,013 common dates per asset, 24 expert/asset/year comparisons; none has a descriptive MSE interval wholly below zero. Pairwise residual correlations exceed 0.996, partly because errors share the unpredictable return. All four fixed leave-one-out subsets remain worse than zero by point estimate in every asset/year. Equal weighting does diversify SOL-2026 errors, but has no established zero-control advantage. Predeclared past-return contexts do not establish prospective competence. No new fit, data, trading run or promotion; oracle gains are explicitly unattainable. Original M2/M7 findings and their intervals remain unchanged.
+
+## Package C: MPP design checkpoint
+
+[Report](M5_MPP_REPORT.md), `m5-mpp-design-001`: 384 cases, twelve fresh design clusters, six fixed methods, three timings each. The prespecified twelve-seed primary has inadequate planning precision (inflated marginal powers 10.4% / 12.4% for a true 2% gain beyond the 1% boundary); primary seeds remain untouched. On development only, memory vs uniform-past MPP is +0.065% MSE [−1.794%, +1.820%], while inverse-age MPP is weaker. Remapped-context and discounted-cost protections still fail. Separate MPP code agrees with independent arithmetic; full evidence archived locally. UNDERPOWERED/INCONCLUSIVE, no expansion, tuning or promotion.

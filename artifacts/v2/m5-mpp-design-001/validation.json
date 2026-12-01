@@ -1,0 +1,27 @@
+{
+  "v2_tests_before_design": 163,
+  "focused_mpp_runner_tests": 21,
+  "prior_frozen_files_unchanged": 964,
+  "git_artifact_policy": "complete resulting run under 5 MB; committed checker also required",
+  "independent_research_replication": false,
+  "primary_seeds_inspected": false,
+  "audit_code_sha256": "a781275358dca5b27ea8bc40e970a6437e3ec4495cfaa866e527aed990bfe65d",
+  "report_reproduction_code_sha256": "d1c80f013121779af488a20391653e19d0a999c4da5b83701e42e90c45757098",
+  "arithmetic_audit": {
+    "passed": true,
+    "cases": 384,
+    "method_episodes": 2304,
+    "independent_posterior_updates": 393216,
+    "maximum_mpp_reference_error": 2.4424906541753444e-15,
+    "absolute_tolerance": 1e-12,
+    "learner_reruns": 0,
+    "primary_seeds_opened": false,
+    "independently_replicated": false,
+    "scope": "Same-agent independent arithmetic implementation on complete saved evidence"
+  },
+  "source_protocol_commit": "5f3a06298bd8bf380b4cee4c08fa013b1d92d544",
+  "v2_tests_after_design": 163,
+  "lint": "PASS",
+  "format": "75 files PASS",
+  "relative_links": "PASS"
+}
