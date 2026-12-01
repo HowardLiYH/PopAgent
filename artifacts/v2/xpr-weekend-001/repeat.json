@@ -1,0 +1,12 @@
+{
+  "runs": [
+    "xpr-weekend-001",
+    "xpr-weekend-repeat-001"
+  ],
+  "all_scientific_aggregates": "exact",
+  "all_rows_sha256": "exact",
+  "source_files": {
+    "tools/v2/run_xpr_weekend.py": "3894cf7339f8636d8d9a2b30d8146c0c4b1b865c46fae4984644f0550657a969",
+    "trading_agents/v2/cross_asset/xpr/weekend.py": "e1510753f7fa90b3bb18e1f0753215d5c0f7c4ad6e45627328fe52da471c1846"
+  }
+}

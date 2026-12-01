@@ -753,3 +753,5 @@ Master **66/126** unchanged; schedules cancelled and reservations untouched.
 - [x] XP4 source acquisition/audit: [funding coverage](XPR_FUNDING_AUDIT.md),132 requests /71,877 bytes/$0. Four missing4-hour rates restrict the historical slice; exact TradFi settlement remains blocked. XP3 replay and XP5–XP7 pending.
 
 - [x] XP3/XP4 bounded replay: [39 fixed combinations and585,232 reconciled states](XPR_PORTFOLIO_RESULTS.md). Restricted13-instrument proxy path plus separate2025 crypto funding modes; full-period13 and exact TradFi claims remain blocked. XP5–XP7 pending.
+
+- [x] XP5: [single weekend study](XPR_WEEKEND_RESULTS.md),150 opportunities/25 weekends/53 trades, negative base/double-cost means and imprecise slopes; candidate closed. Exact rerun complete. XP6–XP7 pending.

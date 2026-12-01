@@ -1,0 +1,5 @@
+{
+  "decision": "CLOSE_THIS_CANDIDATE_FOR_CYCLE",
+  "basis": "negative base and doubled-cost means; intervals include zero;25 calendar weekends; no new direction or confirmation promotion",
+  "threshold_or_endpoint_search": false
+}
