@@ -1,0 +1,84 @@
+{
+  "completed_stages": [
+    {
+      "pr": 31,
+      "stage": "XP0",
+      "merge_sha": "09aec8012188b3b40351711d831a584dd4ebbe3c",
+      "head_workflow_run_ids": [
+        46681421116,
+        46681393259
+      ],
+      "conclusion": "success",
+      "url": "https://github.com/HowardLiYH/PopAgent/pull/31"
+    },
+    {
+      "pr": 32,
+      "stage": "XP1",
+      "merge_sha": "799c117dba3f2146eb1cf09c0b4a1491a25baa05",
+      "head_workflow_run_ids": [
+        46682712439,
+        46682688800
+      ],
+      "conclusion": "success",
+      "url": "https://github.com/HowardLiYH/PopAgent/pull/32"
+    },
+    {
+      "pr": 33,
+      "stage": "XP2",
+      "merge_sha": "5c99594549a4f974364791cd3e5d9540280a21d3",
+      "head_workflow_run_ids": [
+        46684116127,
+        46684086817
+      ],
+      "conclusion": "success",
+      "url": "https://github.com/HowardLiYH/PopAgent/pull/33"
+    },
+    {
+      "pr": 34,
+      "stage": "XP4",
+      "merge_sha": "483192637f8635657ebb2d818f46805abc5cdb9d",
+      "head_workflow_run_ids": [
+        46685547917,
+        46685523439
+      ],
+      "conclusion": "success",
+      "url": "https://github.com/HowardLiYH/PopAgent/pull/34"
+    },
+    {
+      "pr": 35,
+      "stage": "XP3",
+      "merge_sha": "d11bcaebcc79f899790138301e6deadd42c198c1",
+      "head_workflow_run_ids": [
+        46689009151,
+        46688986177
+      ],
+      "conclusion": "success",
+      "url": "https://github.com/HowardLiYH/PopAgent/pull/35"
+    },
+    {
+      "pr": 36,
+      "stage": "XP5",
+      "merge_sha": "dec8588bb2a6a59acfeae7a85ae9696899299a66",
+      "head_workflow_run_ids": [
+        46691389194,
+        46691365227
+      ],
+      "conclusion": "success",
+      "url": "https://github.com/HowardLiYH/PopAgent/pull/36"
+    },
+    {
+      "pr": 37,
+      "stage": "XP6",
+      "merge_sha": "57f0fcaa0c582ad2d267679c1bcca48cde89f04f",
+      "head_workflow_run_ids": [
+        46692363966,
+        46692339625
+      ],
+      "conclusion": "success",
+      "url": "https://github.com/HowardLiYH/PopAgent/pull/37"
+    }
+  ],
+  "final_stage_branch": "codex/xpr7-final-checkpoint",
+  "final_stage_policy": "merge only after both Python3.11/3.12 final-head CI pass; GitHub records final SHA",
+  "large_local_bundles_uploaded": false
+}

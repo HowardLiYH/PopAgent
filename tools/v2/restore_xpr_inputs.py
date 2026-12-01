@@ -59,14 +59,17 @@ def restore_inputs(bundle, manifest, checkout, staging):
     ]:
         for row in receipt["files"]:
             name = row["path"]
-            eligible = name.startswith(
-                (
-                    ".evidence/xv/raw/",
-                    ".evidence/xv-model-001/",
-                    ".evidence/xpr-funding-001/",
-                    ".evidence/xc-20261201/market/",
+            eligible = (
+                name.startswith(
+                    (
+                        ".evidence/xv/raw/",
+                        ".evidence/xv-model-001/",
+                        ".evidence/xpr-funding-001/",
+                        ".evidence/xc-20261201/market/",
+                    )
                 )
-            ) or name == ".evidence/xv/requests.json"
+                or name == ".evidence/xv/requests.json"
+            )
             if eligible:
                 changed = install_file(base / name, checkout / name, row["sha256"])
                 copied += changed

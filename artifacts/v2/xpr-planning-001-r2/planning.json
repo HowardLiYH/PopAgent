@@ -1,0 +1,1105 @@
+{
+  "run_id": "xpr-planning-001-r2",
+  "source_commit": "0deb2859961f64c7ef04c3eca1ea8d6dc6ea0ff4",
+  "source_sha256": "6e86501b22b6cdeafda9cf151da56375c793a3f73282325b0b31c2bf8f7855b2",
+  "script_sha256": "7c7b50822e03a0b24636cbc11645a495fdfc00fffe13d353f56cf0fbfc319609",
+  "source_commit_note": "base commit plus exact script hash; bounded offline worktree execution",
+  "candidate": "V3",
+  "control": "V1",
+  "development_rows": 383,
+  "dates": 123,
+  "assets": 10,
+  "listing_dates": 6,
+  "asset_classes": [
+    "ETF",
+    "energy",
+    "equity",
+    "metal"
+  ],
+  "baseline_Q": 0.8724174803383247,
+  "observed_improvement": 0.19316819782102143,
+  "sesoi_3pct_baseline": 0.02617252441014974,
+  "alpha_two_sided": 0.05,
+  "illustrative_power": 0.8,
+  "blocks": {
+    "7": {
+      "blocks": 18,
+      "sd": 0.4358596534539334,
+      "sd_resample_range": [
+        0.13713188825704659,
+        0.6473309991565569
+      ],
+      "block_means": [
+        -0.39246529938454966,
+        -0.287714699224815,
+        -0.7342421912455371,
+        -1.6151383389247853,
+        -0.23591934777572027,
+        0.05945873815025455,
+        0.024080336601751334,
+        -0.10863215682524162,
+        -0.06491086179386474,
+        -0.17898497290895804,
+        0.10723977589610875,
+        -0.18878756406220162,
+        0.5255416315791939,
+        -0.1636168109465652,
+        0.05534090496658805,
+        -0.18118164762442657,
+        -0.0006037201486355147,
+        -0.04152390738105719
+      ],
+      "observed_dates": 123,
+      "calendar_days": 126,
+      "limitation": "few presumed independent blocks; SD resampling range is descriptive, not validated dependence-robust coverage"
+    },
+    "14": {
+      "blocks": 9,
+      "sd": 0.39236732332147034,
+      "sd_resample_range": [
+        0.04555605735574537,
+        0.5828896354527927
+      ],
+      "block_means": [
+        -0.3400899993046823,
+        -1.1746902650851612,
+        -0.08823030481273286,
+        -0.04227591011174514,
+        -0.137503477958015,
+        -0.040773894083046436,
+        0.18096241031631438,
+        -0.06292037132891926,
+        -0.021063813764846357
+      ],
+      "observed_dates": 123,
+      "calendar_days": 126,
+      "limitation": "few presumed independent blocks; SD resampling range is descriptive, not validated dependence-robust coverage"
+    },
+    "28": {
+      "blocks": 4,
+      "sd": 0.36922977173619376,
+      "sd_resample_range": [
+        0.009040901762896805,
+        0.4384257555775889
+      ],
+      "block_means": [
+        -0.7573901321949218,
+        -0.065253107462239,
+        -0.08333491098803261,
+        0.05902101949369757
+      ],
+      "observed_dates": 123,
+      "calendar_days": 126,
+      "limitation": "few presumed independent blocks; SD resampling range is descriptive, not validated dependence-robust coverage"
+    }
+  },
+  "sensitivity": [
+    {
+      "block_days": 7,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.4358596534539334,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.0,
+      "gap": 0.02617252441014974,
+      "blocks_required": 2177,
+      "calendar_days_if_independent": 15239,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.4358596534539334,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.0,
+      "blocks_required": null,
+      "calendar_days_if_independent": null,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.6537894801809001,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.0,
+      "gap": 0.02617252441014974,
+      "blocks_required": 4898,
+      "calendar_days_if_independent": 34286,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.6537894801809001,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.0,
+      "blocks_required": null,
+      "calendar_days_if_independent": null,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.8717193069078668,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.0,
+      "gap": 0.02617252441014974,
+      "blocks_required": 8708,
+      "calendar_days_if_independent": 60956,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.8717193069078668,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.0,
+      "blocks_required": null,
+      "calendar_days_if_independent": null,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.4358596534539334,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.0,
+      "gap": 0.09658409891051072,
+      "blocks_required": 160,
+      "calendar_days_if_independent": 1120,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.4358596534539334,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.07041157450036098,
+      "blocks_required": 301,
+      "calendar_days_if_independent": 2107,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.6537894801809001,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.0,
+      "gap": 0.09658409891051072,
+      "blocks_required": 360,
+      "calendar_days_if_independent": 2520,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.6537894801809001,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.07041157450036098,
+      "blocks_required": 677,
+      "calendar_days_if_independent": 4739,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.8717193069078668,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.0,
+      "gap": 0.09658409891051072,
+      "blocks_required": 640,
+      "calendar_days_if_independent": 4480,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.8717193069078668,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.07041157450036098,
+      "blocks_required": 1204,
+      "calendar_days_if_independent": 8428,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.4358596534539334,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.0,
+      "gap": 0.19316819782102143,
+      "blocks_required": 40,
+      "calendar_days_if_independent": 280,
+      "fits_730_day_arithmetic_ceiling": true,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.4358596534539334,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.16699567341087168,
+      "blocks_required": 54,
+      "calendar_days_if_independent": 378,
+      "fits_730_day_arithmetic_ceiling": true,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.6537894801809001,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.0,
+      "gap": 0.19316819782102143,
+      "blocks_required": 90,
+      "calendar_days_if_independent": 630,
+      "fits_730_day_arithmetic_ceiling": true,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.6537894801809001,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.16699567341087168,
+      "blocks_required": 121,
+      "calendar_days_if_independent": 847,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.8717193069078668,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.0,
+      "gap": 0.19316819782102143,
+      "blocks_required": 160,
+      "calendar_days_if_independent": 1120,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 7,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.8717193069078668,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.16699567341087168,
+      "blocks_required": 214,
+      "calendar_days_if_independent": 1498,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.39236732332147034,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.0,
+      "gap": 0.02617252441014974,
+      "blocks_required": 1765,
+      "calendar_days_if_independent": 24710,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.39236732332147034,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.0,
+      "blocks_required": null,
+      "calendar_days_if_independent": null,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.5885509849822055,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.0,
+      "gap": 0.02617252441014974,
+      "blocks_required": 3970,
+      "calendar_days_if_independent": 55580,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.5885509849822055,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.0,
+      "blocks_required": null,
+      "calendar_days_if_independent": null,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.7847346466429407,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.0,
+      "gap": 0.02617252441014974,
+      "blocks_required": 7057,
+      "calendar_days_if_independent": 98798,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.7847346466429407,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.0,
+      "blocks_required": null,
+      "calendar_days_if_independent": null,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.39236732332147034,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.0,
+      "gap": 0.09658409891051072,
+      "blocks_required": 130,
+      "calendar_days_if_independent": 1820,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.39236732332147034,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.07041157450036098,
+      "blocks_required": 244,
+      "calendar_days_if_independent": 3416,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.5885509849822055,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.0,
+      "gap": 0.09658409891051072,
+      "blocks_required": 292,
+      "calendar_days_if_independent": 4088,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.5885509849822055,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.07041157450036098,
+      "blocks_required": 549,
+      "calendar_days_if_independent": 7686,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.7847346466429407,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.0,
+      "gap": 0.09658409891051072,
+      "blocks_required": 519,
+      "calendar_days_if_independent": 7266,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.7847346466429407,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.07041157450036098,
+      "blocks_required": 975,
+      "calendar_days_if_independent": 13650,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.39236732332147034,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.0,
+      "gap": 0.19316819782102143,
+      "blocks_required": 33,
+      "calendar_days_if_independent": 462,
+      "fits_730_day_arithmetic_ceiling": true,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.39236732332147034,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.16699567341087168,
+      "blocks_required": 44,
+      "calendar_days_if_independent": 616,
+      "fits_730_day_arithmetic_ceiling": true,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.5885509849822055,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.0,
+      "gap": 0.19316819782102143,
+      "blocks_required": 73,
+      "calendar_days_if_independent": 1022,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.5885509849822055,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.16699567341087168,
+      "blocks_required": 98,
+      "calendar_days_if_independent": 1372,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.7847346466429407,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.0,
+      "gap": 0.19316819782102143,
+      "blocks_required": 130,
+      "calendar_days_if_independent": 1820,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 14,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.7847346466429407,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.16699567341087168,
+      "blocks_required": 174,
+      "calendar_days_if_independent": 2436,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.36922977173619376,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.0,
+      "gap": 0.02617252441014974,
+      "blocks_required": 1563,
+      "calendar_days_if_independent": 43764,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.36922977173619376,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.0,
+      "blocks_required": null,
+      "calendar_days_if_independent": null,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.5538446576042906,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.0,
+      "gap": 0.02617252441014974,
+      "blocks_required": 3515,
+      "calendar_days_if_independent": 98420,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.5538446576042906,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.0,
+      "blocks_required": null,
+      "calendar_days_if_independent": null,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.7384595434723875,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.0,
+      "gap": 0.02617252441014974,
+      "blocks_required": 6249,
+      "calendar_days_if_independent": 174972,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.7384595434723875,
+      "alternative_name": "small",
+      "alternative": 0.02617252441014974,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.0,
+      "blocks_required": null,
+      "calendar_days_if_independent": null,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.36922977173619376,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.0,
+      "gap": 0.09658409891051072,
+      "blocks_required": 115,
+      "calendar_days_if_independent": 3220,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.36922977173619376,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.07041157450036098,
+      "blocks_required": 216,
+      "calendar_days_if_independent": 6048,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.5538446576042906,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.0,
+      "gap": 0.09658409891051072,
+      "blocks_required": 259,
+      "calendar_days_if_independent": 7252,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.5538446576042906,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.07041157450036098,
+      "blocks_required": 486,
+      "calendar_days_if_independent": 13608,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.7384595434723875,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.0,
+      "gap": 0.09658409891051072,
+      "blocks_required": 459,
+      "calendar_days_if_independent": 12852,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.7384595434723875,
+      "alternative_name": "moderate_half_observed",
+      "alternative": 0.09658409891051072,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.07041157450036098,
+      "blocks_required": 864,
+      "calendar_days_if_independent": 24192,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.36922977173619376,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.0,
+      "gap": 0.19316819782102143,
+      "blocks_required": 29,
+      "calendar_days_if_independent": 812,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 1,
+      "sd_assumption": 0.36922977173619376,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.16699567341087168,
+      "blocks_required": 39,
+      "calendar_days_if_independent": 1092,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.5538446576042906,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.0,
+      "gap": 0.19316819782102143,
+      "blocks_required": 65,
+      "calendar_days_if_independent": 1820,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 1.5,
+      "sd_assumption": 0.5538446576042906,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.16699567341087168,
+      "blocks_required": 87,
+      "calendar_days_if_independent": 2436,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.7384595434723875,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.0,
+      "gap": 0.19316819782102143,
+      "blocks_required": 115,
+      "calendar_days_if_independent": 3220,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    },
+    {
+      "block_days": 28,
+      "sd_multiplier": 2,
+      "sd_assumption": 0.7384595434723875,
+      "alternative_name": "observed",
+      "alternative": 0.19316819782102143,
+      "decision_boundary": 0.02617252441014974,
+      "gap": 0.16699567341087168,
+      "blocks_required": 154,
+      "calendar_days_if_independent": 4312,
+      "fits_730_day_arithmetic_ceiling": false,
+      "full_decision_power_established": false
+    }
+  ],
+  "leave_group_out": {
+    "asset_class": {
+      "ETF": {
+        "omitted_rows": 70,
+        "remaining_date_equal_difference": -0.202861341762853,
+        "remaining_block14": {
+          "blocks": 9,
+          "sd": 0.38602237559827085,
+          "sd_resample_range": [
+            0.04024386588897373,
+            0.575032019553579
+          ],
+          "block_means": [
+            -0.3400899993046823,
+            -1.1746902650851612,
+            -0.08823030481273286,
+            -0.04227591011174514,
+            -0.137503477958015,
+            -0.040773894083046436,
+            0.14718674060852524,
+            -0.0798062636706232,
+            -0.055563444918588
+          ],
+          "observed_dates": 123,
+          "calendar_days": 126,
+          "limitation": "few presumed independent blocks; SD resampling range is descriptive, not validated dependence-robust coverage"
+        }
+      },
+      "energy": {
+        "omitted_rows": 60,
+        "remaining_date_equal_difference": -0.18552553829449248,
+        "remaining_block14": {
+          "blocks": 9,
+          "sd": 0.3993684768842987,
+          "sd_resample_range": [
+            0.04577350107759488,
+            0.5890970335309693
+          ],
+          "block_means": [
+            -0.3400899993046823,
+            -1.1746902650851612,
+            -0.08823030481273286,
+            -0.04227591011174514,
+            -0.137503477958015,
+            -0.040773894083046436,
+            0.23174781409724377,
+            -0.04474250100834058,
+            -0.022880864883279135
+          ],
+          "observed_dates": 123,
+          "calendar_days": 126,
+          "limitation": "few presumed independent blocks; SD resampling range is descriptive, not validated dependence-robust coverage"
+        }
+      },
+      "equity": {
+        "omitted_rows": 182,
+        "remaining_date_equal_difference": -0.14551062708434054,
+        "remaining_block14": {
+          "blocks": 6,
+          "sd": 0.11027317930835867,
+          "sd_resample_range": [
+            0.04486458673251879,
+            0.13600879875578203
+          ],
+          "block_means": [
+            -0.23878749679124517,
+            -0.27247113527895583,
+            -0.13078826282260878,
+            -0.20614114612941606,
+            -0.0645353438025127,
+            0.014602350032490314
+          ],
+          "observed_dates": 72,
+          "calendar_days": 126,
+          "limitation": "few presumed independent blocks; SD resampling range is descriptive, not validated dependence-robust coverage"
+        }
+      },
+      "metal": {
+        "omitted_rows": 71,
+        "remaining_date_equal_difference": -0.4267370625437004,
+        "remaining_block14": {
+          "blocks": 9,
+          "sd": 0.9785524105673262,
+          "sd_resample_range": [
+            0.05052935545903178,
+            1.4816819225143454
+          ],
+          "block_means": [
+            -0.5426950043315568,
+            -2.979128524697572,
+            -0.1332563516655562,
+            -0.04227591011174514,
+            -0.137503477958015,
+            -0.040773894083046436,
+            0.18096241031631438,
+            -0.06292037132891926,
+            -0.021063813764846357
+          ],
+          "observed_dates": 123,
+          "calendar_days": 126,
+          "limitation": "few presumed independent blocks; SD resampling range is descriptive, not validated dependence-robust coverage"
+        }
+      }
+    },
+    "listing": {
+      "1767571200000.0": {
+        "omitted_rows": 34,
+        "remaining_date_equal_difference": -0.2626985989155684,
+        "remaining_block14": {
+          "blocks": 9,
+          "sd": 0.5462208660996045,
+          "sd_resample_range": [
+            0.04614595770740784,
+            0.8150693718424924
+          ],
+          "block_means": [
+            -0.47409774774032265,
+            -1.643273294624391,
+            -0.09651376502566797,
+            -0.04227591011174514,
+            -0.137503477958015,
+            -0.040773894083046436,
+            0.18096241031631438,
+            -0.06292037132891926,
+            -0.021063813764846357
+          ],
+          "observed_dates": 123,
+          "calendar_days": 126,
+          "limitation": "few presumed independent blocks; SD resampling range is descriptive, not validated dependence-robust coverage"
+        }
+      },
+      "1767744000000.0": {
+        "omitted_rows": 37,
+        "remaining_date_equal_difference": -0.24060405088416892,
+        "remaining_block14": {
+          "blocks": 9,
+          "sd": 0.5292799744666042,
+          "sd_resample_range": [
+            0.04681612239767651,
+            0.7991904149899028
+          ],
+          "block_means": [
+            -0.3073847533824792,
+            -1.6083263653521367,
+            -0.10405730237989899,
+            -0.04227591011174514,
+            -0.137503477958015,
+            -0.040773894083046436,
+            0.18096241031631438,
+            -0.06292037132891926,
+            -0.021063813764846357
+          ],
+          "observed_dates": 123,
+          "calendar_days": 126,
+          "limitation": "few presumed independent blocks; SD resampling range is descriptive, not validated dependence-robust coverage"
+        }
+      },
+      "1769558400000.0": {
+        "omitted_rows": 58,
+        "remaining_date_equal_difference": -0.08666278366119645,
+        "remaining_block14": {
+          "blocks": 8,
+          "sd": 0.14206673393777222,
+          "sd_resample_range": [
+            0.05576162558984988,
+            0.19230608465721027
+          ],
+          "block_means": [
+            -0.23878749679124517,
+            -0.27247113527895583,
+            -0.13078826282260878,
+            -0.14352770611208646,
+            -0.040773894083046436,
+            0.18096241031631438,
+            -0.06292037132891926,
+            -0.021063813764846357
+          ],
+          "observed_dates": 102,
+          "calendar_days": 126,
+          "limitation": "few presumed independent blocks; SD resampling range is descriptive, not validated dependence-robust coverage"
+        }
+      },
+      "1774483200000.0": {
+        "omitted_rows": 54,
+        "remaining_date_equal_difference": -0.2791945455482778,
+        "remaining_block14": {
+          "blocks": 8,
+          "sd": 0.3847046455370187,
+          "sd_resample_range": [
+            0.035989639842223996,
+            0.5621493914614635
+          ],
+          "block_means": [
+            -0.3400899993046823,
+            -1.1746902650851612,
+            -0.08823030481273286,
+            -0.04227591011174514,
+            -0.1103944512646935,
+            -0.17887402543315054,
+            -0.07193755174759485,
+            -0.032217801468682965
+          ],
+          "observed_dates": 93,
+          "calendar_days": 126,
+          "limitation": "few presumed independent blocks; SD resampling range is descriptive, not validated dependence-robust coverage"
+        }
+      },
+      "1775001600000.0": {
+        "omitted_rows": 60,
+        "remaining_date_equal_difference": -0.18552553829449248,
+        "remaining_block14": {
+          "blocks": 9,
+          "sd": 0.3993684768842987,
+          "sd_resample_range": [
+            0.04577350107759488,
+            0.5890970335309693
+          ],
+          "block_means": [
+            -0.3400899993046823,
+            -1.1746902650851612,
+            -0.08823030481273286,
+            -0.04227591011174514,
+            -0.137503477958015,
+            -0.040773894083046436,
+            0.23174781409724377,
+            -0.04474250100834058,
+            -0.022880864883279135
+          ],
+          "observed_dates": 123,
+          "calendar_days": 126,
+          "limitation": "few presumed independent blocks; SD resampling range is descriptive, not validated dependence-robust coverage"
+        }
+      },
+      "1775433600000.0": {
+        "omitted_rows": 140,
+        "remaining_date_equal_difference": -0.20985827292500903,
+        "remaining_block14": {
+          "blocks": 8,
+          "sd": 0.40436108937395826,
+          "sd_resample_range": [
+            0.0641713402683981,
+            0.5811087555807135
+          ],
+          "block_means": [
+            -0.3400899993046823,
+            -1.1746902650851612,
+            -0.08823030481273286,
+            -0.04227591011174514,
+            -0.137503477958015,
+            -0.040773894083046436,
+            0.11157728516801732,
+            -0.07518246102586588
+          ],
+          "observed_dates": 118,
+          "calendar_days": 121,
+          "limitation": "few presumed independent blocks; SD resampling range is descriptive, not validated dependence-robust coverage"
+        }
+      }
+    }
+  },
+  "class_correlations": [
+    {
+      "a": "ETF",
+      "b": "energy",
+      "paired_dates": 30,
+      "correlation": 0.17488790970505527
+    },
+    {
+      "a": "ETF",
+      "b": "equity",
+      "paired_dates": 35,
+      "correlation": 0.028646614399823158
+    },
+    {
+      "a": "ETF",
+      "b": "metal",
+      "paired_dates": 0,
+      "correlation": null
+    },
+    {
+      "a": "energy",
+      "b": "equity",
+      "paired_dates": 30,
+      "correlation": -0.027757830275183394
+    },
+    {
+      "a": "energy",
+      "b": "metal",
+      "paired_dates": 0,
+      "correlation": null
+    },
+    {
+      "a": "equity",
+      "b": "metal",
+      "paired_dates": 37,
+      "correlation": -0.08854618508538632
+    }
+  ],
+  "legacy_reference_sd": 0.39236732332147034,
+  "legacy_sd_V3_observed_blocks": 33,
+  "decision": "DEFER: no80percent full-decision power established, no approved prospective sample/horizon",
+  "reserved_outcomes_opened": false,
+  "new_market_requests": 0,
+  "usd": 0,
+  "dependence": "one venue only; shared-underlying cross-venue rows would be clustered, not independent listings; class correlations are descriptive pairwise diagnostics, not risk covariance"
+}

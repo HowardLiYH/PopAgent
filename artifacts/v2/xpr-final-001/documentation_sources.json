@@ -1,0 +1,31 @@
+{
+  "access_date_utc": "2026-12-01",
+  "access": "free public documentation, separate from fixed132 market requests",
+  "timestamp_precision": "date-only record; do not infer exact historical publication/receipt clocks",
+  "sources": [
+    {
+      "url": "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md",
+      "purpose": "native archive rights/attribution; v1.0 August26,2026"
+    },
+    {
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "purpose": "full-session holiday exclusions"
+    },
+    {
+      "url": "https://www.nasdaq.com/holiday-trading-hours",
+      "purpose": "regular/holiday schedule cross-check"
+    },
+    {
+      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-31",
+      "purpose": "dated July3,2026 closure resolves inconsistent snippet"
+    },
+    {
+      "url": "https://app.blockworks.com/report/weekend-trading-evidence-of-price-discovery-in-hyperliquid-s-weekend-markets",
+      "purpose": "Hyperliquid motivation only; no adopted coefficients"
+    }
+  ],
+  "terms_local_file": ".evidence/xpr-documentation-terms.md",
+  "terms_sha256": "e0e663011b5aca448b0076fd09724491352a5dec6bcd50d8059c9cc1bf0cdedd",
+  "optional_utility": "omitted; exact reviewer artifacts/unit validation not completed",
+  "cost_usd": 0
+}

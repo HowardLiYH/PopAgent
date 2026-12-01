@@ -1,0 +1,67 @@
+{
+  "source_commit": "c01c1404a04ab00e5de07b308c97911c3ecfb967",
+  "protected_files": 1399,
+  "protected_mismatches": [],
+  "canonical_XV_live_inputs": 422,
+  "canonical_mismatches": [],
+  "config_sha256": {
+    "configs/v2/xpr_frozen.json": "7d4d9d7ff5c07e34a263f7ad39815d89293758047025b385ed8c171636b33f4f",
+    "configs/v2/xpr_replay_sources.json": "2be30f082f341be6bdfdb29f4721bd22f0dc3a3f6ed03a7758dec75ab69094de"
+  },
+  "current_tested_source_hashes_unchanged": true,
+  "suites": {
+    "legacy": {
+      "passed": 40,
+      "failed": 1,
+      "errors": 0,
+      "network_attempts": [],
+      "source_commit": "67040688252fea030d93f0d526a1a6732bafea83"
+    },
+    "migration": {
+      "passed": 24,
+      "failed": 0,
+      "errors": 0,
+      "network_attempts": [],
+      "source_commit": "67040688252fea030d93f0d526a1a6732bafea83"
+    },
+    "free": {
+      "passed": 9,
+      "failed": 0,
+      "errors": 0,
+      "network_attempts": [],
+      "source_commit": "67040688252fea030d93f0d526a1a6732bafea83"
+    },
+    "robustness": {
+      "passed": 6,
+      "failed": 0,
+      "errors": 0,
+      "network_attempts": [],
+      "source_commit": "67040688252fea030d93f0d526a1a6732bafea83"
+    },
+    "forward": {
+      "passed": 13,
+      "failed": 0,
+      "errors": 0,
+      "network_attempts": [],
+      "source_commit": "67040688252fea030d93f0d526a1a6732bafea83"
+    },
+    "hyperliquid": {
+      "passed": 16,
+      "failed": 0,
+      "errors": 0,
+      "network_attempts": [],
+      "source_commit": "67040688252fea030d93f0d526a1a6732bafea83"
+    }
+  },
+  "v2": {
+    "passed": 218,
+    "failed": 0,
+    "summary": "218 passed in 7.15s",
+    "network": "denied by offline_runtime",
+    "log_sha256": "75305d79eed54289b89576376840715a73472762ef3fa43b4accb2681559bc1a"
+  },
+  "ruff": "lint/format pass;112 files",
+  "restore_helper_sha256": "5cfbf566d6b69bd8c42aa4ebbcc3fe132e7cdd4668bca3ec5e2acaa3c7139ff9",
+  "canonical_master_completed": 66,
+  "canonical_master_total": 126
+}

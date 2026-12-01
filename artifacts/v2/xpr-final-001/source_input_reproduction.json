@@ -1,0 +1,17 @@
+{
+  "run_id": "cross-native_trade_proxy-P2-R2-c1",
+  "source_checkout_commit": "67040688252fea030d93f0d526a1a6732bafea83",
+  "installed_input_files": 545,
+  "fresh_source_reexecution": true,
+  "matched_result_fields": 43,
+  "excluded_runtime_metadata": [
+    "elapsed_seconds"
+  ],
+  "different_fields": {},
+  "chain": "52705067e88a2268c3fdf4e8a3d080c905d3e4e5fa7341169da90fba504b0a7e",
+  "states": 17388,
+  "max_external_error": "0",
+  "elapsed_seconds": 9.346070500003407,
+  "full_evidence_local": ".evidence/xpr-source-reproduction/.evidence/xpr-source-check-001",
+  "no_network": true
+}

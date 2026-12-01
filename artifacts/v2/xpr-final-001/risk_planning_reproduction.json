@@ -1,0 +1,15 @@
+{
+  "risk_files_byte_identical": {
+    "risk_scores.json": true,
+    "forecasts.parquet": true,
+    "risk_rows.parquet": true,
+    "exclusions.parquet": true
+  },
+  "planning_scientific_fields_exact": true,
+  "planning_metadata_excluded": [
+    "source_commit"
+  ],
+  "fresh_checkout": ".evidence/xpr-source-reproduction",
+  "planning_source_loss_sha256": "6e86501b22b6cdeafda9cf151da56375c793a3f73282325b0b31c2bf8f7855b2",
+  "market_requests": 0
+}
