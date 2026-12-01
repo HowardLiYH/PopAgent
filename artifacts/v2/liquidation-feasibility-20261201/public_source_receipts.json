@@ -1,0 +1,60 @@
+{
+  "retrievals": [
+    {
+      "name": "hf_metadata",
+      "url": "https://huggingface.co/api/datasets/Hydromancer/hyperliquid-reservoir",
+      "retrieved_utc": "2026-12-01T04:14:33.996905+00:00",
+      "bytes": 259926,
+      "sha256": "12baf6986f81fb156295e65ebae6ed1d85fe280d0e0f9551c9c65c7d1fd253dd",
+      "status": 200,
+      "etag": "W/\"3f756-pPgdEA6ghyGuUiouuj4EbOYG82s\"",
+      "last_modified": null
+    },
+    {
+      "name": "hf_card_pinned",
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/raw/6b40203b4363771c26d4b1ecfda7dca92263e3d4/README.md",
+      "retrieved_utc": "2026-12-01T04:14:35.485259+00:00",
+      "bytes": 19903,
+      "sha256": "73f7ad9525c52d1794716e0e20d00628add9a17898d7317a369fce5fe4154a44",
+      "status": 200,
+      "etag": "\"c1726bee68455bf1d59fbf134f62b12ef30d0dfd\"",
+      "last_modified": null
+    },
+    {
+      "name": "provider_guide",
+      "url": "https://hydromancer.xyz/blog/exploring-reservoir",
+      "retrieved_utc": "2026-12-01T04:14:36.220825+00:00",
+      "bytes": 389310,
+      "sha256": "96caad9c6dc1914f7408087cd260d80058e1ae84bb84f195307e60c7d490fd95",
+      "status": 200,
+      "etag": "\"5l0vwajrhj8c72\"",
+      "last_modified": null
+    },
+    {
+      "name": "aws_s3_rates_tokyo",
+      "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/ap-northeast-1/index.json",
+      "retrieved_utc": "2026-12-01T04:14:37.988622+00:00",
+      "bytes": 529959,
+      "sha256": "04b4df3e637aacc430d870411b226650213f43120a9e64bc2ceda1ebf68491da",
+      "status": 200,
+      "etag": "\"28f5099d313746b93e5a404320cd3d6f\"",
+      "last_modified": "Sun, 29 Nov 2026 21:33:20 GMT"
+    },
+    {
+      "name": "aws_data_transfer_tokyo",
+      "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/ap-northeast-1/index.json",
+      "retrieved_utc": "2026-12-01T04:15:14.707877+00:00",
+      "bytes": 1529201,
+      "sha256": "c7eb67f455b2c5b8c6638fd92fbefb81b7fea2603451d7a922f4b92c7e4aea46",
+      "status": 200,
+      "etag": "\"a3525115cf646e8f8e71b68337795d90\"",
+      "last_modified": "Thu, 19 Nov 2026 10:59:52 GMT"
+    }
+  ],
+  "direct_public_document_requests": 5,
+  "direct_public_document_bytes": 2728299,
+  "requester_pays_requests": 0,
+  "market_data_payload_downloads": 0,
+  "web_search_browser_transfer_bytes": "not exposed by tool",
+  "billing_account_accessed": false
+}

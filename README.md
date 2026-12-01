@@ -9,8 +9,9 @@ controls and causal execution. Only supported components should earn inclusion.
 The V2 offline foundation is integrated into `main`. The examined ensemble,
 hierarchy and memory candidates have **not established a robust trading advantage**.
 The immediate work is the [reconciled bounded package](docs/v2/WORK_PACKAGE_20261201.md),
-starting with evidence/governance and then expert diagnostics, one MPP comparator
-and public liquidation-data feasibility. Large-scale implementation is deferred.
+with governance and expert diagnostics complete, the MPP comparison stopped at its
+power gate, and liquidation acquisition stopped on source/timing feasibility.
+Operations reporting and a conditional MoE design are next. Large-scale implementation is deferred.
 
 [Scope decision](docs/v2/SCOPE_DECISION_20261201.md) ·
 [Evidence index](docs/v2/EVIDENCE.md) ·
@@ -26,7 +27,7 @@ and public liquidation-data feasibility. Large-scale implementation is deferred.
 | Price/funding/flow pilots | The attractive BTC window reproduced; ETH/SOL and broader periods did not establish transferability | Retrospective, inspected data and modeled fills |
 | M2 forecast controls | Equal forecasts have worse MSE than zero in all six asset/year slices | Most descriptive intervals include zero; no proof that all ensembles fail |
 | M4 hierarchy | Synthetic loss worsened; longer utility passed 0/8 continuation contrasts | Tested candidate closed, broader MoE question remains open |
-| M5 memory/transfer | Some synthetic error gains, no component passed all criteria | One bounded MPP comparator remains; no repeated tuning |
+| M5 memory/transfer | Some synthetic error gains, no component passed all criteria | MPP design completed; primary underpowered and not run |
 | Memory speed follow-up | Exact predictions, 17.14% less CPU than original memory | Discounted-control cost and context-remapping protection still fail |
 | M7 portfolio | 54 trials repeated/restored; 433,512 hourly states independently reconciled | No robust ensemble edge; independent human replication remains open |
 | Liquidation | Free sparse maps support schema/prototype checks | Snapshot availability, daily coverage and mark labels remain unverified |
@@ -64,10 +65,8 @@ expensive inference; masking precomputed forecasts does not demonstrate compute 
 
 - [x] **A:** evidence, scope, README, artifact budgets and research rules merged in [#10](https://github.com/HowardLiYH/PopAgent/pull/10).
 - [x] **E:** [existing-expert diagnostic](docs/v2/EXPERT_QUALITY_DIAGNOSTIC.md) merged in [#11](https://github.com/HowardLiYH/PopAgent/pull/11); no reliable zero-control advantage.
-- [ ] **C:** implement/reference-test MPP, establish design precision and preregister one
-  bounded synthetic comparison; stop afterward or report insufficient precision.
-- [ ] **B−1:** verify free/public liquidation sources, availability, permissions and a capped
-  acquisition proposal. Stop before any requester-pays operation.
+- [x] **C:** [MPP design and precision check](docs/v2/M5_MPP_REPORT.md) merged in [#12](https://github.com/HowardLiYH/PopAgent/pull/12); primary underpowered and not run.
+- [x] **B−1:** [free-source feasibility](docs/v2/L_LIQUIDATION_FEASIBILITY_FULL.md) and [conditional acquisition plan](docs/v2/RESERVOIR_ACQUISITION_PLAN.md); spend $0, stop on timing/version/mark-data blockers.
 - [ ] **D / F0:** report operations and prepare a conditional MoE design only.
 
 [Package checklist and stopping points](docs/v2/WORK_PACKAGE_20261201.md) govern this

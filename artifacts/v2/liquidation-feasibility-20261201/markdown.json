@@ -1,0 +1,35 @@
+{
+  "results": [
+    {
+      "file": "README.md",
+      "index": 1,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "file": "README.md",
+      "markdown_rendered_to_html": true,
+      "tables": 1,
+      "links": 22
+    },
+    {
+      "file": "docs/v2/RESERVOIR_ACQUISITION_PLAN.md",
+      "markdown_rendered_to_html": true,
+      "tables": 2,
+      "links": 14
+    },
+    {
+      "file": "docs/v2/L_LIQUIDATION_FEASIBILITY_FULL.md",
+      "index": 1,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "file": "docs/v2/L_LIQUIDATION_FEASIBILITY_FULL.md",
+      "markdown_rendered_to_html": true,
+      "tables": 1,
+      "links": 1
+    }
+  ],
+  "scope": "Markdown-to-HTML DOM and Mermaid syntax; no pixel-level or native GitHub rendering claim"
+}

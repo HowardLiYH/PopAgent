@@ -6,10 +6,10 @@ The user explicitly authorized execution of the [supplied specification](WORK_PA
 |---|---|---|
 | A0–A4 | COMPLETE: evidence, README, governance, archive/CI policy | [PR #10](https://github.com/HowardLiYH/PopAgent/pull/10), merged `c078dfd` |
 | E | COMPLETE: [report](EXPERT_QUALITY_DIAGNOSTIC.md), `expert-quality-001`, [PR #11](https://github.com/HowardLiYH/PopAgent/pull/11), merge `606ade5` | no new fitting, search, download or trading run |
-| C | DESIGN COMPLETE, UNDERPOWERED: [report](M5_MPP_REPORT.md), `m5-mpp-design-001` | Primary NOT RUN; CI/merge pending |
-| B−1 | TODO: public-source/availability and cost planning | No requester-pays LIST/HEAD/GET |
+| C | COMPLETE: underpowered stop, [report](M5_MPP_REPORT.md), `m5-mpp-design-001`, [PR #12](https://github.com/HowardLiYH/PopAgent/pull/12), merge `c45a55c` | Primary NOT RUN; no promotion or expansion |
+| B−1 | COMPLETE: [source/timing stop](L_LIQUIDATION_FEASIBILITY_FULL.md), [conditional acquisition plan](RESERVOIR_ACQUISITION_PLAN.md) | Recommend $0; no requester-pays request |
 | B0–B5 | BLOCKED on required source evidence and paid-access approval where applicable | Bounded sample before larger acquisition; stop on timing/power failure |
-| B6 | DRAFT ONLY after applicable feasibility gates | Human checkpoint before held-out outcomes |
+| B6 | DEFERRED: feasibility gates not met; no predictive protocol frozen | Held-out outcomes remain closed |
 | D | STATUS/DESIGN ONLY | Existing independently authorized operations unchanged |
 | F0 | DESIGN ONLY; informed by E/C | Propose one distinct mechanism or defer |
 | F1 | NOT AUTHORIZED | Explicit go-ahead required |
@@ -39,4 +39,13 @@ The full sequence is A, then bounded E/C/B−1/D, then a feasibility decision an
 - [x] C2b: complete resource accounting and frozen runner checks.
 - [x] C3a: design-only precision/power gate; publish protocol, code and seeds before primary.
 - [x] C3b: one primary run if informative, otherwise formal underpowered stop.
-- [ ] C acceptance: complete report, evidence, CI, merge and stop decision.
+- [x] C acceptance: complete report, evidence, passing push/PR CI, [merge #12](https://github.com/HowardLiYH/PopAgent/pull/12) and underpowered stop decision.
+
+## Package B−1 checklist
+
+- [x] Inventory existing free/design files; verify pinned hashes and Parquet metadata without opening new outcomes.
+- [x] Verify public provider/source, license, publication/version statements and AWS price dimensions.
+- [x] Separate economic state, accessible version and actual receipt; report daily-panel and mark/OI blockers.
+- [x] Publish a bounded conditional byte/request/disk/cost plan and exact future approval requirements.
+- [x] Record the source-specific stop: spend $0 now; B0–B6 not executed, no held-out opening or collector.
+- [ ] B−1 publication acceptance: scoped documentation/receipt checks, CI and merge.
