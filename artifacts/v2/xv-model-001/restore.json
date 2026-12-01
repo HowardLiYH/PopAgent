@@ -1,0 +1,10 @@
+{
+  "archive_sha256": "e4ce9353028feb71432358b76bbd944afbcd99e56d77e66265319faf1308703e",
+  "archive_bytes": 24179725,
+  "verified_archive_files": 422,
+  "reconstructed_fit_cache_files": 4730,
+  "all_fit_hashes_match": true,
+  "archive_includes": "all raw native ZIPs/checksums plus canonical model run; full fit journal replaces redundant byte-identical cache copies",
+  "local_restore": ".evidence/xv-model-001-restored",
+  "upload": "none"
+}

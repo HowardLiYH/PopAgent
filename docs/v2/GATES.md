@@ -190,3 +190,7 @@ Frozen manifest acquired 31 core monthly native-price ZIPs and checksums: 62 req
 ### XV2 causal forecasting engine
 
 XV20–XV22 complete: additive native panel, fixed local/pooled/partial-pooling models, monthly mature-label fits, isolated emulated histories, offline runners and paired calendar-block statistics. [179 offline tests pass](../../artifacts/v2/xv-engineering-001/validation.json), including 17 XV cases; protected source/results remain unchanged. All model/config choices are frozen before outcomes in `configs/v2/xv_frozen.json`. Fixture validation is not efficacy or independent replication. Actual exploratory runs follow within this authorization. Extension PR #27 merged after both CI runs passed.
+
+### XV3 fixed exploratory runs completed
+
+XV30–XV32 complete: independent three-crypto legacy check, 13-contract native panel and all four per-target history caps. 26,530 asset-date-scenario records, nine forecast variants and 4,730 fit snapshots preserved. Model run 184.99 seconds elapsed / 180.86 CPU seconds, peak RSS 664,584,192 bytes; $0. [Run](../../artifacts/v2/xv-model-001/run.json), [input/forecast archive](../../artifacts/v2/xv-model-001/archive.json), [restore verification](../../artifacts/v2/xv-model-001/restore.json). Thirteen native examples also pass direct endpoint-loop arithmetic. All full evidence stays local; publication includes hashes/aggregates only. Claude exact seven-asset study remains unreproduced. Final paired interpretation/decision is XV4. Implementation PR #28 merged after both CI runs passed.

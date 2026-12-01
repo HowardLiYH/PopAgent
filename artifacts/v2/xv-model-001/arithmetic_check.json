@@ -1,0 +1,85 @@
+{
+  "checked_at": "2026-12-01T14:24:50.015522+00:00",
+  "method": "Direct 25-price ratio loops and 1/7/30 disjoint windows, independently computed from normalized native bars; no rolling-sum code reused.",
+  "checks": [
+    {
+      "symbol": "AAPLUSDT",
+      "origin": 1778112000000,
+      "target_abs_difference": 7.209944447028604e-18,
+      "max_log_feature_difference": 4.618527782440651e-14
+    },
+    {
+      "symbol": "BTCUSDT",
+      "origin": 1580515200000,
+      "target_abs_difference": 1.0164395367051604e-17,
+      "max_log_feature_difference": 5.3290705182007514e-14
+    },
+    {
+      "symbol": "BZUSDT",
+      "origin": 1777680000000,
+      "target_abs_difference": 1.342547221398066e-18,
+      "max_log_feature_difference": 3.8191672047105385e-14
+    },
+    {
+      "symbol": "CLUSDT",
+      "origin": 1777680000000,
+      "target_abs_difference": 3.654100134455052e-18,
+      "max_log_feature_difference": 1.2434497875801753e-14
+    },
+    {
+      "symbol": "ETHUSDT",
+      "origin": 1580515200000,
+      "target_abs_difference": 4.206704429243757e-17,
+      "max_log_feature_difference": 2.398081733190338e-14
+    },
+    {
+      "symbol": "NVDAUSDT",
+      "origin": 1777161600000,
+      "target_abs_difference": 8.985325504473618e-18,
+      "max_log_feature_difference": 5.631051180898794e-13
+    },
+    {
+      "symbol": "QQQUSDT",
+      "origin": 1778112000000,
+      "target_abs_difference": 2.9408983928669308e-18,
+      "max_log_feature_difference": 1.2967404927621828e-13
+    },
+    {
+      "symbol": "SOLUSDT",
+      "origin": 1604188800000,
+      "target_abs_difference": 1.734723475976807e-18,
+      "max_log_feature_difference": 3.552713678800501e-15
+    },
+    {
+      "symbol": "SPYUSDT",
+      "origin": 1778112000000,
+      "target_abs_difference": 7.304812137121086e-18,
+      "max_log_feature_difference": 2.842170943040401e-14
+    },
+    {
+      "symbol": "TSLAUSDT",
+      "origin": 1772236800000,
+      "target_abs_difference": 7.047314121155779e-19,
+      "max_log_feature_difference": 3.375077994860476e-14
+    },
+    {
+      "symbol": "TSMUSDT",
+      "origin": 1778112000000,
+      "target_abs_difference": 2.358139725155972e-17,
+      "max_log_feature_difference": 1.9539925233402755e-14
+    },
+    {
+      "symbol": "XAGUSDT",
+      "origin": 1770422400000,
+      "target_abs_difference": 2.896852679609707e-18,
+      "max_log_feature_difference": 5.329070518200751e-15
+    },
+    {
+      "symbol": "XAUUSDT",
+      "origin": 1770336000000,
+      "target_abs_difference": 6.364266752489911e-17,
+      "max_log_feature_difference": 9.14823772291129e-14
+    }
+  ],
+  "note": "same-agent arithmetic cross-check, not independent replication"
+}

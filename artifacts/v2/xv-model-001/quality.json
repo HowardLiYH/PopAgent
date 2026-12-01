@@ -1,0 +1,119 @@
+[
+  {
+    "complete_features": 179,
+    "complete_targets": 208,
+    "daily_origins": 209,
+    "partial_launch_bars": 1,
+    "pending_or_invalid_targets": 1,
+    "prelisting_or_ambiguous_bars": 0,
+    "symbol": "AAPLUSDT"
+  },
+  {
+    "complete_features": 2436,
+    "complete_targets": 2494,
+    "daily_origins": 2496,
+    "partial_launch_bars": 0,
+    "pending_or_invalid_targets": 2,
+    "prelisting_or_ambiguous_bars": 0,
+    "symbol": "BTCUSDT"
+  },
+  {
+    "complete_features": 184,
+    "complete_targets": 213,
+    "daily_origins": 214,
+    "partial_launch_bars": 1,
+    "pending_or_invalid_targets": 1,
+    "prelisting_or_ambiguous_bars": 0,
+    "symbol": "BZUSDT"
+  },
+  {
+    "complete_features": 184,
+    "complete_targets": 213,
+    "daily_origins": 214,
+    "partial_launch_bars": 0,
+    "pending_or_invalid_targets": 1,
+    "prelisting_or_ambiguous_bars": 0,
+    "symbol": "CLUSDT"
+  },
+  {
+    "complete_features": 2436,
+    "complete_targets": 2494,
+    "daily_origins": 2496,
+    "partial_launch_bars": 0,
+    "pending_or_invalid_targets": 2,
+    "prelisting_or_ambiguous_bars": 0,
+    "symbol": "ETHUSDT"
+  },
+  {
+    "complete_features": 190,
+    "complete_targets": 219,
+    "daily_origins": 220,
+    "partial_launch_bars": 1,
+    "pending_or_invalid_targets": 1,
+    "prelisting_or_ambiguous_bars": 0,
+    "symbol": "NVDAUSDT"
+  },
+  {
+    "complete_features": 179,
+    "complete_targets": 208,
+    "daily_origins": 209,
+    "partial_launch_bars": 1,
+    "pending_or_invalid_targets": 1,
+    "prelisting_or_ambiguous_bars": 0,
+    "symbol": "QQQUSDT"
+  },
+  {
+    "complete_features": 2162,
+    "complete_targets": 2220,
+    "daily_origins": 2222,
+    "partial_launch_bars": 0,
+    "pending_or_invalid_targets": 2,
+    "prelisting_or_ambiguous_bars": 0,
+    "symbol": "SOLUSDT"
+  },
+  {
+    "complete_features": 179,
+    "complete_targets": 208,
+    "daily_origins": 209,
+    "partial_launch_bars": 1,
+    "pending_or_invalid_targets": 1,
+    "prelisting_or_ambiguous_bars": 0,
+    "symbol": "SPYUSDT"
+  },
+  {
+    "complete_features": 247,
+    "complete_targets": 276,
+    "daily_origins": 277,
+    "partial_launch_bars": 1,
+    "pending_or_invalid_targets": 1,
+    "prelisting_or_ambiguous_bars": 0,
+    "symbol": "TSLAUSDT"
+  },
+  {
+    "complete_features": 179,
+    "complete_targets": 208,
+    "daily_origins": 209,
+    "partial_launch_bars": 0,
+    "pending_or_invalid_targets": 1,
+    "prelisting_or_ambiguous_bars": 0,
+    "symbol": "TSMUSDT"
+  },
+  {
+    "complete_features": 268,
+    "complete_targets": 297,
+    "daily_origins": 298,
+    "partial_launch_bars": 0,
+    "pending_or_invalid_targets": 1,
+    "prelisting_or_ambiguous_bars": 0,
+    "symbol": "XAGUSDT"
+  },
+  {
+    "complete_features": 269,
+    "complete_targets": 298,
+    "daily_origins": 304,
+    "partial_launch_bars": 0,
+    "pending_or_invalid_targets": 6,
+    "prelisting_or_ambiguous_bars": 120,
+    "symbol": "XAUUSDT"
+  }
+]

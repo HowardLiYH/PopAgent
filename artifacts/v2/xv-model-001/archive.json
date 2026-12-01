@@ -1,0 +1,2123 @@
+{
+  "version": 1,
+  "run_id": "xv-model-001",
+  "source_commit": "5b4892459a6d35302d86d722553b10109bedfb51",
+  "dataset_permission": "Native Binance noncommercial research; full derived prices and fits local only; canonical fit journal losslessly reconstructs duplicate cache files",
+  "archive_file": "xv-model-001.tar.gz",
+  "archive_sha256": "e4ce9353028feb71432358b76bbd944afbcd99e56d77e66265319faf1308703e",
+  "archive_bytes": 24179725,
+  "uncompressed_bytes": 33860012,
+  "files": [
+    {
+      "path": ".evidence/xv-model-001/availability.jsonl",
+      "bytes": 882987,
+      "sha256": "15ac79af99bce55e30682e2a7b1ce7f61e26309cbf5c230678aa09e6177db415"
+    },
+    {
+      "path": ".evidence/xv-model-001/complete_manifest.json",
+      "bytes": 884446,
+      "sha256": "c2aeff2ebd3bee25ad7956e89e3d60de8d8d3fa399137fc5ab9fb326a0b915ac"
+    },
+    {
+      "path": ".evidence/xv-model-001/cross.parquet",
+      "bytes": 691527,
+      "sha256": "4174d81f8734fa18a602e4125ff55fba5a7c2570e24f21f160c4ed92177037ec"
+    },
+    {
+      "path": ".evidence/xv-model-001/daily_examples.parquet",
+      "bytes": 981855,
+      "sha256": "f170b270ba68600e97a3b1fb00e400667016ae1d4d70a924456e91b0c9ed3d68"
+    },
+    {
+      "path": ".evidence/xv-model-001/emulated_120_BTCUSDT.parquet",
+      "bytes": 418762,
+      "sha256": "36461da0a6f15be63e8053df8be9ec4310f1a06c89de9d68aca6c5cb1a89fd73"
+    },
+    {
+      "path": ".evidence/xv-model-001/emulated_120_ETHUSDT.parquet",
+      "bytes": 418773,
+      "sha256": "93e7497ca74ed41b47e21d8e2f1253fe738fd4fc48710d68930483baa7ab7650"
+    },
+    {
+      "path": ".evidence/xv-model-001/emulated_120_SOLUSDT.parquet",
+      "bytes": 418748,
+      "sha256": "370ba5c72c551c77b5b9ce46605cd2f3cb9ab384e3560305dd2ec2fdffc83c32"
+    },
+    {
+      "path": ".evidence/xv-model-001/emulated_240_BTCUSDT.parquet",
+      "bytes": 418753,
+      "sha256": "158c1ce0338aa459ad08e7373b1060a9e11d2836923edc919772eed5acbfde81"
+    },
+    {
+      "path": ".evidence/xv-model-001/emulated_240_ETHUSDT.parquet",
+      "bytes": 418770,
+      "sha256": "c29522c0c81cd8ced6c921116006eb656cf0914e0077bcb4f2f24a543e1aeb12"
+    },
+    {
+      "path": ".evidence/xv-model-001/emulated_240_SOLUSDT.parquet",
+      "bytes": 418751,
+      "sha256": "c8d876b6d2bad2d6a88a3562906ca72afa31e9309c59a00df8df9adadc82c60c"
+    },
+    {
+      "path": ".evidence/xv-model-001/emulated_480_BTCUSDT.parquet",
+      "bytes": 418771,
+      "sha256": "c15044c86a81e0557689131898eb8e5e031bdec9ca59cd3ee7e31506c9d03a72"
+    },
+    {
+      "path": ".evidence/xv-model-001/emulated_480_ETHUSDT.parquet",
+      "bytes": 418759,
+      "sha256": "8c3ab59353696d01059c9e76941894863e91dfeb5693e9db9790d03b39e1079b"
+    },
+    {
+      "path": ".evidence/xv-model-001/emulated_480_SOLUSDT.parquet",
+      "bytes": 418742,
+      "sha256": "9161e40b39881813c2dbbd6a38b08e1d8635abe4bf0f6d7cce37a361a4b8bd34"
+    },
+    {
+      "path": ".evidence/xv-model-001/emulated_60_BTCUSDT.parquet",
+      "bytes": 400660,
+      "sha256": "fda1557b6b4bd3cdbae7521306d01558d7ba055215275b41f7ed708e425eb94c"
+    },
+    {
+      "path": ".evidence/xv-model-001/emulated_60_ETHUSDT.parquet",
+      "bytes": 400579,
+      "sha256": "05285766a9bfb572b52f75db6950f4aea2f9735edfe39055eea511042b2243d1"
+    },
+    {
+      "path": ".evidence/xv-model-001/emulated_60_SOLUSDT.parquet",
+      "bytes": 400665,
+      "sha256": "dc7d150759d9d7f960ca57c99b496725dc974744ab7f33e56668f2b31aea5be8"
+    },
+    {
+      "path": ".evidence/xv-model-001/fits.jsonl",
+      "bytes": 4557698,
+      "sha256": "043e36b856ea6ee40bc0a54bd6506636773e734012a32d03104fea4f36b5fb37"
+    },
+    {
+      "path": ".evidence/xv-model-001/legacy.parquet",
+      "bytes": 1077054,
+      "sha256": "c574165506f98133c083d94fdc1c988d1f125d812c392e4c8eb42fff3c49462c"
+    },
+    {
+      "path": ".evidence/xv-model-001/normalized.parquet",
+      "bytes": 8288918,
+      "sha256": "f6d9c5c35a1ab80dd6931fa1a25cea1a2c97d63e6c0bb1d7849493cece05494f"
+    },
+    {
+      "path": ".evidence/xv-model-001/run_inputs.json",
+      "bytes": 2671,
+      "sha256": "c565086bacc167ad12050179722576649f12ed577e9080360ed117ec30b738a2"
+    },
+    {
+      "path": ".evidence/xv/raw/AAPLUSDT-1h-2026-04.zip",
+      "bytes": 23185,
+      "sha256": "e3f330a1a37d608f7e640b75b91185a6d33c6543e00bfd3ae33c1bdb3394077d"
+    },
+    {
+      "path": ".evidence/xv/raw/AAPLUSDT-1h-2026-04.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "c99a3879c5cd23c9a58e258f46f02190c12f61bb8075f3e839c670b8d10ba1d4"
+    },
+    {
+      "path": ".evidence/xv/raw/AAPLUSDT-1h-2026-05.zip",
+      "bytes": 29761,
+      "sha256": "61128a2c3714c15f3fff36843e08bd00b8efedc7435eabe8c7f0295ef7be061d"
+    },
+    {
+      "path": ".evidence/xv/raw/AAPLUSDT-1h-2026-05.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "dcddbda37888fa255b25d419ff0a7ce8ae687ae39a241f953def54eab3a3e65f"
+    },
+    {
+      "path": ".evidence/xv/raw/AAPLUSDT-1h-2026-06.zip",
+      "bytes": 30170,
+      "sha256": "6bc0ae1428776ceec79a1a41f254a1ebe4d55dac27838ad82dae0221f11e3463"
+    },
+    {
+      "path": ".evidence/xv/raw/AAPLUSDT-1h-2026-06.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "c28c92fc3e52ed4a7349b9af2dbe9b718fc7b5efd7bf5fe9567aa1784dfdeb69"
+    },
+    {
+      "path": ".evidence/xv/raw/AAPLUSDT-1h-2026-07.zip",
+      "bytes": 31909,
+      "sha256": "a68716ff172f146a44a106314d20534d614c2ca3f0cc4112fe27d9b1407ed86c"
+    },
+    {
+      "path": ".evidence/xv/raw/AAPLUSDT-1h-2026-07.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "14fd2568eef63c436642c56e3603919283897f9e20491cc4b9727a726037f33c"
+    },
+    {
+      "path": ".evidence/xv/raw/AAPLUSDT-1h-2026-08.zip",
+      "bytes": 31967,
+      "sha256": "486cc89b915236a1774b27d5cd5a1033ba3d69b9d0b7133b51d9583d6fdddd99"
+    },
+    {
+      "path": ".evidence/xv/raw/AAPLUSDT-1h-2026-08.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "67f123580c60fedebc8e5d8099383a3c8c0bd67228067b46058b5ca9d2f7d91b"
+    },
+    {
+      "path": ".evidence/xv/raw/AAPLUSDT-1h-2026-09.zip",
+      "bytes": 31112,
+      "sha256": "9bdd1b34850a7a11a251c094d6e5956a9c1081aed8aa26b0298032ba222c398f"
+    },
+    {
+      "path": ".evidence/xv/raw/AAPLUSDT-1h-2026-09.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "2391262d9eba4eca25e850bafbd95621491c9372ad344bfdd1cefdfeb9c16c50"
+    },
+    {
+      "path": ".evidence/xv/raw/AAPLUSDT-1h-2026-10.zip",
+      "bytes": 32115,
+      "sha256": "81e683119d1ae96ad5214448f85b4c42d1a428d5a590300f035e0011b539e23e"
+    },
+    {
+      "path": ".evidence/xv/raw/AAPLUSDT-1h-2026-10.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "ab066bd3a8137e794c91217bfa8dc5d359706cbb21027be767f059ccbe7ff590"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2020-01.zip",
+      "bytes": 37271,
+      "sha256": "512a1d725c8df97a1bbbee4f118e730e9628500a8f271c9e59d2a7fc5fbfcfcc"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2020-02.zip",
+      "bytes": 35268,
+      "sha256": "13d067e5c7b258764b8524e1d3c61b129c44838c2ce9850f4d86cae13c61f198"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2020-03.zip",
+      "bytes": 38166,
+      "sha256": "9fc0c560cce35fd083febee10c0c8c3ffcd56a9185f9b489f265a51bbf60ec6e"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2020-04.zip",
+      "bytes": 36833,
+      "sha256": "bfa6d2adc1aefd8a96b3cbd38932486741caa1ae40f1e646df3606205402176f"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2020-05.zip",
+      "bytes": 38289,
+      "sha256": "1eb7de25a14b8a6c70098b866a21ba2c35f1b55c9e1c1d4dadb431cd4d3e180d"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2020-06.zip",
+      "bytes": 36260,
+      "sha256": "5f5b7ccd40facb7ddecd6019192be8de148e0aeeec8c8adc30cab3c474406c5b"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2020-07.zip",
+      "bytes": 37043,
+      "sha256": "f116be7c0a36e71f771ae4987b95e1f6d098dc0dae3b71154c12e7c390cf1a4c"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2020-08.zip",
+      "bytes": 37996,
+      "sha256": "d4dff9c958c878c00f2f3f059043612ac051fdc4117c3e9e74261db28c4f13fc"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2020-09.zip",
+      "bytes": 36859,
+      "sha256": "b210c5ecfae463aaef862ea0e6d8ccbf63430f32d6a80bad0bdeb2eef83a7165"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2020-10.zip",
+      "bytes": 38117,
+      "sha256": "753bc2e366777b40294690c5bbee38da8ec99e3157739ba0f16850c94ac92dc7"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2020-11.zip",
+      "bytes": 37893,
+      "sha256": "23694fa6fc619c159992db5325d37730a392e8ee23e9e5c375a7bfef6022fb82"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2020-12.zip",
+      "bytes": 39316,
+      "sha256": "9eca4954142f813a1ab404161b76facb56389a26fcd0b05bf93a19bf29578cb3"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2021-01.zip",
+      "bytes": 40346,
+      "sha256": "00de1eb2f3e3bc7f21b7ab321f1681385726fe7ba55306a7337acfd8f81fedfa"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2021-02.zip",
+      "bytes": 36379,
+      "sha256": "c5739d16db0aa917f9b4f196cf1dc3c9741b2889253c029571dcd2d00e83ccbb"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2021-03.zip",
+      "bytes": 40163,
+      "sha256": "518891de0fa643092cac84143c9b35a7cbcebfc75ae0846ce36c8e3adab1929f"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2021-04.zip",
+      "bytes": 38669,
+      "sha256": "0fdf8d01fa2eae368a63dcf709e6e6c5b0fd79bbe83b2f086aefbe2a7890924f"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2021-05.zip",
+      "bytes": 40697,
+      "sha256": "c209747915a1451a7b51d80d92e68332622c1dd1b9517dc7723f78cfa4f28ab9"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2021-06.zip",
+      "bytes": 39207,
+      "sha256": "5134cef4361e0819b721776da6e99f715141d122e3cfbf4be729e3dfc153ac33"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2021-07.zip",
+      "bytes": 40038,
+      "sha256": "97241c02191fd4694daf9836269e6f8ed04ef5bf858414de5a3354678552b54d"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2021-08.zip",
+      "bytes": 40160,
+      "sha256": "4c8290ad0baa9fcf37d45b893e8cae1a1e3b9ef77987a9d9abd64e44ab7deb09"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2021-09.zip",
+      "bytes": 38738,
+      "sha256": "22c55191129632daf70611af13e8f2b0f34a5e79f4876f41744a9848c43b9864"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2021-10.zip",
+      "bytes": 40087,
+      "sha256": "d3b55f8ae3689efe9bccc1d9b7082bda39fa7fa194e4c1197a63d1473ca57b4e"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2021-11.zip",
+      "bytes": 38610,
+      "sha256": "a013f6adfd3012130c0b0bc58895373ae478cd38c646ac87957b855682c7f069"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2021-12.zip",
+      "bytes": 40053,
+      "sha256": "f1dff81c6e322f7d5cee3c0808efd4e35b33e371f04ba613054264d9621318f1"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2022-01.zip",
+      "bytes": 39953,
+      "sha256": "5281a9c866e7d54b0a5b5e6a7dad5575ad7b96df67f05f74d614c54190ffff5f"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2022-02.zip",
+      "bytes": 35964,
+      "sha256": "b3a199287b2a8fed2c261999205d56cfd72ef9675c4b498a399601978d666228"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2022-03.zip",
+      "bytes": 39024,
+      "sha256": "f61ebcacd9a38f20b0ad89c64bbeb56baf368641fbbd6e25e987db2b96ede5ff"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2022-04.zip",
+      "bytes": 37478,
+      "sha256": "db7f9dbcc60cf68051b755346a5be32d27b0d3565cf6c02341b050a234ef44df"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2022-05.zip",
+      "bytes": 39107,
+      "sha256": "b1512041ade711819be114fee30668fbdd2783b73fa55607991ae14d1d43653f"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2022-06.zip",
+      "bytes": 37922,
+      "sha256": "1006ae5b8b4704da69f8f14fb4711d075d689fcf44cd0a98317df97953f1332d"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2022-07.zip",
+      "bytes": 38784,
+      "sha256": "72060f8608459b04817f652cbb945be28afef0ae54ccf38113911c194630c184"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2022-08.zip",
+      "bytes": 38388,
+      "sha256": "a1ad9eafd3dfecccfbc60c07de33ec2f7c33eab96f8ec04f88360b73b55dad76"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2022-09.zip",
+      "bytes": 37283,
+      "sha256": "92753ae32ed042ab7f10b90e3b9a49ddafc695c8e60eb563713855c73e2e6e82"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2022-10.zip",
+      "bytes": 37838,
+      "sha256": "d85a5f4bdbe93df2babdecf3b37f866655fa23c3fb31eeca96c3e3f6a1e9b872"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2022-11.zip",
+      "bytes": 36889,
+      "sha256": "e9b3f3b1929e3f6f255269c2d2eb564d9d9bcacbfc16651888e95765df383888"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2022-12.zip",
+      "bytes": 36820,
+      "sha256": "d313c2cb509cba13eff6538829245aedc993f18eff4a7bd48fe0eb6c3a9fa158"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2023-01.zip",
+      "bytes": 37766,
+      "sha256": "b9ac60cc3ffc1e16db96ca2314120ff7531988108ebef1733ee54234f4fedf7f"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2023-02.zip",
+      "bytes": 34682,
+      "sha256": "1ace9802f4da961db025a7b76a6171ef2c516c5307e5dee24267182f059110e0"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2023-03.zip",
+      "bytes": 38700,
+      "sha256": "35f0068cc41887ea11960c4bb10e251a404fef5ad4cb4c88699cc2419b6bc38b"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2023-04.zip",
+      "bytes": 37139,
+      "sha256": "ed6f0a84d1b2ed8f73fbdd4df10703e2ab49864fc4d657b0d8a9464a49dd4a29"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2023-05.zip",
+      "bytes": 38198,
+      "sha256": "2f278ad3ea09cc42e577ad7185de74391a1eb09b9d9836d375e2c540aef1667f"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2023-06.zip",
+      "bytes": 37120,
+      "sha256": "19bd435cdf58b426642c24a0df3b5fa755433f52a8c39f05dc5cfdeffa453aa0"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2023-07.zip",
+      "bytes": 37558,
+      "sha256": "ae9ebc03dff2bdeb805a1401b5cf1256b2b84283f5f9d92b1f454f33b223f499"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2023-08.zip",
+      "bytes": 37282,
+      "sha256": "599daa607ff593666036fe742d8272de6e0e9d284cd7d41d6585cf53baa20ca2"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2023-09.zip",
+      "bytes": 35974,
+      "sha256": "7849f82af86aabcb9a79f64d0527480f22117656a68f98280fe8b840a6ee1339"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2023-10.zip",
+      "bytes": 37679,
+      "sha256": "bbf0ef273c80f696ed9eb129a257812162487486692f124b9631ec38a924f6ae"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2023-11.zip",
+      "bytes": 36685,
+      "sha256": "26f1a2870f57925303edcf75581f0a33ff5e145c2126e15afc5fc1b400522428"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2023-12.zip",
+      "bytes": 38475,
+      "sha256": "5377bec9e6dc04027717836cc1c2a3789da4e4122d57e8395265a0414b766b7c"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2024-01.zip",
+      "bytes": 38890,
+      "sha256": "bf673f3d10804a951e8bac56dd2473486f113025971d43ebe5258ec40f9bfeb3"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2024-02.zip",
+      "bytes": 36374,
+      "sha256": "655ff5ac0fc570956756944c7afef4895c9bd149342f1e437de97292cbd1fe22"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2024-03.zip",
+      "bytes": 39301,
+      "sha256": "8138642b757ddf5a42207130277be4569afb4c581a0a1817be9f5f35a4415498"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2024-04.zip",
+      "bytes": 37804,
+      "sha256": "4bf3ca3574e0075c1b79f5b22c4253e26f6260f3621943205e3a8016c4c12318"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2024-05.zip",
+      "bytes": 38427,
+      "sha256": "1d607e3b26e6886ba742477bc97687f0b86c4c26ac564325dc5f1667e0362d35"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2024-06.zip",
+      "bytes": 36794,
+      "sha256": "7dba8642e56641fca2c7f3f363050ae88bf0d6c87d28e14b747fbd3267d4d3a8"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2024-07.zip",
+      "bytes": 38700,
+      "sha256": "920aacb84b2745ee8f31806a753cdc5b2d672e6814d9c50c0bf524ad45eb5611"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2024-08.zip",
+      "bytes": 38718,
+      "sha256": "8d8465eb4c8a4fd05ebc0126e4c14a217edb2039441546bf095229e975268de6"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2024-09.zip",
+      "bytes": 37266,
+      "sha256": "0a8118b3601f18ddad04a8afcf887fdc01661f66824a0ce49e0419be1f97f907"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2024-10.zip",
+      "bytes": 38285,
+      "sha256": "e3dcb9fe9d70fea19dfbdc5294044da69b9061c6f7411e99468825fac1ce8d61"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2024-11.zip",
+      "bytes": 37741,
+      "sha256": "0675e55056748489b8750cf6088a666f65dd4fd932d7ca5bd30491f5996b5f3d"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2024-12.zip",
+      "bytes": 38950,
+      "sha256": "b072f3147b3e390c81dcbf35830a12ff7d53a73236aa44a9eea78199502529cb"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2025-01.zip",
+      "bytes": 38915,
+      "sha256": "9ebc05c9b3d5ab3591edf65bc5c7e5dbc2f96c1efc4adc4ea198c651a99a41b1"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2025-02.zip",
+      "bytes": 34861,
+      "sha256": "077d761098eb5f2dbde65457833b9edab41ea6475284a77fcce0d4bec1bfb5cf"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2025-03.zip",
+      "bytes": 38723,
+      "sha256": "08043384c3336b0fa3eeee06e113a6f1eceb6d3fbe7b2971e9b9fa83625fdfb9"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2025-04.zip",
+      "bytes": 37389,
+      "sha256": "2adf7c1be412e43b04a128e997f4cb1e5e7f895f55b6e1bf66621807f221f274"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2025-05.zip",
+      "bytes": 38805,
+      "sha256": "2e736b9e792d5ae9d4607d7426e4530020762cb898d580b18d3fb0faf9d2ba8e"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2025-06.zip",
+      "bytes": 37374,
+      "sha256": "d1d9d5dbc540c19dd882305937f864f59ffffe3f5449a6b05b3f95efe7ca4fbc"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2025-07.zip",
+      "bytes": 38443,
+      "sha256": "3f471677b97cd3c5c21e9c1420bd7d58c1fe4041a3d2e195369277298ca01ea2"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2025-08.zip",
+      "bytes": 38617,
+      "sha256": "a240d3f766cd5c3db4e0702cf660ae54e327ec67aba169dda55abc90cae055f2"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2025-09.zip",
+      "bytes": 37022,
+      "sha256": "b15817c45e6ca13a907772591664a57e00b711fecbd4285f2a16ced3c7023019"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2025-10.zip",
+      "bytes": 38885,
+      "sha256": "b173469216acad36058ecfb0a5432471ec58b3c49032246d4d687dd3af8ae34a"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2025-11.zip",
+      "bytes": 37564,
+      "sha256": "75c4069b8ff93aa5e4064e885077426fd60f1cf6239a728b2d4ca543c0210d5a"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2025-12.zip",
+      "bytes": 38148,
+      "sha256": "41e977a06b7806ce1398aca5f9075befffd1e6303db891795f3b179c762709ec"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2026-01.zip",
+      "bytes": 38152,
+      "sha256": "6c15ac5fd895f26bf8e12b99df6ab9aff637dc94b37128e92c75c19887d0e3b3"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2026-02.zip",
+      "bytes": 35154,
+      "sha256": "886fca9764139a1d71d97ca28e0a2cb30fe7d6f44df9be2539452c02e3c4e775"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2026-03.zip",
+      "bytes": 38671,
+      "sha256": "41199df2dd62c333ea306d28de331bfffbbfed03609d100c63b2de1d173f7414"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2026-04.zip",
+      "bytes": 36965,
+      "sha256": "c822801b16eb317f4672e376a73664f2e5f9180409c57b6c7517707f4f873e8c"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2026-05.zip",
+      "bytes": 37968,
+      "sha256": "9a367708c90de999a7a9d3114fd111ff28203b13c8daef77d154b5216fb571f7"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2026-06.zip",
+      "bytes": 37239,
+      "sha256": "30bba473837a672a6a00a181a447446852414e6927bbda6684f873571788e9aa"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2026-07.zip",
+      "bytes": 37864,
+      "sha256": "a09f135066ace6925ce051ddbbdd4345c103423fbe35d32b568942de978dcc7c"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2026-08.zip",
+      "bytes": 37864,
+      "sha256": "b594301740cbb39818ba60f2835e4636aa06ad53308e25b1b312f1443fe0ccfe"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2026-09.zip",
+      "bytes": 36887,
+      "sha256": "07ab960882feb6d3120673a851f2a654c4c3f31f3a74d1f3fc4b0351a8ee1483"
+    },
+    {
+      "path": ".evidence/xv/raw/BTCUSDT-1h-2026-10.zip",
+      "bytes": 37961,
+      "sha256": "da0ec480b8857600067635308423022972e994d9dffe8b0251f0b7813018e2c8"
+    },
+    {
+      "path": ".evidence/xv/raw/BZUSDT-1h-2026-04.zip",
+      "bytes": 32742,
+      "sha256": "7e70695df044fa016b678fa58b478e7c742686f1d54e3eb0dda5910fa7855989"
+    },
+    {
+      "path": ".evidence/xv/raw/BZUSDT-1h-2026-04.zip.CHECKSUM",
+      "bytes": 88,
+      "sha256": "e7eaa537b7b753823f3f0542d945421431435f8a70fe0dd8e3ddefd5bb4f35d2"
+    },
+    {
+      "path": ".evidence/xv/raw/BZUSDT-1h-2026-05.zip",
+      "bytes": 34181,
+      "sha256": "0bb486ed6d139487903721594b166ac4e98b177ff2c99c44eb9feb2636d2350c"
+    },
+    {
+      "path": ".evidence/xv/raw/BZUSDT-1h-2026-05.zip.CHECKSUM",
+      "bytes": 88,
+      "sha256": "4c960e211dc0af6d8741acdd76346a665dbb9905b7d3d814c5a68a250e68532d"
+    },
+    {
+      "path": ".evidence/xv/raw/BZUSDT-1h-2026-06.zip",
+      "bytes": 32914,
+      "sha256": "781cd4dd3a207f435fcc90831d11ce33795ee013c522c6a016a516de38cba377"
+    },
+    {
+      "path": ".evidence/xv/raw/BZUSDT-1h-2026-06.zip.CHECKSUM",
+      "bytes": 88,
+      "sha256": "fe977cbccf094b48c9397ec98765c6e8d20b88928c4eb3c01a33fb30f502fd16"
+    },
+    {
+      "path": ".evidence/xv/raw/BZUSDT-1h-2026-07.zip",
+      "bytes": 34026,
+      "sha256": "a14e5b133172d4c347346192db5065a8781610638ab99c8d2e04c84486015934"
+    },
+    {
+      "path": ".evidence/xv/raw/BZUSDT-1h-2026-07.zip.CHECKSUM",
+      "bytes": 88,
+      "sha256": "b7c52e12bd76200c303a83b50af4210b58b284813f6eb25975629080aad8e1c8"
+    },
+    {
+      "path": ".evidence/xv/raw/BZUSDT-1h-2026-08.zip",
+      "bytes": 33816,
+      "sha256": "1f0d3f4d57b9d037a89bd1b6f84ca57294efa2f5210620369fb1bb2fa429a1e6"
+    },
+    {
+      "path": ".evidence/xv/raw/BZUSDT-1h-2026-08.zip.CHECKSUM",
+      "bytes": 88,
+      "sha256": "fa38ccb451521fa3d88eefa3e1b0596b9958007b516d8c89324d9454470e229f"
+    },
+    {
+      "path": ".evidence/xv/raw/BZUSDT-1h-2026-09.zip",
+      "bytes": 33475,
+      "sha256": "a077b8d3fcc82df72f3c197a651ad137ae6ac7d8f16bfed7d3dd419a9bd19d74"
+    },
+    {
+      "path": ".evidence/xv/raw/BZUSDT-1h-2026-09.zip.CHECKSUM",
+      "bytes": 88,
+      "sha256": "09c00e843aef6a0199c2ad18e7c0fdfd0674591593e07a9155df291b7110d226"
+    },
+    {
+      "path": ".evidence/xv/raw/BZUSDT-1h-2026-10.zip",
+      "bytes": 34420,
+      "sha256": "bb735b4ccda608dd837669d9783d6e65098a884895639b83d0a3c064399d5b8d"
+    },
+    {
+      "path": ".evidence/xv/raw/BZUSDT-1h-2026-10.zip.CHECKSUM",
+      "bytes": 88,
+      "sha256": "5a2755321cbfbbf81fb46a384f1a241c0f40cddcfe1dd8ddb81a8da456f7ae19"
+    },
+    {
+      "path": ".evidence/xv/raw/CLUSDT-1h-2026-04.zip",
+      "bytes": 33581,
+      "sha256": "40afbff5735cea058f28865d64227bf8d2397ac02915b2bc38b77fe7ed3b74bc"
+    },
+    {
+      "path": ".evidence/xv/raw/CLUSDT-1h-2026-04.zip.CHECKSUM",
+      "bytes": 88,
+      "sha256": "062e367f9630532eaba6cda7b3992178e9cd420e62492a802f01e2c897362698"
+    },
+    {
+      "path": ".evidence/xv/raw/CLUSDT-1h-2026-05.zip",
+      "bytes": 35163,
+      "sha256": "df3046bcae260d907ce4641c931b027fd85928780fac90b91d43909c369fcf9c"
+    },
+    {
+      "path": ".evidence/xv/raw/CLUSDT-1h-2026-05.zip.CHECKSUM",
+      "bytes": 88,
+      "sha256": "c0fd98f42710ffcd5f72b5971e58f24db204271581d53bfd5c6c22cfdef3bebf"
+    },
+    {
+      "path": ".evidence/xv/raw/CLUSDT-1h-2026-06.zip",
+      "bytes": 33899,
+      "sha256": "ee7302aec0c852104b17168807b5fada666bbdc3e63fbfa706e94512b2973560"
+    },
+    {
+      "path": ".evidence/xv/raw/CLUSDT-1h-2026-06.zip.CHECKSUM",
+      "bytes": 88,
+      "sha256": "9ad0829907683c4eb519bc12b58aa11c961db0a9ae3adc0f2a22c6c615f60220"
+    },
+    {
+      "path": ".evidence/xv/raw/CLUSDT-1h-2026-07.zip",
+      "bytes": 34797,
+      "sha256": "cd0a939bbc1fdbbef849d56bc22765d0a14df9b82c87c1185d9ff7610351ea6d"
+    },
+    {
+      "path": ".evidence/xv/raw/CLUSDT-1h-2026-07.zip.CHECKSUM",
+      "bytes": 88,
+      "sha256": "b5f414640db2bbaf7a2f91f981b4f28edbf5a7c8501e8c847bda4f0df367540a"
+    },
+    {
+      "path": ".evidence/xv/raw/CLUSDT-1h-2026-08.zip",
+      "bytes": 34504,
+      "sha256": "ba3b565525195b84aa4818ce4d0c0e032e80c3032b214f49f3488459d49ec040"
+    },
+    {
+      "path": ".evidence/xv/raw/CLUSDT-1h-2026-08.zip.CHECKSUM",
+      "bytes": 88,
+      "sha256": "2d5ffb321b5f9bc3efaf58a60daf0c33aad935b4cd620b4166706f7fdf976b13"
+    },
+    {
+      "path": ".evidence/xv/raw/CLUSDT-1h-2026-09.zip",
+      "bytes": 34174,
+      "sha256": "dea39cae559514fa44fc07986c6b045733f752178a938f00c308bbca256f4518"
+    },
+    {
+      "path": ".evidence/xv/raw/CLUSDT-1h-2026-09.zip.CHECKSUM",
+      "bytes": 88,
+      "sha256": "8e8b94df607f240bf10a7b81abd6f9d0b63e9eb21530a3548fbb9d4c6b326834"
+    },
+    {
+      "path": ".evidence/xv/raw/CLUSDT-1h-2026-10.zip",
+      "bytes": 34963,
+      "sha256": "563f50a1553943b9e80d8288870ad70fe281af9ed5bcb79ea482207305f96c47"
+    },
+    {
+      "path": ".evidence/xv/raw/CLUSDT-1h-2026-10.zip.CHECKSUM",
+      "bytes": 88,
+      "sha256": "cfdb407aa1446ba9559192d3630a147db4da8e132bf1b99b107ab404d0d6bb46"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2020-01.zip",
+      "bytes": 34389,
+      "sha256": "fb4840ec9ce7248ec4d82ce4bf3e9ca50872a3ad6b6ab4e3720f218f5f3a6021"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2020-02.zip",
+      "bytes": 33463,
+      "sha256": "10e0e094091fbc32271c19b3b0aaeaf229ed52538ca024dd133f9c34714d931a"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2020-03.zip",
+      "bytes": 35834,
+      "sha256": "36628b7275a7141048a7abbf8944ac07c9230fd055e81ff9d11beb1c229a6cd6"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2020-04.zip",
+      "bytes": 34570,
+      "sha256": "13e40f3a8414a1aca0f6ca494012c94f15cff50eed729d61c43ee4fa530f2488"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2020-05.zip",
+      "bytes": 35601,
+      "sha256": "f07e9469646e3a4ad519523c5ea6b03abd015a08cf3a5b03640b1dd0ce0c7efd"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2020-06.zip",
+      "bytes": 34088,
+      "sha256": "312490661c3b420680eb6d99616643150393e9ab65b878060fe7776557b50c5c"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2020-07.zip",
+      "bytes": 35287,
+      "sha256": "e315992b16103f4ec06168ebf6a4b7f892c1089f762b4cf51006a328e16e115f"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2020-08.zip",
+      "bytes": 36475,
+      "sha256": "6ec4b508e0fbb9a2c6d15b6faf6bdb1d7e951affc02c77fa134f610dd1ada221"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2020-09.zip",
+      "bytes": 35551,
+      "sha256": "d7199a24ab2e41e56ede3141caf6dc63ebd759e3931005c87c0062dd7705ae9d"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2020-10.zip",
+      "bytes": 36029,
+      "sha256": "d586eb0bff3c9be1476989d9cb58c45713858678ee35e57f79d47796b34a4937"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2020-11.zip",
+      "bytes": 36130,
+      "sha256": "79b4e1f55040f41563342b6dbaaa9d9b02440141e889793e3aac8df87187aaf7"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2020-12.zip",
+      "bytes": 37396,
+      "sha256": "7698fe1677da731dcb82ab3aa4a63e26de6086e8b7f981f57ed76acfe205529a"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2021-01.zip",
+      "bytes": 39064,
+      "sha256": "52b01b6937e57c3299003a91ec93fe8c2560b1ee6cacb24a60c110bf696b6118"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2021-02.zip",
+      "bytes": 35218,
+      "sha256": "d2833fb9bbbf66cf2f829af2c767f70283e01c3c471858a038e342798aae7d24"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2021-03.zip",
+      "bytes": 38670,
+      "sha256": "4f5a456703c8d48f947917dd7cb5f07503bd31bfdb60ec9a68b391b70f52666c"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2021-04.zip",
+      "bytes": 37789,
+      "sha256": "b522173710fb0aa70bff13c54ad6b3b889edb79b42278246796c5da7c4bfce7f"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2021-05.zip",
+      "bytes": 40016,
+      "sha256": "e43c840fdde7903f99fcbc1311e75cd6cc58b4c302c48a017100747922eefd8c"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2021-06.zip",
+      "bytes": 38197,
+      "sha256": "625a8c04b76cc9fa096599bd1498b24b28ea31d9900dfddb86995046bd6b2ebf"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2021-07.zip",
+      "bytes": 39189,
+      "sha256": "bd4ffb6a1e7eb374915222129b5270ff0e7eb94c5b355ecc75ba491e4cc7b0b9"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2021-08.zip",
+      "bytes": 39246,
+      "sha256": "56bfd83ab6a604ffb57aa318805e813c04335a08219eac63f3c4750442c1a9c9"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2021-09.zip",
+      "bytes": 38083,
+      "sha256": "e29a6a88a2c28b30651cf45e46d5b67f1bd8f8ec42812ad5b4a7a72468dfa3c6"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2021-10.zip",
+      "bytes": 39084,
+      "sha256": "515de2962ce7c53706f6dcd489b50bade65148e8d59af1d0711134a6450e912c"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2021-11.zip",
+      "bytes": 37694,
+      "sha256": "d61dcde383cefa67bd3febb54690d28db408cc7cfb4b4c99f4c00710f5e5b3ad"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2021-12.zip",
+      "bytes": 39028,
+      "sha256": "764bae4807411d6683b72085aeeb1bcd168654fbcb88e8f1a81a307240761c1a"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2022-01.zip",
+      "bytes": 39124,
+      "sha256": "6d96a19efda6917a3912377ef8e1a5eadc8f1a273f91afa069ae70bd679301bc"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2022-02.zip",
+      "bytes": 35542,
+      "sha256": "14f8e42d6d7696d2f622301612a8f4ba6623658732cc5840ef0582b2ee05598e"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2022-03.zip",
+      "bytes": 38896,
+      "sha256": "1b9fcc8ead1a066017e8c40617a78d1b9ee7b7fdad5f9d5353b04a59883274ce"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2022-04.zip",
+      "bytes": 37521,
+      "sha256": "45bc22bd8603876174adfd1f6273021eeaf76084629030a53cca40f379b8fb0b"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2022-05.zip",
+      "bytes": 39016,
+      "sha256": "7adea64d8d82d2017c1b7c3fcc6848f685370b524e0a1512bb443980a487f4b8"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2022-06.zip",
+      "bytes": 38115,
+      "sha256": "582aa0b2c72641cb5e93318a92beee0bbc93e968ccd10b0d89ea755a60f9fb62"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2022-07.zip",
+      "bytes": 39382,
+      "sha256": "07781d1411a4b793ca5c4daaee70c9e2c1a3200fe12c954c39b3ad6c37badd42"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2022-08.zip",
+      "bytes": 39567,
+      "sha256": "4182681e2b2fc23bbb348411ca8bdb41894609be1f94a0d9939616bf91cc9f25"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2022-09.zip",
+      "bytes": 38290,
+      "sha256": "75aa0182242ac65110a1dd1737a2062ee9815032d746a57d3191c44c15eacff2"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2022-10.zip",
+      "bytes": 38837,
+      "sha256": "04246418d55fc96753ee5b4be0718796aeb9421af40042b4e145db02e1cfaf3a"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2022-11.zip",
+      "bytes": 37911,
+      "sha256": "e2e15ddc21d24ac6c3ca56ab77f065eda88252a37f2f778505a332e31fcc5b3c"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2022-12.zip",
+      "bytes": 38206,
+      "sha256": "1ba6559930f09fb8bd68a6592c4059526901939317eea4db8fc2d59cf5688957"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2023-01.zip",
+      "bytes": 38614,
+      "sha256": "247b85e0a8806e139f263831445e1d7bb91f9f56e6ab32e1f285038cdd1ceff4"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2023-02.zip",
+      "bytes": 35138,
+      "sha256": "f01571f2420b9eb6486e69b884fe1572abfa59bc226c4003c9d78735c559acc5"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2023-03.zip",
+      "bytes": 38991,
+      "sha256": "4d5266f12a8a3394ee23516de99fc380e928dbdb79cbf083fd3ddc3242073790"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2023-04.zip",
+      "bytes": 37617,
+      "sha256": "4ac96035c3867e0bfeff4f2f526812ee4b73a0b87b3962bb40934e2614917395"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2023-05.zip",
+      "bytes": 38504,
+      "sha256": "a47a9fc2936bcadc99aadfe48858e7d3e31093a9321d9bc083b886b72924f568"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2023-06.zip",
+      "bytes": 37299,
+      "sha256": "fe108dc555560ded46bb0807d0c2e0bc7722900213a96e4e86bf355f84fbcafa"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2023-07.zip",
+      "bytes": 37939,
+      "sha256": "911d3674c71a561df5ca5085426e9c61195bf5669bc7da7488ec9548ae476ca1"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2023-08.zip",
+      "bytes": 37647,
+      "sha256": "74210a689eb85c8908ae05cff3297b9dc6eda76a0b41a3f9d72fdde0c14e3b2f"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2023-09.zip",
+      "bytes": 36218,
+      "sha256": "38883595a881aadfbfd8c256e5170c8b016e9927119250f5128abfba96aba9c5"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2023-10.zip",
+      "bytes": 38084,
+      "sha256": "61d6692284b406c9f9f655aef68e151a1eeb90509ddcd7f4a97233b1a002ef9e"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2023-11.zip",
+      "bytes": 37387,
+      "sha256": "d57c333ac46e779b2399c498cc8fedfbc8804deb688873585ded09aceec1fa16"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2023-12.zip",
+      "bytes": 38764,
+      "sha256": "8f581fcee21156d501435fc88db1d99515e6d7432fa7ae2993de3b5f95bb0069"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2024-01.zip",
+      "bytes": 38917,
+      "sha256": "2f3d1a6d9292f13b1d6cf86716cbda5b3f6119a310daed1dde5ee3d0d71e2fab"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2024-02.zip",
+      "bytes": 36577,
+      "sha256": "bde9a1b0824b212ef6cea97065543fda0fc57c33479709d34e5db995fc79af01"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2024-03.zip",
+      "bytes": 39568,
+      "sha256": "24af0ecf9db1953e8c83e94823f4aae368ff70ba54106ef121c204cb046f9e41"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2024-04.zip",
+      "bytes": 38134,
+      "sha256": "290b594fa46ef95ab9c1486e2640ce2d1894eecd4d71b79bcd30d6632ca75b9f"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2024-05.zip",
+      "bytes": 39214,
+      "sha256": "a9b42949325fd4f236c7c88b63f35d94910109218ce2db80b8e29f7a2b2d623b"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2024-06.zip",
+      "bytes": 37466,
+      "sha256": "479dced4a591035987e084dc8a5e5f3f1f2593704c0aeecdebc20c89b35c1d98"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2024-07.zip",
+      "bytes": 39099,
+      "sha256": "8cc8d8b6ef13fa0393f53690e5d569afb8a50488e4d7852e20ac22d7bcf17cf5"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2024-08.zip",
+      "bytes": 39125,
+      "sha256": "00eddbb3297515be14426119f07468846cd04dc527dbc19834dd45294740a67c"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2024-09.zip",
+      "bytes": 37665,
+      "sha256": "37bea2dbe4281fbcaa45a849b6eed4393713b7236c5cb35cff63876e96df5677"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2024-10.zip",
+      "bytes": 38803,
+      "sha256": "b4cda93568426a315e1de2fc7ca0ffb56586495680b233ffd7ce6bec11d18713"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2024-11.zip",
+      "bytes": 38440,
+      "sha256": "3e8286eb77062f7c1047ee32aa1ce98dbf42f8e8029acebe38cc1bdd33967c63"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2024-12.zip",
+      "bytes": 39614,
+      "sha256": "330397f0cfd0dc62253ce6cf61ec142714fe65592a9f8447e4b88ca428bb4c9c"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2025-01.zip",
+      "bytes": 39367,
+      "sha256": "99928eb8fdc5d565d317b0e9685e07fc5f9487510a39b8675d7374cfdfcbec82"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2025-02.zip",
+      "bytes": 35832,
+      "sha256": "d7466620f50bb4048080ece1deab8eb0298274413a3eb2a9f4c728536ab3c647"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2025-03.zip",
+      "bytes": 39488,
+      "sha256": "9dbad1e542ff8344fe8610450cf71d5cb98e1af2e8f2d7a31dbe8679ef263535"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2025-04.zip",
+      "bytes": 38095,
+      "sha256": "238c691129962d9fe08aaca46ea367f911e62c58a820a8e5ded371bff7f4eec4"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2025-05.zip",
+      "bytes": 39704,
+      "sha256": "201829c864a26677ad0b53df5b0491e9eab00e6f48e1a8bf5204dc7d794dd7ea"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2025-06.zip",
+      "bytes": 38255,
+      "sha256": "45763ee27ad110703c6f71d9ec80711de151b8211b14ad98cc978c4d5ede82ce"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2025-07.zip",
+      "bytes": 39827,
+      "sha256": "e9c3dcdc09de72386d465800c665169c9bb011f35d350f9ba9bc7b4d7a69876a"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2025-08.zip",
+      "bytes": 40225,
+      "sha256": "51e3ca163e71691ebb43b55d32698fc5c25506ee2e663a195d8e5863194908c2"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2025-09.zip",
+      "bytes": 38299,
+      "sha256": "9bab9763c1cb2514df907fe6e746405428c6b92cbba12ff987e4820b2a8726f0"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2025-10.zip",
+      "bytes": 39876,
+      "sha256": "6c51ad0250f4174431c659a3c78f604be087e844c6357e5feb48ba66e6bb1862"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2025-11.zip",
+      "bytes": 38603,
+      "sha256": "4b5622c5a4021b1a0bbd2d1fa754bb9d13f16b996d79b153b423bce0ec154f26"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2025-12.zip",
+      "bytes": 39357,
+      "sha256": "80080e1303ab2c291e53103d703b5364ef7a3da36dff5eaf45044cca74e764ca"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2026-01.zip",
+      "bytes": 39239,
+      "sha256": "d710e68cf0dc90759814647dff64be482b4ddd05bf332adb73126885cb2979d7"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2026-02.zip",
+      "bytes": 36046,
+      "sha256": "97a6c569361290917a525d54d5f964af1642dc2d281e162834b4685157016540"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2026-03.zip",
+      "bytes": 39550,
+      "sha256": "9ec5e28db1e0cf093d5c756b85329b43db730d6f95d6ed142a9717044b1423c2"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2026-04.zip",
+      "bytes": 37859,
+      "sha256": "b72f5a102bd468d1e3d0c3b88619f1354a29e81616f9a55935d2e00837958e4b"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2026-05.zip",
+      "bytes": 38839,
+      "sha256": "5353c7cd71f610eca5a58824606ba1016efe34ea62fd6e6cd4b7be4b99277915"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2026-06.zip",
+      "bytes": 38024,
+      "sha256": "138bcb6c7c8be4c5bdd8048fa417be551fbeffe4024f64e5bef5ed30d3069d8c"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2026-07.zip",
+      "bytes": 38922,
+      "sha256": "2036043c65c50a1d9c817db4c93db0c97366851d7cc972efb8c5e951cb3b5cdd"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2026-08.zip",
+      "bytes": 38672,
+      "sha256": "52ede96e424bdc696b4b7a30aa4f2f56cd32e58c6598400f25f7b3a8dc6cf50a"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2026-09.zip",
+      "bytes": 37812,
+      "sha256": "f4331baae4c38dea1c123836808f3353473cc28e6c434ef38669698ae79599fc"
+    },
+    {
+      "path": ".evidence/xv/raw/ETHUSDT-1h-2026-10.zip",
+      "bytes": 38884,
+      "sha256": "ead58fea8a5e4a3f173818428b7e32f0bacfda035896b96fd13a25f0823d5ff5"
+    },
+    {
+      "path": ".evidence/xv/raw/NVDAUSDT-1h-2026-03.zip",
+      "bytes": 5691,
+      "sha256": "c4881efa19a437ad79cacee0ea28b1ffe8bf98489f5f41365e8b5008aae51e0e"
+    },
+    {
+      "path": ".evidence/xv/raw/NVDAUSDT-1h-2026-03.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "34b48bfcdc9b876e08c9e5e40c709ad69faff6acf90c9bcfdc5724defa87c2f8"
+    },
+    {
+      "path": ".evidence/xv/raw/NVDAUSDT-1h-2026-04.zip",
+      "bytes": 29974,
+      "sha256": "a7a265815872436a9cde8c329f33454b44190935c7f8d4aa6dc1db48527fe7f3"
+    },
+    {
+      "path": ".evidence/xv/raw/NVDAUSDT-1h-2026-04.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "e78d475f26fd24b2b8d782548d32152fce983e24b6b77d6b1bff60fd63a83752"
+    },
+    {
+      "path": ".evidence/xv/raw/NVDAUSDT-1h-2026-05.zip",
+      "bytes": 32591,
+      "sha256": "4b9184b4b71163b2a9cc244b049313157fea17207b0a91375496de9b01c7d58a"
+    },
+    {
+      "path": ".evidence/xv/raw/NVDAUSDT-1h-2026-05.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "d56423937cfa9e719bf39c32790a5115a869e0b1119e37ff4650dee330e217e3"
+    },
+    {
+      "path": ".evidence/xv/raw/NVDAUSDT-1h-2026-06.zip",
+      "bytes": 31917,
+      "sha256": "bf3abc351a5d186be3d126ecd080e8b21c8d1aeca785bef34ebb3f3432afb03c"
+    },
+    {
+      "path": ".evidence/xv/raw/NVDAUSDT-1h-2026-06.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "e8dde1154ad19b321f84ffe5d89967ef3a65cbee872f6d4c8ef677d7e82ffb9a"
+    },
+    {
+      "path": ".evidence/xv/raw/NVDAUSDT-1h-2026-07.zip",
+      "bytes": 33087,
+      "sha256": "b004565c2f0fa0e139c3d01119cb9bac2e9c796d80fc48de597430e969197cd8"
+    },
+    {
+      "path": ".evidence/xv/raw/NVDAUSDT-1h-2026-07.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "fb96b87d3cabbb234b8de36921d7b06b62f4351606a8a3c2640d4c07c6c6c8c4"
+    },
+    {
+      "path": ".evidence/xv/raw/NVDAUSDT-1h-2026-08.zip",
+      "bytes": 33071,
+      "sha256": "198d588ff3f55eccde27d1f0c4a267765fc6e17b92ceed24e7d906adf8706056"
+    },
+    {
+      "path": ".evidence/xv/raw/NVDAUSDT-1h-2026-08.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "70eeafb98d5fe3bb87ec491ec9b5024c9af5f39940f682d6590d6a384136a6b8"
+    },
+    {
+      "path": ".evidence/xv/raw/NVDAUSDT-1h-2026-09.zip",
+      "bytes": 32345,
+      "sha256": "4b42dba810b0e3b3775b5a4d3f61066f692336468a0c7ad1f937760f372100e1"
+    },
+    {
+      "path": ".evidence/xv/raw/NVDAUSDT-1h-2026-10.zip",
+      "bytes": 33623,
+      "sha256": "2e51b3b28970bceea586b496e87517d58b6b391221bcdd19cdfeb8a5601f1ccf"
+    },
+    {
+      "path": ".evidence/xv/raw/NVDAUSDT-1h-2026-10.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "15d0c067a9c86a3d06aafc7e590c67b313f4b5b2db525ddfe79016940c09e9e7"
+    },
+    {
+      "path": ".evidence/xv/raw/QQQUSDT-1h-2026-04.zip",
+      "bytes": 24467,
+      "sha256": "9627a46d73f5231f381521814105bad0e0ba675647c2c20a589139cea99fa103"
+    },
+    {
+      "path": ".evidence/xv/raw/QQQUSDT-1h-2026-04.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "c224ecef93be7fcfbd938c0f934bb2a1028e9c760cb36c6d961ada3341de60a1"
+    },
+    {
+      "path": ".evidence/xv/raw/QQQUSDT-1h-2026-05.zip",
+      "bytes": 31773,
+      "sha256": "0e9e147c9610262cec1bb2cdd33e69a47cb0a14808d3d261168c21a20a6dace3"
+    },
+    {
+      "path": ".evidence/xv/raw/QQQUSDT-1h-2026-05.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "a8d4132ae0168d4313090809a101587b24841a1705e1a936e315645f39aebd7a"
+    },
+    {
+      "path": ".evidence/xv/raw/QQQUSDT-1h-2026-06.zip",
+      "bytes": 32759,
+      "sha256": "5114f20cd2d493793a84f13c9d945b3e499862fab8461f5533007054d97f5b79"
+    },
+    {
+      "path": ".evidence/xv/raw/QQQUSDT-1h-2026-06.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "2f43f1ffc7dff7286efca1520f093cd371955e50af967c06b822b3183d2d5612"
+    },
+    {
+      "path": ".evidence/xv/raw/QQQUSDT-1h-2026-07.zip",
+      "bytes": 33768,
+      "sha256": "5df2bb0abe23aca05ffbd46663677c2ff6095613c72a1d0808ac990cc87893ef"
+    },
+    {
+      "path": ".evidence/xv/raw/QQQUSDT-1h-2026-07.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "8543f4c2c56505d95ff8c236aa4dd1477a3814c6909a48ed3a27a4245b662ced"
+    },
+    {
+      "path": ".evidence/xv/raw/QQQUSDT-1h-2026-08.zip",
+      "bytes": 33182,
+      "sha256": "a15b063d3caa0234ea8d398bfc4330bd5649978ded59bf7af01bc7893a681ff8"
+    },
+    {
+      "path": ".evidence/xv/raw/QQQUSDT-1h-2026-08.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "b2124f6980fa586921eadd2f30a77d6d207db0eace9b9e65263457412ae2c7ff"
+    },
+    {
+      "path": ".evidence/xv/raw/QQQUSDT-1h-2026-09.zip",
+      "bytes": 32217,
+      "sha256": "5b1631015cba67e4e4bf499adcf0e806ad60701eb853b984e10b9e26bd7f06e7"
+    },
+    {
+      "path": ".evidence/xv/raw/QQQUSDT-1h-2026-09.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "8c00abde2ef204562f9da8c69cda1abaec1acdca065a331fb30eeb973332e7dd"
+    },
+    {
+      "path": ".evidence/xv/raw/QQQUSDT-1h-2026-10.zip",
+      "bytes": 33588,
+      "sha256": "48637925b6a5bc3a0bddeb05f17f25382f9c6427469be844d6dad71019f72d62"
+    },
+    {
+      "path": ".evidence/xv/raw/QQQUSDT-1h-2026-10.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "ab6ff4297aadf95441b83c345603dd2f55dc9baf2ad969341edbd3f969296e8c"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2020-10.zip",
+      "bytes": 30933,
+      "sha256": "5f6131a244d980d631388ee504922b2bb09848e42cf6e3e59c933679887f5975"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2020-11.zip",
+      "bytes": 30469,
+      "sha256": "348047e07a306d93694a6c6cf0273a31e4b735740759e78ec9d39678e02d53a8"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2020-12.zip",
+      "bytes": 31156,
+      "sha256": "bd5f75cc091658b0794eb80777914b3d7e8940438da77980bd659a935f6bbd5d"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2021-01.zip",
+      "bytes": 32709,
+      "sha256": "fef310549a5baf8fcdb67a2c6c97a0ec05f25dbc87afbb2a0ba0f08842a52c27"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2021-02.zip",
+      "bytes": 30285,
+      "sha256": "029ec118946bf80d43f27baec8a80004265134c9540e7f9a04e440e453a43f99"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2021-03.zip",
+      "bytes": 33547,
+      "sha256": "94eaba4252ae9189c9be07ea2d40e3f016ee924a761462303882ffc9bb4e4e4c"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2021-04.zip",
+      "bytes": 33681,
+      "sha256": "21d8b0ffa824a3d4845f4e0103f9739a9931e4788a5da3958a0c8e4552552965"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2021-05.zip",
+      "bytes": 34221,
+      "sha256": "efb32d5fd15525744c959ce9685e20af8227b6104ea3b279faae0dc8d73cd4a3"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2021-06.zip",
+      "bytes": 32420,
+      "sha256": "8fe15facd01ac0eec8d23b04bc606f2c56344c1ee2aa88c3758c07a6cfeb5765"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2021-07.zip",
+      "bytes": 32512,
+      "sha256": "b1d3d3064ad1c48ee3db89da36f402ba27ed8764c14f5f8725db8c2d44412826"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2021-08.zip",
+      "bytes": 33795,
+      "sha256": "13a75507c7c6396782ca02659d2738a668a5b16a438d239b64199f19c69f81a0"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2021-09.zip",
+      "bytes": 34447,
+      "sha256": "11ee5441a6a3d72b10b501b1ac246bff97ee0673def1954d116ecd2b09f584ff"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2021-10.zip",
+      "bytes": 34752,
+      "sha256": "400e88409c92a5a01eb4c4b7b6e4f5fddfef93dd4a3d9c8f89cc35d51cc298ac"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2021-11.zip",
+      "bytes": 33457,
+      "sha256": "4939d7a971e30ac1d7b87c6c0352375bf8a0a539cd13bbf3e3920969a24bb42e"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2021-12.zip",
+      "bytes": 33565,
+      "sha256": "61d5be6bdb0fb8007898c8f61375a83fe466cd18f1fc67c53e6f42b8b8a34d07"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-01.zip",
+      "bytes": 32432,
+      "sha256": "bbe2ad04379133e2ca7b68cb5351b5ba610523c6a0d53b4ecfd628b972165cc3"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-02-26.zip",
+      "bytes": 1220,
+      "sha256": "24fbcb67b854564ee8f0d14028b277c272083c59ad2fd8bcbc8d496712fb57dc"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-02-27.zip",
+      "bytes": 1237,
+      "sha256": "4a3f57259893da63acf2978799f3fb28bc8130ca95f23fe08ed11eaaff1840b1"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-02-28.zip",
+      "bytes": 1254,
+      "sha256": "ea4f7d6d0dbca651066ef3e361e5457b1eba91ac077a942f48344a174abee40e"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-02.zip",
+      "bytes": 25915,
+      "sha256": "36b1e2ff3ffe162718e61bb23ef84a104dc2cc5591c18cd8ce4c04e96655b84c"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-03.zip",
+      "bytes": 31327,
+      "sha256": "044c37d917fea58900c8ddf4086b9fc71fcadd55215a10680e1e7461ffa78265"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-04-01.zip",
+      "bytes": 1273,
+      "sha256": "186d8581e36ce03557fc0e517c2923a0c7cb6f8e5ecb47b9e7086f6bcefd7971"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-04-02.zip",
+      "bytes": 1261,
+      "sha256": "9fe6fc49767488828f44db95d52412dcefd2b2b28924a92ab5461590fa80844c"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-04.zip",
+      "bytes": 28601,
+      "sha256": "1e4464fee6301816ff2efa7696d8cf53f34684b9b60616cf6af26e8cd75cfefc"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-05.zip",
+      "bytes": 31712,
+      "sha256": "6a8888b3d3d5a856d44eff5907210c30cc81fe210364f8b611726ad24b6846ba"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-06.zip",
+      "bytes": 30869,
+      "sha256": "0a550357320ba4954437b15b85f01bf0cc0c455f07f19e27ca91ddda19f1f147"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-07.zip",
+      "bytes": 31308,
+      "sha256": "05fc6f96bc940ae0d290b1039387c3a223b5159596819998563f34508594719a"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-08.zip",
+      "bytes": 30967,
+      "sha256": "971ab9bee4ad830767c285d3af6df5357af1bfa2ddb084fa49596cf9b5276036"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-09.zip",
+      "bytes": 29608,
+      "sha256": "41699bac620ac3f15318dd9238392fc5782d4321660e5c7986925eee3d172381"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-10.zip",
+      "bytes": 29913,
+      "sha256": "bc6bb18da0f2e30171cefad3d2df55a70d12e7eafed7b566225ae67e737be6cd"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-11.zip",
+      "bytes": 31881,
+      "sha256": "e156bc7231bfe31e21aaf5628260062aa9d59184ef075412ab0fa546dea1fd80"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2022-12.zip",
+      "bytes": 31660,
+      "sha256": "8f1fa76f20f0cd161f238d4e7014274969df3d3ab5e8b6c9e1dc8327e02ec2d5"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2023-01.zip",
+      "bytes": 33659,
+      "sha256": "0d7bc47dc3b49cbadd29274b63c02af8f23af40fe241412d357903ae945aa79d"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2023-02.zip",
+      "bytes": 30128,
+      "sha256": "1dc1a4ad1c82935fbe8b4c218f22087470b3a20cc2c1a394574ad1587ba5a828"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2023-03.zip",
+      "bytes": 33039,
+      "sha256": "c41bd78088a2bb8547f1b3bf5c89fcadd7606397d2a74f0961c47cf6754f8f8a"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2023-04.zip",
+      "bytes": 31579,
+      "sha256": "34aca0062513dbb81e99b4b6e2e0e2dd29b453e33c629c8cea1beeff9faf7543"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2023-05.zip",
+      "bytes": 32149,
+      "sha256": "4c5b1305d4395bb122f85b60520db8995c810357a2c189158b2beae2d116b1bc"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2023-06.zip",
+      "bytes": 31775,
+      "sha256": "023229af2e8a8900ee79ba088837b174acc52512f2e8296b02aa279cf97a82f5"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2023-07.zip",
+      "bytes": 33478,
+      "sha256": "e45b525229f485463a33f3c59f4dc3eafa2de1f9fbca8f2126cd3c074f62b6bb"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2023-08.zip",
+      "bytes": 32603,
+      "sha256": "d509bcda20054981e3f738ef1a33090dc12ddaea5593932e2545a285ee4987c9"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2023-09.zip",
+      "bytes": 31342,
+      "sha256": "99ac300173c437de0b735ca04ff7ac55512431eedd381795f2ba069edd9020c6"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2023-10.zip",
+      "bytes": 33522,
+      "sha256": "e9046fe166dd07107386312716030e66aad44136d40712b17b976ff9dd905bef"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2023-11.zip",
+      "bytes": 33524,
+      "sha256": "96c7b5324c80818622477b6d3fa71b82f62ae2266ec42f763433a11eef7494bb"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2023-12.zip",
+      "bytes": 34912,
+      "sha256": "5d7fea512037fe238b6133df8bec56231cf086b73a44bdff89e5dcdfb991d62f"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2024-01.zip",
+      "bytes": 34837,
+      "sha256": "eb8a8dc7685761609f19b403db0eb6655d757f720f71da9b8c1ab638ddfc85b9"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2024-02.zip",
+      "bytes": 32441,
+      "sha256": "7d87e385b8befd2c3fd6090475904fb6d28ec65d1afb1f1892570178bfba54ac"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2024-03.zip",
+      "bytes": 35540,
+      "sha256": "b679c264fc7d70ccf70d9fb25481bfed485a01c2cd439b8b698933b9398119c1"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2024-04.zip",
+      "bytes": 34176,
+      "sha256": "02fdeb42d8293094fab995cca7b33ef6fb18714d173e6da9e894119c734557e9"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2024-05.zip",
+      "bytes": 34908,
+      "sha256": "b22668d0d3fc2fb430efd5cca654dcf167b5df2d8997401f49d8e3f9ba43b3c8"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2024-06.zip",
+      "bytes": 33318,
+      "sha256": "80e770b293faa4ae6da7d149df3e1912da67bb121b58123260c7f4b755f4809d"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2024-07.zip",
+      "bytes": 34792,
+      "sha256": "da7072219268b51067972bf51032440ba3214d63df037180bc0c9e33a77ffa8b"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2024-08.zip",
+      "bytes": 34981,
+      "sha256": "08bc16fd25cb4b024ac2f3d187d4ed5426014e48808ea9523b9792b141dca34d"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2024-09.zip",
+      "bytes": 33345,
+      "sha256": "c99c50b8413b34318d5aa778b890d8d06d5c333c4db101570c1c9ee7e35b6451"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2024-10.zip",
+      "bytes": 33909,
+      "sha256": "ae94c6ea35e4b98c5a2e41a32a9d75e18793ced7c3e55c9e524a3e0c43ae75d7"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2024-11.zip",
+      "bytes": 33016,
+      "sha256": "620f261485e352e46458f683129cdf5141d2f70222a70b65228d6473f884ca81"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2024-12.zip",
+      "bytes": 33906,
+      "sha256": "bdb5c900670da54eac3653f7be69529dbfeb13574aa6072049ff1c419d7f5567"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2025-01.zip",
+      "bytes": 34133,
+      "sha256": "372c98abd2da7bbf5e3cbe39e77296efe8ef4e94790c3566da3e7313049be7b8"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2025-02.zip",
+      "bytes": 30836,
+      "sha256": "863aeb10c3a31a5a9da82bfbcd120740c0dfad5078a579366caf166f58aa9b34"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2025-03.zip",
+      "bytes": 33026,
+      "sha256": "04b504d8b18dd7e1dce1783add7bf40df0132e6aeb9932a46aa950abb36534c8"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2025-04.zip",
+      "bytes": 35055,
+      "sha256": "6d8784d0f2a936547897208aada8b57d65104bd3307cfad32fb39070fdec061c"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2025-05.zip",
+      "bytes": 37400,
+      "sha256": "b20e5bf7b4b3b3d5c0720ab2d845e03933ef08f15d3f06570b009463ba12bad9"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2025-06.zip",
+      "bytes": 36082,
+      "sha256": "72d6fb9cab913d98220a06a08eab70a361b5d3fe84ea9701420e5f2cc6600c7c"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2025-07.zip",
+      "bytes": 37422,
+      "sha256": "5493328c22d7804c5d64298e8ac475786eba0810cdb31ed6e6134f5720c5a2bc"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2025-08.zip",
+      "bytes": 38009,
+      "sha256": "ff753c960ffa6954d3ffbd9cf6f6a0f8d2b280753cf868ebe4732d0afa5a14fd"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2025-09.zip",
+      "bytes": 36707,
+      "sha256": "9cbc37023b21bc91802c38689466e2bb69eff22e55d6012c6feb0bb0bce56004"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2025-10.zip",
+      "bytes": 37859,
+      "sha256": "8d96a116ab53375ce88316e027fed319d625a35756122ed4af79d75584133b97"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2025-11.zip",
+      "bytes": 36358,
+      "sha256": "2a74a61262338c2cf49d65d3c2d8e5a27ccda3aadedeaeed87da0544b13fb372"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2025-12.zip",
+      "bytes": 36683,
+      "sha256": "7c25b753fd893dc697b5e7e8a1d0db904150181be7b7991cc05ba5b08f81cdf8"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2026-01.zip",
+      "bytes": 36611,
+      "sha256": "cc16e807c075689a73f096b7603c34f1eb289bb2d782ca8f6147e4c42632ed0e"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2026-02.zip",
+      "bytes": 33200,
+      "sha256": "fa733e5400163477fa7eb544a9a7e04b5c679656720ccb7f92787fcf33b739a3"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2026-03.zip",
+      "bytes": 36150,
+      "sha256": "5e9440665d3e4209c320e2dab897b5c3cec578800e669e1c8fd3503f157e49f1"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2026-04.zip",
+      "bytes": 34581,
+      "sha256": "2f466580c7e6d2e02a67a968428c0f9b987108cc1a3d2ba73061e329aacc208d"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2026-05.zip",
+      "bytes": 35689,
+      "sha256": "0d1aef19746005c140421825e55e482813330b19a82cbc24c792aaa0464778c2"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2026-06.zip",
+      "bytes": 35026,
+      "sha256": "5b6913a64843d8fbadeb1783a2ef064291355a33e6eee84f1a03c7e8786acfc8"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2026-07.zip",
+      "bytes": 35322,
+      "sha256": "4a88a47617d14ba94ae2154732ba724497a8cad66b1d7fd0dc4f88216101e0be"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2026-08.zip",
+      "bytes": 35792,
+      "sha256": "a25ab3dfcabcf739bd8bdd0aa9b1302865d5c571a5af1ffbb6e4a2b5c26ab833"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2026-09.zip",
+      "bytes": 35226,
+      "sha256": "e57f44b7df1f4269a06395c161d3618d9bc3d56e623825fc77c615d713a19263"
+    },
+    {
+      "path": ".evidence/xv/raw/SOLUSDT-1h-2026-10.zip",
+      "bytes": 36011,
+      "sha256": "01758aa27caa6379505f3a50c0c096a3002de3b2c1ecbb516c6f155c8d31196c"
+    },
+    {
+      "path": ".evidence/xv/raw/SPYUSDT-1h-2026-04.zip",
+      "bytes": 23611,
+      "sha256": "0fd9270c9cac9944daddf8cc47cc78b73822b17421a8e42fdd125299179fcc82"
+    },
+    {
+      "path": ".evidence/xv/raw/SPYUSDT-1h-2026-04.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "112f7557be72ea683e3e1b30e36c5a2babe1c26e98deb35ddd582959771f5ee3"
+    },
+    {
+      "path": ".evidence/xv/raw/SPYUSDT-1h-2026-05.zip",
+      "bytes": 30561,
+      "sha256": "ac89f44b55eea191e9a6cd1b4ae37cce0229c8e88b5791817de19ef30f02cb09"
+    },
+    {
+      "path": ".evidence/xv/raw/SPYUSDT-1h-2026-05.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "c2d69aa51475ed7889a8e38c12ed626454e32ff10c70f2dfdfbc663ada3713ff"
+    },
+    {
+      "path": ".evidence/xv/raw/SPYUSDT-1h-2026-06.zip",
+      "bytes": 31253,
+      "sha256": "c5bfa2f25d11501acd99d349b5d22f924b5c63297ca5c7be29db5cd35e9473aa"
+    },
+    {
+      "path": ".evidence/xv/raw/SPYUSDT-1h-2026-06.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "6ba55491bd0820c0e080fed81a3d0d3539c759ba7b425e6b8944467662f3ae77"
+    },
+    {
+      "path": ".evidence/xv/raw/SPYUSDT-1h-2026-07.zip",
+      "bytes": 31898,
+      "sha256": "dbabe3c0f1c88b0d40a07db8ee2d9f2ca56bf0ef36c394cb9739204706f77942"
+    },
+    {
+      "path": ".evidence/xv/raw/SPYUSDT-1h-2026-07.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "c4c509da0b121c9373d1442643f441b691f2e476845a1bb6dfeca2ae12f8846e"
+    },
+    {
+      "path": ".evidence/xv/raw/SPYUSDT-1h-2026-08.zip",
+      "bytes": 31984,
+      "sha256": "2a8092020aff02ffc5ed1ab8f435b7c1aa60a8723b6e881d0c9a65e201cedfac"
+    },
+    {
+      "path": ".evidence/xv/raw/SPYUSDT-1h-2026-08.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "afe8fad5e2178ff8e241990315a1ac5eabc1737864c6abfbce802fc54e57c8ba"
+    },
+    {
+      "path": ".evidence/xv/raw/SPYUSDT-1h-2026-09.zip",
+      "bytes": 31233,
+      "sha256": "b55b69d0486115a7bc084ff1e086c4f9114164b13fba1781cc26e390e0cdc4f7"
+    },
+    {
+      "path": ".evidence/xv/raw/SPYUSDT-1h-2026-10.zip",
+      "bytes": 32443,
+      "sha256": "88d20e1bda2272c2bd79adf0e8a0954dd2cf3318133a3471234c45648e5fe2a0"
+    },
+    {
+      "path": ".evidence/xv/raw/SPYUSDT-1h-2026-10.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "6327803458329e161d0fe4c8888397d086a1c6b7f77bd6beee3803a49f7cf7d6"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-01.zip",
+      "bytes": 4078,
+      "sha256": "5880cd55dd90fcbdb6eec19f3c3ce9191988dc17d2d6672445e3b553aa6cf418"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-01.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "b55cb1cc9e9631d97e4daba1db27c415529731bf994e40c50e4aa525c6760347"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-02.zip",
+      "bytes": 29045,
+      "sha256": "3b804517c4d28a13f32f77c777a93ff92c9dc44815003d91a1c08ad668c5bf23"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-02.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "b8e0520401c45ad69ac05c6b9b83dabd9d9392e8be3cf6cc48527b5cf80c58a6"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-03.zip",
+      "bytes": 33076,
+      "sha256": "0f105d4f8574b12c292fbbef51091e4da52b53db086482e968c6b50b9d324275"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-03.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "3980b553901010db8bf645c7e63f3c6024a68ee902440b13c381a42f1027d5f2"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-04.zip",
+      "bytes": 31842,
+      "sha256": "bc179afab2c6ab715c37f84e10a8c795eb8f8d34a62ea130007c60ee5e0ec305"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-04.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "3af6673eb56cd10d8ae1acacc382052233ca05517c79ebff59c821569068e86b"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-05.zip",
+      "bytes": 32477,
+      "sha256": "6e79357ba7829073331eee0f556488b23e113e624a5820d15a1e601cbbf303bb"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-05.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "0dee6ae05406630134a2b7b48a6f4f811317a9a03df923e0a72872d9f3a91c9b"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-06.zip",
+      "bytes": 31951,
+      "sha256": "b838ad171cd6e2f2413543bae2d4587d556589ce6ac005a6d23bbd1af931a99b"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-06.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "374be2476836a7e9964e6731c2e68b03ca9ac54b1cfb91bb4cb4ce8d48ec51d0"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-07.zip",
+      "bytes": 33146,
+      "sha256": "d514fc2e92a7dbc821386d8bf7f44f91b01ea35e4835a15b7d4dc51b962f7c79"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-07.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "588d7b83ff590a3b9f13bb558d467e5f049ab8d7135b6581812d91ca23da0e5e"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-08.zip",
+      "bytes": 32813,
+      "sha256": "3e2e6158854975cd4954b6d4b20979c56e12dcea70fd4233746ab555c3a91599"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-08.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "76ec9cd4a6a4f668acd028491b0934f0ba346f602324cba0b7f10c869a003ec1"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-09.zip",
+      "bytes": 31967,
+      "sha256": "bd0bea798116f4447121cdec1486a793d16ecd909036cf5b03f5c366920473d1"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-09.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "0226d06e5f853f895df3318c028fe85bea67aa0e6ebbb2d7e6ca0a9e60df9d77"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-10.zip",
+      "bytes": 33565,
+      "sha256": "7ccc89239c867c7fec9daeba06f8a8b0bc50b56e8579818605291585122e95a6"
+    },
+    {
+      "path": ".evidence/xv/raw/TSLAUSDT-1h-2026-10.zip.CHECKSUM",
+      "bytes": 90,
+      "sha256": "d20b86bb6cdc2decd52f2b05e5c9f73eda2973f6e0bcd9655259a70b685f1e69"
+    },
+    {
+      "path": ".evidence/xv/raw/TSMUSDT-1h-2026-04.zip",
+      "bytes": 23918,
+      "sha256": "f2f97c815502b88afb1b626ff70239d59ca67e60b22376ab942d5ee43286538a"
+    },
+    {
+      "path": ".evidence/xv/raw/TSMUSDT-1h-2026-04.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "d5233697029f91d157bde0d2de7897f9410e5ec43047f9df2ae5a5ad33db2b1f"
+    },
+    {
+      "path": ".evidence/xv/raw/TSMUSDT-1h-2026-05.zip",
+      "bytes": 30692,
+      "sha256": "3f94f025c9d193cfe2a65a9409c4e66d2ff654bae70ea0938ba6c3b2741363ce"
+    },
+    {
+      "path": ".evidence/xv/raw/TSMUSDT-1h-2026-05.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "b8585f6e8329e1ff864d2762c7330aaa3bed72574c6e75e3f2055ac2b2b9d126"
+    },
+    {
+      "path": ".evidence/xv/raw/TSMUSDT-1h-2026-06.zip",
+      "bytes": 31000,
+      "sha256": "3460f7a07ee6c00e61ba34cf0b5d589145923a5ec0c5adbbe364fa9c91126bfe"
+    },
+    {
+      "path": ".evidence/xv/raw/TSMUSDT-1h-2026-06.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "b2873811062bf40e4c00557c945454969d35b352429de6a458aa0c2b3360a6ba"
+    },
+    {
+      "path": ".evidence/xv/raw/TSMUSDT-1h-2026-07.zip",
+      "bytes": 32311,
+      "sha256": "925c4c809c150c106f6d4ada51dc036ec5d6b980f97a81812ef2bb4a5a5d799b"
+    },
+    {
+      "path": ".evidence/xv/raw/TSMUSDT-1h-2026-07.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "469b2e961cdcb3d99952712cb1be7692968f59f93f777248ba0b6b443914de5d"
+    },
+    {
+      "path": ".evidence/xv/raw/TSMUSDT-1h-2026-08.zip",
+      "bytes": 31106,
+      "sha256": "09a73d44ac4dc5760b4b341a3774dde705969ae200815c1e7c8191191aecaae2"
+    },
+    {
+      "path": ".evidence/xv/raw/TSMUSDT-1h-2026-08.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "c34d47a49f3073f48ddad77387daa2626b4a6eb28a954f79cf4d526d1f7e3f7f"
+    },
+    {
+      "path": ".evidence/xv/raw/TSMUSDT-1h-2026-09.zip",
+      "bytes": 29928,
+      "sha256": "4c8200016318c4860e6ca85dcf776abdae5f7610145dadb57d895484b64578af"
+    },
+    {
+      "path": ".evidence/xv/raw/TSMUSDT-1h-2026-09.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "dc6ce30473d3493b4844f06703702d12ba827e0a3204d9cc12515d406941aba7"
+    },
+    {
+      "path": ".evidence/xv/raw/TSMUSDT-1h-2026-10.zip",
+      "bytes": 31747,
+      "sha256": "95cf2893865f4d038f2bab3003bac7f9fe075daa3d8eab4a6e41dd3654aa0852"
+    },
+    {
+      "path": ".evidence/xv/raw/TSMUSDT-1h-2026-10.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "5f4e6f0a2bf5b26c39eb54ff12cae68d6a9b71d98490485e930f2f25c43a071e"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-01.zip",
+      "bytes": 28444,
+      "sha256": "698d46dbc464ef4a20660bdb358f6ff3d4ade833b59dc0aec15ec78170186300"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-01.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "7523fcb6493538c6919a4d7bf7c1e6d156a8ed4f69f45523f14707f166d9c6f5"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-02.zip",
+      "bytes": 33615,
+      "sha256": "b151033733f8df03a291f021694130c87f8653aaaf7daa15d4f36423dbf04dec"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-02.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "c05d995d0baba1d3e6df2b91ed548a03d74859ad44187bda7213904a322512d8"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-03.zip",
+      "bytes": 36654,
+      "sha256": "847bbc239aa2a44587eaa10968727bf2243eb7efa0576481dadb13b890ddc5d9"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-03.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "77e561d4226fd24088e1ec7b46a99bda3ef134dc51bc729ea18ee0a5c5e34aa1"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-04.zip",
+      "bytes": 34485,
+      "sha256": "2ea3c535b299a903884d306c540888bea53a13d58f0b46c2f8c202cc9649d191"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-04.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "1c2ec78557a07edba5c2ed8b42ce9c28ba09b9fbb96716c194737f38da5dbf61"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-05.zip",
+      "bytes": 35865,
+      "sha256": "a00201b548a557fbcb606d9cc30c947efec5876bbe7f082617b8a6b04c90336e"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-05.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "92a640a498327469e718f12bd0a40bd60588dd62e8fd4403aacd20faf15db23d"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-06.zip",
+      "bytes": 34877,
+      "sha256": "17843f690b7460d7f21212dbadd1873ea436970ed09f7de7776cf6cab8f039fc"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-06.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "5a65b9df1961d8cba249e101302263eee7204c181321a5a138565cafc234c06d"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-07.zip",
+      "bytes": 35538,
+      "sha256": "1c29546b1d801e1e16a8c4c4353e5e493642b35ffe738423192872e1f60f4d43"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-07.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "dca637eba9a9ecdbcbe970c2419e9dbbb0172f181efa89075ddc0fa84747cf9b"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-08.zip",
+      "bytes": 35733,
+      "sha256": "e3b40437f4b75f97de40a891607d98d388f8a361a6948ec0f1add41f2e7278c8"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-08.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "9937d2dbf02e6acc5ee803aefd3ebb8f4d9a068af802d157526a7fa7324307df"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-09.zip",
+      "bytes": 34394,
+      "sha256": "7b6c2f1bb6ea3c0349b93e7702c183c638e6d41b29cf9a68fbb4006aa358130f"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-10.zip",
+      "bytes": 35544,
+      "sha256": "a01dedb419688b192f5cdb081256c6e77bf5803196da8fc0777306cc61de3763"
+    },
+    {
+      "path": ".evidence/xv/raw/XAGUSDT-1h-2026-10.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "6f0402ff563922d4f32eeb29d01b48f052dcfb25711a10d38456cb1bc41501eb"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-01.zip",
+      "bytes": 34395,
+      "sha256": "63405673578830cd68afadd50842a1f7255de05ba04f3f36763f1b0efb526b06"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-01.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "eed2294af4a14b6912a5c7adb8068b34af070681df444f9eed545537bbbbe2d0"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-02.zip",
+      "bytes": 33491,
+      "sha256": "4fc6449eba97601a1e3a9e1436a45eec8f278884f7d874b57441ef665f15dc00"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-02.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "01aa2ad6c0106432663d7aea8e276d6ff5b96cf950a44afdb0c5cc80c2108a8d"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-03.zip",
+      "bytes": 36914,
+      "sha256": "1f9f27a6940e2d0760ca77a22df5ca5b84cdcb6230e7de5c2667f898e4ceac51"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-03.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "c14405bb1b2f56f0c240c8dfe3096600e0a945b7d20a6ae9b4195b63e8ec45a7"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-04.zip",
+      "bytes": 35142,
+      "sha256": "4ec142842d4ebc8f37d8f53aed6d9c4fcd93124b4885c1f12b4d9791742c2ab9"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-04.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "e7d7989f205a355884af12eec763471698fbb8b494335bb63cbdc25eaaaf9c52"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-05.zip",
+      "bytes": 36022,
+      "sha256": "e1858ad8fe97c1e78dd949eda10f0f17b8b4aac35c5b9adbedb7d6fb1c780c78"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-05.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "616ae3b592414433b321f6c440d1f53e0dfecfc638adac4513465bb4d94e1bee"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-06.zip",
+      "bytes": 35412,
+      "sha256": "2daef2b6a8a5634d903ac887ea0c367e3aba75231e5153a69bc9e671e45d9795"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-06.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "063f6f8b5b9f07f77bf5eb6fbc1bfc226c020da44ef12e5e5ea40f7dc89596f4"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-07.zip",
+      "bytes": 36633,
+      "sha256": "e78791d4f3bd063f04f10c7f44b265fa7848c667640f9ac13128225897d0dccc"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-07.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "5bc3c7431512fd387e0bd41c2d9e8ba83c1ae16d6ae80c21539ee6c04585c3a1"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-08.zip",
+      "bytes": 36686,
+      "sha256": "16c0fcc7399c620f51c3617e8cdeedb3857e23c9ee75299a32cb31b65440bd28"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-08.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "bd6dfabf664ae5e90fada594f8498f2101239e72e60706e83c46ff6f2a48e14f"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-09.zip",
+      "bytes": 35682,
+      "sha256": "e4a05d7fd016981206d117e20ef13af203aad33b304833d40671c992b3c18e81"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-10.zip",
+      "bytes": 36716,
+      "sha256": "de27c5a5c42331a79b912de1270af6b7997b230c25ecc1a434ae23e20a7698b5"
+    },
+    {
+      "path": ".evidence/xv/raw/XAUUSDT-1h-2026-10.zip.CHECKSUM",
+      "bytes": 89,
+      "sha256": "4f11ca38a6327ab5a9f981acf03acd2f163a2e7c0694a555c61521bcc387f8ab"
+    },
+    {
+      "path": ".evidence/xv/requests.json",
+      "bytes": 92594,
+      "sha256": "371994753a574f374b96f6e47841e43ee7aca0159c7d8a311b41aaffdb6aba24"
+    },
+    {
+      "path": "artifacts/v2/xv-data-001/instruments.json",
+      "bytes": 3966,
+      "sha256": "34d778afae5db16727585675b997f72625bcab755c461915ee5c24cb29be06a6"
+    },
+    {
+      "path": "artifacts/v2/xv-data-001/sources.json",
+      "bytes": 184235,
+      "sha256": "a8bd88141b2fac077cb72c8a448813dd134ac722db5d2bb3791609090f7693fd"
+    },
+    {
+      "path": "configs/v2/xv_frozen.json",
+      "bytes": 1312,
+      "sha256": "0191e865aecec14b2ea3aa098f002e3acfb4d09b2e938902376c7a72f7d83bf9"
+    }
+  ],
+  "publication": "local only; no upload authorization implied"
+}
