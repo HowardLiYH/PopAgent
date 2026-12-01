@@ -1,0 +1,28 @@
+{
+  "version": "ra-frozen-inference-v1",
+  "inputs": {
+    "artifacts/v2/m2-cached-001/BTCUSDT-models.json": "ab51e460b36d0850ee85645bb6b1ab9e778d379b3c7d21d1070fea289c2dd40f",
+    "artifacts/v2/m2-cached-001/ETHUSDT-models.json": "b02d2b4ff3e76ba6bd94bf1c22250a7f02188ecb423ee91639583d26c0b36e13",
+    "artifacts/v2/m2-cached-001/SOLUSDT-models.json": "327943a6832dcb302b44c161259ccfe5c09a0eedaf910d432a93ae3d95f26861",
+    ".evidence/full-capacity-001-r2/1-assets-5-experts-trace.json": "0b7b66b7bd25016d2493c3dd6033ec5bd0ca8fc53eb1d10668dda6ee3add4ae1",
+    ".evidence/full-capacity-001-r2/3-assets-5-experts-trace.json": "15200e9b593ae53101753d4205d4cfa9148d9caaf35e8d468b0ca5a45cb5613d"
+  },
+  "seed": 20261201,
+  "cycles": 30,
+  "assets": [
+    1,
+    3
+  ],
+  "worker_counts": [
+    1,
+    2
+  ],
+  "models": "Archived M2 checkpoints only; no fit calls; numeric synthetic features; forecasts computational only",
+  "pipeline": "Replay existing synthetic joint-account traces unchanged, EWMA variance separate from auxiliary four-expert return forecasts",
+  "workers": "Ephemeral foreground comparison, no deployment or scheduler",
+  "task_timeout_seconds": 30,
+  "phase_seconds_max": 2700,
+  "decision_p99_seconds_max": 1,
+  "process_rss_bytes_max": 1000000000,
+  "output_bytes_max": 2000000
+}
