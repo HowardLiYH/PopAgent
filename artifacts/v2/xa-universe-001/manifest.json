@@ -1,0 +1,30 @@
+{
+  "run_id": "xa-universe-001",
+  "source_base": "7efb96bb6a4f6b635e3891441d535856cee57915",
+  "files": [
+    {
+      "path": "artifacts/v2/xa-universe-001/request_receipts.json",
+      "bytes": 5169,
+      "sha256": "ad31a8372fe3950031028729a03c550294dd38e1e95f45bc4c1aeceb8401ed95"
+    },
+    {
+      "path": "artifacts/v2/xa-universe-001/documentation_receipts.json",
+      "bytes": 554,
+      "sha256": "d4f6bf0324bd860bad6ef37a76b930aa293e4858c14c2944326149be1f5fcf94"
+    },
+    {
+      "path": "artifacts/v2/xa-universe-001/catalog.json",
+      "bytes": 141335,
+      "sha256": "1b8a3010a93ba6d8e3575c383fbd1ba3ea93e17405ace1170ffc819634f94a13"
+    }
+  ],
+  "raw_location": ".evidence/xa-20261201 (ignored; not published)",
+  "restore": "Recalculate catalog from the exact hashed local metadata; later live responses create a different version, not a restoration. Raw private deployer/address fields are excluded from publication.",
+  "market_requests": 5,
+  "received_payload_bytes": 1499248,
+  "external_cost_usd": 0,
+  "no_history_sample": true,
+  "phase_completed_at": "2026-12-01T05:44:16.600543+00:00",
+  "phase_started_at": "2026-12-01T05:34:27.690000+00:00",
+  "phase_elapsed_seconds": 588.910543
+}

@@ -1,0 +1,39 @@
+{
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "240b5ad9a8e1eb9a05eabae9a97367360145e65d48b01b176e4af2e74a6f4afa",
+      "local_links_checked": 26
+    },
+    {
+      "path": "docs/v2/CROSS_ASSET_UNIVERSE.md",
+      "sha256": "535fb59d34e46d0190f38f00e99cef2c074650f312eeb9e9ea22b38687889f45",
+      "local_links_checked": 4
+    },
+    {
+      "path": "docs/v2/CROSS_ASSET_WORK_PACKAGE.md",
+      "sha256": "94f987b53367f12c664431555a7f40cf515f23d460f109524e67809eb32b2b6e",
+      "local_links_checked": 3
+    },
+    {
+      "path": "docs/v2/PROGRESS.md",
+      "sha256": "ebe2628ae6b6bfcc05007d728c834d55e429f08e3d3355229daf41921c989e66",
+      "local_links_checked": 93
+    },
+    {
+      "path": "docs/v2/GATES.md",
+      "sha256": "ce6153f4cfb651ce847ea02c71d43f06515964154956540d1953fb7341cf1985",
+      "local_links_checked": 47
+    },
+    {
+      "path": "docs/v2/EVIDENCE.md",
+      "sha256": "eea9e88cce06b8000b74c6d65dd9e1a3a20139c4b41c70834e3b5c74441c9181",
+      "local_links_checked": 30
+    }
+  ],
+  "protected_original_files_unchanged": 1199,
+  "canonical_tasks": 126,
+  "canonical_complete": 66,
+  "new_source_tests_required": false,
+  "scope": "Documentation/local evidence verification only; no new efficacy test, market API, paid request, collector or holdout read"
+}

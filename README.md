@@ -17,7 +17,10 @@ implementation deferred. **66/126 master tasks are validated.** No candidate is 
 **Current focus:** [cross-asset feasibility (XA)](docs/v2/CROSS_ASSET_WORK_PACKAGE.md):
 verify actual contracts and free historical-data readiness for crypto, metals and
 US equity/ETF/index exposures, then write conditional architecture/study plans.
-No new efficacy backtest or MoE implementation. [Additive roadmap](docs/v2/CROSS_ASSET_ROADMAP.md).
+XA1 [catalog audit](docs/v2/CROSS_ASSET_UNIVERSE.md) is complete: 24 verified current
+identifiers, three absent aliases; historical study eligibility remains unestablished.
+XA2 feasibility is next. No new efficacy backtest or MoE implementation.
+[Additive roadmap](docs/v2/CROSS_ASSET_ROADMAP.md).
 
 [Scope decision](docs/v2/SCOPE_DECISION_20261201.md) ·
 [Evidence index](docs/v2/EVIDENCE.md) ·

@@ -67,3 +67,7 @@ After the D checkpoint the user explicitly requested continuing the existing pap
 ## XA0: cross-asset scope and later schedule cancellation
 
 [XA package](CROSS_ASSET_WORK_PACKAGE.md), baseline `8b82dcba7389be78bfe9849480891fbe72503ea5`: no intervening main changes/open PRs; 163 V2, 24 migration and 44 pilot checks pass, legacy remains 40 pass/one known transfer-frequency failure. [Baseline receipt](../../artifacts/v2/xa0-reconcile-001/baseline_tests.json). All app automations were subsequently cancelled by the user; the December 1 04:49 UTC local paper export is dated evidence only. XA invokes no paper run or schedule. New scope is bounded public catalog/data feasibility and design, not efficacy or promotion.
+
+## XA1: verified current identities
+
+[Universe report](CROSS_ASSET_UNIVERSE.md), `xa-universe-001`: 24 returned native IDs, three exact absent aliases, five successful metadata requests, 1,499,248 bytes, $0. Current metadata and dated HL liquidity/OI only; no history acquired, model fitted or performance ranked. Historical TradFi rule changes, special dividend funding and oracle-based HL funding prevent generic crypto accounting assumptions. All new financial-study admissions remain blocked.

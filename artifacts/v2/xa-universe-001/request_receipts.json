@@ -1,0 +1,138 @@
+{
+  "max_requests": 25,
+  "max_bytes": 50000000,
+  "requests": [
+    {
+      "name": "binance_exchange_info",
+      "phase": "XA1",
+      "url": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "purpose": "Current instrument identity/schema metadata only; no return ranking, no account or trade eligibility claim",
+      "source_document": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+      "sequence": 1,
+      "requested_at": "2026-12-01T05:34:27.690404+00:00",
+      "status": "success",
+      "received_bytes": 1192108,
+      "http_status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "1192108",
+        "Date": "Tue, 01 Dec 2026 05:34:28 GMT",
+        "ETag": null,
+        "Last-Modified": null
+      },
+      "received_at": "2026-12-01T05:34:29.582951+00:00",
+      "elapsed_seconds": 1.8820635419979226,
+      "sha256": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e",
+      "budget_payload_bytes": 1192108
+    },
+    {
+      "name": "hl_perp_dexs",
+      "phase": "XA1",
+      "url": "https://api.hyperliquid.xyz/info",
+      "body": {
+        "type": "perpDexs"
+      },
+      "purpose": "Discover namespaces; omit deployer addresses from public artifacts",
+      "source_document": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+      "sequence": 2,
+      "requested_at": "2026-12-01T05:34:51.535013+00:00",
+      "status": "success",
+      "received_bytes": 22767,
+      "http_status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "22767",
+        "Date": "Tue, 01 Dec 2026 05:34:52 GMT",
+        "ETag": null,
+        "Last-Modified": null
+      },
+      "received_at": "2026-12-01T05:34:52.395051+00:00",
+      "elapsed_seconds": 0.8498388340012752,
+      "sha256": "515601faf6ffca8d2d45e3c5c91bafd1fa4701f8918b924c1bffdba144256cb9",
+      "budget_payload_bytes": 22767
+    },
+    {
+      "name": "hl_native_context",
+      "phase": "XA1",
+      "url": "https://api.hyperliquid.xyz/info",
+      "body": {
+        "type": "metaAndAssetCtxs",
+        "dex": ""
+      },
+      "purpose": "Current identities, collateral/margin tables and context schema; only OI/liquidity status, no performance ranking",
+      "source_document": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+      "sequence": 3,
+      "requested_at": "2026-12-01T05:39:34.771534+00:00",
+      "status": "success",
+      "received_bytes": 72494,
+      "http_status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "72494",
+        "Date": "Tue, 01 Dec 2026 05:39:35 GMT",
+        "ETag": null,
+        "Last-Modified": null
+      },
+      "received_at": "2026-12-01T05:39:35.823904+00:00",
+      "elapsed_seconds": 1.0440941250053584,
+      "sha256": "5fd702bf8f83141765a66c21b12be7abb54d6184da88198e9693ca2447326701",
+      "budget_payload_bytes": 72494
+    },
+    {
+      "name": "hl_xyz_context",
+      "phase": "XA1",
+      "url": "https://api.hyperliquid.xyz/info",
+      "body": {
+        "type": "metaAndAssetCtxs",
+        "dex": "xyz"
+      },
+      "purpose": "Current identities, collateral/margin tables and context schema; only OI/liquidity status, no performance ranking",
+      "source_document": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals",
+      "sequence": 4,
+      "requested_at": "2026-12-01T05:39:52.446659+00:00",
+      "status": "success",
+      "received_bytes": 66803,
+      "http_status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "66803",
+        "Date": "Tue, 01 Dec 2026 05:39:52 GMT",
+        "ETag": null,
+        "Last-Modified": null
+      },
+      "received_at": "2026-12-01T05:39:53.300453+00:00",
+      "elapsed_seconds": 0.8473584590028622,
+      "sha256": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd",
+      "budget_payload_bytes": 66803
+    },
+    {
+      "name": "hl_spot_meta",
+      "phase": "XA1",
+      "url": "https://api.hyperliquid.xyz/info",
+      "body": {
+        "type": "spotMeta"
+      },
+      "purpose": "Resolve observed collateral token indexes; no spot-market study",
+      "source_document": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/spot",
+      "sequence": 5,
+      "requested_at": "2026-12-01T05:40:10.258672+00:00",
+      "status": "success",
+      "received_bytes": 145076,
+      "http_status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "145076",
+        "Date": "Tue, 01 Dec 2026 05:40:10 GMT",
+        "ETag": null,
+        "Last-Modified": null
+      },
+      "received_at": "2026-12-01T05:40:11.284162+00:00",
+      "elapsed_seconds": 1.0188997910008766,
+      "sha256": "cf53f3e7e9e182c6eb78ddfa8f66044b357478d08d2744bcb6d43abaf5394134",
+      "budget_payload_bytes": 145076
+    }
+  ],
+  "phase_started": {
+    "XA1": "2026-12-01T05:34:27.690404+00:00"
+  }
+}
