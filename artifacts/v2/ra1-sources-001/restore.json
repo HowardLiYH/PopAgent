@@ -1,0 +1,12 @@
+{
+  "archive_sha256": "fd594a12f817b8ee1c3298e4a8613bb4e0fddca38cc23fcad70a724033115b5e",
+  "archive_bytes": 315631,
+  "uncompressed_bytes": 2101971,
+  "verified_files": 147,
+  "fresh_restore": ".evidence/restores/ra1-sources-001",
+  "reparsed_sources": 7,
+  "exact_match": true,
+  "seconds": 0.1626812920003431,
+  "first_attempt": "disk reserve stopped before writing at5077094400bytes; no limit changed; resumed after space recovered",
+  "minimum_free_disk_bytes": 6000000000
+}
