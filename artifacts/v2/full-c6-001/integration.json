@@ -1,0 +1,1799 @@
+{
+  "run_id": "full-release-001",
+  "source_commit": "c54a5ababbfdad63751d5d08c31781a9dc15e5e7",
+  "config_hash": "74a72d36b73902c883388857b9c0173d24ca51017ad2639d1d213e6c20204c14",
+  "cases": {
+    "1-cash": {
+      "n": 1,
+      "policy": "cash",
+      "missing_domain": null,
+      "variance_scale": 1.0,
+      "events": 22,
+      "forecasts": 6,
+      "mature_outcomes": 6,
+      "decision": {
+        "approved": false,
+        "reasons": [
+          "no enabled directional edge; abstain"
+        ],
+        "weights": {
+          "BTCUSDT": 0.0
+        }
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "10000.0000",
+        "equity": "10000.0000",
+        "fees": "0",
+        "funding": "0.0000",
+        "realized": "0",
+        "turnover": "0",
+        "positions": {
+          "BTCUSDT": {
+            "q": "0",
+            "entry": "0"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 1,
+        "decisions": 1,
+        "fills": 0,
+        "outcomes": 6,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "24fc9338239d1736b960ae6637bc3f7597b20ee5b1fc95e032b714d3673043e5"
+    },
+    "1-reference": {
+      "n": 1,
+      "policy": "fixed_reference",
+      "missing_domain": null,
+      "variance_scale": 1.0,
+      "events": 23,
+      "forecasts": 6,
+      "mature_outcomes": 6,
+      "decision": {
+        "approved": true,
+        "reasons": [],
+        "orders": [
+          "0547da7b48237d8d9b87174eb36b137bc7b6ae70e8dd7b40ae5e49f4855f2ba8"
+        ],
+        "weights": {
+          "BTCUSDT": 0.052342392259021375
+        },
+        "forecast_portfolio_variance": 2.739726027397261e-05,
+        "label": "synthetic fixed-direction inverse-volatility reference; not ERC or alpha"
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "9999.841651084049050000",
+        "equity": "10002.432337182149050000",
+        "fees": "0.132177725950950000",
+        "funding": "-0.0261711900",
+        "realized": "0",
+        "turnover": "264.35545190190000",
+        "positions": {
+          "BTCUSDT": {
+            "q": "2.617119",
+            "entry": "101.01010000"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 0,
+        "decisions": 1,
+        "fills": 1,
+        "outcomes": 6,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "9ebe78ec2cfef33f180ccf0acd9e7208d2099b11023067ae4887c4846107ed0f"
+    },
+    "3-cash": {
+      "n": 3,
+      "policy": "cash",
+      "missing_domain": null,
+      "variance_scale": 1.0,
+      "events": 26,
+      "forecasts": 8,
+      "mature_outcomes": 8,
+      "decision": {
+        "approved": false,
+        "reasons": [
+          "no enabled directional edge; abstain"
+        ],
+        "weights": {
+          "BTCUSDT": 0.0,
+          "ETHUSDT": 0.0,
+          "SOLUSDT": 0.0
+        }
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "10000.0000",
+        "equity": "10000.0000",
+        "fees": "0",
+        "funding": "0.0000",
+        "realized": "0",
+        "turnover": "0",
+        "positions": {
+          "BTCUSDT": {
+            "q": "0",
+            "entry": "0"
+          },
+          "ETHUSDT": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SOLUSDT": {
+            "q": "0",
+            "entry": "0"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102",
+          "ETHUSDT": "103",
+          "SOLUSDT": "104"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 3,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 1,
+        "decisions": 1,
+        "fills": 0,
+        "outcomes": 8,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "24fc9338239d1736b960ae6637bc3f7597b20ee5b1fc95e032b714d3673043e5"
+    },
+    "3-reference": {
+      "n": 3,
+      "policy": "fixed_reference",
+      "missing_domain": null,
+      "variance_scale": 1.0,
+      "events": 29,
+      "forecasts": 8,
+      "mature_outcomes": 8,
+      "decision": {
+        "approved": true,
+        "reasons": [],
+        "orders": [
+          "6309184176f170d13167ac9d0922c2461472094adee4d16def70912f22e70c02",
+          "95a06bde4bd5276e993f52971e87d513dadd445ac49819091d93bd1acc65c936",
+          "05a49c956bffaac6a012a039c3220f9e29873e8b68ddcfd9d8687512ff65a055"
+        ],
+        "weights": {
+          "BTCUSDT": 0.030219894260774975,
+          "ETHUSDT": -0.02881353862860652,
+          "SOLUSDT": 0.02758686295341227
+        },
+        "forecast_portfolio_variance": 2.739726027397261e-05,
+        "label": "synthetic fixed-direction inverse-volatility reference; not ERC or alpha"
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "9999.623797187228700000",
+        "equity": "10000.914343014628700000",
+        "fees": "0.361092872771300000",
+        "funding": "-0.0151099400",
+        "realized": "0",
+        "turnover": "722.18574554260000",
+        "positions": {
+          "BTCUSDT": {
+            "q": "1.510994",
+            "entry": "101.01010000"
+          },
+          "ETHUSDT": {
+            "q": "-2.852825",
+            "entry": "101.98980000"
+          },
+          "SOLUSDT": {
+            "q": "2.704594",
+            "entry": "103.01030000"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102",
+          "ETHUSDT": "103",
+          "SOLUSDT": "104"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 3,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 0,
+        "decisions": 1,
+        "fills": 3,
+        "outcomes": 8,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "9ebe78ec2cfef33f180ccf0acd9e7208d2099b11023067ae4887c4846107ed0f"
+    },
+    "5-cash": {
+      "n": 5,
+      "policy": "cash",
+      "missing_domain": null,
+      "variance_scale": 1.0,
+      "events": 30,
+      "forecasts": 10,
+      "mature_outcomes": 10,
+      "decision": {
+        "approved": false,
+        "reasons": [
+          "no enabled directional edge; abstain"
+        ],
+        "weights": {
+          "BTCUSDT": 0.0,
+          "ETHUSDT": 0.0,
+          "SOLUSDT": 0.0,
+          "SYNTHETIC3": 0.0,
+          "SYNTHETIC4": 0.0
+        }
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "10000.0000",
+        "equity": "10000.0000",
+        "fees": "0",
+        "funding": "0.0000",
+        "realized": "0",
+        "turnover": "0",
+        "positions": {
+          "BTCUSDT": {
+            "q": "0",
+            "entry": "0"
+          },
+          "ETHUSDT": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SOLUSDT": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SYNTHETIC3": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SYNTHETIC4": {
+            "q": "0",
+            "entry": "0"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102",
+          "ETHUSDT": "103",
+          "SOLUSDT": "104",
+          "SYNTHETIC3": "105",
+          "SYNTHETIC4": "106"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 5,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 1,
+        "decisions": 1,
+        "fills": 0,
+        "outcomes": 10,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "24fc9338239d1736b960ae6637bc3f7597b20ee5b1fc95e032b714d3673043e5"
+    },
+    "5-reference": {
+      "n": 5,
+      "policy": "fixed_reference",
+      "missing_domain": null,
+      "variance_scale": 1.0,
+      "events": 35,
+      "forecasts": 10,
+      "mature_outcomes": 10,
+      "decision": {
+        "approved": true,
+        "reasons": [],
+        "orders": [
+          "626fcd6886b8b64d25f95bf4d4c8748c2fe0b0d14cddd8a4b0a8218ef3821e95",
+          "0358d8398b9e01a19165104aee0ee7b064b16cdea0f1f7e96fcb9c38e5bdcb66",
+          "a016b08371eb1ee8e49a6c7cca9bf1a1c49b5e18d25b7b66e68f1f1016af1526",
+          "20c464a35d988828b6c5edfef0418f7d3f86ef0b9c93bfa6537c05a49e36dc70",
+          "65aeeb8fc6b9022c612182241852511773b35f74d72c5ec7097f51c01adf7515"
+        ],
+        "weights": {
+          "BTCUSDT": 0.023408229439226116,
+          "ETHUSDT": -0.02231887105077943,
+          "SOLUSDT": 0.021368692158534413,
+          "SYNTHETIC3": -0.020530375347452147,
+          "SYNTHETIC4": 0.01978356470622327
+        },
+        "forecast_portfolio_variance": 2.739726027397261e-05,
+        "label": "synthetic fixed-direction inverse-volatility reference; not ERC or alpha"
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "9999.505077547714750000",
+        "equity": "10000.373050889614750000",
+        "fees": "0.483218342285250000",
+        "funding": "-0.0117041100",
+        "realized": "0",
+        "turnover": "966.43668457050000",
+        "positions": {
+          "BTCUSDT": {
+            "q": "1.170411",
+            "entry": "101.01010000"
+          },
+          "ETHUSDT": {
+            "q": "-2.209789",
+            "entry": "101.98980000"
+          },
+          "SOLUSDT": {
+            "q": "2.094969",
+            "entry": "103.01030000"
+          },
+          "SYNTHETIC3": {
+            "q": "-1.993240",
+            "entry": "103.98960000"
+          },
+          "SYNTHETIC4": {
+            "q": "1.902265",
+            "entry": "105.01050000"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102",
+          "ETHUSDT": "103",
+          "SOLUSDT": "104",
+          "SYNTHETIC3": "105",
+          "SYNTHETIC4": "106"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 5,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 0,
+        "decisions": 1,
+        "fills": 5,
+        "outcomes": 10,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "9ebe78ec2cfef33f180ccf0acd9e7208d2099b11023067ae4887c4846107ed0f"
+    },
+    "13-cash": {
+      "n": 13,
+      "policy": "cash",
+      "missing_domain": null,
+      "variance_scale": 1.0,
+      "events": 46,
+      "forecasts": 18,
+      "mature_outcomes": 18,
+      "decision": {
+        "approved": false,
+        "reasons": [
+          "no enabled directional edge; abstain"
+        ],
+        "weights": {
+          "BTCUSDT": 0.0,
+          "ETHUSDT": 0.0,
+          "SOLUSDT": 0.0,
+          "SYNTHETIC3": 0.0,
+          "SYNTHETIC4": 0.0,
+          "SYNTHETIC5": 0.0,
+          "SYNTHETIC6": 0.0,
+          "SYNTHETIC7": 0.0,
+          "SYNTHETIC8": 0.0,
+          "SYNTHETIC9": 0.0,
+          "SYNTHETIC10": 0.0,
+          "SYNTHETIC11": 0.0,
+          "SYNTHETIC12": 0.0
+        }
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "10000.0000",
+        "equity": "10000.0000",
+        "fees": "0",
+        "funding": "0.0000",
+        "realized": "0",
+        "turnover": "0",
+        "positions": {
+          "BTCUSDT": {
+            "q": "0",
+            "entry": "0"
+          },
+          "ETHUSDT": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SOLUSDT": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SYNTHETIC3": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SYNTHETIC4": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SYNTHETIC5": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SYNTHETIC6": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SYNTHETIC7": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SYNTHETIC8": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SYNTHETIC9": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SYNTHETIC10": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SYNTHETIC11": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SYNTHETIC12": {
+            "q": "0",
+            "entry": "0"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102",
+          "ETHUSDT": "103",
+          "SOLUSDT": "104",
+          "SYNTHETIC3": "105",
+          "SYNTHETIC4": "106",
+          "SYNTHETIC5": "107",
+          "SYNTHETIC6": "108",
+          "SYNTHETIC7": "109",
+          "SYNTHETIC8": "110",
+          "SYNTHETIC9": "111",
+          "SYNTHETIC10": "112",
+          "SYNTHETIC11": "113",
+          "SYNTHETIC12": "114"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 13,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 1,
+        "decisions": 1,
+        "fills": 0,
+        "outcomes": 18,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "24fc9338239d1736b960ae6637bc3f7597b20ee5b1fc95e032b714d3673043e5"
+    },
+    "13-reference": {
+      "n": 13,
+      "policy": "fixed_reference",
+      "missing_domain": null,
+      "variance_scale": 1.0,
+      "events": 59,
+      "forecasts": 18,
+      "mature_outcomes": 18,
+      "decision": {
+        "approved": true,
+        "reasons": [],
+        "orders": [
+          "e72eea3f840da5a142b825d13cbb7fe919ba0fd19a792d106d172f27206c0f35",
+          "b24ce6390cb258d7500219c622c40617ada23061612ee1011c914b31c09d315e",
+          "d2081c4c6d2c40a34df8cfbc7d32041fafcf160d71919619149490e9c16a8867",
+          "481465aba221e262bfd52ac9da65e3a4b32d3e5aeb551f0de0752a9a08f586d7",
+          "5fbeba52f48b9b416d22f1fa90e774199be247b504c64b912a36db768b61f8ae",
+          "63e70743dc4d3188cab0e189029245e67e570f93ab9b46a208693b241b9e866f",
+          "358a3b8995b19676accb176857924c89fc85ce7f4aaad45168307cff6c12d2f5",
+          "e027d919efb193fc540a7cf6bb58d6f9b50264ae0b0c9b2598e94ca5586afdf1",
+          "fa93f260ab9a06eeee9f6b70830ef27aa67584c5bdfd67396d99f552956d6226",
+          "e19a8d55984252686787e78811fe6eb03d3a362c1e3e4135c5606515b7fb03df",
+          "9bdbc3eca0c5d98e0b4faa5dcad97dd224da308398b12e04ab407d6d0f444534",
+          "2999bec86b782a5276a8d21273fb53d7aab2b3190242ec7d11aa3a55df898c3c",
+          "045b79be363d6e85f270e6a9cd52b08a66744e5052b9fb5ce36ab91512abcbf0"
+        ],
+        "weights": {
+          "BTCUSDT": 0.014517167628488535,
+          "ETHUSDT": -0.013841576235570972,
+          "SOLUSDT": 0.013252300302011579,
+          "SYNTHETIC3": -0.012732398286190277,
+          "SYNTHETIC4": 0.012269245987824175,
+          "SYNTHETIC5": -0.011853217733415555,
+          "SYNTHETIC6": 0.011476828720122217,
+          "SYNTHETIC7": -0.011134159308279115,
+          "SYNTHETIC8": 0.010820457886019924,
+          "SYNTHETIC9": -0.010531860333334314,
+          "SYNTHETIC10": 0.010265187673726073,
+          "SYNTHETIC11": -0.01001779739961966,
+          "SYNTHETIC12": 0.009787472418482802
+        },
+        "forecast_portfolio_variance": 2.7397260273972607e-05,
+        "label": "synthetic fixed-direction inverse-volatility reference; not ERC or alpha"
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "9999.257692859104250000",
+        "equity": "10009.216901556804250000",
+        "fees": "0.735048560895750000",
+        "funding": "-0.0072585800",
+        "realized": "0",
+        "turnover": "1470.09712179150000",
+        "positions": {
+          "BTCUSDT": {
+            "q": "0.725858",
+            "entry": "101.01010000"
+          },
+          "ETHUSDT": {
+            "q": "-1.370453",
+            "entry": "101.98980000"
+          },
+          "SOLUSDT": {
+            "q": "1.299245",
+            "entry": "103.01030000"
+          },
+          "SYNTHETIC3": {
+            "q": "-1.236155",
+            "entry": "106.98930000"
+          },
+          "SYNTHETIC4": {
+            "q": "1.179735",
+            "entry": "108.01080000"
+          },
+          "SYNTHETIC5": {
+            "q": "-1.128877",
+            "entry": "108.98910000"
+          },
+          "SYNTHETIC6": {
+            "q": "1.082719",
+            "entry": "110.01100000"
+          },
+          "SYNTHETIC7": {
+            "q": "-1.040575",
+            "entry": "110.98890000"
+          },
+          "SYNTHETIC8": {
+            "q": "1.001894",
+            "entry": "112.01120000"
+          },
+          "SYNTHETIC9": {
+            "q": "-0.966225",
+            "entry": "112.98870000"
+          },
+          "SYNTHETIC10": {
+            "q": "0.933198",
+            "entry": "104.01040000"
+          },
+          "SYNTHETIC11": {
+            "q": "-0.902504",
+            "entry": "104.98950000"
+          },
+          "SYNTHETIC12": {
+            "q": "0.873881",
+            "entry": "106.01060000"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102",
+          "ETHUSDT": "103",
+          "SOLUSDT": "104",
+          "SYNTHETIC3": "105",
+          "SYNTHETIC4": "106",
+          "SYNTHETIC5": "107",
+          "SYNTHETIC6": "108",
+          "SYNTHETIC7": "109",
+          "SYNTHETIC8": "110",
+          "SYNTHETIC9": "111",
+          "SYNTHETIC10": "112",
+          "SYNTHETIC11": "113",
+          "SYNTHETIC12": "114"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 13,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 0,
+        "decisions": 1,
+        "fills": 13,
+        "outcomes": 18,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "9ebe78ec2cfef33f180ccf0acd9e7208d2099b11023067ae4887c4846107ed0f"
+    },
+    "without-price": {
+      "n": 3,
+      "policy": "fixed_reference",
+      "missing_domain": "price",
+      "variance_scale": 1.0,
+      "events": 20,
+      "forecasts": 5,
+      "mature_outcomes": 5,
+      "decision": {
+        "approved": false,
+        "reasons": [
+          "missing/ambiguous/stale variance:BTCUSDT"
+        ]
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "10000.0000",
+        "equity": "10000.0000",
+        "fees": "0",
+        "funding": "0.0000",
+        "realized": "0",
+        "turnover": "0",
+        "positions": {
+          "BTCUSDT": {
+            "q": "0",
+            "entry": "0"
+          },
+          "ETHUSDT": {
+            "q": "0",
+            "entry": "0"
+          },
+          "SOLUSDT": {
+            "q": "0",
+            "entry": "0"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102",
+          "ETHUSDT": "103",
+          "SOLUSDT": "104"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 0,
+          "reason": "disabled, missing or stale; no zero substitution"
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 1,
+        "decisions": 1,
+        "fills": 0,
+        "outcomes": 5,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "9ebe78ec2cfef33f180ccf0acd9e7208d2099b11023067ae4887c4846107ed0f"
+    },
+    "without-positioning": {
+      "n": 3,
+      "policy": "fixed_reference",
+      "missing_domain": "positioning",
+      "variance_scale": 1.0,
+      "events": 26,
+      "forecasts": 7,
+      "mature_outcomes": 7,
+      "decision": {
+        "approved": true,
+        "reasons": [],
+        "orders": [
+          "6309184176f170d13167ac9d0922c2461472094adee4d16def70912f22e70c02",
+          "95a06bde4bd5276e993f52971e87d513dadd445ac49819091d93bd1acc65c936",
+          "05a49c956bffaac6a012a039c3220f9e29873e8b68ddcfd9d8687512ff65a055"
+        ],
+        "weights": {
+          "BTCUSDT": 0.030219894260774975,
+          "ETHUSDT": -0.02881353862860652,
+          "SOLUSDT": 0.02758686295341227
+        },
+        "forecast_portfolio_variance": 2.739726027397261e-05,
+        "label": "synthetic fixed-direction inverse-volatility reference; not ERC or alpha"
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "9999.623797187228700000",
+        "equity": "10000.914343014628700000",
+        "fees": "0.361092872771300000",
+        "funding": "-0.0151099400",
+        "realized": "0",
+        "turnover": "722.18574554260000",
+        "positions": {
+          "BTCUSDT": {
+            "q": "1.510994",
+            "entry": "101.01010000"
+          },
+          "ETHUSDT": {
+            "q": "-2.852825",
+            "entry": "101.98980000"
+          },
+          "SOLUSDT": {
+            "q": "2.704594",
+            "entry": "103.01030000"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102",
+          "ETHUSDT": "103",
+          "SOLUSDT": "104"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 3,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 0,
+          "reason": "disabled, missing or stale; no zero substitution"
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 0,
+        "decisions": 1,
+        "fills": 3,
+        "outcomes": 7,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "9ebe78ec2cfef33f180ccf0acd9e7208d2099b11023067ae4887c4846107ed0f"
+    },
+    "without-microstructure": {
+      "n": 3,
+      "policy": "fixed_reference",
+      "missing_domain": "microstructure",
+      "variance_scale": 1.0,
+      "events": 26,
+      "forecasts": 7,
+      "mature_outcomes": 7,
+      "decision": {
+        "approved": true,
+        "reasons": [],
+        "orders": [
+          "6309184176f170d13167ac9d0922c2461472094adee4d16def70912f22e70c02",
+          "95a06bde4bd5276e993f52971e87d513dadd445ac49819091d93bd1acc65c936",
+          "05a49c956bffaac6a012a039c3220f9e29873e8b68ddcfd9d8687512ff65a055"
+        ],
+        "weights": {
+          "BTCUSDT": 0.030219894260774975,
+          "ETHUSDT": -0.02881353862860652,
+          "SOLUSDT": 0.02758686295341227
+        },
+        "forecast_portfolio_variance": 2.739726027397261e-05,
+        "label": "synthetic fixed-direction inverse-volatility reference; not ERC or alpha"
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "9999.623797187228700000",
+        "equity": "10000.914343014628700000",
+        "fees": "0.361092872771300000",
+        "funding": "-0.0151099400",
+        "realized": "0",
+        "turnover": "722.18574554260000",
+        "positions": {
+          "BTCUSDT": {
+            "q": "1.510994",
+            "entry": "101.01010000"
+          },
+          "ETHUSDT": {
+            "q": "-2.852825",
+            "entry": "101.98980000"
+          },
+          "SOLUSDT": {
+            "q": "2.704594",
+            "entry": "103.01030000"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102",
+          "ETHUSDT": "103",
+          "SOLUSDT": "104"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 3,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 0,
+          "reason": "disabled, missing or stale; no zero substitution"
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 0,
+        "decisions": 1,
+        "fills": 3,
+        "outcomes": 7,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "9ebe78ec2cfef33f180ccf0acd9e7208d2099b11023067ae4887c4846107ed0f"
+    },
+    "without-liquidation": {
+      "n": 3,
+      "policy": "fixed_reference",
+      "missing_domain": "liquidation",
+      "variance_scale": 1.0,
+      "events": 26,
+      "forecasts": 7,
+      "mature_outcomes": 7,
+      "decision": {
+        "approved": true,
+        "reasons": [],
+        "orders": [
+          "6309184176f170d13167ac9d0922c2461472094adee4d16def70912f22e70c02",
+          "95a06bde4bd5276e993f52971e87d513dadd445ac49819091d93bd1acc65c936",
+          "05a49c956bffaac6a012a039c3220f9e29873e8b68ddcfd9d8687512ff65a055"
+        ],
+        "weights": {
+          "BTCUSDT": 0.030219894260774975,
+          "ETHUSDT": -0.02881353862860652,
+          "SOLUSDT": 0.02758686295341227
+        },
+        "forecast_portfolio_variance": 2.739726027397261e-05,
+        "label": "synthetic fixed-direction inverse-volatility reference; not ERC or alpha"
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "9999.623797187228700000",
+        "equity": "10000.914343014628700000",
+        "fees": "0.361092872771300000",
+        "funding": "-0.0151099400",
+        "realized": "0",
+        "turnover": "722.18574554260000",
+        "positions": {
+          "BTCUSDT": {
+            "q": "1.510994",
+            "entry": "101.01010000"
+          },
+          "ETHUSDT": {
+            "q": "-2.852825",
+            "entry": "101.98980000"
+          },
+          "SOLUSDT": {
+            "q": "2.704594",
+            "entry": "103.01030000"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102",
+          "ETHUSDT": "103",
+          "SOLUSDT": "104"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 3,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 0,
+          "reason": "disabled, missing or stale; no zero substitution"
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 0,
+        "decisions": 1,
+        "fills": 3,
+        "outcomes": 7,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "9ebe78ec2cfef33f180ccf0acd9e7208d2099b11023067ae4887c4846107ed0f"
+    },
+    "without-options": {
+      "n": 3,
+      "policy": "fixed_reference",
+      "missing_domain": "options",
+      "variance_scale": 1.0,
+      "events": 26,
+      "forecasts": 7,
+      "mature_outcomes": 7,
+      "decision": {
+        "approved": true,
+        "reasons": [],
+        "orders": [
+          "6309184176f170d13167ac9d0922c2461472094adee4d16def70912f22e70c02",
+          "95a06bde4bd5276e993f52971e87d513dadd445ac49819091d93bd1acc65c936",
+          "05a49c956bffaac6a012a039c3220f9e29873e8b68ddcfd9d8687512ff65a055"
+        ],
+        "weights": {
+          "BTCUSDT": 0.030219894260774975,
+          "ETHUSDT": -0.02881353862860652,
+          "SOLUSDT": 0.02758686295341227
+        },
+        "forecast_portfolio_variance": 2.739726027397261e-05,
+        "label": "synthetic fixed-direction inverse-volatility reference; not ERC or alpha"
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "9999.623797187228700000",
+        "equity": "10000.914343014628700000",
+        "fees": "0.361092872771300000",
+        "funding": "-0.0151099400",
+        "realized": "0",
+        "turnover": "722.18574554260000",
+        "positions": {
+          "BTCUSDT": {
+            "q": "1.510994",
+            "entry": "101.01010000"
+          },
+          "ETHUSDT": {
+            "q": "-2.852825",
+            "entry": "101.98980000"
+          },
+          "SOLUSDT": {
+            "q": "2.704594",
+            "entry": "103.01030000"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102",
+          "ETHUSDT": "103",
+          "SOLUSDT": "104"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 3,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 0,
+          "reason": "disabled, missing or stale; no zero substitution"
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 0,
+        "decisions": 1,
+        "fills": 3,
+        "outcomes": 7,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "9ebe78ec2cfef33f180ccf0acd9e7208d2099b11023067ae4887c4846107ed0f"
+    },
+    "without-cross_market": {
+      "n": 3,
+      "policy": "fixed_reference",
+      "missing_domain": "cross_market",
+      "variance_scale": 1.0,
+      "events": 26,
+      "forecasts": 7,
+      "mature_outcomes": 7,
+      "decision": {
+        "approved": true,
+        "reasons": [],
+        "orders": [
+          "6309184176f170d13167ac9d0922c2461472094adee4d16def70912f22e70c02",
+          "95a06bde4bd5276e993f52971e87d513dadd445ac49819091d93bd1acc65c936",
+          "05a49c956bffaac6a012a039c3220f9e29873e8b68ddcfd9d8687512ff65a055"
+        ],
+        "weights": {
+          "BTCUSDT": 0.030219894260774975,
+          "ETHUSDT": -0.02881353862860652,
+          "SOLUSDT": 0.02758686295341227
+        },
+        "forecast_portfolio_variance": 2.739726027397261e-05,
+        "label": "synthetic fixed-direction inverse-volatility reference; not ERC or alpha"
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "9999.623797187228700000",
+        "equity": "10000.914343014628700000",
+        "fees": "0.361092872771300000",
+        "funding": "-0.0151099400",
+        "realized": "0",
+        "turnover": "722.18574554260000",
+        "positions": {
+          "BTCUSDT": {
+            "q": "1.510994",
+            "entry": "101.01010000"
+          },
+          "ETHUSDT": {
+            "q": "-2.852825",
+            "entry": "101.98980000"
+          },
+          "SOLUSDT": {
+            "q": "2.704594",
+            "entry": "103.01030000"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102",
+          "ETHUSDT": "103",
+          "SOLUSDT": "104"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 3,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 0,
+          "reason": "disabled, missing or stale; no zero substitution"
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 0,
+        "decisions": 1,
+        "fills": 3,
+        "outcomes": 7,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "9ebe78ec2cfef33f180ccf0acd9e7208d2099b11023067ae4887c4846107ed0f"
+    },
+    "double-cost": {
+      "n": 3,
+      "policy": "fixed_reference",
+      "missing_domain": null,
+      "variance_scale": 1.0,
+      "events": 29,
+      "forecasts": 8,
+      "mature_outcomes": 8,
+      "decision": {
+        "approved": true,
+        "reasons": [],
+        "orders": [
+          "6309184176f170d13167ac9d0922c2461472094adee4d16def70912f22e70c02",
+          "95a06bde4bd5276e993f52971e87d513dadd445ac49819091d93bd1acc65c936",
+          "05a49c956bffaac6a012a039c3220f9e29873e8b68ddcfd9d8687512ff65a055"
+        ],
+        "weights": {
+          "BTCUSDT": 0.030219894260774975,
+          "ETHUSDT": -0.02881353862860652,
+          "SOLUSDT": 0.02758686295341227
+        },
+        "forecast_portfolio_variance": 2.739726027397261e-05,
+        "label": "synthetic fixed-direction inverse-volatility reference; not ERC or alpha"
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "9999.262690294914800000",
+        "equity": "10000.481018949714800000",
+        "fees": "0.722199765085200000",
+        "funding": "-0.0151099400",
+        "realized": "0",
+        "turnover": "722.19976508520000",
+        "positions": {
+          "BTCUSDT": {
+            "q": "1.510994",
+            "entry": "101.02020000"
+          },
+          "ETHUSDT": {
+            "q": "-2.852825",
+            "entry": "101.97960000"
+          },
+          "SOLUSDT": {
+            "q": "2.704594",
+            "entry": "103.02060000"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102",
+          "ETHUSDT": "103",
+          "SOLUSDT": "104"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 3,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 0,
+        "decisions": 1,
+        "fills": 3,
+        "outcomes": 8,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "59c1f558df34e8701c91133df4bf41a32fb52c52371a62e0c60e352d9425c778"
+    },
+    "high-variance": {
+      "n": 3,
+      "policy": "fixed_reference",
+      "missing_domain": null,
+      "variance_scale": 4,
+      "events": 29,
+      "forecasts": 8,
+      "mature_outcomes": 8,
+      "decision": {
+        "approved": true,
+        "reasons": [],
+        "orders": [
+          "5d80b5109d964906facb0e258c32adaf9e9c1934520eea015d9a3009abd381b5",
+          "67bea0c0daa9f2d065ebc42086319895ff524d29c35e119900eace87424bff0e",
+          "3a52c0c37d6b89737871751b32186ba07633a0c2b86a8c09082eeb6e7def85d7"
+        ],
+        "weights": {
+          "BTCUSDT": 0.015109947130387488,
+          "ETHUSDT": -0.01440676931430326,
+          "SOLUSDT": 0.013793431476706135
+        },
+        "forecast_portfolio_variance": 2.739726027397261e-05,
+        "label": "synthetic fixed-direction inverse-volatility reference; not ERC or alpha"
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "9999.811898619111800000",
+        "equity": "10000.457172037911800000",
+        "fees": "0.180546410888200000",
+        "funding": "-0.0075549700",
+        "realized": "0",
+        "turnover": "361.09282177640000",
+        "positions": {
+          "BTCUSDT": {
+            "q": "0.755497",
+            "entry": "101.01010000"
+          },
+          "ETHUSDT": {
+            "q": "-1.426412",
+            "entry": "101.98980000"
+          },
+          "SOLUSDT": {
+            "q": "1.352297",
+            "entry": "103.01030000"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102",
+          "ETHUSDT": "103",
+          "SOLUSDT": "104"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 3,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "microstructure": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "liquidation": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "options": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        },
+        "cross_market": {
+          "enabled": true,
+          "eligible_forecasts": 1,
+          "reason": null
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 0,
+        "decisions": 1,
+        "fills": 3,
+        "outcomes": 8,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "eb39cdad33dcebc42fa9ec93c9e16f49c6ba90664d40b38b3fa335a0f1b77baf"
+    },
+    "3-price-only": {
+      "n": 3,
+      "policy": "fixed_reference",
+      "missing_domain": null,
+      "variance_scale": 1.0,
+      "events": 14,
+      "forecasts": 3,
+      "mature_outcomes": 3,
+      "decision": {
+        "approved": true,
+        "reasons": [],
+        "orders": [
+          "6309184176f170d13167ac9d0922c2461472094adee4d16def70912f22e70c02",
+          "95a06bde4bd5276e993f52971e87d513dadd445ac49819091d93bd1acc65c936",
+          "05a49c956bffaac6a012a039c3220f9e29873e8b68ddcfd9d8687512ff65a055"
+        ],
+        "weights": {
+          "BTCUSDT": 0.030219894260774975,
+          "ETHUSDT": -0.02881353862860652,
+          "SOLUSDT": 0.02758686295341227
+        },
+        "forecast_portfolio_variance": 2.739726027397261e-05,
+        "label": "synthetic fixed-direction inverse-volatility reference; not ERC or alpha"
+      },
+      "account": {
+        "mode": "native_trade_proxy",
+        "cash": "9999.623797187228700000",
+        "equity": "10000.914343014628700000",
+        "fees": "0.361092872771300000",
+        "funding": "-0.0151099400",
+        "realized": "0",
+        "turnover": "722.18574554260000",
+        "positions": {
+          "BTCUSDT": {
+            "q": "1.510994",
+            "entry": "101.01010000"
+          },
+          "ETHUSDT": {
+            "q": "-2.852825",
+            "entry": "101.98980000"
+          },
+          "SOLUSDT": {
+            "q": "2.704594",
+            "entry": "103.01030000"
+          }
+        },
+        "prices": {
+          "BTCUSDT": "102",
+          "ETHUSDT": "103",
+          "SOLUSDT": "104"
+        },
+        "halted": false,
+        "last_ms": 11101000
+      },
+      "masks": {
+        "price": {
+          "enabled": true,
+          "eligible_forecasts": 3,
+          "reason": null
+        },
+        "positioning": {
+          "enabled": false,
+          "eligible_forecasts": 0,
+          "reason": "disabled, missing or stale; no zero substitution"
+        },
+        "microstructure": {
+          "enabled": false,
+          "eligible_forecasts": 0,
+          "reason": "disabled, missing or stale; no zero substitution"
+        },
+        "liquidation": {
+          "enabled": false,
+          "eligible_forecasts": 0,
+          "reason": "disabled, missing or stale; no zero substitution"
+        },
+        "options": {
+          "enabled": false,
+          "eligible_forecasts": 0,
+          "reason": "disabled, missing or stale; no zero substitution"
+        },
+        "cross_market": {
+          "enabled": false,
+          "eligible_forecasts": 0,
+          "reason": "disabled, missing or stale; no zero substitution"
+        }
+      },
+      "independent_equity_error": "0",
+      "checkpoint_exact": true,
+      "metrics": {
+        "optional_rejections": 0,
+        "risk_rejections": 0,
+        "decisions": 1,
+        "fills": 3,
+        "outcomes": 3,
+        "deadline_misses": 0
+      },
+      "source": "synthetic known truth; proxy prices/fees/funding, no efficacy",
+      "config_hash": "f2d0c9d6c9ba32a1862c9e9f5441a1af9449e193b5f2ed2de97766839fb2f46e"
+    }
+  },
+  "cases_passed": 17,
+  "optional_ablations_identical": true,
+  "minimal_full_execution_identical": true,
+  "seconds": 5.301255458995001,
+  "evidence_bytes": 1987664,
+  "external_usd": 0,
+  "market_requests": 0,
+  "scientific_R11": "deferred; no new eligible useful signal",
+  "scope": "synthetic known truth; no financial efficacy or tier certification"
+}

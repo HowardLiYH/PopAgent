@@ -1,0 +1,14 @@
+{
+  "source_commit": "c54a5ababbfdad63751d5d08c31781a9dc15e5e7",
+  "v2_tests": 252,
+  "protected_files_unchanged": 1532,
+  "canonical_validated": 73,
+  "canonical_total": 126,
+  "run_cases": 17,
+  "first_attempt": "stopped before output at6GBdiskguard; log retained",
+  "paper": "local unpublished scaffold only",
+  "schedules": "unchanged/cancelled",
+  "logger": "disabled",
+  "new_market_requests": 0,
+  "external_usd": 0
+}

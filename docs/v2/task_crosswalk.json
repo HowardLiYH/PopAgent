@@ -6,7 +6,7 @@
   "tasks": [
     {
       "task": "L56",
-      "canonical_definition": "Run primary synthetic recurrence tests, then frozen BTC walk-forward confirmation where enough independent recurring episodes exist.",
+      "canonical_definition": "Run primary synthetic recurrence tests, then frozen BTC walk-forward confirmation where enough independent recurring episodes exist. Real regimes must be causal for routing; retrospective labels may describe results only and must not leak into decisions. If real recurrence evidence is inadequate, label the claim synthetic-only.",
       "baseline_status": "IN_PROGRESS",
       "disposition": "blocked",
       "stage": "C5",
@@ -15,12 +15,13 @@
         "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [M5 report](M5_CONTINUAL_LEARNING_REPORT.md): primary synthetic studies complete, real BTC recurrence confirmation unavailable. [Stage 21 follow-up](M5_MEMORY_RESOURCE_REPORT.md) adds 384 fresh synthetic cases: faster equivalent implementation, but resource/context criteria fail. Examined historical windows are not untouched evidence.\n  - **Next:** Freeze a separate eligible confirmation protocol/sample; do not infer market recurrence from synthetic gains.",
-      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Independent recurring BTC episodes, frozen effect/power design and owner-approved opening remain absent; synthetic recurrence is insufficient.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "L57",
-      "canonical_definition": "Add optional bounded candidate admission/retirement experiment only after a fixed registry comparison.",
+      "canonical_definition": "Add optional bounded candidate admission/retirement experiment only after a fixed registry comparison. Evaluate incremental value under the same search budget with independently matured outcomes; prevent repeated test selection. Distinguish dynamic expert pool from core fixed-library experiments.",
       "baseline_status": "DEFERRED",
       "disposition": "deferred",
       "stage": "C5",
@@ -29,78 +30,89 @@
         "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional dynamic candidates deferred after fixed-library comparisons; no M5 component is promoted.\n  - **Next:** Revisit only under a separate bounded protocol with evidence justifying added complexity.",
-      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "No promoted fixed-library gain justifies dynamic admission; a new bounded hypothesis is required.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D03",
-      "canonical_definition": "Begin permitted read-only prospective collection of aggregate position observations, L2, trades, contexts and funding; add monitoring and versioned manifests.",
+      "canonical_definition": "Begin permitted read-only prospective collection of aggregate position observations, L2, trades, contexts and funding; add monitoring and versioned manifests. If no historical map coverage, label historical liquidation domain unavailable. Synthetic scenarios remain a separate mechanism/stress experiment.",
       "baseline_status": "IN_PROGRESS",
       "disposition": "blocked",
       "stage": "C3",
       "evidence": [
-        "docs/v2/PROGRESS.md#d03"
+        "docs/v2/PROGRESS.md#d03",
+        "docs/v2/FULL_PROSPECTIVE_PROPOSAL.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [coverage pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/status.json). Trades/contexts collection exists; L2/aggregate positions are not complete and no collection expansion is authorized here.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "New L2/aggregate collection needs explicit operational permission and verified live rights; schedules remain cancelled.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D04",
-      "canonical_definition": "Request sample crypto option chain histories and cross-market sources with release-time metadata; inspect coverage, units and license.",
+      "canonical_definition": "Request sample crypto option chain histories and cross-market sources with release-time metadata; inspect coverage, units and license. Prioritize direct crypto connections. Budget approval is a separate user decision; no purchases assumed.",
       "baseline_status": "TODO",
       "disposition": "partial",
       "stage": "C1",
       "evidence": [
-        "docs/v2/PROGRESS.md#d04"
+        "docs/v2/PROGRESS.md#d04",
+        "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Actual crypto sample obtained; complete historical release metadata and eligible US/cross-market sample permissions still missing; no provider contact authorized.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D05",
-      "canonical_definition": "Maintain dataset-specific readiness matrix: raw rows, usable rows after warmup/masks, common window, mature labels, effective sample count, units, gaps, source version, observed/estimated timestamps, license and cost.",
+      "canonical_definition": "Maintain dataset-specific readiness matrix: raw rows, usable rows after warmup/masks, common window, mature labels, effective sample count, units, gaps, source version, observed/estimated timestamps, license and cost. Update dated checkpoint without changing frozen lock/config. Missingness stays missing, never zero flow.",
       "baseline_status": "IN_PROGRESS",
       "disposition": "partial",
       "stage": "C2",
       "evidence": [
         "docs/v2/PROGRESS.md#d05",
-        "docs/v2/FULL_SETTLEMENT_READINESS.md"
+        "docs/v2/FULL_SETTLEMENT_READINESS.md",
+        "docs/v2/M8_INTEGRATED_EVALUATION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [initial data matrix](GATES.md#data-readiness). Initial readiness matrix recorded; usable rows, mature/effective counts, lineage/license and per-source manifests remain incomplete.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Exact TradFi references/types/event inventory and use-specific rights remain unresolved; native N-asset support does not establish currency/venue portability.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Dataset matrix now records rows/windows/blocks/unknowns; exact effective sample sizes, older usable lineage and unavailable-source clocks remain unresolved.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D06",
-      "canonical_definition": "Measure bytes/day, peak event rate and host uptime on actual collector; plan capped retention, checksum-verified archival, recovery and capacity review (\u00a717).",
+      "canonical_definition": "Measure bytes/day, peak event rate and host uptime on actual collector; plan capped retention, checksum-verified archival, recovery and capacity review (\u00a717). Preserve existing 5 GB guard until a reviewed replacement is approved. Never silently drop unrecoverable data or delete frozen evidence.",
       "baseline_status": "IN_PROGRESS",
       "disposition": "partial",
       "stage": "C2",
       "evidence": [
-        "docs/v2/PROGRESS.md#d06"
+        "docs/v2/PROGRESS.md#d06",
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [dated reconciliation](status/2026-11-30.json). Current bytes and the 5 GB cap recorded; bytes/day, peak rate, uptime, verified archive and recovery plan remain.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Local archive/restore measured; actual collector bytes/day, peak rates and uptime need an authorized observation window without modifying it.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D07",
-      "canonical_definition": "Prepare bounded sampling plans for L2, aggregate liquidation positions and crypto options now, even before their predictors are implemented.",
+      "canonical_definition": "Prepare bounded sampling plans for L2, aggregate liquidation positions and crypto options now, even before their predictors are implemented. Check legal access, rate limits, provenance, storage and user budget first; new recurring jobs, paid data or expanded retention require explicit operational approval. Collect only relevant aggregate research information, not unnecessary individual identities.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "validated",
       "stage": "C3",
       "evidence": [
-        "docs/v2/PROGRESS.md#d07"
+        "docs/v2/PROGRESS.md#d07",
+        "docs/v2/FULL_SAMPLING_PLANS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Planning acceptance complete for bounded options, aggregate positions and L2 with explicit rights/storage/activation stops; collection is not authorized by this checkbox.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": true
     },
     {
       "task": "D08",
-      "canonical_definition": "Verify historical funding/oracle and matching gate for the original forward candidate.",
+      "canonical_definition": "Verify historical funding/oracle and matching gate for the original forward candidate. If blocked, keep it inactive, publish coverage, and continue independent studies. Any prospective trial of a simpler model receives a new protocol ID, training minimum justified before evaluation, own immutable journal and no pooling with old pilots.",
       "baseline_status": "IN_PROGRESS",
       "disposition": "blocked",
       "stage": "C2",
@@ -109,12 +121,13 @@
         "docs/v2/FULL_SETTLEMENT_READINESS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [coverage pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/status.json). Frozen matching gate retained; usable flow and historical funding/oracle evidence remain inadequate.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Exact TradFi references/types/event inventory and use-specific rights remain unresolved; native N-asset support does not establish currency/venue portability.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Original Hyperliquid candidate still lacks matched usable flow and historical funding/oracle coverage; Binance proxies cannot satisfy its venue gate.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D60",
-      "canonical_definition": "Extend A0/A1 to A2 with verified L2/trade features: spread, depth, imbalance, microprice, signed flow, OFI and impact.",
+      "canonical_definition": "Extend A0/A1 to A2 with verified L2/trade features: spread, depth, imbalance, microprice, signed flow, OFI and impact. Label snapshot-derived approximations; separate execution-cost models from return forecasts.",
       "baseline_status": "IN_PROGRESS",
       "disposition": "partial",
       "stage": "C3",
@@ -123,12 +136,13 @@
         "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [matched pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE2_RESULTS.md). Signed-flow pilot exists; full L2 spread/depth/OFI/impact coverage and V2 A2 remain.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Signed taker flow exists; price-level sequences, spread/OFI/impact and verified L2 units/arrival history remain missing. Band depth is not L2.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D61",
-      "canonical_definition": "Fit regularized return models and optional GBDT with common target/horizon; add shorter-horizon execution forecasts only when timestamps support them.",
+      "canonical_definition": "Fit regularized return models and optional GBDT with common target/horizon; add shorter-horizon execution forecasts only when timestamps support them. Test incremental scores, calibration and net utility under matched costs.",
       "baseline_status": "IN_PROGRESS",
       "disposition": "partial",
       "stage": "C3",
@@ -137,12 +151,13 @@
         "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [matched pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE2_RESULTS.md). Regularized pilot return models exist; eligible V2 microstructure comparison remains.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Old return pilot preserved and new flow-risk candidate closed; shorter-horizon return/execution models need eligible timestamps and a fresh justified protocol.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D62",
-      "canonical_definition": "If verified position snapshot coverage exists, build frozen aggregate liquidation zones, coverage/uncertainty and scenario-aware cross-margin estimates; no individual targeting.",
+      "canonical_definition": "If verified position snapshot coverage exists, build frozen aggregate liquidation zones, coverage/uncertainty and scenario-aware cross-margin estimates; no individual targeting. Separate resting liquidity from forced-flow estimates.",
       "baseline_status": "IN_PROGRESS",
       "disposition": "partial",
       "stage": "C3",
@@ -151,12 +166,13 @@
         "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [liquidation pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE3_LIQUIDATION.md). Aggregate-map prototype only; verified point-in-time coverage and cross-margin uncertainty remain.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Aggregate-map prototype lacks contemporaneous version/coverage and cross-margin assumptions; obtain lawful original capture/publication metadata first.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D63",
-      "canonical_definition": "Build vulnerable-notional/depth pressure, mark-price zone-hit labels, conditional cascade labels where confirmed events exist, and severity/tail forecasts.",
+      "canonical_definition": "Build vulnerable-notional/depth pressure, mark-price zone-hit labels, conditional cascade labels where confirmed events exist, and severity/tail forecasts. Freeze zones and labels before outcomes. Handle missingness, censoring and class imbalance.",
       "baseline_status": "BLOCKED",
       "disposition": "blocked",
       "stage": "C3",
@@ -165,12 +181,13 @@
         "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Verified time-available zones, mark paths and confirmed event labels are missing. Synthetic scenarios may proceed separately.\n  - **Next:** Resolve the named prerequisite; record a separate synthetic or reduced-scope study if appropriate.",
-      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Time-available zones, continuous marks, matched depth and independently confirmed cascade events are absent; no reliable hit/severity labels.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D64",
-      "canonical_definition": "Compare distance/volatility/OI controls vs map-enhanced logistic/survival/GBDT models on matched periods.",
+      "canonical_definition": "Compare distance/volatility/OI controls vs map-enhanced logistic/survival/GBDT models on matched periods. Score hit/cascade Brier/log loss, PR-AUC, event count, calibration, tail error and conditional risk benefit. Test map coverage/proxy sensitivity; no verified cascade claim without event data.",
       "baseline_status": "BLOCKED",
       "disposition": "blocked",
       "stage": "C3",
@@ -179,12 +196,13 @@
         "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Matched point-in-time map/event dataset is missing; sparse prototypes do not validate predictions.\n  - **Next:** Resolve the named prerequisite; record a separate synthetic or reduced-scope study if appropriate.",
-      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Need D62/D63 matched event panel and sufficient date/event support before freezing logistic/survival comparison; no surrogate labels.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D65",
-      "canonical_definition": "Add liquidation risk scenarios to the common optimizer/risk engine as independent ablation; do not treat cluster hits as guaranteed direction.",
+      "canonical_definition": "Add liquidation risk scenarios to the common optimizer/risk engine as independent ablation; do not treat cluster hits as guaranteed direction. Evaluate stress outcomes, downside risk and foregone utility under identical limits.",
       "baseline_status": "BLOCKED",
       "disposition": "blocked",
       "stage": "C3",
@@ -193,12 +211,13 @@
         "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Integrated risk/optimizer and eligible liquidation scenario evidence are missing.\n  - **Next:** Resolve the named prerequisite; record a separate synthetic or reduced-scope study if appropriate.",
-      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Risk integration exists but no calibrated eligible liquidation scenarios; synthetic optional-domain removal is not a defensive financial ablation.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D66",
-      "canonical_definition": "Defer marked Hawkes or endogenous liquidity/forced-flow dynamics until sufficiently granular confirmed event evidence exists.",
+      "canonical_definition": "Defer marked Hawkes or endogenous liquidity/forced-flow dynamics until sufficiently granular confirmed event evidence exists. Compare with Poisson/simple survival baselines before adding complexity.",
       "baseline_status": "DEFERRED",
       "disposition": "deferred",
       "stage": "C3",
@@ -207,12 +226,13 @@
         "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Wait for granular confirmed events and simple point-process baselines.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Confirmed granular events and simple point-process baselines must justify any future Hawkes model; not promoted by deferral.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D67",
-      "canonical_definition": "Validate historical BTC/ETH option chains, expired contracts, strikes, expiry, quote units, multiplier, underlying, OI, Greeks, trade-side semantics and timestamps.",
+      "canonical_definition": "Validate historical BTC/ETH option chains, expired contracts, strikes, expiry, quote units, multiplier, underlying, OI, Greeks, trade-side semantics and timestamps. Use point-in-time chain data; no reconstruction from today's universe.",
       "baseline_status": "TODO",
       "disposition": "partial",
       "stage": "C1",
@@ -221,12 +241,13 @@
         "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Resolve historical multiplier/Greek/OI publication and chain-history eligibility; current one-day chains do not pass D67.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Resolve historical contract multiplier, Greek derivative basis, exact expiry and OI-asof/publication; one-day chains are not historical surface coverage.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D68",
-      "canonical_definition": "Implement IV/skew/term structure, unsigned Greek exposures, scenario signed GEX/DEX and alternative dealer-inventory assumptions.",
+      "canonical_definition": "Implement IV/skew/term structure, unsigned Greek exposures, scenario signed GEX/DEX and alternative dealer-inventory assumptions. Keep observed flow/OI separate from modeled dealer sign. Reconcile units and stress spot/vol shocks.",
       "baseline_status": "TODO",
       "disposition": "partial",
       "stage": "C1",
@@ -235,40 +256,43 @@
         "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Unit-safe feature arithmetic passes; full-source exposure validation awaits D67.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Unit-safe feature arithmetic and finite-difference checks pass; real signed/unsigned exposure validation depends on D67 and dealer scenarios stay hypothetical.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D69",
-      "canonical_definition": "Fit options-only incremental models against the same available price/perp/microstructure baseline; test directional, volatility, tail and risk metrics.",
+      "canonical_definition": "Fit options-only incremental models against the same available price/perp/microstructure baseline; test directional, volatility, tail and risk metrics. Repeat across plausible sign assumptions and common periods. No claims about named dealers or true inventory.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "rejected candidate / study completed",
       "stage": "C1",
       "evidence": [
         "docs/v2/PROGRESS.md#d69",
         "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "O1 candidate closed:98 dates, all four mean loss differences worse, intervals cross zero; no tuning or promotion.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Fixed O1 risk study closed with worse mean losses and uncertain differences; broader directional/tail scope untested. No tuning or enlarged search this cycle.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D70",
-      "canonical_definition": "If eligible liquidation data also exist, compare joint gamma \u00d7 liquidity \u00d7 liquidation interactions with additive controls.",
+      "canonical_definition": "If eligible liquidation data also exist, compare joint gamma \u00d7 liquidity \u00d7 liquidation interactions with additive controls. Otherwise evaluate gamma \u00d7 liquidity alone. Test robust value before vanna/charm, stochastic inventory inference or complex surface models.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "blocked",
       "stage": "C3",
       "evidence": [
         "docs/v2/PROGRESS.md#d70",
         "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Joint gamma/liquidity/liquidation study requires independently eligible chains, L2 and liquidation labels on a common window.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D71",
-      "canonical_definition": "Integrate direct crypto-linked data first: cross-venue perps/spot, CME BTC/ETH derivatives, crypto ETF flows and crypto-linked options, subject to coverage/licensing.",
+      "canonical_definition": "Integrate direct crypto-linked data first: cross-venue perps/spot, CME BTC/ETH derivatives, crypto ETF flows and crypto-linked options, subject to coverage/licensing. Validate session calendars, actual release times and staleness.",
       "baseline_status": "TODO",
       "disposition": "partial",
       "stage": "C3",
@@ -277,54 +301,59 @@
         "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Crypto-linked options index integrated descriptively; other venues/CME/ETF flows need separate permitted histories and publication semantics.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D72",
-      "canonical_definition": "Test lagged cross-market signals and regime conditioning against identical core feature/model controls; use common windows.",
+      "canonical_definition": "Test lagged cross-market signals and regime conditioning against identical core feature/model controls; use common windows. Distinguish observed flow from direction and latent exposure.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "blocked",
       "stage": "C3",
       "evidence": [
         "docs/v2/PROGRESS.md#d72",
         "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "No eligible new lagged cross-market panel; freeze a specific information-value hypothesis only after release-clock and rights verification.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D73",
-      "canonical_definition": "Only after feasibility and a clear hypothesis, evaluate SPX/QQQ options, VIX, broad index/rates and selected crypto-linked equity features.",
+      "canonical_definition": "Only after feasibility and a clear hypothesis, evaluate SPX/QQQ options, VIX, broad index/rates and selected crypto-linked equity features. Test conditional relevance and multiple-testing burden.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "blocked",
       "stage": "C1",
       "evidence": [
         "docs/v2/PROGRESS.md#d73",
-        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md",
+        "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "US option/index history needs use-specific license, reference/session/holiday and publication proof; public index availability is not OPRA entitlement.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D74",
-      "canonical_definition": "Evaluate off-exchange prints and options-flow features with reporting delays, venue flags and uncertainty.",
+      "canonical_definition": "Evaluate off-exchange prints and options-flow features with reporting delays, venue flags and uncertainty. Never assume dark-pool prints identify dealer identity or net positioning. Separate low-frequency COT/ETF disclosures and optional news from high-frequency features.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "blocked",
       "stage": "C1",
       "evidence": [
         "docs/v2/PROGRESS.md#d74",
         "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "FINRA aggregate delayed reports are not institution-identified flow; exact reporting/venue flags and options-flow rights/history missing.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "D75",
-      "canonical_definition": "Compare marginal predictive/risk improvement, acquisition cost, maintenance burden, data availability and robustness.",
+      "canonical_definition": "Compare marginal predictive/risk improvement, acquisition cost, maintenance burden, data availability and robustness. Add advanced models or LLM timestamped extraction only under predeclared matched controls. No automatic paid subscription.",
       "baseline_status": "TODO",
       "disposition": "partial",
       "stage": "C3",
@@ -333,12 +362,13 @@
         "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Closed fixed flow-risk candidate:365 dates,uncertain small increment. Depth/OI schema sample only; original release/units/rights and liquidation mark paths/independent event support remain explicit source gates. No automaticfollow-up.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "O1 and flow report marginal risk loss, support and zero acquisition cost; broader cross-market cost/maintenance/robustness comparison awaits eligible sources.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "P70",
-      "canonical_definition": "Generalize instrument keys, metadata, mark/oracle/funding streams, signed quantity and state accounting to ETH/SOL.",
+      "canonical_definition": "Generalize instrument keys, metadata, mark/oracle/funding streams, signed quantity and state accounting to ETH/SOL. Add asset-specific fixtures and multi-asset reconciliation. Validate point-in-time universe membership and quote/settlement currency conversions.",
       "baseline_status": "IN_PROGRESS",
       "disposition": "partial",
       "stage": "C2",
@@ -347,12 +377,13 @@
         "docs/v2/FULL_SETTLEMENT_READINESS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [Joint replay validation](M7_PORTFOLIO_VALIDATION.md), Stage 9 / PR #7; 21 repeated trials and restored shared-account checkpoints, 81 tests, complete target/risk/cost logs and funding bridges. Conservative 1\u00d7 cross scope; no efficacy or venue liquidation claim. Non-USDT conversion/dynamic universe remain unsupported.\n  - **Next:** Preserve joint invariants; separately freeze longer risk-matched/generalization studies and complete eligible data/systems work.",
-      "next_decision": "Exact TradFi references/types/event inventory and use-specific rights remain unresolved; native N-asset support does not establish currency/venue portability.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Native USDT N-asset keys/ledger exist; actual scope-specific marks/oracles/reference types and other collateral/venue semantics remain unverified.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "P76",
-      "canonical_definition": "Evaluate transfer/generalization across assets with held-out asset/time tests; do not assume correlated assets supply independent observations.",
+      "canonical_definition": "Evaluate transfer/generalization across assets with held-out asset/time tests; do not assume correlated assets supply independent observations. Any dynamic universe/admission rule is separately tested.",
       "baseline_status": "TODO",
       "disposition": "blocked",
       "stage": "C5",
@@ -361,8 +392,9 @@
         "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Examined asset/time outcomes are development; need a fresh independent cohort, frozen controls and powered design with explicit owner approval.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "L59",
@@ -375,8 +407,9 @@
         "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional GX study after fixed-library controls; not a core integration prerequisite.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "R9 fixed-versus-evolving search is optional and needs new useful information plus explicit hypothesis/scope; no candidate search now.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "L60",
@@ -389,12 +422,13 @@
         "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional GX study after fixed-library controls; not a core integration prerequisite.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Measured inference cost exists but no justified R10 learning scheduler/opportunity experiment; cost registry alone is not scheduler validation.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "L61",
-      "canonical_definition": "Compare learning allocation policies on paired synthetic episodes, then independently on real-data tasks with fixed budgets and enough mature feedback.",
+      "canonical_definition": "Compare learning allocation policies on paired synthetic episodes, then independently on real-data tasks with fixed budgets and enough mature feedback. Vary resource scarcity, correlation, drift and feedback delay; report overhead and marginal improvement. No claim of GAUSE benefit without direct comparisons.",
       "baseline_status": "DEFERRED",
       "disposition": "deferred",
       "stage": "C5",
@@ -403,12 +437,13 @@
         "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional GX study after fixed-library controls; not a core integration prerequisite.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Learning-allocation comparisons require L60 controls, fixed budgets, paired synthetic design and independent mature real feedback.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "L62",
-      "canonical_definition": "If R9/R10 earn promotion, integrate the scheduler and versioned admission/rollback as optional features.",
+      "canonical_definition": "If R9/R10 earn promotion, integrate the scheduler and versioned admission/rollback as optional features. Keep fixed-library and uniform-budget alternatives runnable.",
       "baseline_status": "DEFERRED",
       "disposition": "deferred",
       "stage": "C5",
@@ -417,12 +452,13 @@
         "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional GX study after fixed-library controls; not a core integration prerequisite.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "No R9/R10 promotion; do not enable scheduler/admission based on registry rollback alone.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "L63",
-      "canonical_definition": "If studying LLM features, register a separate optional comparison: numeric-only vs identical numeric model plus timestamped LLM extraction; record model/version, prompt hash, inference time/cost, source publication/availability and structured output schema.",
+      "canonical_definition": "If studying LLM features, register a separate optional comparison: numeric-only vs identical numeric model plus timestamped LLM extraction; record model/version, prompt hash, inference time/cost, source publication/availability and structured output schema. Use prospective evaluation or explicitly address future-knowledge contamination; no historical claims based on memorized future events. Invalid output masks the feature, never produces an order. Require independent validation and budget approval before enabling costly APIs.",
       "baseline_status": "DEFERRED",
       "disposition": "deferred",
       "stage": "C5",
@@ -431,117 +467,133 @@
         "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional separate LLM feature experiment; no LLM/API budget enabled.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "No approved timestamped LLM-feature hypothesis, inference budget or eligible content; numeric controls remain baseline.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "P80",
-      "canonical_definition": "Assemble a capability registry showing for each domain `candidate`, `validated`, `deferred`, `rejected`, or `enabled_for_research`, with target contracts, coverage, model version, computational cost and supporting run IDs.",
+      "canonical_definition": "Assemble a capability registry showing for each domain `candidate`, `validated`, `deferred`, `rejected`, or `enabled_for_research`, with target contracts, coverage, model version, computational cost and supporting run IDs. Default configurations activate only justified modules. Keep one minimal BTC config runnable forever.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "validated",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#p80"
+        "docs/v2/PROGRESS.md#p80",
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Six-domain versioned capability/cost/evidence registry and minimal BTC cash CLI verified; failed/unavailable modules disabled, no model promotion.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": true
     },
     {
       "task": "P81",
-      "canonical_definition": "Integrate eligible statistical price, funding/positioning, microstructure, liquidation, options/hedging and cross-market domains.",
+      "canonical_definition": "Integrate eligible statistical price, funding/positioning, microstructure, liquidation, options/hedging and cross-market domains. Support multiple experts per compatible target where useful (around two per domain as an initial target, not quota). Use a separate learned mapping or risk scenario input for distinct event/intensity/cost targets; never average incompatible predictions.",
       "baseline_status": "TODO",
       "disposition": "partial",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#p81"
+        "docs/v2/PROGRESS.md#p81",
+        "docs/v2/M8_INTEGRATED_EVALUATION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Typed compatible risk interfaces and six-domain synthetic integration pass; real liquidation/options/cross-market source/model eligibility still absent.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "P82",
-      "canonical_definition": "Upgrade to calibrated predictive distributions and tail estimates where validation supports them.",
+      "canonical_definition": "Upgrade to calibrated predictive distributions and tail estimates where validation supports them. Use mixture CDF inversion or samples; evaluate predictive calibration, uncertainty and missing-domain behavior. Build joint scenarios for portfolio risk separately.",
       "baseline_status": "TODO",
       "disposition": "partial",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#p82"
+        "docs/v2/PROGRESS.md#p82",
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Proper-score/mixture inversion mathematics pass; learned calibrated distributions/tails and joint market scenarios require actual validation.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "P83",
-      "canonical_definition": "Enable best supported contextual/hierarchical learning, regime memory, archive and gated transfer independently.",
+      "canonical_definition": "Enable best supported contextual/hierarchical learning, regime memory, archive and gated transfer independently. Log effective flat weights, routing context, model versions, delayed scores, transfer decisions, resource usage and failure masks. Keep stronger simple alternatives available.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "deferred",
       "stage": "C4",
       "evidence": [
         "docs/v2/PROGRESS.md#p83",
         "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Failed hierarchy/memory/transfer remain disabled; no supported advanced mechanism to enable. Simple EWMA/HAR controls preserved.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "P84",
-      "canonical_definition": "Integrate centralized portfolio optimizer, risk engine and simulated OMS.",
+      "canonical_definition": "Integrate centralized portfolio optimizer, risk engine and simulated OMS. Add asynchronous clocks, causal snapshot/version checks and stale-data responses. Run same market replay through minimal and full variants with identical execution assumptions.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "validated",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#p84"
+        "docs/v2/PROGRESS.md#p84",
+        "docs/v2/M8_INTEGRATED_EVALUATION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "XP allocator, independent risk and simulated OMS integrated; causal/stale/pending checks and identical minimal/full three-asset synthetic replay verified, with1/5/13fixtures. Scope is native-USDT proxy research.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": true
     },
     {
       "task": "P85",
-      "canonical_definition": "Test component additions and leave-one-domain-out/leave-one-mechanism-out ablations.",
+      "canonical_definition": "Test component additions and leave-one-domain-out/leave-one-mechanism-out ablations. Use a factorial subset for key interactions if predeclared and budgeted. Separate improvements from information richness, architecture, memory, optimizer and execution. A full-system comparison alone does not identify causal component contributions.",
       "baseline_status": "TODO",
       "disposition": "partial",
       "stage": "C6",
       "evidence": [
-        "docs/v2/PROGRESS.md#p85"
+        "docs/v2/PROGRESS.md#p85",
+        "docs/v2/M8_INTEGRATED_EVALUATION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Engineering missing-domain ablations pass; scientific R11/causal contribution study deferred without a new eligible useful signal.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "P86",
-      "canonical_definition": "Stress robustness under gaps, delayed US feeds, high volatility, low liquidity, fee/funding changes, corrupted features, model drift, rare regimes, solver failure and missing experts.",
+      "canonical_definition": "Stress robustness under gaps, delayed US feeds, high volatility, low liquidity, fee/funding changes, corrupted features, model drift, rare regimes, solver failure and missing experts. Measure compute/latency/memory, data costs, coverage and net equity utility; enforce resource caps.",
       "baseline_status": "TODO",
       "disposition": "partial",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#p86"
+        "docs/v2/PROGRESS.md#p86",
+        "docs/v2/M8_INTEGRATED_EVALUATION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Timing/corruption/pending/restart/high-variance/double-cost fixtures pass; real regime drift, liquidity stress and cost/risk-matched net utility remain unvalidated.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "P87",
-      "canonical_definition": "Freeze final candidate, configs, data versions, registry, model/search budget and acceptance rules before untouched historical test.",
+      "canonical_definition": "Freeze final candidate, configs, data versions, registry, model/search budget and acceptance rules before untouched historical test. Evaluate every declared baseline and report uncertainty, all trials and negative findings. Reserve fresh data for revisions.",
       "baseline_status": "TODO",
       "disposition": "partial",
       "stage": "C6",
       "evidence": [
-        "docs/v2/PROGRESS.md#p87"
+        "docs/v2/PROGRESS.md#p87",
+        "docs/v2/M8_INTEGRATED_EVALUATION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Engineering candidate/config/data/registry frozen; confirmatory meaningful effect, powered sample and human opening approval absent; reservations locked.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "P88",
-      "canonical_definition": "Add optional research extensions only as new experiments: state-space inference, Hawkes, DeepLOB, dynamic expert admission, stochastic control/MPC, GAUSE-style retraining allocation or NicheMem-style retrieval.",
+      "canonical_definition": "Add optional research extensions only as new experiments: state-space inference, Hawkes, DeepLOB, dynamic expert admission, stochastic control/MPC, GAUSE-style retraining allocation or NicheMem-style retrieval. Justify each by a measured failure mode; use ablations and resource-matched baselines.",
       "baseline_status": "DEFERRED",
       "disposition": "deferred",
       "stage": "C5",
@@ -550,99 +602,114 @@
         "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional extensions require an observed failure mode and independent registered experiment.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Fresh independent cohort/freeze/owner approval for confirmation; otherwise no expansion without new complementary information and a separate justified hypothesis.",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Optional DeepLOB/Hawkes/MPC/GAUSE/NicheMem require measured failure mode and new approved resource-matched hypothesis.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "P89",
-      "canonical_definition": "Add dashboards/reporting from the evidence ledger: data coverage, aggregate fragility, forecast uncertainty, expert competence/weights, portfolio exposure, risk decisions, costs, margin and reconciliation.",
+      "canonical_definition": "Add dashboards/reporting from the evidence ledger: data coverage, aggregate fragility, forecast uncertainty, expert competence/weights, portfolio exposure, risk decisions, costs, margin and reconciliation. Dashboard is not a prerequisite to learning validation.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "validated",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#p89"
+        "docs/v2/PROGRESS.md#p89",
+        "docs/v2/M8_INTEGRATED_EVALUATION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Static evidence view includes coverage, unavailable fragility, uncertainty, control weights/scores, positions, risk, fees/funding, modeled margin and reconciliation; no hosted service.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": true
     },
     {
       "task": "P90",
-      "canonical_definition": "Freeze prospective protocol before collection: primary endpoints, comparison policies, required event/period counts, coverage, costs, uncertainty, drift rules, safe failures, stopping/extension rule and no tuning on evaluation outcomes.",
+      "canonical_definition": "Freeze prospective protocol before collection: primary endpoints, comparison policies, required event/period counts, coverage, costs, uncertainty, drift rules, safe failures, stopping/extension rule and no tuning on evaluation outcomes. A long duration without enough independent events is insufficient.",
       "baseline_status": "IN_PROGRESS",
       "disposition": "partial",
       "stage": "C7",
       "evidence": [
-        "docs/v2/PROGRESS.md#p90"
+        "docs/v2/PROGRESS.md#p90",
+        "docs/v2/FULL_PROSPECTIVE_PROPOSAL.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [protocol pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/protocol.json). Earlier frozen pilot protocols exist; M9 protocol must be registered separately for its final candidate.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Disabled proposal specifies reliability endpoints/cadence/caps, but scientific primary, event-count power, exact current rights and activation approval not frozen.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "P91",
-      "canonical_definition": "Run read-only shadow with actual arrival times, immutable forecast/decision IDs before outcomes, conservative simulated fills, all errors and abstentions.",
+      "canonical_definition": "Run read-only shadow with actual arrival times, immutable forecast/decision IDs before outcomes, conservative simulated fills, all errors and abstentions. Never submit actual orders in shadow.",
       "baseline_status": "IN_PROGRESS",
       "disposition": "blocked",
       "stage": "C7",
       "evidence": [
-        "docs/v2/PROGRESS.md#p91"
+        "docs/v2/PROGRESS.md#p91",
+        "docs/v2/FULL_PROSPECTIVE_PROPOSAL.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [binance pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/forward/results/SETUP_REPORT.md). Earlier runner and HL collector exist; no integrated V2 shadow forecast/trade loop or prospective result yet.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "No approved activation or actual prospectively received immutable predictions; synthetic logs do not count.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "P92",
-      "canonical_definition": "Validate streaming/restart/fault behavior, timestamp lag, stale feeds, duplicate/out-of-order messages, risk halts and equity reconciliation.",
+      "canonical_definition": "Validate streaming/restart/fault behavior, timestamp lag, stale feeds, duplicate/out-of-order messages, risk halts and equity reconciliation. Keep a separate incident log and audit trail. Compare shadow vs historical assumptions, not simulated fills vs nonexistent actual fills.",
       "baseline_status": "IN_PROGRESS",
       "disposition": "partial",
       "stage": "C7",
       "evidence": [
-        "docs/v2/PROGRESS.md#p92"
+        "docs/v2/PROGRESS.md#p92",
+        "docs/v2/FULL_PROSPECTIVE_PROPOSAL.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [hyperliquid pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/SETUP_REPORT.md). Pilot restart/integrity checks exist; integrated streaming fault/risk/reconciliation suite remains.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Offline queue/restart/timing/accounting faults validated; actual stream lag/incidents and shadow-versus-historical assumption audit require approved observation.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "P93",
-      "canonical_definition": "Analyze prospective results under frozen rules with paired comparisons and cost/risk uncertainty.",
+      "canonical_definition": "Analyze prospective results under frozen rules with paired comparisons and cost/risk uncertainty. If evidence is insufficient, extend only under declared protocol or start a new evaluation; report negative/inconclusive outcomes.",
       "baseline_status": "BLOCKED",
       "disposition": "blocked",
       "stage": "C7",
       "evidence": [
-        "docs/v2/PROGRESS.md#p93"
+        "docs/v2/PROGRESS.md#p93",
+        "docs/v2/FULL_PROSPECTIVE_PROPOSAL.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No completed V2 prospective evaluation or mature shadow outcomes.\n  - **Next:** Resolve the named prerequisite; record a separate synthetic or reduced-scope study if appropriate.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "No prospective mature data or approved scientific rules; do not score/open reserved outcomes or extend retrospectively.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "P94",
-      "canonical_definition": "Prepare research paper: describe task, theory assumptions, mechanism, literature positioning, synthetic and market results, data provenance, ablations, constraints, limitations, artifacts and negative findings.",
+      "canonical_definition": "Prepare research paper: describe task, theory assumptions, mechanism, literature positioning, synthetic and market results, data provenance, ablations, constraints, limitations, artifacts and negative findings. Separate learning contribution from application engineering and any exploratory market mechanisms.",
       "baseline_status": "TODO",
       "disposition": "partial",
       "stage": "C6",
       "evidence": [
-        "docs/v2/PROGRESS.md#p94"
+        "docs/v2/PROGRESS.md#p94",
+        "docs/v2/M8_INTEGRATED_EVALUATION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Local reproducible manuscript scaffold prepared with negative findings/prior art; final claims, independent human reproduction and publication decision remain open.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "P95",
-      "canonical_definition": "Optional, only after independent current eligibility/venue terms/compliance and risk review: implement restricted authorized test adapter, isolated credentials and test reconciliation/guard suite.",
+      "canonical_definition": "Optional, only after independent current eligibility/venue terms/compliance and risk review: implement restricted authorized test adapter, isolated credentials and test reconciliation/guard suite. Real-money trading is outside this roadmap's scientific definition of done and never follows automatically from positive backtests/shadow evidence.",
       "baseline_status": "DEFERRED",
       "disposition": "deferred",
       "stage": "C7",
       "evidence": [
-        "docs/v2/PROGRESS.md#p95"
+        "docs/v2/PROGRESS.md#p95",
+        "docs/v2/FULL_PROSPECTIVE_PROPOSAL.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional signed test adapter; no order authorization supplied.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Optional signed test adapter requires separate current eligibility/risk/credential approval; no transport implemented or enabled.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "S00",
@@ -651,50 +718,58 @@
       "disposition": "partial",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#s00"
+        "docs/v2/PROGRESS.md#s00",
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [dated reconciliation](status/2026-11-30.json). Collector health/size/cap recorded; host specs, sustained rates/growth and source license audit remain.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Host specs/caps recorded; current actual collector rates/growth/uptime unmeasured and no collector changes authorized.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "S01",
       "canonical_definition": "Establish manifest-based capacity benchmark config, serial reference runner, instrumentation and per-clock deadlines, resource budgets and measured baselines for C0.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "validated",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#s01"
+        "docs/v2/PROGRESS.md#s01",
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Frozen C0 serial workload/profile/deadlines/resources/instrumentation pass with retained traces and exact replay; no operational tier extrapolation.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": true
     },
     {
       "task": "S02",
-      "canonical_definition": "Establish raw/normalized/derived retention plan, verified archival/backup and restore drill; no unapproved retention, purchases or collector changes.",
+      "canonical_definition": "Establish raw/normalized/derived retention plan, verified archival/backup and restore drill; no unapproved retention, purchases or collector changes. Coordinate with D06.",
       "baseline_status": "TODO",
       "disposition": "partial",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#s02"
+        "docs/v2/PROGRESS.md#s02",
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Complete local bundles and fresh hash-verified restores pass; independent backup/failure-domain copy and approved longer retention still absent.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "S03",
       "canonical_definition": "Add bounded queues, deterministic ordering, idempotent consumer checkpoints and safe backpressure; test duplicate and interrupted writes.",
       "baseline_status": "IN_PROGRESS",
-      "disposition": "partial",
+      "disposition": "validated",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#s03"
+        "docs/v2/PROGRESS.md#s03",
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [hyperliquid pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/SETUP_REPORT.md). SQLite deduplication exists; bounded queues, consumer checkpoints and backpressure fault tests remain.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Bounded ordered queue, transactional idempotency, interrupted/stale writer and killed-writer recovery pass; committed-event RPO0 only, upstream pending replay required.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": true
     },
     {
       "task": "S05",
@@ -703,115 +778,135 @@
       "disposition": "partial",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#s05"
+        "docs/v2/PROGRESS.md#s05",
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [coverage pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/9a9c41f922c88bb563a579f0f0092d2e03781be9/pilots/hyperliquid/results/status.json). Pilot health/audit files exist; complete resource/latency/failure metrics and incident ownership remain.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Structured runtime/cost/latency/backlog/recovery metrics exist; actual feed gaps/lag/fill discrepancy and operational incident owner unresolved.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "S10",
-      "canonical_definition": "Run miniature C1 benchmark with eligible four-expert workload and then joint three-asset portfolio once G7 passes.",
+      "canonical_definition": "Run miniature C1 benchmark with eligible four-expert workload and then joint three-asset portfolio once G7 passes. Compare serial/parallel deterministic output on fixed fixtures.",
       "baseline_status": "TODO",
       "disposition": "partial",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#s10"
+        "docs/v2/PROGRESS.md#s10",
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Frozen one/three-asset five-implementation serial workloads pass; no serial/parallel equivalence or operational worker workload, so full C1 remains partial.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "S11",
-      "canonical_definition": "Introduce bounded local process workers only if profiling justifies; separate training and inference budgets, cache features by snapshot ID and pin model versions.",
+      "canonical_definition": "Introduce bounded local process workers only if profiling justifies; separate training and inference budgets, cache features by snapshot ID and pin model versions. Test worker timeouts and disabled-domain behavior.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "deferred",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#s11"
+        "docs/v2/PROGRESS.md#s11",
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "No measured bottleneck warrants workers; timeout/caching controls become relevant only after justified scope, not automatic process expansion.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "S12",
-      "canonical_definition": "Benchmark C2 with realistic replay/synthetic stress, 1\u00d7 and 2\u00d7 peak rate, declared latency/RAM/disk constraints and fault matrix.",
+      "canonical_definition": "Benchmark C2 with realistic replay/synthetic stress, 1\u00d7 and 2\u00d7 peak rate, declared latency/RAM/disk constraints and fault matrix. Publish accepted scope and bottlenecks.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "blocked",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#s12"
+        "docs/v2/PROGRESS.md#s12",
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "C2 lacks12\u201324eligible implementations, actual peak-rate basis, completed lower-tier parallel comparison and1x/2x workload evidence.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "S13",
-      "canonical_definition": "Implement versioned deployment/config migration and rollback, supervised process restart, durable backup and restore procedures.",
+      "canonical_definition": "Implement versioned deployment/config migration and rollback, supervised process restart, durable backup and restore procedures. Test read-only shadow guards on every deployment.",
       "baseline_status": "TODO",
       "disposition": "partial",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#s13"
+        "docs/v2/PROGRESS.md#s13",
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Version guards, disable-only rollback and local killed-writer restart pass; supervised deployment/migration and separate durable backup not authorized/validated.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "S14",
-      "canonical_definition": "Test C3 sustained/soak profile with multi-source data and failure scenarios; measure daily growth, deadline misses, backlog drain and recovery.",
+      "canonical_definition": "Test C3 sustained/soak profile with multi-source data and failure scenarios; measure daily growth, deadline misses, backlog drain and recovery. Upgrade storage/transport/compute only with measured necessity and approval.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "blocked",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#s14"
+        "docs/v2/PROGRESS.md#s14",
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "C3 requires prior-tier acceptance and approved sustained multi-source workload/soak;13synthetic instruments do not certify it.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "S15",
-      "canonical_definition": "Optional C4 large-scale stress capacity, using synthetic/replay workloads before actual coverage.",
+      "canonical_definition": "Optional C4 large-scale stress capacity, using synthetic/replay workloads before actual coverage. Verify per-target eligibility, reproducibility, shared risk, capacity and operating cost. Do not deploy more assets or models without financial/data gates.",
       "baseline_status": "DEFERRED",
       "disposition": "deferred",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#s15"
+        "docs/v2/PROGRESS.md#s15",
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** Optional C4 stress capability; lower-tier measurements and justification first.\n  - **Next:** Revisit only under the stated prerequisites and authorized scope.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Optional large-scale C4 stress requires prior tiers, workload necessity and fresh resource scope; no distributed infrastructure.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "S16",
-      "canonical_definition": "Evaluate simulation trading capacity vs notional, conservative participation, depth, slippage, liquidity stress and turnover.",
+      "canonical_definition": "Evaluate simulation trading capacity vs notional, conservative participation, depth, slippage, liquidity stress and turnover. Do not extrapolate tiny-trade returns to large capital; report limits/uncertainty.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "blocked",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#s16"
+        "docs/v2/PROGRESS.md#s16",
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Band-depth sample cannot identify executable spread/impact/participation. Capital-capacity sweep requires eligible L2/trades and calibrated execution assumptions.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": false
     },
     {
       "task": "S17",
       "canonical_definition": "Publish scaling report per level: hardware, trace/seed/hash, rates, active instances and forecasts per clock, latency percentiles, CPU/RAM/storage, costs, missingness, fault outcomes, RPO/RTO, decisions and unresolved bottlenecks.",
       "baseline_status": "TODO",
-      "disposition": "partial",
+      "disposition": "validated",
       "stage": "C4",
       "evidence": [
-        "docs/v2/PROGRESS.md#s17"
+        "docs/v2/PROGRESS.md#s17",
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Inspect exact master acceptance; execute only approved scope; no automatic promotion",
-      "owner": "Codex within C0-C7; future operations unassigned"
+      "next_decision": "Measured C0/scoped-C1 report includes hardware, jobs, traces, costs, latency/resources/faults/RPO/RTO; higher tiers explicitly unresolved, not certified.",
+      "owner": "Codex within C0-C7; future operations unassigned",
+      "validated": true
     }
-  ]
+  ],
+  "current_validated": 73,
+  "remaining_unchecked": 53
 }
