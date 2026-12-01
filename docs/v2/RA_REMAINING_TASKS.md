@@ -1,10 +1,8 @@
-# Remaining49 master acceptances after RA3a
+# Remaining48 master acceptances after RA3
 
-The complete126-task checklist has77 validated items. D05/D06/S00 are newly validated for inventory and measurement only. The requested fee/rule/liquidity audit is complete and merged as RA0/RA1/RA2; all frozen models/results are preserved. The instruction to continue is applied to every remaining task, but it cannot substitute for source history, future observations or positive scientific evidence. No remaining row is marked complete merely because it is deferred.
+The complete126-task checklist has78 validated items. D05/D06/S00/S10 are newly validated for readiness inventory, actual measurements and the fixed-model miniature runtime comparison. All original models and results remain unchanged. The prior local resource block is resolved by the owner's explicit3GB reserve approval; the total new-evidence cap remains150MB, including archives/restores and failed runs.
 
-The next immediately executable item is **S10**: the corrected fixed-checkpoint serial/parallel benchmark. Its code, input hashes, seed,30-cycle one/three-asset workloads and unchanged resource thresholds are committed. Available space is below6GB; the2MB output preflight stops before the corrected run. The owner has a pending request to permit3GB with the150MB total new-evidence cap. No limit has been lowered. Final package archival/restore remains pending for the same reason.
-
-All other remaining items below have a concrete data, scientific, future-time, infrastructure or fixed-model/disabled-operation dependency. New model experiments are inconsistent with the current fixed-model instruction. Future held-out samples remain locked. Current source availability is not historical eligibility. A complete local archive is not an independently backed-up dataset.
+The remaining items below have concrete data, scientific, future-time, infrastructure or fixed-model/disabled-operation dependencies. No unchecked task is relabelled complete merely because it is deferred. The completed S10 comparison does not justify production workers or higher capacity tiers. RA4 verifies the archive and final checklist; it does not open another model search or financial study.
 
 | Task | Disposition | Exact next dependency |
 |---|---|---|
@@ -50,18 +48,11 @@ All other remaining items below have a concrete data, scientific, future-time, i
 | P95 | deferred | Optional signed test adapter requires separate current eligibility/risk/credential approval; no transport implemented or enabled. |
 | S02 | partial | Complete local bundles and fresh hash-verified restores pass; independent backup/failure-domain copy and approved longer retention still absent. |
 | S05 | partial | Structured runtime/cost/latency/backlog/recovery metrics exist; actual feed gaps/lag/fill discrepancy and operational incident owner unresolved. |
-| S10 | partial | Run committed corrected no-fit one/three-asset serial/parallel benchmark when6GB headroom returns or the pending3GB reserve request is answered; preserve invalid first timing run. Verify all output/checkpoint hashes and report full-cycle latency before acceptance. |
 | S11 | deferred | No measured bottleneck warrants workers; timeout/caching controls become relevant only after justified scope, not automatic process expansion. |
-| S12 | blocked | Observed collector event-time peak is now measured, but C2 still lacks12–24 eligible distinct implementations, accepted lower-tier comparison and declared1x/2x full workload. Do not clone experts to inflate instance count. |
+| S12 | blocked | Observed collector peak and miniature serial/parallel equivalence are now measured. C2 still lacks12–24 eligible distinct implementations, operational lower-tier acceptance and declared1x/2x full workload. Do not clone experts to inflate counts. |
 | S13 | partial | Version guards, disable-only rollback and local killed-writer restart pass; supervised deployment/migration and separate durable backup not authorized/validated. |
 | S14 | blocked | C3 requires prior-tier acceptance and approved sustained multi-source workload/soak;13synthetic instruments do not certify it. |
 | S15 | deferred | Optional large-scale C4 stress requires prior tiers, workload necessity and fresh resource scope; no distributed infrastructure. |
 | S16 | blocked | RA2 audits all12,946 quantities against dated/current-only rule scenarios and causal volume. Many minimum-size/step mismatches remain; hourly volume cannot verify instantaneous spread, depth, impact or capacity. Need permitted historical execution evidence and a frozen rule-aware replay. |
 
-## Completion procedure after the immediate resource decision
-
-1. Run the corrected committed S10 workload once; preserve all modes and any failures. Compare forecasts and account checkpoint hashes exactly, retain startup/full-cycle/restore latency and resource metrics, and do not deploy workers solely because the comparison exists.
-2. Archive the new RA3 evidence within the original150MB total cap (including failed first-run evidence, archive and restore copies); verify complete member hashes and reproduce the frozen aggregate collector/readiness calculations. This is separate from the already completed273-file RA2 source restore.
-3. Reconcile canonical counts, source locks, schedules, protected model/results and repository links; publish/merge after CI. Any unresolved scientific/data tasks retain these dependencies rather than an artificial completion flag.
-
-The free next step toward an executable crypto backtest is a separately frozen rule-aware admission/rounding replay, retaining all13 controls and conservative fee/filter scenarios. Historical depth/fee/maintenance uncertainty will still limit its claim. No revised PnL or optimized policy is produced by the audit itself.
+The next concrete route toward an executable crypto backtest is to freeze a rule-aware order admission/rounding replay, retaining all13 controls, fixed model weights and explicit historical fee/filter scenarios. The existing returns cannot substitute for that replay. Historical depth, instantaneous spread/impact and maintenance-rule uncertainty would still limit its claim. No revised PnL or optimized policy is generated by this audit.
