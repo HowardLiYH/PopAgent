@@ -1,0 +1,199 @@
+{
+  "version": "er-rule-replay-v1",
+  "base_commit": "ac064735c61d2a7e107a337e1bfc08b0361f3418",
+  "reference_config": "configs/v2/ef_benchmark_frozen.json",
+  "reference_config_sha256": "2c8325ba3c4cede9571704ea93a377f58a5ee1e308643407cd21f79da6a9e3c1",
+  "input_manifest_sha256": "fd93fef9fdec0b96f883bd7e113853992b6a1d1dff84424f3c1ab0d423e08007",
+  "ra_sources_sha256": "38779771ee653e6dd6e7faa99005f4f7d4e76256f606c6e0aadb6885282cf8b1",
+  "reference_results_sha256": "069f975528e4ea378eb629c4720133a5345d11cd97089ff5fafeb3a559e00fa5",
+  "run_family": [
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P0-cash-c1",
+      "policy": "P0",
+      "risk_policy": "cash",
+      "cost_multiplier": 1
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R0-c1",
+      "policy": "P1",
+      "risk_policy": "R0",
+      "cost_multiplier": 1
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R0-c2",
+      "policy": "P1",
+      "risk_policy": "R0",
+      "cost_multiplier": 2
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R1-c1",
+      "policy": "P1",
+      "risk_policy": "R1",
+      "cost_multiplier": 1
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R1-c2",
+      "policy": "P1",
+      "risk_policy": "R1",
+      "cost_multiplier": 2
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R2-c1",
+      "policy": "P1",
+      "risk_policy": "R2",
+      "cost_multiplier": 1
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R2-c2",
+      "policy": "P1",
+      "risk_policy": "R2",
+      "cost_multiplier": 2
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R0-c1",
+      "policy": "P2",
+      "risk_policy": "R0",
+      "cost_multiplier": 1
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R0-c2",
+      "policy": "P2",
+      "risk_policy": "R0",
+      "cost_multiplier": 2
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R1-c1",
+      "policy": "P2",
+      "risk_policy": "R1",
+      "cost_multiplier": 1
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R1-c2",
+      "policy": "P2",
+      "risk_policy": "R1",
+      "cost_multiplier": 2
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R2-c1",
+      "policy": "P2",
+      "risk_policy": "R2",
+      "cost_multiplier": 1
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R2-c2",
+      "policy": "P2",
+      "risk_policy": "R2",
+      "cost_multiplier": 2
+    }
+  ],
+  "scenarios": {
+    "B": {
+      "BTCUSDT": {
+        "step": "0.000001",
+        "minimum_quantity": "0.000001",
+        "maximum_quantity": null,
+        "minimum_notional": "100",
+        "evidence_class": "SUPPORTED_DATED_SCENARIO",
+        "effective_from_ms": 0,
+        "effective_to_ms": null,
+        "version": "dated-notice-with-EF-research-assumptions-v1",
+        "assumed_fields": [
+          "step",
+          "maximum_quantity",
+          "minimum_quantity"
+        ],
+        "sol_change_ms": null,
+        "sol_minimum_after": null
+      },
+      "ETHUSDT": {
+        "step": "0.000001",
+        "minimum_quantity": "0.000001",
+        "maximum_quantity": null,
+        "minimum_notional": "20",
+        "evidence_class": "SUPPORTED_DATED_SCENARIO",
+        "effective_from_ms": 0,
+        "effective_to_ms": null,
+        "version": "dated-notice-with-EF-research-assumptions-v1",
+        "assumed_fields": [
+          "step",
+          "maximum_quantity",
+          "minimum_quantity"
+        ],
+        "sol_change_ms": null,
+        "sol_minimum_after": null
+      },
+      "SOLUSDT": {
+        "step": "0.000001",
+        "minimum_quantity": "1",
+        "maximum_quantity": null,
+        "minimum_notional": "1",
+        "evidence_class": "SUPPORTED_DATED_SCENARIO",
+        "effective_from_ms": 0,
+        "effective_to_ms": null,
+        "version": "dated-notice-with-EF-research-assumptions-v1",
+        "assumed_fields": [
+          "step",
+          "maximum_quantity",
+          "minimum_notional"
+        ],
+        "sol_change_ms": 1744191000000,
+        "sol_minimum_after": "0.01"
+      }
+    },
+    "C": {
+      "BTCUSDT": {
+        "step": "0.001",
+        "minimum_quantity": "0.001",
+        "maximum_quantity": "120",
+        "minimum_notional": "50",
+        "evidence_class": "CURRENT_METADATA_COUNTERFACTUAL",
+        "effective_from_ms": 0,
+        "effective_to_ms": null,
+        "version": "RA1-current-2026-12-01"
+      },
+      "ETHUSDT": {
+        "step": "0.001",
+        "minimum_quantity": "0.001",
+        "maximum_quantity": "2000",
+        "minimum_notional": "20",
+        "evidence_class": "CURRENT_METADATA_COUNTERFACTUAL",
+        "effective_from_ms": 0,
+        "effective_to_ms": null,
+        "version": "RA1-current-2026-12-01"
+      },
+      "SOLUSDT": {
+        "step": "0.01",
+        "minimum_quantity": "0.01",
+        "maximum_quantity": "80000",
+        "minimum_notional": "5",
+        "evidence_class": "CURRENT_METADATA_COUNTERFACTUAL",
+        "effective_from_ms": 0,
+        "effective_to_ms": null,
+        "version": "RA1-current-2026-12-01"
+      }
+    }
+  },
+  "A": "Pinned original EF reference, no rewritten result",
+  "D": "Omitted before outcomes: no original explicit reduceOnly intent; no unverified exemption",
+  "initial_capital": "10000",
+  "fees_bps": [
+    5,
+    10
+  ],
+  "slippage_bps": [
+    1,
+    2
+  ],
+  "decision_timing": "Original daily UTC tape; strictly available hourly marks; later native trade open at +1h; expiry +2h",
+  "sizing": "raw target = scenario equity * frozen weight / eligible mark; signed delta rounded toward zero on minQty-offset lot grid; no rounding up or accumulation; invalid orders retain current position",
+  "unknown_fields": "B inherits labelled EF step1e-6, BTC/ETH minQty1e-6, SOL notional1 and no maximum; this is a research scenario, never exact venue eligibility. Unsupported registry versions are unassessable. No current metadata silently fills history.",
+  "risk": "Independent admission on post-rounding targets and worst pending exposure; original fill drift/reserve checks retained",
+  "price_tick": "No limit-price tick test on modeled average market fill; original 1e-8 fill arithmetic retained",
+  "min_notional_basis": "Last strictly eligible hourly mark is a modeled admission proxy, not exact instantaneous exchange mark",
+  "reduce_only": false,
+  "report": "all13 cases per B/C, P0 and identical R1/R2 retained; exact journal/restore/cashbook <=1e-18; no p-values or promotion",
+  "frozen_reservations": "Jan-Mar2027 and MPP9400-9411 remain unopened",
+  "archive_plan": "Lossless compressed case bundles; reserve four complete copies plus closing allowance; old source archives pinned dependencies, no duplicated raw payload",
+  "market_requests": 0,
+  "collector": "No new read or configuration change; dated RA snapshot only"
+}

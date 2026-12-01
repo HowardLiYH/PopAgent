@@ -82,3 +82,15 @@ The owner explicitly authorized [EF0–EF3](docs/v2/EXECUTION_FIDELITY_PLAN.md):
 The owner authorized [RA0–RA4](docs/v2/FREE_ROADMAP_CONTINUATION.md) and continuation through all feasible roadmap work, keeping models fixed, all work free, schedules and live trading disabled, and each completed stage pushed/merged. This supersedes prior package stop rules for this scope. Preserve all protected evidence, no-refit/reservation/denial boundaries and operational settings. Inspect each remaining canonical acceptance; do not mark external scientific/data/elapsed-time or optional prerequisites satisfied merely because broad completion was requested. Continue independent permitted tasks when one branch is blocked.
 
 - **RA0–RA4 completed checkpoint:** [Final archive/source reproduction](docs/v2/RA_FINAL_CHECKPOINT.md) closes the authorized historical execution audit and feasible fixed-model engineering:78/126 canonical tasks,48 concrete remaining dependencies. The owner-approved RA reserve is3GB with150MB complete new evidence. No models, earlier results, collector settings, schedules or live/test transport are changed. Future source/model/scientific/operational gates remain explicit; do not treat an archived negative or incomplete study as promoted.
+
+## ER post-RA authorization (December 1, 2026)
+
+The owner explicitly adopted [ER0–ER6](docs/v2/ER_EXECUTION_PLAN.md) and instructed
+resumption after freeing disk. Follow the committed ER protocol and envelope:
+6 GB reserve, 150 MB complete new evidence, 45 minutes per compute phase, $0 and
+zero market-data requests. No RA reserve exception is inherited. All original
+models/results are protected; B/C reuse all 13 frozen 2025 cases. ER4 permits only
+ordinary public documentation, not samples/HEAD, accounts/WRDS, provider contact,
+requester-pays access or purchases. No fresh collector reads/changes, schedules,
+loggers, live/test transport or reserved outcomes. Push and merge each tested stage;
+stop after ER6 and retain unresolved canonical requirements as unchecked.
