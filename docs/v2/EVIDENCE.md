@@ -1,5 +1,10 @@
 # PopAgent evidence register
 
+**Current authorization:** [Full-pipeline C0–C7](FULL_PIPELINE_EXECUTION.md) adopted by
+owner; [all remaining task IDs](task_crosswalk.json) reconciled. C0 complete; C1–C7
+pending. Canonical66/126 unchanged; no data gate, model or prospective promotion.
+
+
 Historical baseline: main `0e3cd3442ccf834b3b59e5d73fdf72df2676f189`.
 The completed bounded-package additions and [publication receipts](WORK_PACKAGE_CHECKPOINT_20261201.md) appear below.
 [Current XP-R checkpoint](XPR_CHECKPOINT.md) closes the authorized work. No next study is automatically authorized. Original reports,

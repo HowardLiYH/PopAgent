@@ -14,7 +14,12 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **66/126 master tasks are validated.** No candidate is promoted.
 
-**Current stage: [XP-R bounded offline integration complete](docs/v2/XPR_CHECKPOINT.md).**
+**Current stage: [C0–C7 full-pipeline package in progress](docs/v2/FULL_PIPELINE_EXECUTION.md).**
+C0 reconciled all 60 remaining canonical tasks and froze the free-data envelope.
+Options information, settlement clarification and modular offline integration are next.
+[Task crosswalk](docs/v2/task_crosswalk.json). No schedules, orders or holdout opening.
+
+**Completed baseline: [XP-R bounded offline integration](docs/v2/XPR_CHECKPOINT.md).**
 XV completed 229,739 hourly bars, 13 contracts and 4,730 fits. Simple pooling is an
 exploratory young-contract lead; local HAR is the mature-crypto reference. The tested
 V4 incremental specialist is closed for this cycle; no model earned promotion.
