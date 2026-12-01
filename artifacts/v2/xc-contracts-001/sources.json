@@ -1,0 +1,163 @@
+{
+  "retrieved_date_utc": "2026-12-01",
+  "web_documentation_window_utc": "12:23\u201312:37; exact transfer bytes not exposed by web tool",
+  "primary_document_urls": [
+    "https://www.binance.com/en/about-legal/clearing-procedures",
+    "https://www.binance.com/en/about-legal/contractspecs-usdsmperpetual",
+    "https://www.binance.com/en/about-legal/contractspecs-goldperpetual-20260129",
+    "https://www.binance.com/en/about-legal/contractspecs-silverperpetual-20260211",
+    "https://www.binance.com/en/about-legal/contractspecs-usdmperpetualnvda-20260326",
+    "https://www.binance.com/en/about-legal/contractspecs-usdmperpetualspy-20260402",
+    "https://www.binance.com/en/support/announcement/detail/ecf7318c0d434c339e80878588e700d0",
+    "https://www.binance.com/en/support/announcement/detail/bd92dee1018f421fae1ace119fc2f706",
+    "https://www.binance.com/es-LA/support/announcement/detail/1aa8f5f80e4a4afcab149e653fd3113d",
+    "https://www.binance.com/en/support/announcement/detail/4cde981dc32d4268b7645e9d16e8d63a",
+    "https://www.binance.com/en/about-legal/contract-specifications",
+    "https://www.binance.com/en/about-legal/amendment-notices-20261030",
+    "https://www.binance.com/en/support/faq/detail/fe7dcdf24f1943d98b368f5f9f744398",
+    "https://www.binance.com/en/support/announcement/detail/1e9c1d2dff0b4d48a04c09f84a39fcb8",
+    "https://www.binance.com/en/support/faq/detail/7ced719b5e9a4859a1864c2fe657309f",
+    "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+    "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md"
+  ],
+  "pdf_receipts": [
+    {
+      "id": "btc",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/783cb1eb3e538284ed8577eb1687de7f16b3038d43ece2fe8a84d40c0449648a.pdf",
+      "error": "<urlopen error unknown url type: https>"
+    },
+    {
+      "id": "xau",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/e6cdd2a9d1f65380634a191c60ccee8f78dc1657c21809f5206fd553db3fe014.pdf",
+      "error": "<urlopen error unknown url type: https>"
+    },
+    {
+      "id": "xag",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/b684f0bf50b1007ec8eb046f1cbd5dfe3ef750377031c6cc215278e0974e8870.pdf",
+      "error": "<urlopen error unknown url type: https>"
+    },
+    {
+      "id": "nvda",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/612d89da09b5df3604c760fb2bc2f4dbbc7e5c5a381026abaef63617bcb066d3.pdf",
+      "error": "<urlopen error unknown url type: https>"
+    },
+    {
+      "id": "spy",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/29b0ca5e0f8dd003fc0903a20cd96bc26fc1bacb4caf60f3a0912f5e040ba896.pdf",
+      "error": "<urlopen error unknown url type: https>"
+    },
+    {
+      "id": "amend_oct30",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/bd5ed3af5b7a743cdf1068248b3b9738ac806daee83eeb4ea164f11807dc632d.pdf",
+      "error": "<urlopen error unknown url type: https>"
+    },
+    {
+      "id": "clearing",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/a86691f40d8155992c622715ce727d608d7f972ebb93ce90fa0106830e8a0a36.pdf",
+      "error": "<urlopen error unknown url type: https>"
+    },
+    {
+      "id": "btc",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/783cb1eb3e538284ed8577eb1687de7f16b3038d43ece2fe8a84d40c0449648a.pdf",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:992)>"
+    },
+    {
+      "id": "xau",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/e6cdd2a9d1f65380634a191c60ccee8f78dc1657c21809f5206fd553db3fe014.pdf",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:992)>"
+    },
+    {
+      "id": "xag",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/b684f0bf50b1007ec8eb046f1cbd5dfe3ef750377031c6cc215278e0974e8870.pdf",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:992)>"
+    },
+    {
+      "id": "nvda",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/612d89da09b5df3604c760fb2bc2f4dbbc7e5c5a381026abaef63617bcb066d3.pdf",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:992)>"
+    },
+    {
+      "id": "spy",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/29b0ca5e0f8dd003fc0903a20cd96bc26fc1bacb4caf60f3a0912f5e040ba896.pdf",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:992)>"
+    },
+    {
+      "id": "amend_oct30",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/bd5ed3af5b7a743cdf1068248b3b9738ac806daee83eeb4ea164f11807dc632d.pdf",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:992)>"
+    },
+    {
+      "id": "clearing",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/a86691f40d8155992c622715ce727d608d7f972ebb93ce90fa0106830e8a0a36.pdf",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:992)>"
+    },
+    {
+      "id": "btc",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/783cb1eb3e538284ed8577eb1687de7f16b3038d43ece2fe8a84d40c0449648a.pdf",
+      "bytes": 174265,
+      "sha256": "783cb1eb3e538284ed8577eb1687de7f16b3038d43ece2fe8a84d40c0449648a",
+      "received_at": "2026-12-01T12:33:34.701917+00:00",
+      "status": 200
+    },
+    {
+      "id": "xau",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/e6cdd2a9d1f65380634a191c60ccee8f78dc1657c21809f5206fd553db3fe014.pdf",
+      "bytes": 153828,
+      "sha256": "e6cdd2a9d1f65380634a191c60ccee8f78dc1657c21809f5206fd553db3fe014",
+      "received_at": "2026-12-01T12:33:36.120875+00:00",
+      "status": 200
+    },
+    {
+      "id": "xag",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/b684f0bf50b1007ec8eb046f1cbd5dfe3ef750377031c6cc215278e0974e8870.pdf",
+      "bytes": 154564,
+      "sha256": "b684f0bf50b1007ec8eb046f1cbd5dfe3ef750377031c6cc215278e0974e8870",
+      "received_at": "2026-12-01T12:33:37.440257+00:00",
+      "status": 200
+    },
+    {
+      "id": "nvda",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/612d89da09b5df3604c760fb2bc2f4dbbc7e5c5a381026abaef63617bcb066d3.pdf",
+      "bytes": 152046,
+      "sha256": "612d89da09b5df3604c760fb2bc2f4dbbc7e5c5a381026abaef63617bcb066d3",
+      "received_at": "2026-12-01T12:33:38.731324+00:00",
+      "status": 200
+    },
+    {
+      "id": "spy",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/29b0ca5e0f8dd003fc0903a20cd96bc26fc1bacb4caf60f3a0912f5e040ba896.pdf",
+      "bytes": 151017,
+      "sha256": "29b0ca5e0f8dd003fc0903a20cd96bc26fc1bacb4caf60f3a0912f5e040ba896",
+      "received_at": "2026-12-01T12:33:40.026193+00:00",
+      "status": 200
+    },
+    {
+      "id": "amend_oct30",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/bd5ed3af5b7a743cdf1068248b3b9738ac806daee83eeb4ea164f11807dc632d.pdf",
+      "bytes": 676873,
+      "sha256": "bd5ed3af5b7a743cdf1068248b3b9738ac806daee83eeb4ea164f11807dc632d",
+      "received_at": "2026-12-01T12:33:41.734608+00:00",
+      "status": 200
+    },
+    {
+      "id": "clearing",
+      "url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/a86691f40d8155992c622715ce727d608d7f972ebb93ce90fa0106830e8a0a36.pdf",
+      "bytes": 666270,
+      "sha256": "a86691f40d8155992c622715ce727d608d7f972ebb93ce90fa0106830e8a0a36",
+      "received_at": "2026-12-01T12:33:43.459358+00:00",
+      "status": 200
+    }
+  ],
+  "document_requests_separate_from_market_budget": true,
+  "pdf_visual_check": {
+    "document": "amend_oct30",
+    "page": 19,
+    "finding": "Two XAUUSDT max-market-order changes share June 2; visually confirmed source ambiguity."
+  },
+  "non_claims": [
+    "No complete historical margin/fee/session/vendor ledger",
+    "No source-available-time proof from effective dates",
+    "No native financial admission",
+    "No new market requests in XC1"
+  ]
+}

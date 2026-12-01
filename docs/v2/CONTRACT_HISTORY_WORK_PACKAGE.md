@@ -10,7 +10,7 @@ It does not reopen XA's unused request budget or authorize provider messages.
 - [x] XC0: reconcile main `b12a9ab396b67eb920ae0ebb07378a3ffebff824`, successful
   [CI](https://github.com/HowardLiYH/PopAgent/actions/runs/46588181439), no open PRs,
   unchanged research workspace and absent app automation configurations.
-- [ ] XC1: clarify exact units/reference identities, listing dates, funding and
+- [x] XC1: clarify exact units/reference identities, listing dates, funding and
   corporate/session rule versions using primary public sources; preserve unknowns.
 - [ ] XC2: clarify historical source permissions, ordinary/special funding semantics,
   coverage and availability; perform only eligible bounded free schema/coverage checks.
