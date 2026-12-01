@@ -808,16 +808,17 @@
       "task": "S10",
       "canonical_definition": "Run miniature C1 benchmark with eligible four-expert workload and then joint three-asset portfolio once G7 passes. Compare serial/parallel deterministic output on fixed fixtures.",
       "baseline_status": "TODO",
-      "disposition": "partial",
-      "stage": "C4",
+      "disposition": "validated",
+      "stage": "RA3b",
       "evidence": [
         "docs/v2/PROGRESS.md#s10",
-        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md",
+        "docs/v2/FIXED_MODEL_RUNTIME_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Run committed corrected no-fit one/three-asset serial/parallel benchmark when6GB headroom returns or the pending3GB reserve request is answered; preserve invalid first timing run. Verify all output/checkpoint hashes and report full-cycle latency before acceptance.",
+      "next_decision": "Maintain exact fixed-model miniature equivalence; no measured inference bottleneck justifies deployment.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false
+      "validated": true
     },
     {
       "task": "S11",
@@ -845,7 +846,7 @@
         "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Observed collector event-time peak is now measured, but C2 still lacks12\u201324 eligible distinct implementations, accepted lower-tier comparison and declared1x/2x full workload. Do not clone experts to inflate instance count.",
+      "next_decision": "Observed collector peak and miniature serial/parallel equivalence are now measured. C2 still lacks12\u201324 eligible distinct implementations, operational lower-tier acceptance and declared1x/2x full workload. Do not clone experts to inflate counts.",
       "owner": "Codex within C0-C7; future operations unassigned",
       "validated": false
     },
@@ -925,6 +926,6 @@
       "validated": true
     }
   ],
-  "current_validated": 77,
-  "remaining_unchecked": 49
+  "current_validated": 78,
+  "remaining_unchecked": 48
 }

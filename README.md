@@ -12,13 +12,13 @@ The [reconciled bounded package](docs/v2/WORK_PACKAGE_20261201.md) has reached i
 [final checkpoint](docs/v2/WORK_PACKAGE_CHECKPOINT_20261201.md): governance and expert
 diagnostics complete; MPP primary stopped as underpowered; liquidation acquisition
 stopped on source/timing feasibility; operations reported; MoE design complete with
-implementation deferred. **77/126 master tasks are validated.** No candidate is promoted.
+implementation deferred. **78/126 master tasks are validated.** No candidate is promoted.
 
-**Current stage: [RA free execution audit and roadmap continuation](docs/v2/FREE_ROADMAP_CONTINUATION.md).** Fee/rule history and liquidity first; then remaining feasible fixed-model engineering. No spending, schedules or live trading. RA2 all-case diagnostics complete; dated minimum-size scenarios flag many orders. Historical execution remains uncertified. 7 source requests/$0; further engineering continues. D05/D06/S00 now validated:77/126 complete,49 unchecked. [Collector/readiness checkpoint](docs/v2/FREE_CAPACITY_READINESS.md); corrected runtime comparison/final archive wait for disk headroom.
+**Current stage: [RA final archive and verification](docs/v2/FREE_ROADMAP_CONTINUATION.md).** Fee/rule/liquidity audit and fixed-model runtime comparison complete. D05/D06/S00/S10 validated:78/126 complete,48 unchecked. [Runtime results](docs/v2/FIXED_MODEL_RUNTIME_RESULTS.md) match serial/parallel outputs exactly; no useful speed-up justifies worker deployment. Approved3GB reserve and150MB evidence cap; schedules/trading disabled.
 
 **RA2 complete:** [All-case execution audit](docs/v2/FROZEN_EXECUTION_AUDIT_RESULTS.md):12,946 orders, exact fee/inventory reconciliation; material minimum-size/step scenario gaps. Prior-hour volume is small but spread/impact unverified. No model changes or trading promotion; RA3 engineering continues.
 
-[Current49 remaining task dependencies](docs/v2/RA_REMAINING_TASKS.md) · [Live checklist](docs/v2/PROGRESS.md).
+[Current remaining task dependencies](docs/v2/RA_REMAINING_TASKS.md) · [Live checklist](docs/v2/PROGRESS.md).
 
 ```mermaid
 flowchart LR
@@ -30,7 +30,7 @@ flowchart LR
  H[Verified old pilot lineage] --> D[Readiness register complete]
  C[Read-only collector and host snapshot] --> M[Measured growth, rates and gaps]
  M --> B[Fixed-model serial versus parallel benchmark]
- B -. resource preflight stopped .-> W[Disk headroom or pending reserve decision]
+ B --> W[Exact equivalence; final archive and restore]
  L[Historical depth and complete rule history missing] -. blocks certification .-> N
 ```
 
