@@ -1,5 +1,7 @@
 # V2.2 task progress
 
+**SF2 free follow-up:** [Settlement clarification](FREE_SETTLEMENT_CLARIFICATION.md),267 tests; refreshed archives unchanged, published rules conflict, exact TradFi gate remains blocked.73/126 unchanged.
+
 **SF1 free follow-up:** [Options metadata audit](FREE_OPTIONS_CLARIFICATION.md),261 tests; dated2026 facts cannot certify2023chains.73/126 unchanged; settlement clarification continues.
 
 **Current C0–C7 final checkpoint:** [Completed bounded package](FULL_PIPELINE_CHECKPOINT.md),257 V2 tests,73/126 canonical tasks validated. Five synthetic readiness scenarios pass; actual logging remains disabled and schedules cancelled. G8 partial, G9 blocked; no model promotion.

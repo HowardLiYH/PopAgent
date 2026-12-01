@@ -1,0 +1,110 @@
+{
+  "plan_sha256": "99e3b58b65e4bd2c69c5ce7adacb238e2c3eeb48168a17904e8fe948730c8dd3",
+  "requests": [
+    {
+      "symbol": "XAUUSDT",
+      "name": "XAUUSDT-fundingRate-2026-06.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 65536,
+      "requested_at": "2026-12-01T19:28:18.028613+00:00",
+      "status": "success",
+      "charged_bytes": 1285,
+      "http_status": 200,
+      "received_bytes": 1285,
+      "sha256": "29467081b6ab8c784fd8da6dd775958af61b27a093c877c1f8ccb765061b5b14",
+      "received_at": "2026-12-01T19:28:18.716395+00:00"
+    },
+    {
+      "symbol": "XAUUSDT",
+      "name": "XAUUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 512,
+      "requested_at": "2026-12-01T19:28:18.717937+00:00",
+      "status": "success",
+      "charged_bytes": 98,
+      "http_status": 200,
+      "received_bytes": 98,
+      "sha256": "33e384636b0e195e5465fb28ce79e2a9b26e6b120de5b93069eb1d5669b0f60f",
+      "received_at": "2026-12-01T19:28:19.247804+00:00"
+    },
+    {
+      "symbol": "XAGUSDT",
+      "name": "XAGUSDT-fundingRate-2026-06.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 65536,
+      "requested_at": "2026-12-01T19:28:19.248692+00:00",
+      "status": "success",
+      "charged_bytes": 1319,
+      "http_status": 200,
+      "received_bytes": 1319,
+      "sha256": "1484c82dfc3a3de5a2d6ec5319061548aafbba4d929b4b921a20a38c20dedc0f",
+      "received_at": "2026-12-01T19:28:19.788552+00:00"
+    },
+    {
+      "symbol": "XAGUSDT",
+      "name": "XAGUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 512,
+      "requested_at": "2026-12-01T19:28:19.790596+00:00",
+      "status": "success",
+      "charged_bytes": 98,
+      "http_status": 200,
+      "received_bytes": 98,
+      "sha256": "a4444119df899c58899e18be13bfb84f8ca4cc5afdd1f09961b493f28e5243f9",
+      "received_at": "2026-12-01T19:28:20.393417+00:00"
+    },
+    {
+      "symbol": "CLUSDT",
+      "name": "CLUSDT-fundingRate-2026-06.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 65536,
+      "requested_at": "2026-12-01T19:28:20.394236+00:00",
+      "status": "success",
+      "charged_bytes": 1374,
+      "http_status": 200,
+      "received_bytes": 1374,
+      "sha256": "66803d4557057c662bb36327e63ad9e4c0a7728a43f989908fac3a1dc7baf607",
+      "received_at": "2026-12-01T19:28:20.921089+00:00"
+    },
+    {
+      "symbol": "CLUSDT",
+      "name": "CLUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 512,
+      "requested_at": "2026-12-01T19:28:20.923180+00:00",
+      "status": "success",
+      "charged_bytes": 97,
+      "http_status": 200,
+      "received_bytes": 97,
+      "sha256": "1d548dbb68a1cb34bfee277a435643f2841e33ebbb2a15931fe7736c67e771e9",
+      "received_at": "2026-12-01T19:28:21.453147+00:00"
+    },
+    {
+      "symbol": "BZUSDT",
+      "name": "BZUSDT-fundingRate-2026-06.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 65536,
+      "requested_at": "2026-12-01T19:28:21.453871+00:00",
+      "status": "success",
+      "charged_bytes": 1273,
+      "http_status": 200,
+      "received_bytes": 1273,
+      "sha256": "7f21d857a1c7c5ca1e0713ec11600e9c65d5cbdb7375daa43ff2f5ce5dcbbb89",
+      "received_at": "2026-12-01T19:28:21.987005+00:00"
+    },
+    {
+      "symbol": "BZUSDT",
+      "name": "BZUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 512,
+      "requested_at": "2026-12-01T19:28:21.989457+00:00",
+      "status": "success",
+      "charged_bytes": 97,
+      "http_status": 200,
+      "received_bytes": 97,
+      "sha256": "be78149acd4e7820ceba665a472b810bd29c66b70c541fd704a9f9a3693b3520",
+      "received_at": "2026-12-01T19:28:22.526992+00:00"
+    }
+  ],
+  "external_usd": 0
+}
