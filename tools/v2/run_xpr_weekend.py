@@ -1,5 +1,6 @@
 """Execute the single frozen weekend hypothesis with all rows and exclusions."""
 
+import argparse
 import json
 from pathlib import Path
 import subprocess
@@ -18,11 +19,9 @@ from trading_agents.v2.cross_asset.xpr.weekend import (
 )
 
 
-def main():
+def main(output, artifact):
     started = time.monotonic()
-    output = Path(".evidence/xpr-weekend-001")
     output.mkdir(parents=True, exist_ok=False)
-    artifact = Path("artifacts/v2/xpr-weekend-001")
     artifact.mkdir(parents=True, exist_ok=False)
     config = json.loads(Path("configs/v2/xpr_frozen.json").read_text())
     instruments = json.loads(
@@ -163,7 +162,7 @@ def main():
             )
     trades = frame[frame.c1_traded]
     result = {
-        "run_id": "xpr-weekend-001",
+        "run_id": output.name,
         "source_commit": subprocess.check_output(
             ["git", "rev-parse", "HEAD"], text=True
         ).strip(),
@@ -236,4 +235,12 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--output", type=Path, default=Path(".evidence/xpr-weekend-001")
+    )
+    parser.add_argument(
+        "--artifact", type=Path, default=Path("artifacts/v2/xpr-weekend-001")
+    )
+    args = parser.parse_args()
+    main(args.output, args.artifact)
