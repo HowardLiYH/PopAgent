@@ -156,3 +156,20 @@ def test_funding_mode_ties_and_atomic_rollback():
     event["kind"] = "verified_settlement"
     with pytest.raises(ValueError, match="mixed"):
         a.apply(event)
+
+
+def test_fill_concentration_rechecked_at_later_price():
+    e = seeded()
+    result = e.propose_weights("p", 2 * HOUR, {"A": 0.1})
+    fill = e.act(
+        {
+            "id": "newprice",
+            "kind": "print",
+            "known_ms": 3 * HOUR,
+            "order_id": result["orders"][0],
+            "price": "300",
+            "available_quantity": "100",
+        }
+    )
+    assert fill == {"fill": False, "reason": "fill_drift_concentration"}
+    assert e.account.positions["A"]["q"] == 0

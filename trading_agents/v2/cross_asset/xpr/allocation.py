@@ -209,7 +209,20 @@ class ResearchEngine:
                     ),
                     ZERO,
                 )
-                if (
+                old_quantity = self.account.positions[order["symbol"]]["q"]
+                new_quantity = projected[order["symbol"]]
+                post_fill_equity = hypothetical - fee - abs(q) * abs(fillprice - price)
+                increasing_or_reversing = (
+                    abs(new_quantity) > abs(old_quantity)
+                    or old_quantity * new_quantity <= 0
+                )
+                concentration_failure = (
+                    increasing_or_reversing
+                    and abs(new_quantity) * price > D(".25") * post_fill_equity
+                )
+                if concentration_failure:
+                    result = {"fill": False, "reason": "fill_drift_concentration"}
+                elif (
                     not q
                     or reserve * (1 + D(".02") + self.fee + self.slip) + fee
                     > hypothetical
