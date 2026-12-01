@@ -1,0 +1,169 @@
+{
+  "version": "ef-benchmark-v1",
+  "start_ms": 1735689600000,
+  "end_ms": 1767225600000,
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT"
+  ],
+  "original_inputs": {
+    "configs/v2/xpr_frozen.json": "7d4d9d7ff5c07e34a263f7ad39815d89293758047025b385ed8c171636b33f4f",
+    "configs/v2/xpr_replay_sources.json": "2be30f082f341be6bdfdb29f4721bd22f0dc3a3f6ed03a7758dec75ab69094de",
+    "artifacts/v2/xv-data-001/sources.json": "a8bd88141b2fac077cb72c8a448813dd134ac722db5d2bb3791609090f7693fd",
+    "artifacts/v2/xv-data-001/instruments.json": "34d778afae5db16727585675b997f72625bcab755c461915ee5c24cb29be06a6",
+    ".evidence/xpr-funding-001/events.parquet": "07e6fddc655d3d4f1d2cebdd574a3050a07825421354174098fe05170af012aa",
+    "artifacts/v2/xpr-replay-001-r2/results.json": "046beca91cebefd817967d19dbe19c28fafcfc13a314aa9c2b61dd8618a86b08",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P0-cash-c1.json.gz": "cfd3f06039b170236bc85cfb996947249321cbd22f4d09411b528fc62ce92827",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P0-cash-c1-decisions.parquet": "eb5cfff2df060338719bbb86ba3dccda83a714d2ecc8026ce69390717b1a7ef1",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P0-cash-c1-daily.parquet": "c8cd238534850fc3717e61cb26f4095cf83e084eecd536f5166fd2af747ee3ab",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c1.json.gz": "d2b5e483e7a64437e241930d130404fb938a0bdf7e55e6e24f9488f7be75535d",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c1-decisions.parquet": "4c57abd58b92d2c0d12a7b5a46a5857f45f43d3131fa29e9dfb584b3bd504960",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c1-daily.parquet": "67d4967ceb9d7c4e92b8d33d5e424cdec5bd595e1b731e37226ae94dcca9d5a6",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c2.json.gz": "15ba0920b71a57e8f732eb7c3c3aaa392d1fbd3ec6d55f7113e9cfa2b804a5b3",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c2-decisions.parquet": "9b0c7b7dbba2cb899decbdbcb80a42be3d167e1a76e75b9a04eed81fd7240114",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R0-c2-daily.parquet": "159de4d26b38cad71dc214882d3f0372482e96f95c250bff899ad313a36fd86d",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c1.json.gz": "31a61a1962d999faf8482a77c4f7d941af688eb635fdd1b0f6439779aada0170",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c1-decisions.parquet": "2d544630f556a9a84bc278f8a4a9f54acc697495055738c31991ae8937af67c0",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c1-daily.parquet": "19a5cea32af40c255b8a16e9971d218d2ec62d0c9e9a1fa7877218d5ef15f657",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c2.json.gz": "162221a6fa402ef3bcbf848ca4f314d1229f6927c8be3d052a7c808dbe0c5150",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c2-decisions.parquet": "034835ecaad548eb8dcf091d3b9e60ccf494fad95c51c026cbda47ad5e45fcde",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R1-c2-daily.parquet": "4c27a6377fb7c70dabe9cc3fe670b436cee6987c0fa55e0b52479e154323cc2e",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c1.json.gz": "0e11ebfa4080f1b0e6956f68fd37d99facc1b8e067fe05a2364f39d477b138e3",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c1-decisions.parquet": "2d544630f556a9a84bc278f8a4a9f54acc697495055738c31991ae8937af67c0",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c1-daily.parquet": "19a5cea32af40c255b8a16e9971d218d2ec62d0c9e9a1fa7877218d5ef15f657",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c2.json.gz": "ca14a8a9ec64a562adaafb9218569167cc8f87b764933c2806cdfb13081b4993",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c2-decisions.parquet": "034835ecaad548eb8dcf091d3b9e60ccf494fad95c51c026cbda47ad5e45fcde",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P1-R2-c2-daily.parquet": "4c27a6377fb7c70dabe9cc3fe670b436cee6987c0fa55e0b52479e154323cc2e",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c1.json.gz": "703aba067e84efe04ef8ebad52075211f0a5a75d77d21edc745133e9eb7e1a2c",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c1-decisions.parquet": "94c5237844f8019ef1006015463b1cd468e34e258a37bb12a1559c9b31143c7e",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c1-daily.parquet": "d1ce465b5badb8c366fb39dbedd14cc5580a20716b73ef56bbb4acdb1d9bce15",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c2.json.gz": "f3f51b7a3a4ab7cafe40167fc7e5291a6bfa44540cee40adc39a10c0d3c8983d",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c2-decisions.parquet": "9ce89b67b0a929ee6be09e82f1a1bcccf2d77bc77b52885c6307e12d7229c18d",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R0-c2-daily.parquet": "491860036c9f8fc951f0cbc47f2ad9882c013b96a32c413d565ca3fe1e1dc89f",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c1.json.gz": "35fc1a93174ffda583fc032039e33976418612940988082dd2291bd5878ce027",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c1-decisions.parquet": "cfea722a273814b358f0ee98174fb49037d76d4383813e4fb7184f2bb9666f55",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c1-daily.parquet": "3d6d6a0860cfddad44f47ceab6dea5a23c39c487eec98e9643a1d402b21cca98",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c2.json.gz": "c9c71c94de279940dded5ef406b6f627b3f706cf71b97df8652fefb48b72f113",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c2-decisions.parquet": "7f1a868c55699b16efaf69986fff7db4437cfdc036329444bc8bb546e46a4b89",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R1-c2-daily.parquet": "199a4729d612147e13a1c1c93f66b1d9fabde894ed79a10fe2095bc2013f62e3",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c1.json.gz": "e4c6c02fd63dbbdd0a23ab9b4ecc2a37a4cdccc99957778ba76e893b3bd36981",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c1-decisions.parquet": "cfea722a273814b358f0ee98174fb49037d76d4383813e4fb7184f2bb9666f55",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c1-daily.parquet": "3d6d6a0860cfddad44f47ceab6dea5a23c39c487eec98e9643a1d402b21cca98",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c2.json.gz": "b7108fe28bc4168ae32d3414f6ea1d55a82e85f8fbb1684b0b7407336bf5f32e",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c2-decisions.parquet": "7f1a868c55699b16efaf69986fff7db4437cfdc036329444bc8bb546e46a4b89",
+    ".evidence/xpr-replay-001-r2/crypto2025-verified_funding_trade_valuation-P2-R2-c2-daily.parquet": "199a4729d612147e13a1c1c93f66b1d9fabde894ed79a10fe2095bc2013f62e3"
+  },
+  "run_family": [
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P0-cash-c1",
+      "policy": "P0",
+      "risk_policy": "cash",
+      "cost_multiplier": 1
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R0-c1",
+      "policy": "P1",
+      "risk_policy": "R0",
+      "cost_multiplier": 1
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R0-c2",
+      "policy": "P1",
+      "risk_policy": "R0",
+      "cost_multiplier": 2
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R1-c1",
+      "policy": "P1",
+      "risk_policy": "R1",
+      "cost_multiplier": 1
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R1-c2",
+      "policy": "P1",
+      "risk_policy": "R1",
+      "cost_multiplier": 2
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R2-c1",
+      "policy": "P1",
+      "risk_policy": "R2",
+      "cost_multiplier": 1
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R2-c2",
+      "policy": "P1",
+      "risk_policy": "R2",
+      "cost_multiplier": 2
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R0-c1",
+      "policy": "P2",
+      "risk_policy": "R0",
+      "cost_multiplier": 1
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R0-c2",
+      "policy": "P2",
+      "risk_policy": "R0",
+      "cost_multiplier": 2
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R1-c1",
+      "policy": "P2",
+      "risk_policy": "R1",
+      "cost_multiplier": 1
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R1-c2",
+      "policy": "P2",
+      "risk_policy": "R1",
+      "cost_multiplier": 2
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R2-c1",
+      "policy": "P2",
+      "risk_policy": "R2",
+      "cost_multiplier": 1
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R2-c2",
+      "policy": "P2",
+      "risk_policy": "R2",
+      "cost_multiplier": 2
+    }
+  ],
+  "models": "archived R0/R1/R2; reuse exact saved daily weights and pre-admission omission masks; no calls to fitting code",
+  "policies": "existing P0 cash/P1 long/P2 60-day sign; no selection from previous returns",
+  "valuation": "actual hourly mark CLOSE, boundary+5min modeled availability; price and mark must both exist for exposed valuation; no zero fill or silent trade-close fallback",
+  "fills": "existing next-hour native trade OPEN plus frozen adverse slippage; orders must exist first; same supplied tick/step/minimum and fee/margin/gap/concentration rules retained and labeled research assumptions",
+  "funding": "verified original Regular event rate/reference and strictly pre-effective quantity; hour mark never substitutes for exact funding reference",
+  "economics": "compare unchanged daily weights with mark-based account sizing/admission; exact old fills revalued separately to isolate valuation from size/admission feedback",
+  "endpoints": [
+    "final and daily mark-valued equity",
+    "price PnL, realized/unrealized, fees, adverse slippage, funding",
+    "turnover, exposures, drawdown, risk rejections, orders/fills/expiry",
+    "fixed-fill mark-minus-trade identity",
+    "independent cashbook and exact checkpoint reproduction"
+  ],
+  "no_statistical_promotion": "existing inspected2025 development sample; no new alpha, p-value or confirmation/power claim; report all13 runs",
+  "acceptance": [
+    "all source checksums and complete relevant hourly grids",
+    "unchanged original source/model/config hashes and exact daily weight tapes",
+    "no future/tied decision information",
+    "cash no-fill zero-return control",
+    "max independent cashbook error <=1e-18",
+    "exact saved-command reproduction",
+    "base/double cost and fixed-intent cost decomposition preserved",
+    "missing/stale/nonfinite/mistyped marks rejected; funding reference and trade fill provenance kept separate"
+  ],
+  "missing_data_rule": "fail affected exposed run; retain exclusions/failures; no shortened sample selected after outcomes",
+  "research_limits": [
+    "historical publication latency modeled, actual2026receipt separate",
+    "historical exchange filters, VIP fees and maintenance tiers unverified",
+    "hourly bars cannot establish queue liquidity or capital capacity",
+    "trade-return risk forecasts remain trade-return forecasts, not recalibrated mark-risk models",
+    "no exact exchange/liquidation/production fidelity claim"
+  ]
+}

@@ -1,5 +1,7 @@
 # V2.2 acceptance gates and research decisions
 
+**Current EF0 stage:** [Crypto execution-fidelity plan](EXECUTION_FIDELITY_PLAN.md), fixed2025 models/all13 cases, exact free mark-source manifest and protected inventory.74/126 unchanged; schedules/live trading disabled.
+
 **Current SF3 checkpoint:** [Free follow-up completed](FREE_READINESS_CHECKPOINT.md),271 V2 tests,74/126 validated. P94 manuscript preparation complete; D05 remains partial. [Remaining52 conditions](FREE_REMAINING_TASKS.md). All8 market requests closed/$0; schedules/loggers/live trading disabled.
 
 **SF2 free follow-up:** [Settlement clarification](FREE_SETTLEMENT_CLARIFICATION.md),267 tests; refreshed archives unchanged, published rules conflict, exact TradFi gate remains blocked.73/126 unchanged.

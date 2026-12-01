@@ -70,3 +70,7 @@ schedules/disabled logger and untouched reservations, and stop after the C7 chec
 The owner authorized [SF1–SF3](docs/v2/FREE_FOLLOWUP_EXECUTION.md), starting with options and TradFi clarification and continuing justified free completion. Preserve prior studies and reservations; commit public source manifests before payload, honor source rights and the new zero-cost envelope. Push/merge each stage after CI. Schedules/loggers/live trading stay disabled; no collector changes or provider messages.
 
 - **SF1–SF3 checkpoint:** [Free follow-up](docs/v2/FREE_READINESS_CHECKPOINT.md) completed:271 V2 tests,74/126 canonical tasks,8marketrequests/5,641bytes/$0. Preserve source/rule blockers and closed studies. Schedules/loggers/live trading remain disabled; no automatic collection, reserved-outcome opening or new efficacy search follows this checkpoint.
+
+## EF execution-fidelity authorization (December 1, 2026)
+
+The owner explicitly authorized [EF0–EF3](docs/v2/EXECUTION_FIDELITY_PLAN.md): free BTC/ETH/SOL frozen2025 execution-fidelity upgrade with fixed models and stage-by-stage push/merge. This supersedes the SF stop for this bounded scope. Follow the new exact acquisition/protocol/envelope, preserve1,687 pre-EF files and original models/results, and retain disabled schedules/loggers/live/test orders. No collector changes, paid/account/provider access, TradFi payload, held-out opening or efficacy search.

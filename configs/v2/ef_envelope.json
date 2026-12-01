@@ -1,0 +1,24 @@
+{
+  "version": "ef-202512-frozen-20261201-v1",
+  "baseline": "6054b506b80faa3dc4d2078a6b6f493dee060df2",
+  "usd_max": 0,
+  "requests_max": 78,
+  "received_market_bytes_max": 12000000,
+  "phase_seconds_max": 2700,
+  "complete_new_evidence_bytes_max": 400000000,
+  "minimum_free_disk_bytes": 6000000000,
+  "source_permission": "Binance Vision native crypto historical mark bars, noncommercial personal research, CC BY-NC-SA4.0; no TradFi/vendor series",
+  "documentation": "separate primary documentation receipts; no data endpoints outside manifest",
+  "no_retries": true,
+  "no_redirects": true,
+  "stop": "any access denial, missing object, checksum/schema/gap failure, rights uncertainty or resource guard; no source substitution",
+  "excluded": [
+    "TradFi or options payload",
+    "models/refits/feature/threshold search",
+    "held-out/reserved outcomes",
+    "paid/account/credential access",
+    "provider messages",
+    "schedule/logger/collector changes",
+    "live/test orders"
+  ]
+}

@@ -1,0 +1,557 @@
+{
+  "version": "ef-marks-001",
+  "requests": [
+    {
+      "symbol": "BTCUSDT",
+      "month": "2024-12",
+      "name": "BTCUSDT-1h-2024-12.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-12.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2024-12",
+      "name": "BTCUSDT-1h-2024-12.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2024-12.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2024-12",
+      "name": "ETHUSDT-1h-2024-12.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2024-12.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2024-12",
+      "name": "ETHUSDT-1h-2024-12.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2024-12.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2024-12",
+      "name": "SOLUSDT-1h-2024-12.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2024-12.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2024-12",
+      "name": "SOLUSDT-1h-2024-12.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2024-12.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-01",
+      "name": "BTCUSDT-1h-2025-01.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-01.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-01",
+      "name": "BTCUSDT-1h-2025-01.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-01.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-01",
+      "name": "ETHUSDT-1h-2025-01.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-01.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-01",
+      "name": "ETHUSDT-1h-2025-01.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-01.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-01",
+      "name": "SOLUSDT-1h-2025-01.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-01.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-01",
+      "name": "SOLUSDT-1h-2025-01.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-01.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-02",
+      "name": "BTCUSDT-1h-2025-02.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-02.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-02",
+      "name": "BTCUSDT-1h-2025-02.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-02.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-02",
+      "name": "ETHUSDT-1h-2025-02.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-02.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-02",
+      "name": "ETHUSDT-1h-2025-02.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-02.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-02",
+      "name": "SOLUSDT-1h-2025-02.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-02.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-02",
+      "name": "SOLUSDT-1h-2025-02.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-02.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-03",
+      "name": "BTCUSDT-1h-2025-03.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-03.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-03",
+      "name": "BTCUSDT-1h-2025-03.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-03.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-03",
+      "name": "ETHUSDT-1h-2025-03.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-03.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-03",
+      "name": "ETHUSDT-1h-2025-03.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-03.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-03",
+      "name": "SOLUSDT-1h-2025-03.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-03.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-03",
+      "name": "SOLUSDT-1h-2025-03.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-03.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-04",
+      "name": "BTCUSDT-1h-2025-04.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-04.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-04",
+      "name": "BTCUSDT-1h-2025-04.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-04.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-04",
+      "name": "ETHUSDT-1h-2025-04.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-04.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-04",
+      "name": "ETHUSDT-1h-2025-04.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-04.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-04",
+      "name": "SOLUSDT-1h-2025-04.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-04.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-04",
+      "name": "SOLUSDT-1h-2025-04.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-04.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-05",
+      "name": "BTCUSDT-1h-2025-05.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-05.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-05",
+      "name": "BTCUSDT-1h-2025-05.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-05.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-05",
+      "name": "ETHUSDT-1h-2025-05.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-05.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-05",
+      "name": "ETHUSDT-1h-2025-05.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-05.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-05",
+      "name": "SOLUSDT-1h-2025-05.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-05.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-05",
+      "name": "SOLUSDT-1h-2025-05.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-05.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-06",
+      "name": "BTCUSDT-1h-2025-06.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-06.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-06",
+      "name": "BTCUSDT-1h-2025-06.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-06.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-06",
+      "name": "ETHUSDT-1h-2025-06.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-06.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-06",
+      "name": "ETHUSDT-1h-2025-06.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-06.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-06",
+      "name": "SOLUSDT-1h-2025-06.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-06.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-06",
+      "name": "SOLUSDT-1h-2025-06.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-06.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-07",
+      "name": "BTCUSDT-1h-2025-07.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-07.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-07",
+      "name": "BTCUSDT-1h-2025-07.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-07.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-07",
+      "name": "ETHUSDT-1h-2025-07.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-07.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-07",
+      "name": "ETHUSDT-1h-2025-07.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-07.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-07",
+      "name": "SOLUSDT-1h-2025-07.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-07.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-07",
+      "name": "SOLUSDT-1h-2025-07.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-07.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-08",
+      "name": "BTCUSDT-1h-2025-08.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-08.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-08",
+      "name": "BTCUSDT-1h-2025-08.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-08.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-08",
+      "name": "ETHUSDT-1h-2025-08.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-08.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-08",
+      "name": "ETHUSDT-1h-2025-08.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-08.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-08",
+      "name": "SOLUSDT-1h-2025-08.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-08.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-08",
+      "name": "SOLUSDT-1h-2025-08.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-08.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-09",
+      "name": "BTCUSDT-1h-2025-09.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-09.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-09",
+      "name": "BTCUSDT-1h-2025-09.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-09.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-09",
+      "name": "ETHUSDT-1h-2025-09.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-09.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-09",
+      "name": "ETHUSDT-1h-2025-09.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-09.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-09",
+      "name": "SOLUSDT-1h-2025-09.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-09.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-09",
+      "name": "SOLUSDT-1h-2025-09.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-09.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-10",
+      "name": "BTCUSDT-1h-2025-10.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-10.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-10",
+      "name": "BTCUSDT-1h-2025-10.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-10.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-10",
+      "name": "ETHUSDT-1h-2025-10.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-10.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-10",
+      "name": "ETHUSDT-1h-2025-10.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-10.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-10",
+      "name": "SOLUSDT-1h-2025-10.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-10.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-10",
+      "name": "SOLUSDT-1h-2025-10.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-10.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-11",
+      "name": "BTCUSDT-1h-2025-11.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-11.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-11",
+      "name": "BTCUSDT-1h-2025-11.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-11.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-11",
+      "name": "ETHUSDT-1h-2025-11.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-11.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-11",
+      "name": "ETHUSDT-1h-2025-11.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-11.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-11",
+      "name": "SOLUSDT-1h-2025-11.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-11.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-11",
+      "name": "SOLUSDT-1h-2025-11.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-11.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-12",
+      "name": "BTCUSDT-1h-2025-12.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-12.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "BTCUSDT",
+      "month": "2025-12",
+      "name": "BTCUSDT-1h-2025-12.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-12.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-12",
+      "name": "ETHUSDT-1h-2025-12.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-12.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "ETHUSDT",
+      "month": "2025-12",
+      "name": "ETHUSDT-1h-2025-12.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2025-12.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-12",
+      "name": "SOLUSDT-1h-2025-12.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-12.zip",
+      "max_bytes": 262144
+    },
+    {
+      "symbol": "SOLUSDT",
+      "month": "2025-12",
+      "name": "SOLUSDT-1h-2025-12.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2025-12.zip.CHECKSUM",
+      "max_bytes": 512
+    }
+  ],
+  "probe": "first six requests: December2024 BTC/ETH/SOL ZIP+checksum; same objects retained in full batch, no extra retry",
+  "permission": "Binance Vision native crypto historical mark bars, noncommercial personal research, CC BY-NC-SA4.0; no TradFi/vendor series",
+  "terms_url": "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md",
+  "cached_terms_sha256": "e0e663011b5aca448b0076fd09724491352a5dec6bcd50d8059c9cc1bf0cdedd",
+  "no_retries": true,
+  "no_redirects": true
+}
