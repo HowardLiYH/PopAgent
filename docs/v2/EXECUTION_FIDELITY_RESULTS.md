@@ -12,6 +12,17 @@
 | P2 trailing-60-day direction / R1 HAR | +4.2118% | +4.2116% | +2.7087% | −6.9702% |
 | P2 trailing-60-day direction / R2 age-switch | +4.2118% | +4.2116% | +2.7087% | −6.9702% |
 
+The positive portfolio result is not shared by every asset. In the P2/HAR base-cost case, net contributions are:
+
+| Asset | Net contribution (USDT) |
+|---|---:|
+| BTC | +275.95 |
+| ETH | +532.27 |
+| SOL | −387.07 |
+| Portfolio | +421.16 |
+
+These are contributions under the common portfolio's changing weights, not standalone asset returns. The [per-asset diagnostics](../../artifacts/v2/ef3-replay-001/diagnostics.json) retain every other policy/risk/cost case too.
+
 R2 and R1 intentionally coincide for mature crypto: identical weights and action journals are verified. They are duplicate controls, not independent evidence. The cost stress changes the relative R0/R1 ordering; this is another reason not to claim a winning risk model. Risk forecasts size exposure; the separate P1/P2 rule supplies direction.
 
 ![All frozen equity comparisons](../../artifacts/v2/ef3-replay-001/equity.png)

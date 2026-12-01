@@ -26,7 +26,7 @@ implementation deferred. **74/126 master tasks are validated.** No candidate is 
 | P2 / EWMA sizing | +3.9762% | +2.9327% |
 | P2 / HAR sizing | +4.2116% | +2.7087% |
 
-R2 repeats HAR on mature crypto. Cash returns zero; all long-only cases lose money. The largest final-equity change from the original trade-valued benchmark is only **$0.19 per $10,000**. [All 13 cases, cost components and equity charts](artifacts/v2/ef3-replay-001/RESULTS.md) · [Archive reproduction](docs/v2/EXECUTION_FIDELITY_REPRODUCE.md).
+R2 repeats HAR on mature crypto. Cash returns zero; all long-only cases lose money. For P2/HAR at base cost, BTC contributes +275.95 USDT, ETH +532.27 and SOL −387.07; the portfolio gain is not a gain in every asset. The largest final-equity change from the original trade-valued benchmark is only **$0.19 per $10,000**. [All 13 cases, cost components and equity charts](artifacts/v2/ef3-replay-001/RESULTS.md) · [Archive reproduction](docs/v2/EXECUTION_FIDELITY_REPRODUCE.md).
 
 This supports the result's stability to hourly mark valuation, not robust alpha or exact venue execution. Historical fees/filters, depth/liquidity and intrahour liquidation remain unvalidated. The next useful free step is a dated execution-rule/liquidity evidence audit under a new frozen scope; no new acquisition or operation starts automatically.
 
