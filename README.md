@@ -14,14 +14,11 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **66/126 master tasks are validated.** No candidate is promoted.
 
-**Current stage: free contract/history clarification (XC) complete.**
-The [readiness decision](docs/v2/BACKTEST_READINESS_XC.md) establishes exact native
-BTC/gold/silver/NVDA/SPY identities and a matched September panel: **3,600 hourly
-bars, 640 funding records, zero bar gaps**. BTC's 90 funding events match REST
-exactly. TradFi settlement marks, equity event types and some historical execution
-rules remain prerequisites for a reliable five-contract financial replay.
-**Next: a causal panel and target-fixture implementation, then a frozen research
-protocol. No new efficacy backtest has run; spend remains $0. Schedules stay cancelled.**
+**Current stage: [XV exploratory volatility research](docs/v2/XV_WORK_PACKAGE.md).**
+The user authorized native-price history expansion, a causal variance-forecast
+implementation and actual exploratory comparisons. XC clarification is complete;
+its financial-accounting limits remain, but do not block declared retrospective
+price-only forecasting. No profitability or confirmation claim. Schedules stay cancelled.
 
 The earlier [XA audit/design package](docs/v2/CROSS_ASSET_CHECKPOINT.md) is complete:
 24 verified current identifiers, three absent aliases; [architecture](docs/v2/CROSS_ASSET_ARCHITECTURE.md),
