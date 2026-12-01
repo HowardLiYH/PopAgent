@@ -1,0 +1,165 @@
+{
+  "complete_local_root": "/Users/yuhaoli/Documents/ChatGPT/Research/PopAgent-v2-foundation/.evidence/xv-model-001",
+  "cpu_seconds": 180.86158500000002,
+  "inputs": {
+    "artifacts/v2/xv-data-001/instruments.json": "34d778afae5db16727585675b997f72625bcab755c461915ee5c24cb29be06a6",
+    "artifacts/v2/xv-data-001/sources.json": "a8bd88141b2fac077cb72c8a448813dd134ac722db5d2bb3791609090f7693fd",
+    "configs/v2/xv_frozen.json": "0191e865aecec14b2ea3aa098f002e3acfb4d09b2e938902376c7a72f7d83bf9",
+    "tools/v2/run_xv.py": "7f68fe67811f16e5b8f2531cc9cc58f762770865d426ee47eb8a81653e310a64",
+    "trading_agents/v2/cross_asset/__init__.py": "d1aa01d0a94dd001fe0a476a957bcac1375e65c52c186fd5a11e6218b4ab10ca",
+    "trading_agents/v2/cross_asset/models.py": "cab52d5a3baaf0c071ad2a302880ea7f23e369c74b1fa7e405d15c3462c43613",
+    "trading_agents/v2/cross_asset/panel.py": "10b19834e8d83dd9edc187bd96f35cdfe2c35124c541ce2d96bff659d85774ee",
+    "trading_agents/v2/cross_asset/runner.py": "35ed7ef2a8997033487a3759b895101226bfae3cbac79dc59451b55714704768",
+    "trading_agents/v2/cross_asset/statistics.py": "53e40054eec474f6e581b424be50be044655f7a5b1223d6a2624de8564453a2f"
+  },
+  "jobs": [
+    {
+      "fits": 459,
+      "forecast_rows": 4653,
+      "max_parameters": 16,
+      "seconds": 7.3452435000072,
+      "smearing_residual_clips": 0,
+      "study": "legacy",
+      "train_rows_max": 6290,
+      "train_rows_min": 425
+    },
+    {
+      "fits": 140,
+      "forecast_rows": 3265,
+      "max_parameters": 56,
+      "seconds": 3.6589912499912316,
+      "smearing_residual_clips": 0,
+      "study": "cross",
+      "train_rows_max": 8660,
+      "train_rows_min": 31
+    },
+    {
+      "fits": 306,
+      "forecast_rows": 1551,
+      "max_parameters": 12,
+      "seconds": 15.29386483298731,
+      "smearing_residual_clips": 0,
+      "study": "emulated_60_BTCUSDT",
+      "train_rows_max": 4130,
+      "train_rows_min": 878
+    },
+    {
+      "fits": 306,
+      "forecast_rows": 1551,
+      "max_parameters": 12,
+      "seconds": 14.3819620830036,
+      "smearing_residual_clips": 0,
+      "study": "emulated_60_ETHUSDT",
+      "train_rows_max": 4130,
+      "train_rows_min": 878
+    },
+    {
+      "fits": 306,
+      "forecast_rows": 1551,
+      "max_parameters": 12,
+      "seconds": 13.179067042001407,
+      "smearing_residual_clips": 0,
+      "study": "emulated_60_SOLUSDT",
+      "train_rows_max": 4404,
+      "train_rows_min": 1426
+    },
+    {
+      "fits": 357,
+      "forecast_rows": 1551,
+      "max_parameters": 16,
+      "seconds": 13.700312958011637,
+      "smearing_residual_clips": 0,
+      "study": "emulated_120_BTCUSDT",
+      "train_rows_max": 4190,
+      "train_rows_min": 57
+    },
+    {
+      "fits": 357,
+      "forecast_rows": 1551,
+      "max_parameters": 16,
+      "seconds": 14.159744917007629,
+      "smearing_residual_clips": 0,
+      "study": "emulated_120_ETHUSDT",
+      "train_rows_max": 4190,
+      "train_rows_min": 57
+    },
+    {
+      "fits": 357,
+      "forecast_rows": 1551,
+      "max_parameters": 16,
+      "seconds": 13.431211292001535,
+      "smearing_residual_clips": 0,
+      "study": "emulated_120_SOLUSDT",
+      "train_rows_max": 4464,
+      "train_rows_min": 57
+    },
+    {
+      "fits": 357,
+      "forecast_rows": 1551,
+      "max_parameters": 16,
+      "seconds": 14.365776375008863,
+      "smearing_residual_clips": 0,
+      "study": "emulated_240_BTCUSDT",
+      "train_rows_max": 4310,
+      "train_rows_min": 177
+    },
+    {
+      "fits": 357,
+      "forecast_rows": 1551,
+      "max_parameters": 16,
+      "seconds": 14.368718333993456,
+      "smearing_residual_clips": 0,
+      "study": "emulated_240_ETHUSDT",
+      "train_rows_max": 4310,
+      "train_rows_min": 177
+    },
+    {
+      "fits": 357,
+      "forecast_rows": 1551,
+      "max_parameters": 16,
+      "seconds": 13.319824500009418,
+      "smearing_residual_clips": 0,
+      "study": "emulated_240_SOLUSDT",
+      "train_rows_max": 4584,
+      "train_rows_min": 177
+    },
+    {
+      "fits": 357,
+      "forecast_rows": 1551,
+      "max_parameters": 16,
+      "seconds": 14.4144648329966,
+      "smearing_residual_clips": 0,
+      "study": "emulated_480_BTCUSDT",
+      "train_rows_max": 4550,
+      "train_rows_min": 417
+    },
+    {
+      "fits": 357,
+      "forecast_rows": 1551,
+      "max_parameters": 16,
+      "seconds": 13.97323558399512,
+      "smearing_residual_clips": 0,
+      "study": "emulated_480_ETHUSDT",
+      "train_rows_max": 4550,
+      "train_rows_min": 417
+    },
+    {
+      "fits": 357,
+      "forecast_rows": 1551,
+      "max_parameters": 16,
+      "seconds": 13.49292937500286,
+      "smearing_residual_clips": 0,
+      "study": "emulated_480_SOLUSDT",
+      "train_rows_max": 4824,
+      "train_rows_min": 417
+    }
+  ],
+  "local_bytes": 26011141,
+  "model_seconds": 184.9922850419971,
+  "network": "socket/create_connection denied",
+  "peak_rss_platform_units": 664584192,
+  "platform": "darwin",
+  "rss_units": "bytes on macOS, KiB on Linux",
+  "source_commit": "5b4892459a6d35302d86d722553b10109bedfb51",
+  "usd": 0
+}

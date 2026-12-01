@@ -20,7 +20,8 @@ implementation and actual exploratory comparisons. XC clarification is complete;
 its financial-accounting limits remain, but do not block declared retrospective
 price-only forecasting. No profitability or confirmation claim. Schedules stay cancelled.
 [XV data acquisition](docs/v2/XV_DATA_COVERAGE.md) is complete: 229,739 hourly bars
-across 13 native contracts for $0; model implementation and results are in progress.
+across 13 native contracts for $0. The fixed forecast suite has completed 4,730 fits;
+paired statistical reporting and the final exploratory decision are being finalized.
 
 The earlier [XA audit/design package](docs/v2/CROSS_ASSET_CHECKPOINT.md) is complete:
 24 verified current identifiers, three absent aliases; [architecture](docs/v2/CROSS_ASSET_ARCHITECTURE.md),
