@@ -1,0 +1,46 @@
+{
+  "mermaid_version": "11.12.0",
+  "diagrams": [
+    {
+      "diagram": 1,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "diagram": 2,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "diagram": 3,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "diagram": 4,
+      "type": "sequence",
+      "syntax_valid": true
+    },
+    {
+      "diagram": 5,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "diagram": 6,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "diagram": 7,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "diagram": 8,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    }
+  ],
+  "scope": "syntax validation; native GitHub rendering is handled by GitHub"
+}

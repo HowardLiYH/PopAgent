@@ -1,0 +1,56 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "hours": 59904,
+    "first": "2020-01-01 00:00:00+00:00",
+    "last": "2026-10-31 23:00:00+00:00",
+    "missing_hours": 0,
+    "funding_events": 7488,
+    "funding_max_jitter_seconds": 0.047,
+    "funding_interval_hours": [
+      8
+    ],
+    "funding_interval_exceptions": [],
+    "daily_repair_files": 9,
+    "max_mark_trade_basis": 0.02462594020902409
+  },
+  {
+    "symbol": "ETHUSDT",
+    "hours": 59904,
+    "first": "2020-01-01 00:00:00+00:00",
+    "last": "2026-10-31 23:00:00+00:00",
+    "missing_hours": 0,
+    "funding_events": 7488,
+    "funding_max_jitter_seconds": 0.047,
+    "funding_interval_hours": [
+      8
+    ],
+    "funding_interval_exceptions": [],
+    "daily_repair_files": 3,
+    "max_mark_trade_basis": 0.03266831610668408
+  },
+  {
+    "symbol": "SOLUSDT",
+    "hours": 53328,
+    "first": "2020-10-01 00:00:00+00:00",
+    "last": "2026-10-31 23:00:00+00:00",
+    "missing_hours": 0,
+    "funding_events": 6741,
+    "funding_max_jitter_seconds": 0.047,
+    "funding_interval_hours": [
+      2,
+      4,
+      8
+    ],
+    "funding_interval_exceptions": [
+      {
+        "timestamp": "2022-11-10 04:00:00+00:00",
+        "elapsed_hours": 4,
+        "reported_interval_hours": 2,
+        "note": "Documented 4h-to-2h transition; preserve actual events and archive values"
+      }
+    ],
+    "daily_repair_files": 13,
+    "max_mark_trade_basis": 0.05216958825251239
+  }
+]

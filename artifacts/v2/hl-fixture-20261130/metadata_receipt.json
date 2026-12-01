@@ -1,0 +1,1 @@
+{"BTC":{"marginTableId":56,"maxLeverage":40,"name":"BTC","szDecimals":5},"receipt":{"body_sha256":"54e8e56e6a69f859165aacfc28a1df3a4f40e0637170e656bc1515577e2eec17","bytes":72653,"error":null,"received":1796052794458,"request":{"type":"metaAndAssetCtxs"},"requested":1796052793666,"status":200,"url":"https://api.hyperliquid.xyz/info"}}

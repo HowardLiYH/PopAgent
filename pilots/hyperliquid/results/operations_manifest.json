@@ -1,0 +1,17 @@
+{
+  "setup_utc": "2026-11-30T15:39:29.309000+00:00",
+  "automation_id": "hyperliquid-free-pilot-health",
+  "automation_status": "ACTIVE",
+  "schedule": "Hourly at minute 7; continuous local websocket collector between checks",
+  "collector_status": "collecting",
+  "run_command": "SSL_CERT_FILE=/etc/ssl/cert.pem OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /usr/local/bin/python3 pilots/hyperliquid/pilot.py refresh",
+  "binance_automation_status": "PAUSED",
+  "full_model_status": "GATED_DATA_FEASIBILITY",
+  "forward_predictions": 0,
+  "simulated_trades": 0,
+  "provider_spend_usd": 0,
+  "maximum_local_bytes": 5000000000,
+  "github_branch": "codex/hyperliquid-pilot-2026-11-30",
+  "pull_request": "https://github.com/HowardLiYH/PopAgent/pull/5",
+  "tests_passed": 16
+}

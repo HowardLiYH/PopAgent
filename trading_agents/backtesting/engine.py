@@ -18,6 +18,7 @@ except ImportError:
 
 from .executor import OrderExecutor, OrderExecution
 from ..models import ExecutionSummary, ResearchSummary
+from ..legacy_guard import legacy_backtest
 
 # Lazy imports to avoid circular dependencies
 if TYPE_CHECKING:
@@ -33,13 +34,17 @@ class BacktestEngine:
         initial_capital: float = 10000.0,
         commission: float = 0.001,  # 0.1% commission
         use_backtrader: bool = True,
+        *,
+        allow_legacy_synthetic: bool = False,
     ):
+        self.allow_legacy_synthetic = allow_legacy_synthetic
         self.initial_capital = initial_capital
         self.commission = commission
         self.use_backtrader = use_backtrader and bt is not None
         self.executor = OrderExecutor(initial_capital=initial_capital)
         self.results: Dict[str, Any] = {}
 
+    @legacy_backtest
     def run_backtest(
         self,
         price_df: pd.DataFrame,
@@ -286,6 +291,7 @@ class BacktestEngine:
         }
 
 
+    @legacy_backtest
     def run_population_backtest(
         self,
         price_df: pd.DataFrame,
@@ -646,6 +652,7 @@ class BacktestEngine:
             return None
 
 
+    @legacy_backtest
     def run_multi_asset_backtest(
         self,
         price_data: Dict[str, pd.DataFrame],

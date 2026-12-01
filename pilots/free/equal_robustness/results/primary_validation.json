@@ -1,0 +1,35 @@
+{
+  "stage": "primary",
+  "status": "passed",
+  "tests_passed": 15,
+  "suites": [
+    {
+      "directory": ".",
+      "output": "test_against_independent_cash_plus_inventory_account (test_core.AccountingTests.test_against_independent_cash_plus_inventory_account) ... ok\ntest_basis_costs_reversal_and_post_cost_cap (test_core.AccountingTests.test_basis_costs_reversal_and_post_cost_cap) ... ok\ntest_drift_requires_trade_even_with_constant_target (test_core.AccountingTests.test_drift_requires_trade_even_with_constant_target) ... ok\ntest_future_labels_cannot_change_past_weights (test_core.AccountingTests.test_future_labels_cannot_change_past_weights) ... ok\ntest_initial_loss_and_final_exit_in_metrics (test_core.AccountingTests.test_initial_loss_and_final_exit_in_metrics) ... ok\ntest_quantity_pnl_independent_of_leverage_and_unrelated_capital (test_core.AccountingTests.test_quantity_pnl_independent_of_leverage_and_unrelated_capital) ... ok\ntest_settlement_only_and_sign (test_core.AccountingTests.test_settlement_only_and_sign) ... ok\ntest_information_cutoff_and_matched_training (test_experiment.PipelineTests.test_information_cutoff_and_matched_training) ... ok\ntest_no_trades_on_unscheduled_hours_and_flatten_on_missing (test_experiment.PipelineTests.test_no_trades_on_unscheduled_hours_and_flatten_on_missing) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.044s\n\nOK\n"
+    },
+    {
+      "directory": "equal_robustness",
+      "output": "test_calendar_holes_are_rejected (test_statistics.AlignedStatisticsTests.test_calendar_holes_are_rejected) ... ok\ntest_daily_compounding_and_midnight_assignment (test_statistics.AlignedStatisticsTests.test_daily_compounding_and_midnight_assignment) ... ok\ntest_shared_resampling_preserves_cross_asset_dependence (test_statistics.AlignedStatisticsTests.test_shared_resampling_preserves_cross_asset_dependence) ... ok\ntest_base_asset_units_do_not_change_returns (test_transfer.TransferTests.test_base_asset_units_do_not_change_returns) ... ok\ntest_only_documented_funding_transition_is_allowed (test_transfer.TransferTests.test_only_documented_funding_transition_is_allowed) ... ok\ntest_ridge_matches_frozen_original_algorithm (test_transfer.TransferTests.test_ridge_matches_frozen_original_algorithm) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.029s\n\nOK\n"
+    }
+  ],
+  "ledger_runs": 18,
+  "max_saved_ledger_reconciliation_dollars": 1.9463186617940664e-10,
+  "strictly_matured_labels": true,
+  "annual_subperiods_compound_to_full_return": true,
+  "source_and_protocol_hashes_match": true,
+  "output_sha256": {
+    "primary_gate.json": "ab7fd92b30947604d46da2541638d46311ffac50a5e47acdbef140a578660550",
+    "primary_fresh_start_metrics.csv": "c3c7086dabadd5b923ee797db0f05a8d86ecf416713df9e08bc2049e763fc1a7",
+    "primary_periods_SOLUSDT.csv": "1dc02ab1f5c933ddb39dbb4c60603e595f7b682eebd193bd1d27a707e2bb10ff",
+    "primary_run_manifest.json": "bc1d31c66eedb89d37b1999cd69a9b22d20bb4ebbeb405b44e939015380b0a5d",
+    "primary_forecast_metrics.csv": "717b48d03f46751016137b0bebb88a0eec7a192a3b2b253a666cb572f43c97e6",
+    "primary_joint_intervals.csv": "008829e34bd59d62949f2ac02147d8fc7815ddd43c93a56261131f0a07ee9102",
+    "primary_data_quality.json": "72af90c38a708e2ec5e89f651ecd21cc312da4d097445c8fce40287c65a0b4f5",
+    "primary_periods_ETHUSDT.csv": "89943a6eef4319ffed6c05c29768170df8cb7e900563da62dcfce796189f9b37",
+    "primary_full_metrics.csv": "39021e675c71a9a2431c1a019c7857f696eab24aabd1a7fec7d0047f8b6c5b9b",
+    "primary_periods_BTCUSDT.csv": "95f195cbfcc9beb8b801028ba3812e1a3ed83727ac2bffbaaa7d57c9938926b3",
+    "primary_fit_audit.csv": "9dab624baf9cdd6c30300e6c611e7b3ea726cfb92b4aa22198927bb73015a365",
+    "primary_diagnostics.csv": "8ddb16242835f1498e7fdf478c020b7a4b6eae0ebafd2d85dec475d796831be4"
+  },
+  "provider_spend_usd": 0
+}

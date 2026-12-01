@@ -1,0 +1,136 @@
+[
+  {
+    "file": "liquidations_2025-12.parquet",
+    "asset": "BTC",
+    "fills": 87715,
+    "first": "2025-12-01 00:00:07.596000+00:00",
+    "last": "2025-12-31 20:40:50.936000+00:00",
+    "unique_timestamps": 5512,
+    "account_timestamp_groups": 39724,
+    "unique_trade_ids": 87715,
+    "duplicate_account_trade_rows": 0,
+    "invalid_price_size": 0,
+    "liquidation_flag_false": 0,
+    "notional_usd": 1109077639.3468099,
+    "directions": {
+      "Close Long": 56463,
+      "Close Short": 31252
+    },
+    "methods": {
+      "market": 87715
+    }
+  },
+  {
+    "file": "liquidations_2025-12.parquet",
+    "asset": "ETH",
+    "fills": 33139,
+    "first": "2025-12-01 00:04:05.965000+00:00",
+    "last": "2025-12-31 20:40:47.082000+00:00",
+    "unique_timestamps": 2750,
+    "account_timestamp_groups": 12248,
+    "unique_trade_ids": 33139,
+    "duplicate_account_trade_rows": 0,
+    "invalid_price_size": 0,
+    "liquidation_flag_false": 0,
+    "notional_usd": 490955110.99889004,
+    "directions": {
+      "Close Long": 23767,
+      "Close Short": 9372
+    },
+    "methods": {
+      "market": 33139
+    }
+  },
+  {
+    "file": "liquidations_2025-12.parquet",
+    "asset": "SOL",
+    "fills": 24517,
+    "first": "2025-12-01 00:02:04.535000+00:00",
+    "last": "2025-12-31 20:34:40.622000+00:00",
+    "unique_timestamps": 2756,
+    "account_timestamp_groups": 11864,
+    "unique_trade_ids": 24517,
+    "duplicate_account_trade_rows": 0,
+    "invalid_price_size": 0,
+    "liquidation_flag_false": 0,
+    "notional_usd": 123277458.4824,
+    "directions": {
+      "Close Long": 17874,
+      "Close Short": 6643
+    },
+    "methods": {
+      "market": 24517
+    }
+  },
+  {
+    "file": "liquidations_2026-11.parquet",
+    "asset": "BTC",
+    "fills": 108047,
+    "first": "2026-11-01 01:35:28.978000+00:00",
+    "last": "2026-11-17 23:12:37.541000+00:00",
+    "unique_timestamps": 4012,
+    "account_timestamp_groups": 65084,
+    "unique_trade_ids": 108047,
+    "duplicate_account_trade_rows": 0,
+    "invalid_price_size": 0,
+    "liquidation_flag_false": 0,
+    "notional_usd": 1271653910.561605,
+    "directions": {
+      "Close Long": 83643,
+      "Close Short": 24401,
+      "Liquidated Cross Long": 3
+    },
+    "methods": {
+      "market": 108044,
+      "backstop": 3
+    }
+  },
+  {
+    "file": "liquidations_2026-11.parquet",
+    "asset": "ETH",
+    "fills": 30794,
+    "first": "2026-11-01 01:23:54.869000+00:00",
+    "last": "2026-11-17 23:11:52.552000+00:00",
+    "unique_timestamps": 1754,
+    "account_timestamp_groups": 16375,
+    "unique_trade_ids": 30794,
+    "duplicate_account_trade_rows": 0,
+    "invalid_price_size": 0,
+    "liquidation_flag_false": 0,
+    "notional_usd": 426143286.813859,
+    "directions": {
+      "Close Long": 26236,
+      "Close Short": 4326,
+      "Liquidated Isolated Long": 181,
+      "Liquidated Cross Long": 51
+    },
+    "methods": {
+      "market": 30562,
+      "backstop": 232
+    }
+  },
+  {
+    "file": "liquidations_2026-11.parquet",
+    "asset": "SOL",
+    "fills": 22276,
+    "first": "2026-11-01 04:32:43.304000+00:00",
+    "last": "2026-11-17 23:12:10.538000+00:00",
+    "unique_timestamps": 1853,
+    "account_timestamp_groups": 11548,
+    "unique_trade_ids": 22276,
+    "duplicate_account_trade_rows": 0,
+    "invalid_price_size": 0,
+    "liquidation_flag_false": 0,
+    "notional_usd": 90370870.10423501,
+    "directions": {
+      "Close Long": 19087,
+      "Close Short": 3186,
+      "Liquidated Cross Long": 2,
+      "Liquidated Cross Short": 1
+    },
+    "methods": {
+      "market": 22273,
+      "backstop": 3
+    }
+  }
+]

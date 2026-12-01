@@ -1,0 +1,231 @@
+{
+  "scope": "Source/protocol/saved-report hashes only; raw data and historical runs were not rerun",
+  "checks": [
+    {
+      "artifact": "pilots/free/results/run_manifest.json",
+      "check": "protocol_hash",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/results/run_manifest.json",
+      "check": "source_hash",
+      "path": "pilots/free/acquire.py",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/results/run_manifest.json",
+      "check": "source_hash",
+      "path": "pilots/free/core.py",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/results/run_manifest.json",
+      "check": "source_hash",
+      "path": "pilots/free/experiment.py",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_run_manifest.json",
+      "check": "protocol_hash",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_run_manifest.json",
+      "check": "source_hash",
+      "path": "pilots/free/equal_robustness/run.py",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_run_manifest.json",
+      "check": "source_hash",
+      "path": "pilots/free/equal_robustness/statistics_utils.py",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_run_manifest.json",
+      "check": "source_hash",
+      "path": "pilots/free/equal_robustness/download.py",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_run_manifest.json",
+      "check": "source_hash",
+      "path": "pilots/free/experiment.py",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_run_manifest.json",
+      "check": "source_hash",
+      "path": "pilots/free/core.py",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_run_manifest.json",
+      "check": "source_hash",
+      "path": "pilots/free/acquire.py",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/sensitivity_run_manifest.json",
+      "check": "protocol_hash",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/sensitivity_run_manifest.json",
+      "check": "source_hash",
+      "path": "pilots/free/equal_robustness/run.py",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/sensitivity_run_manifest.json",
+      "check": "source_hash",
+      "path": "pilots/free/equal_robustness/statistics_utils.py",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/sensitivity_run_manifest.json",
+      "check": "source_hash",
+      "path": "pilots/free/equal_robustness/download.py",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/sensitivity_run_manifest.json",
+      "check": "source_hash",
+      "path": "pilots/free/experiment.py",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/sensitivity_run_manifest.json",
+      "check": "source_hash",
+      "path": "pilots/free/core.py",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/sensitivity_run_manifest.json",
+      "check": "source_hash",
+      "path": "pilots/free/acquire.py",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/primary_gate.json",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/primary_fresh_start_metrics.csv",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/primary_periods_SOLUSDT.csv",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/primary_run_manifest.json",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/primary_forecast_metrics.csv",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/primary_joint_intervals.csv",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/primary_data_quality.json",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/primary_periods_ETHUSDT.csv",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/primary_full_metrics.csv",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/primary_periods_BTCUSDT.csv",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/primary_fit_audit.csv",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/primary_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/primary_diagnostics.csv",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/sensitivity_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/sensitivity_data_quality.json",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/sensitivity_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/sensitivity_periods_ETHUSDT.csv",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/sensitivity_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/sensitivity_periods_BTCUSDT.csv",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/sensitivity_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/sensitivity_full_metrics.csv",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/sensitivity_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/sensitivity_diagnostics.csv",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/sensitivity_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/sensitivity_run_manifest.json",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/sensitivity_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/sensitivity_periods_SOLUSDT.csv",
+      "passed": true
+    },
+    {
+      "artifact": "pilots/free/equal_robustness/results/sensitivity_validation.json",
+      "check": "output_hash",
+      "path": "pilots/free/equal_robustness/results/sensitivity_fit_audit.csv",
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

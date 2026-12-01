@@ -1,0 +1,25 @@
+{
+  "protocol_sha256": "940e0941c58b28b0ac4bfb7cb2dc50acfd4ea4f9ec0cab81da47a4499437b43a",
+  "source_hashes": {
+    "acquire.py": "9a76d8043e03bd14b4bef4b5ac2ed4ad831690bee4b33e87156f4c3331820b3e",
+    "core.py": "9864e2fb511df7ae560e6f5836036382f6d0fcb91702b58ebfbe20ccec2867ed",
+    "experiment.py": "328cfd0dab648cd7c376f9ead263761229988c5b2e4a1ed47895ba416f3a7ed5"
+  },
+  "python": "3.11.1",
+  "numpy": "2.4.0",
+  "pandas": "2.3.3",
+  "runtime_seconds": 63.57747507095337,
+  "feature_future_mutation": "passed",
+  "forecast_future_mutation": "passed",
+  "final_common_endpoint": "2026-10-31 00:00:00+00:00",
+  "boundary_note": "All horizons stop at Oct 31 00:00 UTC: Nov 1 opening mark is outside the archive window.",
+  "combination_pretest_scale": "All eligible target outcomes matured before 2023-01-01; fixed for the entire run.",
+  "limitations": [
+    "Historical reconstructed data; archive availability at original times is not guaranteed.",
+    "Hourly settlement mark proxy and rounded funding timestamp jitter; no exchange liquidation/queue/impact model.",
+    "Same-venue funding/flow pilot; does not test the previously compiled cross-venue OI model.",
+    "Cost sensitivity reruns the policy, including its no-trade region.",
+    "Confidence intervals are marginal and exploratory; only declared 4h extension A2-vs-A1 is primary.",
+    "The protocol gate is necessary evidence for further work, not a claim of trading profitability."
+  ]
+}

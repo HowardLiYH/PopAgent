@@ -28,10 +28,10 @@ These 26 review actions are a working priority list, not 26 additional master ta
 
 ### P0: frozen portfolio study
 
-- [x] Implement and validate the longer runner — L46/P75; [Stage 16 evidence](https://github.com/HowardLiYH/PopAgent/blob/f41338445767f43902bbd2e9204d846f0b915953/docs/v2/M7_LONG_RUNNER_VALIDATION.md). External independent replication remains open.
+- [x] Implement and validate the longer runner — L46/P75; [Stage 16 evidence](M7_LONG_RUNNER_VALIDATION.md). External independent replication remains open.
 - [ ] Execute all 54 declared trials without outcome-driven tuning — L46/P75.
 - [ ] Audit/report net return, drawdown, realized exposure, turnover and uncertainty — L46/P75.
-- [x] Keep reused history separate from confirmation — F09; [frozen protocol](https://github.com/HowardLiYH/PopAgent/blob/f41338445767f43902bbd2e9204d846f0b915953/docs/v2/M7_LONG_UTILITY_PROTOCOL.md).
+- [x] Keep reused history separate from confirmation — F09; [frozen protocol](M7_LONG_UTILITY_PROTOCOL.md).
 
 ### P0: integration and review
 
@@ -42,10 +42,10 @@ These 26 review actions are a working priority list, not 26 additional master ta
 
 ### P1: competence memory
 
-- [ ] Profile memory's computational overhead — L50/L56/GS.
+- [x] Profile memory's computational overhead — L50/L56/GS; [Stage 18 diagnosis](M5_MEMORY_IMPLEMENTATION_VALIDATION.md), instrumented development only.
 - [ ] Measure learning, validation, hashing and logging separately, retaining full cost — L56/GS.
-- [ ] Optimize implementation with exact semantic equivalence checks — L50/L56.
-- [ ] Freeze fresh resource/accuracy comparisons with fixed-share and discounted controls — L56.
+- [x] Implement the equivalent candidate with exact semantic checks — L50/L56; [Stage 18](M5_MEMORY_IMPLEMENTATION_VALIDATION.md). Speedup still requires fresh timing.
+- [x] Freeze fresh resource/accuracy comparisons with fixed-share and discounted controls — L56; [384-case protocol](M5_MEMORY_RESOURCE_PROTOCOL.md).
 - [ ] Test irrelevant, noisy and changing contexts under that new protocol — L56.
 
 ### P1: financial expert quality

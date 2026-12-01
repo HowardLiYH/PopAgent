@@ -1,0 +1,31 @@
+{
+  "binance": {
+    "generated_at": "2026-11-30T21:20:02.484890+00:00",
+    "last_run": {
+      "error": null,
+      "status": "marked_without_decision"
+    },
+    "audit": {
+      "events": 128,
+      "head_hash": "af02379065145d717be959714ac56bf9ba4f95c160964529aa0b0d96b9b32efc",
+      "observations": 4572
+    },
+    "scheduled_decisions_so_far": 4,
+    "completed_decisions": 0,
+    "missed_decisions": 4,
+    "prediction_batches": 0,
+    "simulated_fills": 0
+  },
+  "automation_configuration": "ACTIVE hourly minute 1; unchanged original calendar",
+  "automatic_execution_after_resumption": "not yet verified; this checkpoint was a manual once run",
+  "hyperliquid_collector": {
+    "status": "collecting",
+    "received_at": 1796073845703,
+    "unique_trades_added": 193313,
+    "reconnects": 2,
+    "local_bytes": 118261390
+  },
+  "protocols_and_sources_unchanged": true,
+  "new_automations": false,
+  "backfilled_predictions": false
+}

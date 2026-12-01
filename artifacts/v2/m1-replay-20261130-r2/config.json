@@ -1,0 +1,1 @@
+{"fee_rate":"0.00045","frozen_before_replay":true,"initial":"10000","latency_ms":1,"policies":["no_trade","two_mark_trend"],"primary":"Decimal equity reconciliation and deterministic artifacts","purpose":"engineering","run_id":"v2-tiny-btc-20261130","slippage":"0.0002","target_quantity_base":"0.01"}

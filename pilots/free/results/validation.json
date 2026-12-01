@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "tests": 9,
+  "command": "python -m unittest discover -s pilots/free -p test_*.py -v",
+  "output": "test_against_independent_cash_plus_inventory_account (test_core.AccountingTests.test_against_independent_cash_plus_inventory_account) ... ok\ntest_basis_costs_reversal_and_post_cost_cap (test_core.AccountingTests.test_basis_costs_reversal_and_post_cost_cap) ... ok\ntest_drift_requires_trade_even_with_constant_target (test_core.AccountingTests.test_drift_requires_trade_even_with_constant_target) ... ok\ntest_future_labels_cannot_change_past_weights (test_core.AccountingTests.test_future_labels_cannot_change_past_weights) ... ok\ntest_initial_loss_and_final_exit_in_metrics (test_core.AccountingTests.test_initial_loss_and_final_exit_in_metrics) ... ok\ntest_quantity_pnl_independent_of_leverage_and_unrelated_capital (test_core.AccountingTests.test_quantity_pnl_independent_of_leverage_and_unrelated_capital) ... ok\ntest_settlement_only_and_sign (test_core.AccountingTests.test_settlement_only_and_sign) ... ok\ntest_information_cutoff_and_matched_training (test_experiment.PipelineTests.test_information_cutoff_and_matched_training) ... ok\ntest_no_trades_on_unscheduled_hours_and_flatten_on_missing (test_experiment.PipelineTests.test_no_trades_on_unscheduled_hours_and_flatten_on_missing) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.051s\n\nOK\n",
+  "test_source_hashes": {
+    "test_core.py": "7b13c293b076523a5a4374aea38928dbc574ce693c56cbf9739adcaa51357cbd",
+    "test_experiment.py": "a5c482961bf50730bac44569a87b632500c81c75fa6c50313f7b85e53a29e169"
+  }
+}
