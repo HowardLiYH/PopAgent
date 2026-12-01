@@ -1,0 +1,57 @@
+{
+  "verified_utc": "2026-12-01T04:19:26.225232+00:00",
+  "binance": {
+    "generated_at": "2026-12-01T03:03:08.917050+00:00",
+    "start_utc": "2026-11-30 08:00:00+00:00",
+    "end_utc": "2027-05-29 08:00:00+00:00",
+    "source_lock_hash": "05013b32abd7b8954ec57303f464c467c567c9bb059c79f0e9827ebc2689858e",
+    "protocol_hash": "d9aa70007dceb2c7654519f2ee883c69e0803ad6ed933f56a20defd4db6ea1b9",
+    "audit": {
+      "events": 231,
+      "head_hash": "3f420e809b817b97c6abae62f2adae5b0f2c887cba2dd71a18361c0818039538",
+      "observations": 4611
+    },
+    "last_run": {
+      "error": null,
+      "status": "marked_without_decision"
+    },
+    "scheduled_decisions_so_far": 5,
+    "completed_decisions": 0,
+    "missed_decisions": 5,
+    "prediction_batches": 0,
+    "simulated_fills": 0
+  },
+  "binance_status_sha256": "65c2669864f76bfd7852160abaa7bc122d47c942e3c8f2fd934dfb2d81f3dbc4",
+  "automation": {
+    "id": "frozen-popagent-paper-test",
+    "status": "ACTIVE",
+    "rrule": "FREQ=HOURLY;INTERVAL=1;BYMINUTE=1;BYSECOND=0",
+    "notification_policy": "failed_runs_only",
+    "updated_at": 1796094245348
+  },
+  "hyperliquid_health_heartbeat": {
+    "status": "collecting",
+    "received_at": 1796098746829,
+    "observed_trade_messages": 339033,
+    "unique_trades_added": 338923,
+    "reconnects": 14,
+    "local_bytes": 193619599,
+    "stream_prefix_hash": "aec67d38ac2e58de96b5ecafafb8e7f8b4e62c136c72019c60e4e189ebe376a1"
+  },
+  "hyperliquid_heartbeat_age_seconds": 19.39623188972473,
+  "hyperliquid_health_sha256": "693c62ce99afc4c4746933d3a3e37ebfa38b1b4ae6073110ec7b7d458b1c0dec",
+  "hyperliquid_published_status": {
+    "generated_at": "2026-11-30T15:39:02.056000+00:00",
+    "usable_flow_hours_at_that_checkpoint": {
+      "BTC": 0,
+      "ETH": 0,
+      "SOL": 0
+    },
+    "status_sha256": "635b0861b83af45d8f0a18005a206964bd8e659069ff37cf013b3ff939796689"
+  },
+  "cancelled_health_schedule_config_absent": true,
+  "free_disk_bytes": 30517972992,
+  "new_network_probes": 0,
+  "operational_mutations": 0,
+  "current_usable_flow_hours_recomputed": false
+}

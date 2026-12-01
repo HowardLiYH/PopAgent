@@ -7,10 +7,10 @@ The user explicitly authorized execution of the [supplied specification](WORK_PA
 | A0–A4 | COMPLETE: evidence, README, governance, archive/CI policy | [PR #10](https://github.com/HowardLiYH/PopAgent/pull/10), merged `c078dfd` |
 | E | COMPLETE: [report](EXPERT_QUALITY_DIAGNOSTIC.md), `expert-quality-001`, [PR #11](https://github.com/HowardLiYH/PopAgent/pull/11), merge `606ade5` | no new fitting, search, download or trading run |
 | C | COMPLETE: underpowered stop, [report](M5_MPP_REPORT.md), `m5-mpp-design-001`, [PR #12](https://github.com/HowardLiYH/PopAgent/pull/12), merge `c45a55c` | Primary NOT RUN; no promotion or expansion |
-| B−1 | COMPLETE: [source/timing stop](L_LIQUIDATION_FEASIBILITY_FULL.md), [conditional acquisition plan](RESERVOIR_ACQUISITION_PLAN.md) | Recommend $0; no requester-pays request |
+| B−1 | COMPLETE: [source/timing stop](L_LIQUIDATION_FEASIBILITY_FULL.md), [acquisition plan](RESERVOIR_ACQUISITION_PLAN.md), [PR #13](https://github.com/HowardLiYH/PopAgent/pull/13), merge `6d43968` | Recommend $0; no requester-pays request |
 | B0–B5 | BLOCKED on required source evidence and paid-access approval where applicable | Bounded sample before larger acquisition; stop on timing/power failure |
 | B6 | DEFERRED: feasibility gates not met; no predictive protocol frozen | Held-out outcomes remain closed |
-| D | STATUS/DESIGN ONLY | Existing independently authorized operations unchanged |
+| D | COMPLETE reporting and conditional sketch: [checkpoint](OPERATIONS_CHECKPOINT_20261201.md) | Existing independently authorized operations unchanged; optional keep/pause/close choice |
 | F0 | DESIGN ONLY; informed by E/C | Propose one distinct mechanism or defer |
 | F1 | NOT AUTHORIZED | Explicit go-ahead required |
 
@@ -48,4 +48,12 @@ The full sequence is A, then bounded E/C/B−1/D, then a feasibility decision an
 - [x] Separate economic state, accessible version and actual receipt; report daily-panel and mark/OI blockers.
 - [x] Publish a bounded conditional byte/request/disk/cost plan and exact future approval requirements.
 - [x] Record the source-specific stop: spend $0 now; B0–B6 not executed, no held-out opening or collector.
-- [ ] B−1 publication acceptance: scoped documentation/receipt checks, CI and merge.
+- [x] B−1 publication acceptance: scoped documentation/receipt checks, passing push/PR CI and merge #13.
+
+## Package D checklist
+
+- [x] D1 reporting: last verified Binance checkpoint, active schedule, fixed calendar, source identities and missed slots documented; optional keep/pause/close choice requested.
+- [x] D2 conditional sketch: receipt-time capture, resource caps and evidence fields drafted; B0/B5 prerequisites unmet, executable plan/activation DEFERRED.
+- [x] D3 reporting: local HL heartbeat and stale published coverage distinguished; cap, 5,000-row gate and cancelled health schedule preserved.
+- [x] D4: read-only disk/evidence check; no imminent resource failure observed, no scale/retention operation.
+- [ ] D publication acceptance: scoped documentation/receipt checks, CI and merge; no operational mutation implied.

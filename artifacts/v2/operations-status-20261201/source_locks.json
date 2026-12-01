@@ -1,0 +1,17 @@
+{
+  "verified_utc": "2026-12-01T04:35:49.987880+00:00",
+  "pilots": {
+    "binance": {
+      "source_files_verified": 13,
+      "canonical_source_lock_sha256": "05013b32abd7b8954ec57303f464c467c567c9bb059c79f0e9827ebc2689858e",
+      "raw_source_lock_sha256": "7ec96b0a291b0b30099ea735c69d52ad7f323906db724ecf224ff624bdd3402d",
+      "passed": true
+    },
+    "hyperliquid": {
+      "source_files_verified": 7,
+      "canonical_source_lock_sha256": "83bbc51d926cd2a3b596ef3c3df6889aba4d695577bbdbdcd06b2dd547e1e32f",
+      "raw_source_lock_sha256": "d14231dfc27e5e322e8c58b5e57b2ed5bd7712f93c7c2b80d778ca758ebda3d6",
+      "passed": true
+    }
+  }
+}

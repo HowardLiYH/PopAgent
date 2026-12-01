@@ -11,7 +11,8 @@ hierarchy and memory candidates have **not established a robust trading advantag
 The immediate work is the [reconciled bounded package](docs/v2/WORK_PACKAGE_20261201.md),
 with governance and expert diagnostics complete, the MPP comparison stopped at its
 power gate, and liquidation acquisition stopped on source/timing feasibility.
-Operations reporting and a conditional MoE design are next. Large-scale implementation is deferred.
+Operations reporting is complete; the conditional MoE design is next.
+Large-scale implementation is deferred.
 
 [Scope decision](docs/v2/SCOPE_DECISION_20261201.md) ·
 [Evidence index](docs/v2/EVIDENCE.md) ·
@@ -67,7 +68,8 @@ expensive inference; masking precomputed forecasts does not demonstrate compute 
 - [x] **E:** [existing-expert diagnostic](docs/v2/EXPERT_QUALITY_DIAGNOSTIC.md) merged in [#11](https://github.com/HowardLiYH/PopAgent/pull/11); no reliable zero-control advantage.
 - [x] **C:** [MPP design and precision check](docs/v2/M5_MPP_REPORT.md) merged in [#12](https://github.com/HowardLiYH/PopAgent/pull/12); primary underpowered and not run.
 - [x] **B−1:** [free-source feasibility](docs/v2/L_LIQUIDATION_FEASIBILITY_FULL.md) and [conditional acquisition plan](docs/v2/RESERVOIR_ACQUISITION_PLAN.md); spend $0, stop on timing/version/mark-data blockers.
-- [ ] **D / F0:** report operations and prepare a conditional MoE design only.
+- [x] **D:** [dated operations checkpoint](docs/v2/OPERATIONS_CHECKPOINT_20261201.md); existing pilot configuration retained.
+- [ ] **F0:** conditional MoE research design and explicit F1 defer/proceed decision.
 
 [Package checklist and stopping points](docs/v2/WORK_PACKAGE_20261201.md) govern this
 sequence. Paid access, new collection, held-out outcomes, prospective activation and
@@ -86,7 +88,9 @@ five-minute grace window are frozen. A checkpoint is not a continuous-health cla
 Hyperliquid's existing collector has a **5 GB cap** and requires **5,000 usable
 matched hourly rows** before its full frozen model can run. Its cancelled health
 schedule stays cancelled. [Published status](pilots/hyperliquid/results/status.json)
-is dated evidence, not verified live uptime. No collector/settings change is made here.
+is dated evidence, not verified live uptime. The [December 1 operations receipt](docs/v2/OPERATIONS_CHECKPOINT_20261201.md)
+records recent collector activity and about 194 MB local evidence; current usable
+hours were not recomputed. No collector/settings change is made here.
 
 Existing public-access authorization is unchanged. This package makes no new Binance
 requests or operational changes. No real orders, exchange credentials, paid data or
