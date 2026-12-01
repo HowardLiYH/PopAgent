@@ -103,7 +103,7 @@ class ArchivedProvider:
             }
             self.sources[sample] = file_hash(path)
         self.fits = {
-            r["id"]: r
+            digest({"source": r["source_hash"], "fit": r}): r
             for r in map(json.loads, (root / "fits.jsonl").read_text().splitlines())
         }
         daily = pd.read_parquet(root / "daily_examples.parquet")

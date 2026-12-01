@@ -140,7 +140,7 @@ def run(output, artifact):
         json.dumps(reports, indent=2, allow_nan=False) + "\n"
     )
     receipt = {
-        "run_id": "xpr-risk-001",
+        "run_id": output.name,
         "source_commit": subprocess.check_output(
             ["git", "rev-parse", "HEAD"], text=True
         ).strip(),

@@ -113,3 +113,59 @@ def test_launch_and_no_activity_excluded():
     assert 10 * DAY not in panel.daily(["A", "B"])
     assert 50 * DAY not in panel.daily(["A", "B"])
     assert panel.signs(["A", "B"], 65 * DAY).tolist() == [0, 0]
+
+
+def test_archived_fit_identity_and_age_switch(tmp_path):
+    import json
+    from trading_agents.v2.cross_asset.xpr.risk import ArchivedProvider, digest
+
+    t = int(pd.Timestamp("2026-05-01", tz="UTC").timestamp() * 1000)
+    fit = {
+        "id": "a" * 64,
+        "source_hash": "b" * 64,
+        "cutoff": t,
+        "max_maturity": t - DAY,
+    }
+    key = digest({"source": fit["source_hash"], "fit": fit})
+    row = {
+        "symbol": "A",
+        "origin": t,
+        "V1": 0.01,
+        "V3": 0.02,
+        "V0ewma": 0.03,
+        "V1_fit": key,
+        "V3_fit": key,
+        "x0": -1.0,
+        "x1": -1.0,
+        "x2": -1.0,
+        "last": 0.03,
+        "ewma": 0.03,
+    }
+    for name in ("cross", "legacy"):
+        pd.DataFrame([row]).to_parquet(tmp_path / (name + ".parquet"))
+    pd.DataFrame(
+        [{"symbol": "A", "target_valid": True, "maturity": t - DAY}]
+    ).to_parquet(tmp_path / "daily_examples.parquet")
+    (tmp_path / "fits.jsonl").write_text(json.dumps(fit) + "\n")
+    meta = {
+        "A": {
+            "venue": "binance",
+            "namespace": "usdsm",
+            "asset_class": "equity",
+            "launch_ms": t - 119 * DAY,
+        }
+    }
+    provider = ArchivedProvider(tmp_path, meta)
+    assert provider.forecast("cross", "A", t, "R1").variance == 0.01
+    assert provider.forecast("cross", "A", t, "R2").variance == 0.02
+    meta["A"]["launch_ms"] = t - 120 * DAY
+    assert provider.forecast("cross", "A", t, "R2").variance == 0.01
+    meta["A"]["launch_uncertainty_seconds"] = 86400
+    assert (
+        provider.forecast("cross", "A", t, "R2").abstention
+        == "ambiguous_120_day_threshold"
+    )
+    fit["max_maturity"] = t
+    provider.fits[key] = fit
+    with pytest.raises(ValueError, match="immature"):
+        provider.forecast("cross", "A", t, "R1")
