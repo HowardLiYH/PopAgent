@@ -4,6 +4,17 @@
 
 **Updated November 30, 2026.** Source: [master roadmap](MASTER_ROADMAP.md); execution checklist: [PROGRESS](PROGRESS.md). **G0–G3 pass within their documented engineering/control scope; no scientific promotion or capacity tier is certified.** Existing pilot reports are prior evidence, not acceptance of a new V2 protocol.
 
+## Bounded-package disposition (December 1 UTC)
+
+[Final checkpoint](WORK_PACKAGE_CHECKPOINT_20261201.md) preserves the historical gates below.
+E is a completed descriptive diagnostic, with no robust zero-control advantage.
+C implementation/reference checks PASS, but primary informativeness FAILS at the
+frozen sample size: primary NOT RUN / INCONCLUSIVE; original G5 rejection remains.
+B−1 public/schema planning is complete, while daily coverage, historical version
+availability and compatible marks/OI block the named predictive task. B0–B6 are
+DEFERRED, with no requester-pays action. D is status/design only; F0 is complete
+and F1 DEFERRED. No new G4/G5/G6a/G7 promotion, GS certification or holdout opening.
+
 ## Decision rules and required record
 
 Maintain four separate assessments: **implementation** (versioned component exists), **software validation** (required independent tests pass), **data readiness** (the relevant inputs are eligible), and **scientific promotion** (the mechanism earns inclusion under its frozen comparison). A passing test, a running collector or a completed experiment is not proof of predictive value.
@@ -34,7 +45,7 @@ Each gate evaluation must record: **gate ID; protocol version/hash; dataset mani
 
 ## Data readiness
 
-Statuses apply to the named use, not to every possible experiment. `PARTIAL` can support a prototype; it does not certify a predictive study. For every dataset still record source/version, raw and usable rows after masks/warm-up, common period, mature labels, effective sample count, units/gaps, observed vs estimated availability, license, cost, manifest hash and retention/recovery. **Unknown fields below remain unknown.** No provider/license re-verification was performed in this documentation stage.
+Statuses apply to the named use, not to every possible experiment. `PARTIAL` can support a prototype; it does not certify a predictive study. For every dataset still record source/version, raw and usable rows after masks/warm-up, common period, mature labels, effective sample count, units/gaps, observed vs estimated availability, license, cost, manifest hash and retention/recovery. **Unknown fields below remain unknown.** The initial documentation stage did not reverify providers/licenses. The later B−1 disposition above adds public-source verification without certifying the full dataset.
 
 | Dataset / intended use | Dated evidence and status | Missing evidence / affected work |
 |---|---|---|

@@ -1,0 +1,230 @@
+{
+  "scope": "Separately authorized existing paper-runner invocation after user explicitly requested continuation/access check; no new research study",
+  "command": "SSL_CERT_FILE=/etc/ssl/cert.pem OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /usr/local/bin/python3 pilots/free/forward/paper.py once",
+  "checked_utc": "2026-12-01T04:43:34.079632+00:00",
+  "status": {
+    "experiment_id": "equal-forward-2026-11-30",
+    "generated_at": "2026-12-01T04:41:20.918890+00:00",
+    "start_utc": "2026-11-30 08:00:00+00:00",
+    "end_utc": "2027-05-29 08:00:00+00:00",
+    "source_lock_hash": "05013b32abd7b8954ec57303f464c467c567c9bb059c79f0e9827ebc2689858e",
+    "protocol_hash": "d9aa70007dceb2c7654519f2ee883c69e0803ad6ed933f56a20defd4db6ea1b9",
+    "audit": {
+      "events": 262,
+      "head_hash": "dd24e983057b6ef90bd27e5a3523ba9e667da74e3d3d399d75a61ec6a47608e5",
+      "observations": 4617
+    },
+    "last_run": {
+      "error": null,
+      "status": "marked_without_decision"
+    },
+    "scheduled_decisions_so_far": 6,
+    "completed_decisions": 0,
+    "missed_decisions": 6,
+    "coverage_fraction": 0.0,
+    "prediction_batches": 0,
+    "simulated_fills": 0,
+    "provider_spend_usd": 0,
+    "performance_status": "No forward performance claim before coverage and accounting evaluation"
+  },
+  "prior_audit": {
+    "events": 231,
+    "head_hash": "3f420e809b817b97c6abae62f2adae5b0f2c887cba2dd71a18361c0818039538",
+    "observations": 4611
+  },
+  "append_only_prior_checkpoint_found": true,
+  "new_event_count": 31,
+  "new_requests": [
+    {
+      "seq": 233,
+      "body_sha256": "d4a34e8b23f00da27f8aeb1eb3382738a68a5f5ebf7867cd652ea8b81e1c7a88",
+      "bytes": 28,
+      "error": null,
+      "received_at": "2026-12-01T04:41:12.091774+00:00",
+      "requested_at": "2026-12-01T04:41:11.109153+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/time"
+    },
+    {
+      "seq": 234,
+      "body_sha256": "c4fac92c1e061c22016d51c214d27057ae467e8c7294d314affa2a514dd55c27",
+      "bytes": 142758,
+      "error": null,
+      "received_at": "2026-12-01T04:41:13.112388+00:00",
+      "requested_at": "2026-12-01T04:41:12.093262+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/fundingInfo"
+    },
+    {
+      "seq": 235,
+      "body_sha256": "0d2bd0116d14ebe9cf4ee51fe12abc07da9558ea304defb9e72f59fc23e39a88",
+      "bytes": 145,
+      "error": null,
+      "received_at": "2026-12-01T04:41:13.638559+00:00",
+      "requested_at": "2026-12-01T04:41:13.142265+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1h&startTime=1796094000000&endTime=1796097599999&limit=1000"
+    },
+    {
+      "seq": 236,
+      "body_sha256": "5289594952903f11d15079c41682bdf25f3a5f1402d6af9f537f502ee4875106",
+      "bytes": 124,
+      "error": null,
+      "received_at": "2026-12-01T04:41:14.141194+00:00",
+      "requested_at": "2026-12-01T04:41:13.640477+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&startTime=1796094000000&endTime=1796097599999&limit=1000"
+    },
+    {
+      "seq": 237,
+      "body_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2,
+      "error": null,
+      "received_at": "2026-12-01T04:41:14.648146+00:00",
+      "requested_at": "2026-12-01T04:41:14.144122+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&startTime=1796083200001&endTime=1796100074144&limit=1000"
+    },
+    {
+      "seq": 238,
+      "body_sha256": "c83fe9387fa406159704bb480b85c55ab12fcfcebce22f3d8f9d0493aaeca3a8",
+      "bytes": 144,
+      "error": null,
+      "received_at": "2026-12-01T04:41:15.187191+00:00",
+      "requested_at": "2026-12-01T04:41:14.678849+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=ETHUSDT&interval=1h&startTime=1796094000000&endTime=1796097599999&limit=1000"
+    },
+    {
+      "seq": 239,
+      "body_sha256": "111a2eaa5878374fd94d14e793883e443729fc6b431cbad8779990ec74999444",
+      "bytes": 120,
+      "error": null,
+      "received_at": "2026-12-01T04:41:15.686038+00:00",
+      "requested_at": "2026-12-01T04:41:15.188180+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1h&startTime=1796094000000&endTime=1796097599999&limit=1000"
+    },
+    {
+      "seq": 240,
+      "body_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2,
+      "error": null,
+      "received_at": "2026-12-01T04:41:16.193733+00:00",
+      "requested_at": "2026-12-01T04:41:15.688672+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1796083200001&endTime=1796100075688&limit=1000"
+    },
+    {
+      "seq": 241,
+      "body_sha256": "0d49108d0f8af7298b7cc86869d5f91c07298c4985f4c960735e0b34cedbb100",
+      "bytes": 141,
+      "error": null,
+      "received_at": "2026-12-01T04:41:16.732188+00:00",
+      "requested_at": "2026-12-01T04:41:16.232307+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=SOLUSDT&interval=1h&startTime=1796094000000&endTime=1796097599999&limit=1000"
+    },
+    {
+      "seq": 242,
+      "body_sha256": "8664c95285936c218bfbaf732bfc5a17e943586c8ad08b532c2ec64bd6534502",
+      "bytes": 112,
+      "error": null,
+      "received_at": "2026-12-01T04:41:17.236098+00:00",
+      "requested_at": "2026-12-01T04:41:16.735331+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=SOLUSDT&interval=1h&startTime=1796094000000&endTime=1796097599999&limit=1000"
+    },
+    {
+      "seq": 243,
+      "body_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2,
+      "error": null,
+      "received_at": "2026-12-01T04:41:17.741991+00:00",
+      "requested_at": "2026-12-01T04:41:17.239845+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=SOLUSDT&startTime=1796083200001&endTime=1796100077239&limit=1000"
+    },
+    {
+      "seq": 244,
+      "body_sha256": "76ee338bd9724614ed7a035a8769aa59d8aea82b8e5680d0e641873c2a555684",
+      "bytes": 231,
+      "error": null,
+      "received_at": "2026-12-01T04:41:18.264714+00:00",
+      "requested_at": "2026-12-01T04:41:17.765454+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/premiumIndex?symbol=BTCUSDT"
+    },
+    {
+      "seq": 245,
+      "body_sha256": "928e3f749c916784cd30b8bf3b84a033cfcf865ac0745ff9ea7e1e10c9543678",
+      "bytes": 149,
+      "error": null,
+      "received_at": "2026-12-01T04:41:18.797308+00:00",
+      "requested_at": "2026-12-01T04:41:18.266461+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/ticker/bookTicker?symbol=BTCUSDT"
+    },
+    {
+      "seq": 246,
+      "body_sha256": "702dbdbbb206387c8e900211b08d9ccaa0d53285352e85a42d96cf137064d012",
+      "bytes": 228,
+      "error": null,
+      "received_at": "2026-12-01T04:41:19.300350+00:00",
+      "requested_at": "2026-12-01T04:41:18.798687+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/premiumIndex?symbol=ETHUSDT"
+    },
+    {
+      "seq": 247,
+      "body_sha256": "7555468b4cc2eb357a156fed1412f9c663c28cd7e2e321f414acee7b5fd242ed",
+      "bytes": 149,
+      "error": null,
+      "received_at": "2026-12-01T04:41:19.858877+00:00",
+      "requested_at": "2026-12-01T04:41:19.302271+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/ticker/bookTicker?symbol=ETHUSDT"
+    },
+    {
+      "seq": 248,
+      "body_sha256": "6c82ace223a624dc58f3f3423271d9100b5486992fd5c544341cda452230d3d7",
+      "bytes": 222,
+      "error": null,
+      "received_at": "2026-12-01T04:41:20.362958+00:00",
+      "requested_at": "2026-12-01T04:41:19.861915+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/premiumIndex?symbol=SOLUSDT"
+    },
+    {
+      "seq": 249,
+      "body_sha256": "883f6424c7f750fbdf56293952afcb56492b125d084e2a9009ed2ff414dc2f69",
+      "bytes": 150,
+      "error": null,
+      "received_at": "2026-12-01T04:41:20.858282+00:00",
+      "requested_at": "2026-12-01T04:41:20.363606+00:00",
+      "status": 200,
+      "url": "https://fapi.binance.com/fapi/v1/ticker/bookTicker?symbol=SOLUSDT"
+    }
+  ],
+  "request_count": 17,
+  "response_bytes": 144707,
+  "request_statuses": {
+    "200": 17
+  },
+  "raw_response_hashes_verified": true,
+  "source_files_unchanged": 13,
+  "new_predictions": 0,
+  "new_simulated_fills": 0,
+  "next_decision_utc": "2026-12-01T08:00:00Z",
+  "schedule_changed": false,
+  "model_changed": false,
+  "exchange_credentials_used": false,
+  "real_orders": 0,
+  "provider_spend_usd": 0,
+  "daily_raw_export_publication": "already published today; no new prediction, so original automatic daily export limit retained; this requested operational receipt is separate",
+  "previous_publication": {
+    "published_utc_date": "2026-12-01",
+    "prediction_batches": 0,
+    "commit_sha": "0e3cd3442ccf834b3b59e5d73fdf72df2676f189"
+  }
+}

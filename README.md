@@ -8,11 +8,11 @@ controls and causal execution. Only supported components should earn inclusion.
 **Status: November 30, 2026, New York; repository checkpoints use UTC.**
 The V2 offline foundation is integrated into `main`. The examined ensemble,
 hierarchy and memory candidates have **not established a robust trading advantage**.
-The immediate work is the [reconciled bounded package](docs/v2/WORK_PACKAGE_20261201.md),
-with governance and expert diagnostics complete, the MPP comparison stopped at its
-power gate, and liquidation acquisition stopped on source/timing feasibility.
-Operations reporting is complete; the conditional MoE design is next.
-Large-scale implementation is deferred.
+The [reconciled bounded package](docs/v2/WORK_PACKAGE_20261201.md) has reached its
+[final checkpoint](docs/v2/WORK_PACKAGE_CHECKPOINT_20261201.md): governance and expert
+diagnostics complete; MPP primary stopped as underpowered; liquidation acquisition
+stopped on source/timing feasibility; operations reported; MoE design complete with
+implementation deferred. **66/126 master tasks are validated.** No candidate is promoted.
 
 [Scope decision](docs/v2/SCOPE_DECISION_20261201.md) ·
 [Evidence index](docs/v2/EVIDENCE.md) ·
@@ -31,7 +31,7 @@ Large-scale implementation is deferred.
 | M5 memory/transfer | Some synthetic error gains, no component passed all criteria | MPP design completed; primary underpowered and not run |
 | Memory speed follow-up | Exact predictions, 17.14% less CPU than original memory | Discounted-control cost and context-remapping protection still fail |
 | M7 portfolio | 54 trials repeated/restored; 433,512 hourly states independently reconciled | No robust ensemble edge; independent human replication remains open |
-| Liquidation | Free sparse maps support schema/prototype checks | Snapshot availability, daily coverage and mark labels remain unverified |
+| Liquidation | Free sparse maps support schema/prototype checks; public-source audit complete | Exact historical version availability and mark/OI history unresolved; spend $0 now |
 
 Numerical effects, uncertainty, run IDs and limitations are in the
 [evidence index](docs/v2/EVIDENCE.md). Passing tests, completed tasks and synthetic
@@ -62,28 +62,33 @@ deferred. [Eight detailed diagrams](docs/v2/ARCHITECTURE.md) distinguish impleme
 experimental and planned components. A future sparse MoE must route **before**
 expensive inference; masking precomputed forecasts does not demonstrate compute savings.
 
-## Next bounded work package
+## Completed bounded checkpoint
 
 - [x] **A:** evidence, scope, README, artifact budgets and research rules merged in [#10](https://github.com/HowardLiYH/PopAgent/pull/10).
 - [x] **E:** [existing-expert diagnostic](docs/v2/EXPERT_QUALITY_DIAGNOSTIC.md) merged in [#11](https://github.com/HowardLiYH/PopAgent/pull/11); no reliable zero-control advantage.
 - [x] **C:** [MPP design and precision check](docs/v2/M5_MPP_REPORT.md) merged in [#12](https://github.com/HowardLiYH/PopAgent/pull/12); primary underpowered and not run.
 - [x] **B−1:** [free-source feasibility](docs/v2/L_LIQUIDATION_FEASIBILITY_FULL.md) and [conditional acquisition plan](docs/v2/RESERVOIR_ACQUISITION_PLAN.md); spend $0, stop on timing/version/mark-data blockers.
 - [x] **D:** [dated operations checkpoint](docs/v2/OPERATIONS_CHECKPOINT_20261201.md); existing pilot configuration retained.
-- [ ] **F0:** conditional MoE research design and explicit F1 defer/proceed decision.
+- [x] **F0:** [conditional MoE design](docs/v2/MOE_RESEARCH_PLAN.md); **F1 deferred**, no MoE experiment or implementation.
 
 [Package checklist and stopping points](docs/v2/WORK_PACKAGE_20261201.md) govern this
-sequence. Paid access, new collection, held-out outcomes, prospective activation and
+sequence. The next useful step is free source clarification on original snapshot
+versions/availability and compatible marks; a larger archive alone does not resolve
+those gaps. Paid access, new collection, held-out outcomes, prospective activation and
 MoE implementation require their own stated decisions. The January–March 2027
 [confirmation reservation](configs/v2/experiments/confirmation_reservation.json)
 remains disabled. No work package silently opens it or promotes a candidate.
 
 ## Current operations
 
-The [published Binance checkpoint](pilots/free/forward/results/status.json) at
-**November 30, 22:03 EST / December 1, 03:03 UTC** records a successful observation
-refresh, 4,611 observations, five missed decisions and zero predictions/fills.
-The original hourly schedule remains configured; four-hour decision slots and the
-five-minute grace window are frozen. A checkpoint is not a continuous-health claim.
+The [verified Binance paper run](docs/v2/BINANCE_PAPER_READINESS_20261201.md) at
+**November 30, 23:41 EST / December 1, 04:41 UTC** succeeded: 17 public GETs returned
+HTTP 200, with 4,617 observations, six missed decisions and zero predictions/fills.
+No account/API key is needed for this local simulator. Historical backtests were
+completed first and did not establish a transferable equal-model advantage.
+The hourly schedule remains active; the next decision is **December 1, 08:00 UTC**.
+Four-hour slots and five-minute grace stay frozen; a successful refresh is not a
+prediction or a continuous-health claim.
 
 Hyperliquid's existing collector has a **5 GB cap** and requires **5,000 usable
 matched hourly rows** before its full frozen model can run. Its cancelled health
@@ -92,8 +97,9 @@ is dated evidence, not verified live uptime. The [December 1 operations receipt]
 records recent collector activity and about 194 MB local evidence; current usable
 hours were not recomputed. No collector/settings change is made here.
 
-Existing public-access authorization is unchanged. This package makes no new Binance
-requests or operational changes. No real orders, exchange credentials, paid data or
+The research package did not change pilot settings. Following the user's separate
+renewed instruction, the existing Binance runner was invoked once as reported above.
+No real orders, exchange credentials, paid data or
 cloud services are enabled. Current external data/API spend is $0; local compute,
 storage and existing app capacity are resources.
 

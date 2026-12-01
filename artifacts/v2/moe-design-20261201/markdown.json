@@ -1,0 +1,107 @@
+{
+  "results": [
+    {
+      "file": "README.md",
+      "index": 1,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "file": "README.md",
+      "markdown_rendered_to_html": true,
+      "tables": 1,
+      "links": 26
+    },
+    {
+      "file": "docs/v2/ARCHITECTURE.md",
+      "index": 1,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "file": "docs/v2/ARCHITECTURE.md",
+      "index": 2,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "file": "docs/v2/ARCHITECTURE.md",
+      "index": 3,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "file": "docs/v2/ARCHITECTURE.md",
+      "index": 4,
+      "type": "sequence",
+      "syntax_valid": true
+    },
+    {
+      "file": "docs/v2/ARCHITECTURE.md",
+      "index": 5,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "file": "docs/v2/ARCHITECTURE.md",
+      "index": 6,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "file": "docs/v2/ARCHITECTURE.md",
+      "index": 7,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "file": "docs/v2/ARCHITECTURE.md",
+      "index": 8,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "file": "docs/v2/ARCHITECTURE.md",
+      "markdown_rendered_to_html": true,
+      "tables": 0,
+      "links": 4
+    },
+    {
+      "file": "docs/v2/L_LIQUIDATION_FEASIBILITY_FULL.md",
+      "index": 1,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "file": "docs/v2/L_LIQUIDATION_FEASIBILITY_FULL.md",
+      "markdown_rendered_to_html": true,
+      "tables": 1,
+      "links": 1
+    },
+    {
+      "file": "docs/v2/MOE_RESEARCH_PLAN.md",
+      "index": 1,
+      "type": "flowchart-v2",
+      "syntax_valid": true
+    },
+    {
+      "file": "docs/v2/MOE_RESEARCH_PLAN.md",
+      "markdown_rendered_to_html": true,
+      "tables": 2,
+      "links": 8
+    },
+    {
+      "file": "docs/v2/WORK_PACKAGE_CHECKPOINT_20261201.md",
+      "markdown_rendered_to_html": true,
+      "tables": 1,
+      "links": 14
+    },
+    {
+      "file": "docs/v2/BINANCE_PAPER_READINESS_20261201.md",
+      "markdown_rendered_to_html": true,
+      "tables": 1,
+      "links": 4
+    }
+  ],
+  "scope": "Markdown-to-HTML DOM and Mermaid syntax; no pixel-level or native GitHub rendering claim"
+}

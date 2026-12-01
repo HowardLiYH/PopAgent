@@ -1,6 +1,7 @@
 # PopAgent evidence register
 
-Reconciled against main `0e3cd3442ccf834b3b59e5d73fdf72df2676f189`.
+Historical baseline: main `0e3cd3442ccf834b3b59e5d73fdf72df2676f189`.
+The completed bounded-package additions and [publication receipts](WORK_PACKAGE_CHECKPOINT_20261201.md) appear below.
 [Current scope](SCOPE_DECISION_20261201.md) controls further work. Original reports,
 parameters, results and promotion decisions are preserved. An effect is conditional
 on its target, controls, sample and assumptions; none below establishes live alpha.
@@ -45,7 +46,7 @@ without relabeling prior inspected windows as untouched.
 
 ## Package C: MPP design checkpoint
 
-[Report](M5_MPP_REPORT.md), `m5-mpp-design-001`: 384 cases, twelve fresh design clusters, six fixed methods, three timings each. The prespecified twelve-seed primary has inadequate planning precision (inflated marginal powers 10.4% / 12.4% for a true 2% gain beyond the 1% boundary); primary seeds remain untouched. On development only, memory vs uniform-past MPP is +0.065% MSE [−1.794%, +1.820%], while inverse-age MPP is weaker. Remapped-context and discounted-cost protections still fail. Separate MPP code agrees with independent arithmetic; full evidence archived locally. UNDERPOWERED/INCONCLUSIVE, no expansion, tuning or promotion.
+[Report](M5_MPP_REPORT.md), `m5-mpp-design-001`: 384 cases, twelve fresh design clusters, six fixed methods, three timings each. The prespecified twelve-seed primary has inadequate planning precision (inflated marginal powers 10.4% / 12.4% for a true 2% total gain, one percentage point beyond the 1% boundary); primary seeds remain untouched. On development only, memory vs uniform-past MPP is +0.065% MSE [−1.794%, +1.820%], while inverse-age MPP is weaker. Remapped-context and discounted-cost protections still fail. Separate MPP code agrees with independent arithmetic; full evidence archived locally. UNDERPOWERED/INCONCLUSIVE, no expansion, tuning or promotion.
 
 ## Package B−1: public liquidation feasibility
 
@@ -54,3 +55,11 @@ without relabeling prior inspected windows as untouched.
 ## Package D: dated operational evidence
 
 [Checkpoint](OPERATIONS_CHECKPOINT_20261201.md), local receipt December 1 04:19 UTC: Binance's last verified export remains 03:03 UTC with 4,611 observations, five missed decisions and zero predictions/fills; the hourly automation is configured active, which does not prove trigger execution. Hyperliquid has a recent collector heartbeat and 193,619,599 local bytes below its 5 GB cap; current matched flow hours were not recomputed. The health schedule remains absent/cancelled and the 5,000-row gate stays fixed. No API probes, schedules, permissions or operational state changed. A conditional receipt-time capture sketch is not installed; source and approval prerequisites remain unmet.
+
+## Package F0: conditional-compute design only
+
+[MoE plan](MOE_RESEARCH_PLAN.md): primary literature and existing source audit distinguish dense weighting, pre-inference execution, training allocation and population management. A possible shared-plus-one-residual-specialist study needs causal residual training, matched budgets and observed-only sparse feedback. E does not establish complementary real-data skill; C supplies a useful dense comparator but its primary was underpowered. No current costly expert pool or powered compute trade-off justifies implementation. F0 complete, F1 deferred; no training, profiling, seed reservation, GPU/model API cost or efficacy claim.
+
+## Separately authorized Binance continuation
+
+After the D checkpoint the user explicitly requested continuing the existing paper experiment and checking access. [Readiness report](BINANCE_PAPER_READINESS_20261201.md): December 1 04:41 UTC, all 17 public requests HTTP 200, 144,707 bytes, 4,617 observations and intact source/journal checks. The run was outside the decision window: six missed decisions, zero predictions/fills. Existing backtests came first and remain unchanged; no account/key, tuning, new study or real order. The existing hourly schedule is retained.

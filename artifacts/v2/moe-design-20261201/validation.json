@@ -1,0 +1,54 @@
+{
+  "documents": [
+    {
+      "path": "README.md",
+      "sha256": "eacca29a86bed7fdfca30987652b2455ecde1245b8b185a90f7277470d4c76f3",
+      "local_links_checked": 23
+    },
+    {
+      "path": "docs/v2/MOE_RESEARCH_PLAN.md",
+      "sha256": "a418a2fc247b903583c0cf97960f3a85bf3ce90e7fb2f8a05fc614d03fd56666",
+      "local_links_checked": 3
+    },
+    {
+      "path": "docs/v2/WORK_PACKAGE_CHECKPOINT_20261201.md",
+      "sha256": "50f11613e87831d2c87eaab0e26fff2924a9f745de507ef74db329d7f87efc3d",
+      "local_links_checked": 9
+    },
+    {
+      "path": "docs/v2/BINANCE_PAPER_READINESS_20261201.md",
+      "sha256": "5b3f77b1e6129a68084d6be95cbf9f3993dd5b47e0bf4a4d3ee03219bf08ed86",
+      "local_links_checked": 3
+    },
+    {
+      "path": "docs/v2/OPERATIONS_CHECKPOINT_20261201.md",
+      "sha256": "ed2d7979852667dddbae59e51693a9ca88f63ff28c457d6dbd2431bfd41fda0c",
+      "local_links_checked": 3
+    },
+    {
+      "path": "docs/v2/WORK_PACKAGE_20261201.md",
+      "sha256": "b5122fb1e362a42c63af17b96fdf1311a6b23e2d3e27aefce0d472e30ca9e344",
+      "local_links_checked": 9
+    },
+    {
+      "path": "docs/v2/EVIDENCE.md",
+      "sha256": "55ef421395157477770419c6837bc2e899fea16f1f97cb28db563a5d389f9256",
+      "local_links_checked": 27
+    },
+    {
+      "path": "docs/v2/PROGRESS.md",
+      "sha256": "a4339a89c87bcc3a294fc53b9a2e03ff08283b656f96e92a6ada3ffecebc6f6b",
+      "local_links_checked": 90
+    },
+    {
+      "path": "docs/v2/GATES.md",
+      "sha256": "a39bbbb63b3bf2d2a34960eea969641ad6c428fad261a140011ffbbfacf6536f",
+      "local_links_checked": 45
+    }
+  ],
+  "protected_original_files_unchanged": 964,
+  "canonical_tasks": 126,
+  "canonical_complete": 66,
+  "new_source_tests_required": false,
+  "scope": "Documentation/local evidence verification only; no new efficacy test, market API, paid request, collector or holdout read"
+}

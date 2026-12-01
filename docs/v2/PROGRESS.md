@@ -35,7 +35,7 @@ Stage 21 evidence is complete: 384 memory cases, exact semantics, 17.14% CPU red
 
 **Named blockers:** liquidation economic/availability timestamps and mark/OI labels; no requester-pays authorization; MPP primary stopped as underpowered on its frozen design check; untouched financial holdout locked; independent human replication open. Existing source locks, 5,000-row HL gate, calendar and separate authorized operations remain unchanged.
 
-**Bounded-package update (December 1 UTC):** A/E/C merged in PRs #10–#12. C's primary was not run because its planning gate failed. B−1 now documents the free-source timing/version/mark-data stop and a conditional acquisition plan; no paid request, financial holdout or new pilot activation. [Package checklist](WORK_PACKAGE_20261201.md) tracks publication and remaining D/F0; the master stays **66/126**.
+**Bounded-package checkpoint (December 1 UTC):** A/E/C/B−1/D are merged in PRs #10–#14. F0 design and [final checkpoint](WORK_PACKAGE_CHECKPOINT_20261201.md) complete the authorized outputs. C's primary was not run because its power gate failed. Liquidation acquisition stops on version/availability and mark/OI gaps; F1 is deferred. No paid request, financial holdout, new collector or scientific promotion. Existing pilots retain their configuration and authorization. [Package checklist](WORK_PACKAGE_20261201.md) is complete within its scope; the master remains **66/126**, with all 60 unchecked tasks preserved.
 
 ### Delivery history (not a production-readiness percentage)
 
@@ -53,7 +53,7 @@ Stage 21 evidence is complete: 384 memory cases, exact semantics, 17.14% CPU red
 | 18 | Equivalent memory implementation and fresh protocol validated | Fresh resource result published in Stage 21 |
 | 19 | All implementation/pilot PRs integrated into main | Completed |
 | 20 | All 54 longer trials audited and reported | No hierarchy promotion |
-| **21 — latest** | All 384 memory/context cases audited and reported | Faster implementation; resource/context criteria fail |
+| **21 — latest original delivery** | All 384 memory/context cases audited and reported | Faster implementation; resource/context criteria fail |
 
 ## Documentation validation
 
