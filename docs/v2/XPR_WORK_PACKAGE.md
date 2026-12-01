@@ -11,7 +11,7 @@ precede every new outcome. No original result or master requirement is rewritten
 - [x] XP1: typed archived risk adapter, causal correlation and actual matched scores.
 - [x] XP2: N-asset allocation, independent risk and complete 5/13 synthetic accounting.
 - [x] XP3/XP4: eligible historical replay, funding audit, every cost policy and reconciliation.
-- [ ] XP5: one fixed weekend association/strategy diagnostic with exclusions.
+- [x] XP5: one fixed weekend association/strategy diagnostic with exclusions.
 - [ ] XP6: disabled local logger; synthetic append/maturity/restart only.
 - [ ] XP7: V3 planning sensitivity, restore receipts, final evidence and decision.
 

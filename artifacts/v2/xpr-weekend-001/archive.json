@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "run_id": "xpr-weekend-001",
+  "source_commit": "0deb2859961f64c7ef04c3eca1ea8d6dc6ea0ff4",
+  "dataset_permission": "Native Binance derived noncommercial research CC BY-NC-SA4.0",
+  "archive_file": "xpr-weekend-001.tar.gz",
+  "archive_sha256": "609e174d6e012997451e88725f071ec2364841214bfb14cfc661779c7711c6f3",
+  "archive_bytes": 61407,
+  "uncompressed_bytes": 175179,
+  "files": [
+    {
+      "path": ".evidence/xpr-weekend-001/exclusions.json",
+      "bytes": 1111,
+      "sha256": "4f9b8150a3c4675f208e7123f570024aed78e349d5798031920322ef82c21b98"
+    },
+    {
+      "path": ".evidence/xpr-weekend-001/weekend_rows.parquet",
+      "bytes": 52099,
+      "sha256": "1b5b8e275e38b3a761db47a24507fbaf2e81a5b29e1163e37af8fc913bf406c6"
+    },
+    {
+      "path": ".evidence/xpr-weekend-repeat-001/exclusions.json",
+      "bytes": 1111,
+      "sha256": "4f9b8150a3c4675f208e7123f570024aed78e349d5798031920322ef82c21b98"
+    },
+    {
+      "path": ".evidence/xpr-weekend-repeat-001/weekend_rows.parquet",
+      "bytes": 52099,
+      "sha256": "1b5b8e275e38b3a761db47a24507fbaf2e81a5b29e1163e37af8fc913bf406c6"
+    },
+    {
+      "path": "artifacts/v2/xpr-weekend-001/DATA_LICENSE.md",
+      "bytes": 2090,
+      "sha256": "272980c3a6dcbe0f49ef469ab0fcefe54bd86258563419aa0489f4bfcb83121b"
+    },
+    {
+      "path": "artifacts/v2/xpr-weekend-001/decision.json",
+      "bytes": 232,
+      "sha256": "998e84d8c577b38d66ee04bffed49966b4270173955920c0d77cda16f5ef3136"
+    },
+    {
+      "path": "artifacts/v2/xpr-weekend-001/repeat.json",
+      "bytes": 389,
+      "sha256": "1e0ba9f54e1e470982b1f7dd66fc21b4f025d32884c3c94ee380055ad8343b39"
+    },
+    {
+      "path": "artifacts/v2/xpr-weekend-001/results.json",
+      "bytes": 19242,
+      "sha256": "c448f36de82ecd7346940aff50bdf3aff44f62c55a1291f94541b73ed19a412f"
+    },
+    {
+      "path": "artifacts/v2/xpr-weekend-repeat-001/DATA_LICENSE.md",
+      "bytes": 2090,
+      "sha256": "272980c3a6dcbe0f49ef469ab0fcefe54bd86258563419aa0489f4bfcb83121b"
+    },
+    {
+      "path": "artifacts/v2/xpr-weekend-repeat-001/results.json",
+      "bytes": 19263,
+      "sha256": "7221365cd785521502645eef246e650cb1d27446ded89ff32f71ea58e6ed677f"
+    },
+    {
+      "path": "configs/v2/xpr_frozen.json",
+      "bytes": 6292,
+      "sha256": "7d4d9d7ff5c07e34a263f7ad39815d89293758047025b385ed8c171636b33f4f"
+    },
+    {
+      "path": "docs/v2/XPR_WEEKEND_RESULTS.md",
+      "bytes": 4968,
+      "sha256": "0269d163b6c135d2896afa3d2756bf05e425c81085f9aa997163f08932236a28"
+    },
+    {
+      "path": "tools/v2/run_xpr_weekend.py",
+      "bytes": 8742,
+      "sha256": "3894cf7339f8636d8d9a2b30d8146c0c4b1b865c46fae4984644f0550657a969"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/weekend.py",
+      "bytes": 5451,
+      "sha256": "e1510753f7fa90b3bb18e1f0753215d5c0f7c4ad6e45627328fe52da471c1846"
+    }
+  ],
+  "publication": "local only; no upload authorization implied"
+}
