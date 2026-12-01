@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "run_id": "xpr-engineering-001",
+  "source_commit": "cdf0660661a55bb42aa4553a51f74ce82d6f3f96",
+  "dataset_permission": "synthetic fixtures; no provider data",
+  "archive_file": "xpr-engineering-001.tar.gz",
+  "archive_sha256": "0dae91161116ee29f0ef9fd956cd3440cb2bb7fbb917103ae3de00c2562d5db2",
+  "archive_bytes": 75856,
+  "uncompressed_bytes": 550898,
+  "files": [
+    {
+      "path": ".evidence/xpr-engineering-001/1-native_trade_proxy-False.json",
+      "bytes": 16353,
+      "sha256": "e501f098ec41a005fb1e5cdb2b5baea0016d2bad07c2b9b205ad0d88ae660b14"
+    },
+    {
+      "path": ".evidence/xpr-engineering-001/1-native_trade_proxy-True.json",
+      "bytes": 11700,
+      "sha256": "5167dd34f8ceb05556f59f145ad1f1232b2e1c2adc7e0df4b83d701cd91414bf"
+    },
+    {
+      "path": ".evidence/xpr-engineering-001/1-verified_funding_trade_valuation-False.json",
+      "bytes": 16625,
+      "sha256": "9ed7200bbf9968b022bc0bd5bf75edb396c42e2a0dc2c6fb90c830500e4c1a10"
+    },
+    {
+      "path": ".evidence/xpr-engineering-001/1-verified_funding_trade_valuation-True.json",
+      "bytes": 11916,
+      "sha256": "95cad4c4e06aa7c00a160af657f8bbf1cfa63db8a4dba5a76088778fc2f334fc"
+    },
+    {
+      "path": ".evidence/xpr-engineering-001/13-native_trade_proxy-False.json",
+      "bytes": 96002,
+      "sha256": "2f1f58ba3f1deabaee5074ca83a20c52b70c71d4546ae065e730fc50d2c2d878"
+    },
+    {
+      "path": ".evidence/xpr-engineering-001/13-native_trade_proxy-True.json",
+      "bytes": 21948,
+      "sha256": "36b908cba6a2ccb39c2f80c18ef2d94f41b3f60bc3f3c408ec68d9e931ddc3f9"
+    },
+    {
+      "path": ".evidence/xpr-engineering-001/13-verified_funding_trade_valuation-False.json",
+      "bytes": 96946,
+      "sha256": "010ebbf4dd9ee5f457a2899bf445e50c4b63e26f836ae5e9d90c3ef864e10251"
+    },
+    {
+      "path": ".evidence/xpr-engineering-001/13-verified_funding_trade_valuation-True.json",
+      "bytes": 22164,
+      "sha256": "a4efd91769af9dab4ca2646c57eedad75973e5ee8bfcbb598fca5bef351b8ff9"
+    },
+    {
+      "path": ".evidence/xpr-engineering-001/3-native_trade_proxy-False.json",
+      "bytes": 26835,
+      "sha256": "8e7051bbbadc96f882c69c82480f10e6cbae027fe229c64495865ab54879f292"
+    },
+    {
+      "path": ".evidence/xpr-engineering-001/3-native_trade_proxy-True.json",
+      "bytes": 13408,
+      "sha256": "2704cd629a59e7ef398e5198c562de20ecf6438fd8edd97863ad2245d8ec7e41"
+    },
+    {
+      "path": ".evidence/xpr-engineering-001/3-verified_funding_trade_valuation-False.json",
+      "bytes": 27219,
+      "sha256": "e94b124b17545cdc333c677bae7195083e162d1031e2e759d638d21c8e589712"
+    },
+    {
+      "path": ".evidence/xpr-engineering-001/3-verified_funding_trade_valuation-True.json",
+      "bytes": 13624,
+      "sha256": "5910ff06802587c6dc66e5289c44474dbe65d8fec0527c89a9e4d6866935d104"
+    },
+    {
+      "path": ".evidence/xpr-engineering-001/5-native_trade_proxy-False.json",
+      "bytes": 38429,
+      "sha256": "da964c345f5d9148aceee7c6871750d7f337d7c096187293575b1d362bd07e5d"
+    },
+    {
+      "path": ".evidence/xpr-engineering-001/5-native_trade_proxy-True.json",
+      "bytes": 15116,
+      "sha256": "816418c3192c2767b506e518226b5f033e898506b4463b7bb82381d2dde53adb"
+    },
+    {
+      "path": ".evidence/xpr-engineering-001/5-verified_funding_trade_valuation-False.json",
+      "bytes": 38925,
+      "sha256": "78180e7400961e703f1d25f45093b394388af4185996956a83d5bd6940674d10"
+    },
+    {
+      "path": ".evidence/xpr-engineering-001/5-verified_funding_trade_valuation-True.json",
+      "bytes": 15332,
+      "sha256": "2b92bd092c719827cf9b0fbd2d508ab35ee8a93b1a881c519031bee81478707a"
+    },
+    {
+      "path": "artifacts/v2/xpr-engineering-001/results.json",
+      "bytes": 13360,
+      "sha256": "69b89d5d67af38e692ea9bb8ec3d3bfe25b866bfd1868928b5ce2e229fce7250"
+    },
+    {
+      "path": "configs/v2/xpr_frozen.json",
+      "bytes": 6292,
+      "sha256": "7d4d9d7ff5c07e34a263f7ad39815d89293758047025b385ed8c171636b33f4f"
+    },
+    {
+      "path": "docs/v2/XPR_ENGINEERING.md",
+      "bytes": 3200,
+      "sha256": "9af473c0c010eb3b98ee1979c2672bdaf95cf8fc194263f8a5ffb96cc74c7875"
+    },
+    {
+      "path": "tools/v2/run_xpr_fixtures.py",
+      "bytes": 2382,
+      "sha256": "7a71c07ff38d6135a73c0532b86bf7d039f56e05dae3440a712881fa7f4052bc"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/__init__.py",
+      "bytes": 84,
+      "sha256": "d1e765c13e59e7ff0bc06b62cc8807ecba7ce757592642ea7435459b437d599e"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/account.py",
+      "bytes": 10401,
+      "sha256": "db1c34a63768a3f34e01979064df7bb68309484b3d660e7e543059d55c8c3876"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/allocation.py",
+      "bytes": 12936,
+      "sha256": "afc65b250487edda239ddee2d9ace664331d9a0abb592b4983a1620491f13ec9"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/fixtures.py",
+      "bytes": 6348,
+      "sha256": "7b390f96fd3ff4a6bcae71ca2e9fa101eb1bcc3ed1312033098a84b62c354220"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/risk.py",
+      "bytes": 9377,
+      "sha256": "b2295e933d55dab1438ed2375c0c4b1c4568d2a701364079d9df7a99bed6e15e"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/scoring.py",
+      "bytes": 3976,
+      "sha256": "f5fbb8f94482a344b6d2de2940cda67519efaac521aad99cabc8331a2c802ffc"
+    }
+  ],
+  "publication": "local only; no upload authorization implied"
+}

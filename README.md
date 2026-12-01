@@ -21,7 +21,7 @@ V4 incremental specialist is closed for this cycle; no model earned promotion.
 
 - [x] XP0: reconcile archives, source rights and fixed research settings.
 - [x] XP1: reusable risk forecasts and matched joint-risk results.
-- [ ] XP2: N-asset allocator, independent risk and 5/13-asset accounting fixtures.
+- [x] XP2: N-asset allocator, independent risk and 5/13-asset accounting fixtures.
 - [ ] XP3/XP4: historical fixed-policy replay and exact/proxy funding audit.
 - [ ] XP5: one fixed weekend signal diagnostic.
 - [ ] XP6: disabled prospective logger, synthetic tests only.
