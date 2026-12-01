@@ -59,4 +59,6 @@ Restore the complete local SF3 bundle using its [manifest](../../artifacts/v2/fr
 
 The free market batch closes at8requests/5,641bytes/$0; documentation reads are separate (web reader bytes unknown). All schedules remain cancelled, logger disabled, and live/test order transport unused. Local automation inventory contained0 records at the final audit. [Verification/budget](../../artifacts/v2/free-readiness-001/verification.json) and [restore](../../artifacts/v2/free-readiness-001/restore.json) record actual measurements.
 
+Final verification:271 V2 tests, Ruff lint/159-file format pass,90 checked local links, all1,641 protected hashes unchanged. Complete new evidence snapshot51,022,928bytes plus a500,000-byte final-receipt allowance fits100MB; free disk8,882,343,936bytes exceeds6GB. The217-file SF3 archive restores and regenerates all non-runtime readiness fields exactly. [Storage inventory](../../artifacts/v2/free-readiness-001/storage_inventory.json) · [Exact reproduction](../../artifacts/v2/free-readiness-001/reproduction.json).
+
 SF2 merged [PR48](https://github.com/HowardLiYH/PopAgent/pull/48) at3bdcd52 after CI46728402178/46728354933 passed. SF1 merged [PR47](https://github.com/HowardLiYH/PopAgent/pull/47) at a4c6b42. Final SF3 CI/merge is recorded in GitHub history.
