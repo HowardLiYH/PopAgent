@@ -11,7 +11,7 @@
       "family": "all",
       "effective_from_ms": 1767571200000,
       "effective_to_ms": null,
-      "published_ms": 1767571200000,
+      "published_ms": 1767657599999,
       "received_ms": 1796152685918,
       "source_hash": "443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be",
       "source_url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be.pdf",
@@ -27,7 +27,7 @@
       "family": "all",
       "effective_from_ms": 1767571200000,
       "effective_to_ms": null,
-      "published_ms": 1767571200000,
+      "published_ms": 1767657599999,
       "received_ms": 1796152685918,
       "source_hash": "443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be",
       "source_url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be.pdf",
@@ -43,7 +43,7 @@
       "family": "all",
       "effective_from_ms": 1767571200000,
       "effective_to_ms": null,
-      "published_ms": 1767571200000,
+      "published_ms": 1767657599999,
       "received_ms": 1796152685918,
       "source_hash": "443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be",
       "source_url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be.pdf",
@@ -59,7 +59,7 @@
       "family": "all",
       "effective_from_ms": 1767571200000,
       "effective_to_ms": null,
-      "published_ms": 1767571200000,
+      "published_ms": 1767657599999,
       "received_ms": 1796152685918,
       "source_hash": "443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be",
       "source_url": "https://bin.bnbstatic.com/static/cms/cg08ou2ak0tn7mcplvfg/file/443bcc67fde7274898ff8e3f7af23c7d89e654c5e609d250772e0ddaa96409be.pdf",
@@ -81,5 +81,6 @@
   "study": "metadata/quality only; no forecasts or efficacy",
   "sample_dates": [
     "2023-10-23"
-  ]
+  ],
+  "publication_precision": "Date only; use final millisecond of January5 as conservative bound. It is not an observed intraday publication timestamp."
 }

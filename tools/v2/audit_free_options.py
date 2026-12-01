@@ -3,6 +3,7 @@
 import argparse
 from collections import Counter
 import hashlib
+import gzip
 import json
 from pathlib import Path
 import shutil
@@ -85,7 +86,7 @@ def main():
                 )
             )
         assert all(d["metadata"]["multiplier"]["value"] is None for d in details)
-        with (args.output / "rows.jsonl").open("x") as f:
+        with gzip.open(args.output / "rows.jsonl.gz", "xt", encoding="utf-8") as f:
             for row in details:
                 f.write(json.dumps(row, sort_keys=True) + "\n")
     result = dict(
@@ -106,7 +107,7 @@ def main():
         external_usd=0,
         seconds=time.monotonic() - start,
         rows_sha256=hashlib.sha256(
-            (args.output / "rows.jsonl").read_bytes()
+            (args.output / "rows.jsonl.gz").read_bytes()
         ).hexdigest(),
         decision="current primary metadata verified; historical chain scope remains blocked; original O1 unchanged",
     )
