@@ -5,7 +5,7 @@ can improve financial forecasts and risk decisions. The long-term target remains
 six-domain, multi-asset research system with one portfolio ledger, independent risk
 controls and causal execution. Only supported components should earn inclusion.
 
-**Status: November 30, 2026, New York; repository checkpoints use UTC.**
+**Status: December 1, 2026, New York; repository checkpoints use UTC.**
 The V2 offline foundation is integrated into `main`. The examined ensemble,
 hierarchy and memory candidates have **not established a robust trading advantage**.
 The [reconciled bounded package](docs/v2/WORK_PACKAGE_20261201.md) has reached its
@@ -13,6 +13,11 @@ The [reconciled bounded package](docs/v2/WORK_PACKAGE_20261201.md) has reached i
 diagnostics complete; MPP primary stopped as underpowered; liquidation acquisition
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **66/126 master tasks are validated.** No candidate is promoted.
+
+**Current focus:** [cross-asset feasibility (XA)](docs/v2/CROSS_ASSET_WORK_PACKAGE.md):
+verify actual contracts and free historical-data readiness for crypto, metals and
+US equity/ETF/index exposures, then write conditional architecture/study plans.
+No new efficacy backtest or MoE implementation. [Additive roadmap](docs/v2/CROSS_ASSET_ROADMAP.md).
 
 [Scope decision](docs/v2/SCOPE_DECISION_20261201.md) ·
 [Evidence index](docs/v2/EVIDENCE.md) ·
@@ -81,14 +86,12 @@ remains disabled. No work package silently opens it or promotes a candidate.
 
 ## Current operations
 
-The [verified Binance paper run](docs/v2/BINANCE_PAPER_READINESS_20261201.md) at
-**November 30, 23:41 EST / December 1, 04:41 UTC** succeeded: 17 public GETs returned
-HTTP 200, with 4,617 observations, six missed decisions and zero predictions/fills.
-No account/API key is needed for this local simulator. Historical backtests were
-completed first and did not establish a transferable equal-model advantage.
-The hourly schedule remains active; the next decision is **December 1, 08:00 UTC**.
-Four-hour slots and five-minute grace stay frozen; a successful refresh is not a
-prediction or a continuous-health claim.
+**All app schedules were cancelled at the user's request.** The Binance paper schedule
+and Hyperliquid health schedule remain absent; this XA package does not restart them.
+The last local Binance export at **November 30, 23:49 EST / December 1, 04:49 UTC**
+records a successful refresh, 4,617 observations, six missed decisions and no
+predictions/fills. This is dated evidence, not current connectivity or a future run.
+[Reconciliation receipt](artifacts/v2/xa0-reconcile-001/reconciliation.json).
 
 Hyperliquid's existing collector has a **5 GB cap** and requires **5,000 usable
 matched hourly rows** before its full frozen model can run. Its cancelled health
@@ -97,8 +100,8 @@ is dated evidence, not verified live uptime. The [December 1 operations receipt]
 records recent collector activity and about 194 MB local evidence; current usable
 hours were not recomputed. No collector/settings change is made here.
 
-The research package did not change pilot settings. Following the user's separate
-renewed instruction, the existing Binance runner was invoked once as reported above.
+The prior research checkpoint and its authorized paper refresh remain historical
+evidence. XA makes no operational change and preserves frozen pilot settings.
 No real orders, exchange credentials, paid data or
 cloud services are enabled. Current external data/API spend is $0; local compute,
 storage and existing app capacity are resources.

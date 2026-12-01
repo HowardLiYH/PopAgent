@@ -1,0 +1,46 @@
+{
+  "observed_at": "2026-12-01T05:29:04.337452+00:00",
+  "main_sha": "8b82dcba7389be78bfe9849480891fbe72503ea5",
+  "base_ci": {
+    "id": 46578224795,
+    "conclusion": "success"
+  },
+  "open_prs": [],
+  "canonical_tasks": 126,
+  "checked_tasks": 66,
+  "protected_file_count": 1199,
+  "protected_inventory_sha256": "71681253619e895eaf037b63f83daa88f3bdec1e28d4892569fc14e6191b7efc",
+  "critical_hashes": {
+    "docs/v2/MASTER_ROADMAP.md": "8da4a5b4c54f46aed2e4c34ddda8925ac511064e755dc649ae985b2f73bed0e2",
+    "docs/v2/MOE_RESEARCH_PLAN.md": "a418a2fc247b903583c0cf97960f3a85bf3ce90e7fb2f8a05fc614d03fd56666",
+    "configs/v2/experiments/confirmation_reservation.json": "d1ecdb211e8c5f8a131c6637910879a222785820d0e9c61ff053b5d6e9ec9776",
+    "pilots/free/forward/source_lock.json": "7ec96b0a291b0b30099ea735c69d52ad7f323906db724ecf224ff624bdd3402d",
+    "pilots/hyperliquid/source_lock.json": "d14231dfc27e5e322e8c58b5e57b2ed5bd7712f93c7c2b80d778ca758ebda3d6"
+  },
+  "automations": [],
+  "cancelled_schedules_remain_cancelled": true,
+  "binance_dated_status": {
+    "generated_at": "2026-12-01T04:49:26.412862+00:00",
+    "last_run": {
+      "error": null,
+      "status": "marked_without_decision"
+    },
+    "audit": {
+      "events": 288,
+      "head_hash": "f2062598a442f6d4db98a3d19490ea381f3ea23ee2aeab3c5970f2fc174da3ff",
+      "observations": 4617
+    },
+    "prediction_batches": 0,
+    "simulated_fills": 0,
+    "missed_decisions": 6
+  },
+  "hyperliquid_dated_heartbeat": {
+    "received_at": 1796102934027,
+    "status": "collecting",
+    "local_bytes": 202356487,
+    "unique_trades_added": 354731
+  },
+  "live_health_claim": false,
+  "new_market_requests": 0,
+  "operational_mutations": 0
+}
