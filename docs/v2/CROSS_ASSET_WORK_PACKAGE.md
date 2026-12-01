@@ -31,7 +31,7 @@ is recorded without claiming continuous health or changing its operation/cap.
 - [x] XA05 local checks: 163 V2, 24 migration, 44 pilot pass; legacy 40 pass/one unchanged known failure, lint/format pass. Links, diagrams and protected hashes checked.
 - [x] XA0 publication: [PR #16](https://github.com/HowardLiYH/PopAgent/pull/16), scoped CI passed; merge `7efb96bb6a4f6b635e3891441d535856cee57915`.
 - [x] XA10–XA15: verify product families, identities/fields, reference distinctions, terms and quality-based eligibility; publish catalog.
-- [ ] XA20–XA27: native/reference history, time/session/coverage/power feasibility, conditional five-reference panel and readiness decisions.
+- [x] XA20–XA27: native/reference history, time/session/coverage/power feasibility, conditional five-reference panel and readiness decisions.
 - [ ] XA30–XA34: evidence-informed instrument/account architecture and independently calculable fixtures — DESIGN ONLY.
 - [ ] XA40–XA44: one or two target-specific study drafts and statistical/confirmation gates — DESIGN ONLY.
 - [ ] XA50–XA51: additive solver/constraint/profiling design — DESIGN ONLY.
@@ -77,3 +77,5 @@ and final checkpoint. Liquidation documentary clarification is independent. Publ
 small reviewable stages and merge after scoped checks under standing authorization.
 No personal PR queue, automatic scope expansion, repeated M4/M5/M7 experiment or
 MPP primary. Independent human replication remains outstanding.
+
+XA1 publication: [PR #17](https://github.com/HowardLiYH/PopAgent/pull/17), CI passed; merge `9c32548dc5135ab81f53072d0590ae4da49d550a`. XA2 fixed-day native trade-bar sample is licensed for noncommercial schema research under the specifically verified Binance Vision dataset terms; other unresolved history permissions remain blocked.

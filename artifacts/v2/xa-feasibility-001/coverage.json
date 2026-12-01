@@ -1,0 +1,3579 @@
+{
+  "run_id": "xa-feasibility-001",
+  "generated_at": "2026-12-01T05:50:50.924247+00:00",
+  "scope": "All 24 returned catalog identities; absent aliases retained in XA1, not admitted",
+  "license": "Native sample-derived counts under CC BY-NC-SA 4.0; see DATA_LICENSE.md",
+  "instruments": [
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "BTCUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "READY FOR SPECIFIED ENGINEERING USE",
+          "source": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1h/BTCUSDT-1h-2026-10-01.zip",
+          "verified_dates": [
+            "2026-10-01"
+          ],
+          "frequency": "1h",
+          "raw_rows": 24,
+          "usable_schema_rows": 24,
+          "prediction_usable_rows": null,
+          "gaps": 0,
+          "duplicates": 0,
+          "bytes_downloaded_this_stage": 1570,
+          "license": "Binance Vision CC BY-NC-SA 4.0, noncommercial native trade bars",
+          "retention": "archive revisions possible; preserve hashes"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "Binance Vision native trade archive",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "Binance markPriceKlines; third-party/reference rights and coverage unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "Binance indexPriceKlines; constituent history/rights unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "Binance fundingRate documents markPrice plus rateType Regular/Special; empirical completeness unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "Binance openInterestHist documented",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "latest 30 days for Binance OI statistics",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "PARTIAL",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "ETHUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "Binance REST/Vision documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "archive revisions possible; preserve hashes"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "Binance Vision native trade archive",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "Binance markPriceKlines; third-party/reference rights and coverage unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "Binance indexPriceKlines; constituent history/rights unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "Binance fundingRate documents markPrice plus rateType Regular/Special; empirical completeness unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "Binance openInterestHist documented",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "latest 30 days for Binance OI statistics",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "SOLUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "Binance REST/Vision documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "archive revisions possible; preserve hashes"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "Binance Vision native trade archive",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "Binance markPriceKlines; third-party/reference rights and coverage unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "Binance indexPriceKlines; constituent history/rights unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "Binance fundingRate documents markPrice plus rateType Regular/Special; empirical completeness unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "Binance openInterestHist documented",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "latest 30 days for Binance OI statistics",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "XAUUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "READY FOR SPECIFIED ENGINEERING USE",
+          "source": "https://data.binance.vision/data/futures/um/daily/klines/XAUUSDT/1h/XAUUSDT-1h-2026-10-01.zip",
+          "verified_dates": [
+            "2026-10-01"
+          ],
+          "frequency": "1h",
+          "raw_rows": 24,
+          "usable_schema_rows": 24,
+          "prediction_usable_rows": null,
+          "gaps": 0,
+          "duplicates": 0,
+          "bytes_downloaded_this_stage": 1523,
+          "license": "Binance Vision CC BY-NC-SA 4.0, noncommercial native trade bars",
+          "retention": "archive revisions possible; preserve hashes"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "Binance Vision native trade archive",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "Binance markPriceKlines; third-party/reference rights and coverage unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "Binance indexPriceKlines; constituent history/rights unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "Binance fundingRate documents markPrice plus rateType Regular/Special; empirical completeness unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "Binance openInterestHist documented",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "latest 30 days for Binance OI statistics",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "PARTIAL",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "XAGUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "READY FOR SPECIFIED ENGINEERING USE",
+          "source": "https://data.binance.vision/data/futures/um/daily/klines/XAGUSDT/1h/XAGUSDT-1h-2026-10-01.zip",
+          "verified_dates": [
+            "2026-10-01"
+          ],
+          "frequency": "1h",
+          "raw_rows": 24,
+          "usable_schema_rows": 24,
+          "prediction_usable_rows": null,
+          "gaps": 0,
+          "duplicates": 0,
+          "bytes_downloaded_this_stage": 1484,
+          "license": "Binance Vision CC BY-NC-SA 4.0, noncommercial native trade bars",
+          "retention": "archive revisions possible; preserve hashes"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "Binance Vision native trade archive",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "Binance markPriceKlines; third-party/reference rights and coverage unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "Binance indexPriceKlines; constituent history/rights unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "Binance fundingRate documents markPrice plus rateType Regular/Special; empirical completeness unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "Binance openInterestHist documented",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "latest 30 days for Binance OI statistics",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "PARTIAL",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "TSLAUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "Binance REST/Vision documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "archive revisions possible; preserve hashes"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "Binance Vision native trade archive",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "Binance markPriceKlines; third-party/reference rights and coverage unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "Binance indexPriceKlines; constituent history/rights unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "Binance fundingRate documents markPrice plus rateType Regular/Special; empirical completeness unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "Binance openInterestHist documented",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "latest 30 days for Binance OI statistics",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "NVDAUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "READY FOR SPECIFIED ENGINEERING USE",
+          "source": "https://data.binance.vision/data/futures/um/daily/klines/NVDAUSDT/1h/NVDAUSDT-1h-2026-10-01.zip",
+          "verified_dates": [
+            "2026-10-01"
+          ],
+          "frequency": "1h",
+          "raw_rows": 24,
+          "usable_schema_rows": 24,
+          "prediction_usable_rows": null,
+          "gaps": 0,
+          "duplicates": 0,
+          "bytes_downloaded_this_stage": 1402,
+          "license": "Binance Vision CC BY-NC-SA 4.0, noncommercial native trade bars",
+          "retention": "archive revisions possible; preserve hashes"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "Binance Vision native trade archive",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "Binance markPriceKlines; third-party/reference rights and coverage unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "Binance indexPriceKlines; constituent history/rights unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "Binance fundingRate documents markPrice plus rateType Regular/Special; empirical completeness unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "Binance openInterestHist documented",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "latest 30 days for Binance OI statistics",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "PARTIAL",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "CLUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "Binance REST/Vision documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "archive revisions possible; preserve hashes"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "Binance Vision native trade archive",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "Binance markPriceKlines; third-party/reference rights and coverage unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "Binance indexPriceKlines; constituent history/rights unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "Binance fundingRate documents markPrice plus rateType Regular/Special; empirical completeness unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "Binance openInterestHist documented",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "latest 30 days for Binance OI statistics",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "BZUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "Binance REST/Vision documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "archive revisions possible; preserve hashes"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "Binance Vision native trade archive",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "Binance markPriceKlines; third-party/reference rights and coverage unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "Binance indexPriceKlines; constituent history/rights unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "Binance fundingRate documents markPrice plus rateType Regular/Special; empirical completeness unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "Binance openInterestHist documented",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "latest 30 days for Binance OI statistics",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "QQQUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "Binance REST/Vision documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "archive revisions possible; preserve hashes"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "Binance Vision native trade archive",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "Binance markPriceKlines; third-party/reference rights and coverage unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "Binance indexPriceKlines; constituent history/rights unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "Binance fundingRate documents markPrice plus rateType Regular/Special; empirical completeness unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "Binance openInterestHist documented",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "latest 30 days for Binance OI statistics",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "SPYUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "READY FOR SPECIFIED ENGINEERING USE",
+          "source": "https://data.binance.vision/data/futures/um/daily/klines/SPYUSDT/1h/SPYUSDT-1h-2026-10-01.zip",
+          "verified_dates": [
+            "2026-10-01"
+          ],
+          "frequency": "1h",
+          "raw_rows": 24,
+          "usable_schema_rows": 24,
+          "prediction_usable_rows": null,
+          "gaps": 0,
+          "duplicates": 0,
+          "bytes_downloaded_this_stage": 1380,
+          "license": "Binance Vision CC BY-NC-SA 4.0, noncommercial native trade bars",
+          "retention": "archive revisions possible; preserve hashes"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "Binance Vision native trade archive",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "Binance markPriceKlines; third-party/reference rights and coverage unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "Binance indexPriceKlines; constituent history/rights unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "Binance fundingRate documents markPrice plus rateType Regular/Special; empirical completeness unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "Binance openInterestHist documented",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "latest 30 days for Binance OI statistics",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "PARTIAL",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "AAPLUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "Binance REST/Vision documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "archive revisions possible; preserve hashes"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "Binance Vision native trade archive",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "Binance markPriceKlines; third-party/reference rights and coverage unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "Binance indexPriceKlines; constituent history/rights unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "Binance fundingRate documents markPrice plus rateType Regular/Special; empirical completeness unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "Binance openInterestHist documented",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "latest 30 days for Binance OI statistics",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "MSFTUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "Binance REST/Vision documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "archive revisions possible; preserve hashes"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "Binance Vision native trade archive",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "Binance markPriceKlines; third-party/reference rights and coverage unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "Binance indexPriceKlines; constituent history/rights unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "Binance fundingRate documents markPrice plus rateType Regular/Special; empirical completeness unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "Binance openInterestHist documented",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "latest 30 days for Binance OI statistics",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "AMDUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "Binance REST/Vision documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "archive revisions possible; preserve hashes"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "Binance Vision native trade archive",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "Binance markPriceKlines; third-party/reference rights and coverage unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "Binance indexPriceKlines; constituent history/rights unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "Binance fundingRate documents markPrice plus rateType Regular/Special; empirical completeness unverified",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "Binance openInterestHist documented",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "latest 30 days for Binance OI statistics",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "native",
+        "native_instrument_id": "BTC",
+        "metadata_version": "5fd702bf8f83141765a66c21b12be7abb54d6184da88198e9693ca2447326701"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "HL candleSnapshot documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "latest 5000 candles per interval documented"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "HL live trades; historical archive not acquired",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "HL fundingHistory documented; rate/premium do not by themselves provide settlement oracle history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "HL current asset context observed; no continuous history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "archive excluded",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "native",
+        "native_instrument_id": "ETH",
+        "metadata_version": "5fd702bf8f83141765a66c21b12be7abb54d6184da88198e9693ca2447326701"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "HL candleSnapshot documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "latest 5000 candles per interval documented"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "HL live trades; historical archive not acquired",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "HL fundingHistory documented; rate/premium do not by themselves provide settlement oracle history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "HL current asset context observed; no continuous history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "archive excluded",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "native",
+        "native_instrument_id": "SOL",
+        "metadata_version": "5fd702bf8f83141765a66c21b12be7abb54d6184da88198e9693ca2447326701"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "HL candleSnapshot documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "latest 5000 candles per interval documented"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "HL live trades; historical archive not acquired",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "HL fundingHistory documented; rate/premium do not by themselves provide settlement oracle history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "HL current asset context observed; no continuous history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "archive excluded",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:XYZ100",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "HL candleSnapshot documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "latest 5000 candles per interval documented"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "HL live trades; historical archive not acquired",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "HL fundingHistory documented; rate/premium do not by themselves provide settlement oracle history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "HL current asset context observed; no continuous history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "archive excluded",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:TSLA",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "HL candleSnapshot documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "latest 5000 candles per interval documented"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "HL live trades; historical archive not acquired",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "HL fundingHistory documented; rate/premium do not by themselves provide settlement oracle history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "HL current asset context observed; no continuous history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "archive excluded",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:NVDA",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "HL candleSnapshot documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "latest 5000 candles per interval documented"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "HL live trades; historical archive not acquired",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "HL fundingHistory documented; rate/premium do not by themselves provide settlement oracle history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "HL current asset context observed; no continuous history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "archive excluded",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:GOLD",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "HL candleSnapshot documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "latest 5000 candles per interval documented"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "HL live trades; historical archive not acquired",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "HL fundingHistory documented; rate/premium do not by themselves provide settlement oracle history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "HL current asset context observed; no continuous history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "archive excluded",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:SILVER",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "HL candleSnapshot documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "latest 5000 candles per interval documented"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "HL live trades; historical archive not acquired",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "HL fundingHistory documented; rate/premium do not by themselves provide settlement oracle history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "HL current asset context observed; no continuous history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "archive excluded",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:CL",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "HL candleSnapshot documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "latest 5000 candles per interval documented"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "HL live trades; historical archive not acquired",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "HL fundingHistory documented; rate/premium do not by themselves provide settlement oracle history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "HL current asset context observed; no continuous history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "archive excluded",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:SP500",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "feeds": {
+        "native_trade_OHLCV": {
+          "status": "PARTIAL",
+          "source": "HL candleSnapshot documented; exact symbol history not queried",
+          "verified_dates": [],
+          "frequency": "UNKNOWN empirically",
+          "raw_rows": null,
+          "usable_schema_rows": null,
+          "prediction_usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "bytes_downloaded_this_stage": 0,
+          "license": "intended-use source check required",
+          "retention": "latest 5000 candles per interval documented"
+        },
+        "trades": {
+          "status": "UNKNOWN",
+          "source": "HL live trades; historical archive not acquired",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_mark": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "continuous_index_oracle": {
+          "status": "UNKNOWN",
+          "source": "HL requester-pays asset_ctxs excluded",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "funding": {
+          "status": "UNKNOWN",
+          "source": "HL fundingHistory documented; rate/premium do not by themselves provide settlement oracle history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "OI": {
+          "status": "UNKNOWN",
+          "source": "HL current asset context observed; no continuous history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "archive excluded",
+          "bytes_downloaded_this_stage": 0
+        },
+        "L2_depth": {
+          "status": "UNKNOWN",
+          "source": "No historical L2 sample; current order book does not prove past depth",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_fee_margin_specs": {
+          "status": "UNKNOWN",
+          "source": "No complete versioned fee/margin/commission/account-mode history",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "historical_listing_delisting": {
+          "status": "UNKNOWN",
+          "source": "Current universe only; current onboarding/halt flags insufficient",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "reference_cash_or_futures": {
+          "status": "UNKNOWN",
+          "source": "Separate security/index/commodity provider, corporate actions/roll/calendar required",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "corporate_actions_special_cashflows": {
+          "status": "UNKNOWN",
+          "source": "Official event notices; underlying dividends not identical to perp adjustments",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        },
+        "macro_vintages": {
+          "status": "UNKNOWN",
+          "source": "ALFRED/release calendar documentation only; source rights and exact intraday availability need audit",
+          "verified_dates": [],
+          "raw_rows": null,
+          "usable_rows": null,
+          "gaps": null,
+          "duplicates": null,
+          "retention": "UNKNOWN",
+          "bytes_downloaded_this_stage": 0
+        }
+      },
+      "overall_predictive_readiness": "UNKNOWN",
+      "native_financial_replay": "BLOCKED",
+      "reason": "No full causal coverage, historical rules, marks/funding completeness or power established"
+    }
+  ],
+  "empirical_history_summary": {
+    "sampled_instruments": 5,
+    "dates": 1,
+    "native_bar_rows": 120,
+    "complete_matched_hours": 24,
+    "independent_clusters": null,
+    "power": null
+  },
+  "source_vs_matched": "Single-day exact overlap verified for five trade-bar feeds only. Other feeds/date ranges unknown, not zero. Longer source-specific panels may differ from matched windows."
+}

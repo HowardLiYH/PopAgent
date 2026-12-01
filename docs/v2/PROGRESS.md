@@ -673,3 +673,7 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 ## XA1 bounded catalog checkpoint
 
 [Catalog](CROSS_ASSET_UNIVERSE.md): XA10–XA15 complete for current identity/schema audit. 24 returned identities and three absent aliases retained; zero newly admitted historical financial studies. Five public metadata requests, 1,499,248 bytes, $0. Unknown terms/history/units stay explicit; no model, pilot, source lock or master completion changed.
+
+## XA2 free-data feasibility checkpoint
+
+[Feasibility](CROSS_ASSET_DATA_FEASIBILITY.md): XA20–XA27 audit complete. Five fixed-day native trade-bar files pass provider checksums and schema checks (120 rows, one date); ready for this engineering use only. Total XA market batch: 15 requests / 1,507,068 bytes / $0. Full historical coverage, marks/reference rights, contract versions, availability and power remain unestablished. Financial replay BLOCKED; no GD/G6/G7 pass or master-task change.

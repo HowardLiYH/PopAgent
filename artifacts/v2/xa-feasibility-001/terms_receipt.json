@@ -1,0 +1,9 @@
+{
+  "source_url": "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md",
+  "retrieval": "GitHub connector, December 1 2026 before sample-plan freeze; exact transfer time/bytes not exposed",
+  "local_text_sha256": "e0e663011b5aca448b0076fd09724491352a5dec6bcd50d8059c9cc1bf0cdedd",
+  "local_text_bytes": 9808,
+  "version": "1.0",
+  "effective_document_date": "2026-08-26",
+  "scope": "Non-commercial native trade-bar sample only; derived evidence notice in DATA_LICENSE.md"
+}

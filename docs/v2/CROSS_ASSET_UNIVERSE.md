@@ -110,4 +110,5 @@ status remain unknown under the [package stop rule](CROSS_ASSET_WORK_PACKAGE.md)
 [XYZ disclaimer](https://docs.trade.xyz/legal-and-disclaimers/general-disclaimer/).
 
 **XA10–XA15 complete as a bounded catalog audit. GD/G6/G7 and trading eligibility
-are not passed.** Next, XA2 historical-data feasibility will distinguish documentation, empirical coverage and use-specific readiness.
+are not passed.** The subsequent [XA2 audit](CROSS_ASSET_DATA_FEASIBILITY.md) adds a licensed native
+trade-bar sample and distinguishes empirical coverage from use-specific readiness.
