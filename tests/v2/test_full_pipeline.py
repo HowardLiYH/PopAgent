@@ -258,3 +258,15 @@ def test_disabled_optional_source_cannot_map_into_risk():
     body = p.events[-1]["event"]["payload"]
     body = {**body, "feature_record_id": "missing"}
     assert not p.apply(event("mapping", "forecast", 2 * H - 1, body))["accepted"]
+
+
+def test_serial_workload_orders_same_time_fills_before_advancing_watermark(tmp_path):
+    from trading_agents.v2.full_pipeline.benchmark import serial_workload
+
+    p, aux, trace, r = serial_workload(
+        3, 2, four_experts=True, store_path=tmp_path / "benchmark.json"
+    )
+    assert r["risk_forecasts"] == 6 and len(aux) == 24
+    assert r["final_backlog"] == 0 and r["unaccepted_events"] == 0
+    assert float(r["independent_equity_error"]) == 0
+    assert len(trace) == len(p.events)

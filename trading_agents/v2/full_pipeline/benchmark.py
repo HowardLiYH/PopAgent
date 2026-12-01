@@ -154,7 +154,7 @@ def serial_workload(n, cycles, *, four_experts=False, store_path=None, seed=2026
                     f"outcome:{fid}",
                     dict(forecast_id=fid, value=0.011, available_ms=origin + 300000),
                 )
-        for oid, order in list(p.engine.pending.items()):
+        for oid, order in sorted(p.engine.pending.items()):
             call(
                 "print",
                 origin + H,
