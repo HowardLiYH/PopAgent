@@ -1,0 +1,11 @@
+{
+  "v2_tests": 123,
+  "v2_tests_passed": true,
+  "ruff_check": "pass",
+  "ruff_format_files": 61,
+  "readme_mermaid_diagrams_valid": 8,
+  "master_task_count": 126,
+  "checked_tasks": 66,
+  "master_roadmap_sha256": "8da4a5b4c54f46aed2e4c34ddda8925ac511064e755dc649ae985b2f73bed0e2",
+  "scope": "audited comparative research; no efficacy or capacity promotion"
+}

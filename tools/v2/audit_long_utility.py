@@ -3,8 +3,10 @@
 import argparse
 from collections import defaultdict
 from decimal import Decimal as D
+from datetime import datetime, timezone
 import gzip
 import json
+import math
 from pathlib import Path
 import sys
 
@@ -28,6 +30,73 @@ def close(actual, expected, message, tolerance=D("0.000000000001")):
 
 def read_gzip(path):
     return json.loads(gzip.decompress(path.read_bytes()).decode("utf-8"))
+
+
+def summary_reference(states, summary, events):
+    """Recompute duration, risk, monthly returns and market beta from exports."""
+    eq = [float(s["equity"]) for s in states]
+    hours = (states[-1]["asof_ms"] - states[0]["asof_ms"]) / 3600000
+    close(hours / 24, summary["days"], "duration")
+    if not all(e > 0 for e in eq):
+        return
+    returns = [b / a - 1 for a, b in zip(eq[:-1], eq[1:])]
+    mean = math.fsum(returns) / len(returns)
+    sd = math.sqrt(math.fsum((r - mean) ** 2 for r in returns) / (len(returns) - 1))
+    close((eq[-1] / eq[0]) ** (8760 / hours) - 1, summary["cagr_365"], "CAGR")
+    close(sd * math.sqrt(8760), summary["annualized_volatility_365"], "volatility")
+    if sd:
+        close(mean / sd * math.sqrt(8760), summary["annualized_sharpe_365"], "Sharpe")
+    else:
+        require(summary["annualized_sharpe_365"] is None, "zero-volatility Sharpe")
+    months, daily = {}, {}
+    exposure = []
+    for state, equity in zip(states, eq):
+        date = datetime.fromtimestamp(state["asof_ms"] / 1000, timezone.utc)
+        months[date.strftime("%Y-%m")] = equity
+        daily[date.strftime("%Y-%m-%d")] = equity
+        exposure.append([float(p["notional"]) / equity for p in state["positions"]])
+    previous = eq[0]
+    require(set(months) == set(summary["monthly_returns"]), "monthly coverage")
+    for month, value in months.items():
+        close(value / previous - 1, summary["monthly_returns"][month], "monthly return")
+        previous = value
+    expectations = {
+        "mean_gross_exposure": math.fsum(sum(abs(v) for v in row) for row in exposure)
+        / len(eq),
+        "mean_net_exposure": math.fsum(sum(row) for row in exposure) / len(eq),
+        "mean_long_exposure": math.fsum(sum(max(v, 0) for v in row) for row in exposure)
+        / len(eq),
+        "mean_short_exposure": math.fsum(
+            sum(-min(v, 0) for v in row) for row in exposure
+        )
+        / len(eq),
+        "max_gross_exposure": max(sum(abs(v) for v in row) for row in exposure),
+        "max_abs_net_exposure": max(abs(sum(row)) for row in exposure),
+        "max_asset_exposure": max(abs(v) for row in exposure for v in row),
+    }
+    for key, value in expectations.items():
+        close(value, summary[key], key)
+    btc = {}
+    for event in events:
+        if (
+            event["instrument"]["instrument_id"] == "BTCUSDT"
+            and event["payload"]["kind"] == "context"
+        ):
+            date = datetime.fromtimestamp(
+                event["clock"]["received_ms"] / 1000, timezone.utc
+            )
+            btc[date.strftime("%Y-%m-%d")] = float(event["payload"]["mark_price"])
+    dates = list(daily)
+    x = [btc[b] / btc[a] - 1 for a, b in zip(dates[:-1], dates[1:])]
+    y = [daily[b] / daily[a] - 1 for a, b in zip(dates[:-1], dates[1:])]
+    mx, my = math.fsum(x) / len(x), math.fsum(y) / len(y)
+    beta = math.fsum((a - mx) * (b - my) for a, b in zip(x, y)) / math.fsum(
+        (a - mx) ** 2 for a in x
+    )
+    regression = summary["btc_daily_regression"]
+    require(regression["observations"] == len(x), "daily regression coverage")
+    close(beta, regression["btc_beta"], "BTC beta", D("1e-10"))
+    close(my - beta * mx, regression["daily_intercept"], "daily intercept", D("1e-10"))
 
 
 def reference_equity(events, fills, states):
@@ -225,6 +294,7 @@ def audit_trial(value, summary, events):
                 "stress-loss ceiling",
             )
     financial = reference_equity(events, value["fills"], value["equity"])
+    summary_reference(value["equity"], summary, events)
     eq = np.array([float(s["equity"]) for s in value["equity"]])
     times = np.array([s["asof_ms"] for s in value["equity"]])
     require(np.all(np.diff(times) == 3600000), "missing hourly state")
@@ -280,6 +350,7 @@ def audit(directory):
         )
         require(digest(events) == identity["events_sha256"], "event identity")
         common_forecasts, common_abstentions = None, None
+        allocation_forecasts = {}
         for profile, _, _ in PROFILES:
             for method in POLICIES:
                 name = f"{period}-{profile}-{method}"
@@ -287,6 +358,13 @@ def audit(directory):
                 value = read_gzip(path)
                 summary = json.loads((directory / (name + "-summary.json")).read_text())
                 financial, r = audit_trial(value, summary, events)
+                learning_identity = digest((value["aggregate"], value["outcomes"]))
+                if method in allocation_forecasts:
+                    require(
+                        allocation_forecasts[method] == learning_identity,
+                        "execution profile changed learning forecasts",
+                    )
+                allocation_forecasts[method] = learning_identity
                 ref = value["checkpoint_reference"]
                 require(
                     ref["file"] in manifest["local_checkpoints"],
