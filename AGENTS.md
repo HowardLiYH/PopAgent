@@ -64,3 +64,7 @@ Continue independent permitted work, publish/merge after CI, preserve cancelled
 schedules/disabled logger and untouched reservations, and stop after the C7 checkpoint.
 
 - **C0–C7 closed checkpoint:** [Final bounded delivery](docs/v2/FULL_PIPELINE_CHECKPOINT.md) completes the adopted scope:73/126canonical tasks validated; no financial model promoted. The acquisition batch is closed at188requests/$0. Keep all schedules cancelled and loggers disabled. Do not automatically reopen failed candidates, collect new data, access reservations or activate operations; future work needs a new scoped instruction.
+
+## Free follow-up authorization (December 1, 2026)
+
+The owner authorized [SF1–SF3](docs/v2/FREE_FOLLOWUP_EXECUTION.md), starting with options and TradFi clarification and continuing justified free completion. Preserve prior studies and reservations; commit public source manifests before payload, honor source rights and the new zero-cost envelope. Push/merge each stage after CI. Schedules/loggers/live trading stay disabled; no collector changes or provider messages.

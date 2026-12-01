@@ -1,0 +1,27 @@
+{
+  "version": "free-followup-20261201-v1",
+  "baseline": "6de280e24d1026e04af8a8d30f0afe8aeb451d7f",
+  "external_usd_max": 0,
+  "market_requests_max": 40,
+  "market_received_bytes_max": 20000000,
+  "documentation": "separate receipts and source hashes; no broad crawl",
+  "phase_seconds_max": 2700,
+  "new_evidence_complete_bytes_max": 100000000,
+  "minimum_free_disk_bytes": 6000000000,
+  "acquisition": "commit exact public read-only manifest and verify research rights before payload; no redirects/retries; stop denied access",
+  "reuse": "cached October23,2023 chains and existing funding inventory first",
+  "excluded": [
+    "closed O1/flow and prior efficacy retuning",
+    "reserved outcomes",
+    "paid/requester-pays/free trial charges",
+    "accounts or credentials",
+    "provider messages",
+    "schedules or collectors",
+    "live/test orders"
+  ],
+  "stage_ids": [
+    "SF1_options",
+    "SF2_settlement",
+    "SF3_free_completion"
+  ]
+}
