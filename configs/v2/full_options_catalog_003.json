@@ -1,0 +1,32 @@
+{
+  "batch_id": "full-options-catalog-003",
+  "budget_group": "options",
+  "permission": "Binance Vision native public archive metadata; CC BY-NC-SA4.0 noncommercial research; public non-requester-pays bucket linked by official HTML",
+  "source_document_sha256": "23f61ef363d5b3c13933dab23d776d5f176c873b0504440de5e424c23bcc6413",
+  "requests": [
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025.xml",
+      "url": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?prefix=data%2Foption%2Fdaily%2FBVOLIndex%2FBTCBVOLUSDT%2FBTCBVOLUSDT-BVOLIndex-2025&max-keys=1000",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "ETHBVOLUSDT-BVOLIndex-2025.xml",
+      "url": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?prefix=data%2Foption%2Fdaily%2FBVOLIndex%2FETHBVOLUSDT%2FETHBVOLUSDT-BVOLIndex-2025&max-keys=1000",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "BTCUSDT-EOHSummary-2025.xml",
+      "url": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?prefix=data%2Foption%2Fdaily%2FEOHSummary%2FBTCUSDT%2FBTCUSDT-EOHSummary-2025&max-keys=1000",
+      "max_bytes": 1000000
+    },
+    {
+      "name": "ETHUSDT-EOHSummary-2025.xml",
+      "url": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?prefix=data%2Foption%2Fdaily%2FEOHSummary%2FETHUSDT%2FETHUSDT-EOHSummary-2025&max-keys=1000",
+      "max_bytes": 1000000
+    }
+  ],
+  "no_retries": true,
+  "redirects": false,
+  "source_stop_on_denial": true,
+  "next_step": "commit exact child prefixes/files after catalog; never broad crawl"
+}
