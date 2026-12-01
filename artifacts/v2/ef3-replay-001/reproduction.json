@@ -1,0 +1,611 @@
+{
+  "source_rebuild": "39 mark ZIPs/checksums, 39 native trade ZIPs, cached funding and all original daily weight tapes",
+  "source_tables": "exact",
+  "cases": [
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P0-cash-c1",
+      "result": "exact",
+      "files": [
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P0-cash-c1-attempts.parquet",
+          "sha256": "ae1da3d8d89507030185fb8fd670025822f2b7dffaace5a80674bab1bae2860e",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P0-cash-c1-daily.parquet",
+          "sha256": "5768696a0b672dc3eb1b1f74aa4e976baabca9b9fd7cd11992b414119f0075b2",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P0-cash-c1-decisions.parquet",
+          "sha256": "ad77937c409609046237844a56e1220f9ef78edb5265cdac87269e7661c38cff",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P0-cash-c1-fills.csv",
+          "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P0-cash-c1-fills.parquet",
+          "sha256": "ae1da3d8d89507030185fb8fd670025822f2b7dffaace5a80674bab1bae2860e",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P0-cash-c1-funding.parquet",
+          "sha256": "d6e978adc30b0ec516e28a316790bfd75ee07d7374ded3cccba60836a0a6ea51",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P0-cash-c1-states.parquet",
+          "sha256": "3da9d0775964552a205be2119c51136d92686aea393cad5c2f97693b311cbdd1",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P0-cash-c1.json.gz",
+          "sha256": "e3c097467c2926f945c517dbaf1a5d85cc9d6a678d03bea17d68592848f497b2",
+          "method": "decompressed exact command bundle"
+        }
+      ]
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R0-c1",
+      "result": "exact",
+      "files": [
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c1-attempts.parquet",
+          "sha256": "9c48b08549f9643beeea605fa9665436d9dd8eb8c596cca73e5d65ba177355c9",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c1-daily.parquet",
+          "sha256": "43e5a4c7a6b8e1da5c7935562cbd78e01e4a9dd5d770e5e33b6d085b3c5c27e9",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c1-decisions.parquet",
+          "sha256": "7ab1866ce223a7dcfbbb39ae098bb16c77c6f851900dd08248e7a1923c873728",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c1-fills.csv",
+          "sha256": "bb7c17fc749d9b890211639f16389872f3e70bedb28547b3d751a06bd78e46fb",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c1-fills.parquet",
+          "sha256": "877b0874eb3fc25c4be3895e2b396a46ec40b244533e00e89ea566ba0b5e72bf",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c1-funding.parquet",
+          "sha256": "ecc338bff61e68592abd956a431a33e11c50fdb13adcc9d978bc37d70078ad70",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c1-states.parquet",
+          "sha256": "68bc2b4de6eec80a82a47fd7547c5a3d6118a70bcc7a353e6116521390a689cd",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c1.json.gz",
+          "sha256": "5e6dfa75d19990d934768561b92c85b2fba51c3d02f38d1aafcd4b8d9e4282fc",
+          "method": "decompressed exact command bundle"
+        }
+      ]
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R0-c2",
+      "result": "exact",
+      "files": [
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c2-attempts.parquet",
+          "sha256": "1503657125637c1db8271dfbd16c36ae631a72681a1529520e91b38afa7b585f",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c2-daily.parquet",
+          "sha256": "b5eed19870ac194d085b09d2152868ee6b340f9c21125a9e126c6a316b7ebb27",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c2-decisions.parquet",
+          "sha256": "8591f67d26577993700a041c7e2f7c117d5f15073b8def99e79c6097905e4aed",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c2-fills.csv",
+          "sha256": "211b5307bd6c4346df42637dc09e4f29f65cb3f7341863a1b111e82298e861e5",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c2-fills.parquet",
+          "sha256": "7eb93d273f9535486e2fc781884df55f1dab6dfee7805f08bcaef547584af45d",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c2-funding.parquet",
+          "sha256": "36abc08168e372f41d0f629bab002085ed85101177a1e1633cbe97d43aec3a45",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c2-states.parquet",
+          "sha256": "3913201fe3f50cb5a799ef9f9bc1512f7a8550587753af84ca03c3cd9a63a78d",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R0-c2.json.gz",
+          "sha256": "6f77ec1e72ae85ba9c34fb9478191fcfd29563dbdee5bcbb84be823de9d54bb5",
+          "method": "decompressed exact command bundle"
+        }
+      ]
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R1-c1",
+      "result": "exact",
+      "files": [
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c1-attempts.parquet",
+          "sha256": "d495bcb4c8cbbca36e4064f116bb47b97d382442951d07e1e61c21c27ee2f784",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c1-daily.parquet",
+          "sha256": "24044d8a26e439a842ec06c42b61c04b6dc40f89782fe37ca0aeaaa1ee361e34",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c1-decisions.parquet",
+          "sha256": "316c2522355d8e1710b66a862221b300301b2ad42facfcd48b10e306aad2c807",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c1-fills.csv",
+          "sha256": "7e7544d7d384345a1f5cb4f923cd811d99ab40f559dc52e925e1bdae7d047012",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c1-fills.parquet",
+          "sha256": "f17ce87e1588d2a9c631867ce689180621ca94c7eb9527e27d191f0daf2d40ab",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c1-funding.parquet",
+          "sha256": "86c1d206f430e4062af418b60892793e9c3e7fc36ad98fbf24f36d13c69e20b7",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c1-states.parquet",
+          "sha256": "5e487a9ea7bceb72571a8908eac732d588900d49c6c81b4d1cfd77621bbc1c8d",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c1.json.gz",
+          "sha256": "ddc63991881f82fd9eff59ad996f8432eb6e3ebb8314055067955564c1bfce2e",
+          "method": "decompressed exact command bundle"
+        }
+      ]
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R1-c2",
+      "result": "exact",
+      "files": [
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c2-attempts.parquet",
+          "sha256": "f17fc0c3ad5da790756652178cab285f5367c407de006ffe46e22b3d723413b5",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c2-daily.parquet",
+          "sha256": "add3485d24c3b2cdeda9078bc86a3486d1fb221ac6f4e53fcc402904d4d688fe",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c2-decisions.parquet",
+          "sha256": "3b13fd4fdb93a63e64722785f94f1be47a00db36bd18c209fc684860a43eb3f6",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c2-fills.csv",
+          "sha256": "de8421cca1b3132d145150c243bbe1c5eb60827cd52c08e5cf8ad720eb031353",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c2-fills.parquet",
+          "sha256": "9ba33854fc509676521bb6cdf6630c8ccdc0210ce524372f8b838b73b39a2135",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c2-funding.parquet",
+          "sha256": "50f4fdf06cb56dc22b17de9c7eeea3b0f34dc1516fd2403286e785719416d42d",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c2-states.parquet",
+          "sha256": "a53f78b8eae306e90e5709f69a446de79b67f82e25d540d1b51f7b84afecb531",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R1-c2.json.gz",
+          "sha256": "d6f9542fbaf1c93343144f5b8e3e94732ea42294a1bbb82c11cd4f395fdae4b2",
+          "method": "decompressed exact command bundle"
+        }
+      ]
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R2-c1",
+      "result": "exact",
+      "files": [
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c1-attempts.parquet",
+          "sha256": "d495bcb4c8cbbca36e4064f116bb47b97d382442951d07e1e61c21c27ee2f784",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c1-daily.parquet",
+          "sha256": "24044d8a26e439a842ec06c42b61c04b6dc40f89782fe37ca0aeaaa1ee361e34",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c1-decisions.parquet",
+          "sha256": "316c2522355d8e1710b66a862221b300301b2ad42facfcd48b10e306aad2c807",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c1-fills.csv",
+          "sha256": "7e7544d7d384345a1f5cb4f923cd811d99ab40f559dc52e925e1bdae7d047012",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c1-fills.parquet",
+          "sha256": "f17ce87e1588d2a9c631867ce689180621ca94c7eb9527e27d191f0daf2d40ab",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c1-funding.parquet",
+          "sha256": "86c1d206f430e4062af418b60892793e9c3e7fc36ad98fbf24f36d13c69e20b7",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c1-states.parquet",
+          "sha256": "5e487a9ea7bceb72571a8908eac732d588900d49c6c81b4d1cfd77621bbc1c8d",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c1.json.gz",
+          "sha256": "ddc63991881f82fd9eff59ad996f8432eb6e3ebb8314055067955564c1bfce2e",
+          "method": "decompressed exact command bundle"
+        }
+      ]
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P1-R2-c2",
+      "result": "exact",
+      "files": [
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c2-attempts.parquet",
+          "sha256": "f17fc0c3ad5da790756652178cab285f5367c407de006ffe46e22b3d723413b5",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c2-daily.parquet",
+          "sha256": "add3485d24c3b2cdeda9078bc86a3486d1fb221ac6f4e53fcc402904d4d688fe",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c2-decisions.parquet",
+          "sha256": "3b13fd4fdb93a63e64722785f94f1be47a00db36bd18c209fc684860a43eb3f6",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c2-fills.csv",
+          "sha256": "de8421cca1b3132d145150c243bbe1c5eb60827cd52c08e5cf8ad720eb031353",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c2-fills.parquet",
+          "sha256": "9ba33854fc509676521bb6cdf6630c8ccdc0210ce524372f8b838b73b39a2135",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c2-funding.parquet",
+          "sha256": "50f4fdf06cb56dc22b17de9c7eeea3b0f34dc1516fd2403286e785719416d42d",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c2-states.parquet",
+          "sha256": "a53f78b8eae306e90e5709f69a446de79b67f82e25d540d1b51f7b84afecb531",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P1-R2-c2.json.gz",
+          "sha256": "d6f9542fbaf1c93343144f5b8e3e94732ea42294a1bbb82c11cd4f395fdae4b2",
+          "method": "decompressed exact command bundle"
+        }
+      ]
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R0-c1",
+      "result": "exact",
+      "files": [
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c1-attempts.parquet",
+          "sha256": "c72a7df9140c3bd0da7dc0cf70ee363c19170c51b085d9a075f7e75abd0d1670",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c1-daily.parquet",
+          "sha256": "0e20d86c81b4f89c586e06c3a34ab5b1e937db4f387b0fe40f54aed77b7dfd87",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c1-decisions.parquet",
+          "sha256": "e48db1c247d69a58601e60f52c7e88ccb106d4ab28acf030519f8ef5359bd329",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c1-fills.csv",
+          "sha256": "dc7776c5881ac63615bbc45d47f91b74414d8caaf9558e66f88b8c914c157595",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c1-fills.parquet",
+          "sha256": "949b42d60e88af7c7ebe87be183a154e2cf235d858309945a864cedd844f55a3",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c1-funding.parquet",
+          "sha256": "df837fba3abbcfbcb60ba1f7bd0eb37f20efeb4af17e5181260cec2056820773",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c1-states.parquet",
+          "sha256": "bd2ae2a58ee50dbbad865407707ab626bac19f055506d1f50fc5a07820a63bf7",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c1.json.gz",
+          "sha256": "f2eec170d8d14482c9f4a3a5ed5269c248b1a9a3dd413868cb43a28347b7290a",
+          "method": "decompressed exact command bundle"
+        }
+      ]
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R0-c2",
+      "result": "exact",
+      "files": [
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c2-attempts.parquet",
+          "sha256": "dbd25069772e4225db1b9a04d050aae1ecb9e92835771255a070b45027bdf6a6",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c2-daily.parquet",
+          "sha256": "970b9c186d61164598516ba822f1094888ff69f3d9dcb406d463431398c93572",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c2-decisions.parquet",
+          "sha256": "2ace7d79ef86a7e6418e6f074374b426c1287f3382fef9f23bb7b8732cd071c0",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c2-fills.csv",
+          "sha256": "f719f98cd0cb3a274d24703a6f7df0cfdb6f7800ff15ca63b54d14c1810847e2",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c2-fills.parquet",
+          "sha256": "3a674b03cc8e5eb25ab954cbfb1cda9f6b0197f58875d834958d50c7445bdf65",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c2-funding.parquet",
+          "sha256": "e34ab74cd785b47e8350ba479bf78e6ffaaf8e412db86048010b54cdf412a90a",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c2-states.parquet",
+          "sha256": "3bd6be5dfb3356be7bfe99f26e492dd21bd73b991f73591abcf55f3a2c573a58",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R0-c2.json.gz",
+          "sha256": "9317a3b4cc0b8dd40658c9bccec23a7ac6c173074ed2cee506716936139f7f7b",
+          "method": "decompressed exact command bundle"
+        }
+      ]
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R1-c1",
+      "result": "exact",
+      "files": [
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c1-attempts.parquet",
+          "sha256": "9d995ada4caa664378bd50360e6a1d45993bc2f1cf312661646e30ee8e40a23e",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c1-daily.parquet",
+          "sha256": "4bb94a43118e8a6901a92a04cb0433b8d08b117c5f0773281daef6237ffbbf21",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c1-decisions.parquet",
+          "sha256": "764a9ed80c8dfd5fe3446b2c55d627f1b95b019aa63e48a220ec63bab15e7119",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c1-fills.csv",
+          "sha256": "27e021e8d88558ab70791b08b1990205e027696b64196e005609913741c3567a",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c1-fills.parquet",
+          "sha256": "4ee264140035367fe59e43660b2c20d6428fd4a966fa8ec8456d75362e4b559b",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c1-funding.parquet",
+          "sha256": "c1f23d32d4cab2d5f5dbbe7151162ecb82115d6a87835fdacbf1004a820ab5fb",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c1-states.parquet",
+          "sha256": "ac5af5857d76c8017dda1df3fcfcc1d710826e376937722312717cd7c44a27f4",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c1.json.gz",
+          "sha256": "314d770ee7d5316a4cfdc132e4dbba62028d3f079fbad84427e90ce80793f0e9",
+          "method": "decompressed exact command bundle"
+        }
+      ]
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R1-c2",
+      "result": "exact",
+      "files": [
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c2-attempts.parquet",
+          "sha256": "d1e0dbdb54dd44a356eadfc30f6f6f8c0604e8b2ed5a4a7c13e860843958149e",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c2-daily.parquet",
+          "sha256": "513296cfbe5f47e6f62385e0c19687b1ff2ef1fc17142af8ca18ecd598a346a0",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c2-decisions.parquet",
+          "sha256": "28f56da58e16850d472e2b836739a6b6377051d98583db64f3cb6a3c370f59eb",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c2-fills.csv",
+          "sha256": "a9a226c4d54bf5b9c0e03441f804211f56741d0cd3b32705a05b0ae019b5dc77",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c2-fills.parquet",
+          "sha256": "e7d1e5f69e99c41328a997a79851d0a88d7f1fd517909d8c15d9c1df3f83ba2d",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c2-funding.parquet",
+          "sha256": "59c02237349ce5509461ad1648f556110ec33fc13a6c85b93e376cd1e4f1a6b1",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c2-states.parquet",
+          "sha256": "bf7da2e4777d21694ea358c4d0cfc7a7a1cc2040c700553f8d69deff700a2c88",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R1-c2.json.gz",
+          "sha256": "4cc62c2208cf699c9bf60e8c2d899891668f0291ea2b4dc67dc241fb35af6015",
+          "method": "decompressed exact command bundle"
+        }
+      ]
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R2-c1",
+      "result": "exact",
+      "files": [
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c1-attempts.parquet",
+          "sha256": "9d995ada4caa664378bd50360e6a1d45993bc2f1cf312661646e30ee8e40a23e",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c1-daily.parquet",
+          "sha256": "4bb94a43118e8a6901a92a04cb0433b8d08b117c5f0773281daef6237ffbbf21",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c1-decisions.parquet",
+          "sha256": "764a9ed80c8dfd5fe3446b2c55d627f1b95b019aa63e48a220ec63bab15e7119",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c1-fills.csv",
+          "sha256": "27e021e8d88558ab70791b08b1990205e027696b64196e005609913741c3567a",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c1-fills.parquet",
+          "sha256": "4ee264140035367fe59e43660b2c20d6428fd4a966fa8ec8456d75362e4b559b",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c1-funding.parquet",
+          "sha256": "c1f23d32d4cab2d5f5dbbe7151162ecb82115d6a87835fdacbf1004a820ab5fb",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c1-states.parquet",
+          "sha256": "ac5af5857d76c8017dda1df3fcfcc1d710826e376937722312717cd7c44a27f4",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c1.json.gz",
+          "sha256": "314d770ee7d5316a4cfdc132e4dbba62028d3f079fbad84427e90ce80793f0e9",
+          "method": "decompressed exact command bundle"
+        }
+      ]
+    },
+    {
+      "run_id": "crypto2025-crypto_mark_research_v1-P2-R2-c2",
+      "result": "exact",
+      "files": [
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c2-attempts.parquet",
+          "sha256": "d1e0dbdb54dd44a356eadfc30f6f6f8c0604e8b2ed5a4a7c13e860843958149e",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c2-daily.parquet",
+          "sha256": "513296cfbe5f47e6f62385e0c19687b1ff2ef1fc17142af8ca18ecd598a346a0",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c2-decisions.parquet",
+          "sha256": "28f56da58e16850d472e2b836739a6b6377051d98583db64f3cb6a3c370f59eb",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c2-fills.csv",
+          "sha256": "a9a226c4d54bf5b9c0e03441f804211f56741d0cd3b32705a05b0ae019b5dc77",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c2-fills.parquet",
+          "sha256": "e7d1e5f69e99c41328a997a79851d0a88d7f1fd517909d8c15d9c1df3f83ba2d",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c2-funding.parquet",
+          "sha256": "59c02237349ce5509461ad1648f556110ec33fc13a6c85b93e376cd1e4f1a6b1",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c2-states.parquet",
+          "sha256": "bf7da2e4777d21694ea358c4d0cfc7a7a1cc2040c700553f8d69deff700a2c88",
+          "method": "byte-identical"
+        },
+        {
+          "path": "crypto2025-crypto_mark_research_v1-P2-R2-c2.json.gz",
+          "sha256": "4cc62c2208cf699c9bf60e8c2d899891668f0291ea2b4dc67dc241fb35af6015",
+          "method": "decompressed exact command bundle"
+        }
+      ]
+    }
+  ],
+  "market_requests": 0,
+  "new_model_fits": 0,
+  "usd": 0,
+  "seconds": 59.59008066600654,
+  "retained_output": ".evidence/ef-reproduced-001",
+  "retained_bytes": 61548056,
+  "retained_output_basis": "relative to original repository root; source rebuild ran inside the fresh restored root"
+}

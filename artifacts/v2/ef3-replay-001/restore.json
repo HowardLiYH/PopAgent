@@ -1,0 +1,14 @@
+{
+  "archive_sha256": "723956f12f69f4b6ac9c5fe93b29117631b888b6c81dfd79f6f2194ee3f67fa1",
+  "archive_bytes": 86217338,
+  "uncompressed_bytes": 103525981,
+  "files": 579,
+  "restore_path": ".evidence/restores/ef3-replay-001",
+  "verification": {
+    "verified_files": 579,
+    "verified_bytes": 103525981,
+    "restored": true
+  },
+  "seconds": 6.036514417006401,
+  "projected_complete_ef_bytes": 392284487
+}

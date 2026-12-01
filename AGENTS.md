@@ -74,3 +74,5 @@ The owner authorized [SF1–SF3](docs/v2/FREE_FOLLOWUP_EXECUTION.md), starting w
 ## EF execution-fidelity authorization (December 1, 2026)
 
 The owner explicitly authorized [EF0–EF3](docs/v2/EXECUTION_FIDELITY_PLAN.md): free BTC/ETH/SOL frozen2025 execution-fidelity upgrade with fixed models and stage-by-stage push/merge. This supersedes the SF stop for this bounded scope. Follow the new exact acquisition/protocol/envelope, preserve1,687 pre-EF files and original models/results, and retain disabled schedules/loggers/live/test orders. No collector changes, paid/account/provider access, TradFi payload, held-out opening or efficacy search.
+
+- **EF0–EF3 closed checkpoint:** [Frozen crypto fidelity result](docs/v2/EXECUTION_FIDELITY_RESULTS.md) completes the approved scope:13 cases, exact full-source reproduction,283 tests/$0. Models and prior evidence unchanged;74/126 canonical tasks. Acquisition is closed. Preserve disabled schedules/loggers/live/test orders, collector settings and reservations. No automatic new acquisition, model/feature search or operation follows this checkpoint.

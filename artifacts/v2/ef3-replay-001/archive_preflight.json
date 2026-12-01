@@ -1,0 +1,5 @@
+{
+  "initial_conservative_projection_bytes": 400954865,
+  "cap_bytes": 400000000,
+  "action": "Stopped before creating an archive. Revised only the duplicate rerun reservation: reproducer does not export fixed-fill Parquet files, but rechecks them in memory against retained originals. No original evidence deleted and no cap changed."
+}
