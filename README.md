@@ -62,14 +62,13 @@ expensive inference; masking precomputed forecasts does not demonstrate compute 
 
 ## Next bounded work package
 
-- **A:** reconcile evidence, clarify scope, shorten this README, enforce future artifact
-  budgets and strengthen research decision rules.
-- **E:** diagnose immutable existing forecasts; no fitting, feature mining or new backtest.
-- **C:** implement/reference-test MPP, establish design precision and preregister one
+- [x] **A:** evidence, scope, README, artifact budgets and research rules merged in [#10](https://github.com/HowardLiYH/PopAgent/pull/10).
+- [ ] **E:** diagnose immutable existing forecasts; no fitting, feature mining or new backtest.
+- [ ] **C:** implement/reference-test MPP, establish design precision and preregister one
   bounded synthetic comparison; stop afterward or report insufficient precision.
-- **B−1:** verify free/public liquidation sources, availability, permissions and a capped
+- [ ] **B−1:** verify free/public liquidation sources, availability, permissions and a capped
   acquisition proposal. Stop before any requester-pays operation.
-- **D / F0:** report operations and prepare a conditional MoE design only.
+- [ ] **D / F0:** report operations and prepare a conditional MoE design only.
 
 [Package checklist and stopping points](docs/v2/WORK_PACKAGE_20261201.md) govern this
 sequence. Paid access, new collection, held-out outcomes, prospective activation and
