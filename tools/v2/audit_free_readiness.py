@@ -24,7 +24,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--output", type=Path, required=True)
     args = ap.parse_args()
-    config = Path("configs/v2/free_readiness_frozen.json")
+    config = Path("configs/v2/free_readiness_numerical.json")
     if (
         subprocess.check_output(["git", "show", "HEAD:" + str(config)])
         != config.read_bytes()
@@ -51,7 +51,11 @@ def main():
             for scope in cfg["dependence"]["scopes"]:
                 for variant in cfg["dependence"]["variants"][study]:
                     dates, diffs = paired_daily_differences(frame, scope, variant)
-                    row = dependence_diagnostic(diffs, cfg["dependence"]["lag"])
+                    row = dependence_diagnostic(
+                        diffs,
+                        cfg["dependence"]["lag"],
+                        cfg["dependence"]["numerical_zero_tolerance"],
+                    )
                     row.update(
                         study=study,
                         scope=scope,

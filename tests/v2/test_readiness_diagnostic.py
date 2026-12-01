@@ -26,6 +26,12 @@ def test_date_pairing_does_not_count_assets_as_independent():
     assert len(dates) == 4
     np.testing.assert_array_equal(diff, np.zeros(4))
     assert dependence_diagnostic(diff, 1)["effective_dates_diagnostic"] is None
+    assert (
+        dependence_diagnostic([-1e-16, 1e-16, -2e-16, 2e-16], 1)[
+            "effective_dates_diagnostic"
+        ]
+        is None
+    )
 
 
 def test_incomplete_pairs_duplicates_and_calendar_gaps_fail_closed():
