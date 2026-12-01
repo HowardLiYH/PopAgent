@@ -14,7 +14,7 @@ It does not reopen XA's unused request budget or authorize provider messages.
   corporate/session rule versions using primary public sources; preserve unknowns.
 - [x] XC2: clarify historical source permissions, ordinary/special funding semantics,
   coverage and availability; perform only eligible bounded free schema/coverage checks.
-- [ ] XC3: publish a concrete backtest-readiness decision, remaining prerequisites,
+- [x] XC3: publish a concrete backtest-readiness decision, remaining prerequisites,
   source ledger and next procedure; update README/progress/gates and stop.
 
 Candidates are exactly `BTCUSDT`, `XAUUSDT`, `XAGUSDT`, `NVDAUSDT`, `SPYUSDT` on
@@ -46,3 +46,7 @@ new evidence in distinct `artifacts/v2/xc-*` runs within the existing size polic
 raw sources stay ignored locally with provenance and any applicable data notice.
 No human PR-review queue is introduced. A blocker may close a clarification task
 with a precise missing fact rather than justify another speculative experiment.
+
+## Closed disposition
+
+[Final readiness](BACKTEST_READINESS_XC.md): native-price engineering panel ready; full five-contract financial replay incomplete. Batch closed at 21 requests / 188,096 bytes / $0. All schedules remain cancelled. Next implementation/study is a separate work package; no unused-budget acquisition.

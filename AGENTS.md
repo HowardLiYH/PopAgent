@@ -30,3 +30,5 @@
 - **XA closed checkpoint:** [CROSS_ASSET_CHECKPOINT.md](docs/v2/CROSS_ASSET_CHECKPOINT.md) completes the authorized audit/design scope. Fifteen market requests are closed; do not spend unused request budget or start the proposed study/implementation without a new instruction. All original frozen artifacts and no-schedule boundaries remain.
 
 - **New XC authorization (December 1):** The user explicitly authorized [free contract/history clarification](docs/v2/CONTRACT_HISTORY_WORK_PACKAGE.md) for the five Binance candidates and stage-by-stage push/merge. This supersedes XA's stop only for that scope. All schedules stay cancelled; no provider messages, paid access, efficacy run or reserved outcomes. Use a distinct bounded request ledger, not XA's remaining budget.
+
+- **XC closed checkpoint:** [backtest readiness](docs/v2/BACKTEST_READINESS_XC.md) completes contract/history clarification. The 21-request batch is closed. Next panel implementation, source clarification or efficacy study needs a new scoped instruction; do not reuse unused quota or resume schedules.

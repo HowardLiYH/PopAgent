@@ -14,18 +14,21 @@ diagnostics complete; MPP primary stopped as underpowered; liquidation acquisiti
 stopped on source/timing feasibility; operations reported; MoE design complete with
 implementation deferred. **66/126 master tasks are validated.** No candidate is promoted.
 
-**Current work:** [free contract/history clarification (XC)](docs/v2/CONTRACT_HISTORY_WORK_PACKAGE.md)
-for BTC, gold, silver, NVDA and SPY, explicitly authorized after the completed
-[XA checkpoint](docs/v2/CROSS_ASSET_CHECKPOINT.md). Schedules remain cancelled.
-XA1 [catalog audit](docs/v2/CROSS_ASSET_UNIVERSE.md) is complete: 24 verified current
-identifiers, three absent aliases; historical study eligibility remains unestablished.
-XA2 [feasibility](docs/v2/CROSS_ASSET_DATA_FEASIBILITY.md) verified 120 hourly native
-trade bars across BTC/gold/silver/NVDA/SPY on one fixed day. Full replay remains
-blocked. XA3–XA6 plans are complete: [architecture](docs/v2/CROSS_ASSET_ARCHITECTURE.md),
+**Current stage: free contract/history clarification (XC) complete.**
+The [readiness decision](docs/v2/BACKTEST_READINESS_XC.md) establishes exact native
+BTC/gold/silver/NVDA/SPY identities and a matched September panel: **3,600 hourly
+bars, 640 funding records, zero bar gaps**. BTC's 90 funding events match REST
+exactly. TradFi settlement marks, equity event types and some historical execution
+rules remain prerequisites for a reliable five-contract financial replay.
+**Next: a causal panel and target-fixture implementation, then a frozen research
+protocol. No new efficacy backtest has run; spend remains $0. Schedules stay cancelled.**
+
+The earlier [XA audit/design package](docs/v2/CROSS_ASSET_CHECKPOINT.md) is complete:
+24 verified current identifiers, three absent aliases; [architecture](docs/v2/CROSS_ASSET_ARCHITECTURE.md),
 [risk-study draft](docs/v2/CROSS_ASSET_EXPERT_PROTOCOL_DRAFT.md),
-[solver ADR](docs/v2/CROSS_ASSET_OPTIMIZER_DESIGN.md), and
-[shared/sparse experts](docs/v2/CROSS_ASSET_MOE_EXTENSION.md). Implementation remains
-deferred. No new efficacy backtest or MoE implementation.
+[solver ADR](docs/v2/CROSS_ASSET_OPTIMIZER_DESIGN.md) and
+[shared/sparse expert design](docs/v2/CROSS_ASSET_MOE_EXTENSION.md).
+Broader implementation and scientific promotion remain deferred.
 [Additive roadmap](docs/v2/CROSS_ASSET_ROADMAP.md).
 
 [Scope decision](docs/v2/SCOPE_DECISION_20261201.md) ·
@@ -86,20 +89,22 @@ expensive inference; masking precomputed forecasts does not demonstrate compute 
 - [x] **XA-FINAL:** publish the [checkpoint](docs/v2/CROSS_ASSET_CHECKPOINT.md), update evidence/checklists and stop.
 - [x] **XC1:** clarify [contract units and dated rules](docs/v2/CONTRACT_RULES_XC.md), including unresolved historical parameters.
 - [x] **XC2:** verify [September native history](docs/v2/HISTORY_AUDIT_XC.md): 3,600 matched-panel bars and 640 funding records; event/mark limitations retained.
-- [ ] **XC3:** publish the minimal backtest route and final readiness decision.
+- [x] **XC3:** publish the [minimal backtest route and readiness decision](docs/v2/BACKTEST_READINESS_XC.md).
+- [ ] **Next implementation:** causal five-contract panel and target fixtures; then preregister a study. This is a separate work package.
 
 These are completed **audit/design** deliverables, separate from the unchanged
-66/126 master implementation count. Total market requests: **15**, received **1.507 MB**,
-external cost **$0**. One sampled date demonstrates schema availability, not alpha
-or sufficient statistical power. No fresh efficacy backtest or financial promotion.
+66/126 master implementation count. XA: **15 requests / 1,507,068 bytes**; XC:
+**21 requests / 188,096 bytes**; external cost **$0**. The latest sample spans
+30 matched dates; this establishes coverage, not alpha or statistical power.
+No fresh efficacy backtest or financial promotion.
 
 ```mermaid
 flowchart LR
-    Catalog["DONE: native instrument catalog"] --> Sample["DONE: five-reference free schema sample"]
+    Catalog["DONE: native instrument catalog"] --> Sample["DONE: five-contract September history audit"]
     Sample --> Plans["DONE: architecture and research designs"]
-    Plans --> Clarify["NEXT DECISION: free contract / history clarification"]
-    Clarify --> Approval["Separate implementation or study approval"]
-    Approval --> Future["LATER: validated replay and unused confirmation"]
+    Plans --> Clarify["DONE: contract clarification and readiness decision"]
+    Clarify --> Approval["NEXT: causal panel and target fixtures"]
+    Approval --> Future["LATER: frozen protocol and authorized study"]
 ```
 
 The next prerequisite is a free authoritative answer on exact contract units,
