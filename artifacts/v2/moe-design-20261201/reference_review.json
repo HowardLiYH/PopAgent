@@ -1,0 +1,54 @@
+{
+  "review_checkpoint_utc": "2026-12-01T04:37:04.956050+00:00",
+  "scope": "F0 literature/design only; no F1 fit, profile, seed reservation, synthetic study, financial holdout, model API or collector",
+  "sources": [
+    {
+      "title": "Adaptive Mixtures of Local Experts",
+      "authors": "Jacobs, Jordan, Nowlan, Hinton",
+      "publication": "Neural Computation 3(1), 79\u201387 (1991)",
+      "url": "https://www2.bcs.rochester.edu/sites/robbie/jacobs.j.n.h.nc91.pdf",
+      "support": "Authors\u2019 paper copy, equations 1\u20135 and gating/responsibility discussion; not evidence for our residual candidate or financial performance",
+      "metadata_url": "https://www.cs.utoronto.ca/~hinton/mixex.html"
+    },
+    {
+      "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+      "publication": "arXiv 1701.06538v1, 2017-01-23; ICLR 2017",
+      "url": "https://arxiv.org/html/1701.06538v1",
+      "support": "Noisy top-K execution, utilization and systems constraints in neural language/translation settings"
+    },
+    {
+      "title": "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
+      "publication": "Dai et al., ACL 2024, 1280\u20131297",
+      "url": "https://aclanthology.org/2024.acl-long.70/",
+      "doi": "10.18653/v1/2024.acl-long.70",
+      "support": "Fine-grained segmentation and shared-expert isolation; architecture adaptation only"
+    },
+    {
+      "title": "Theory on Mixture-of-Experts in Continual Learning",
+      "publication": "Li, Lin, Duan, Liang, Shroff; arXiv 2406.16437v3, 2025-02-19; arXiv reports ICLR 2025 Spotlight",
+      "url": "https://arxiv.org/html/2406.16437v3",
+      "support": "Finite recurring task pool, task-specific feature, noiseless overparameterized linear samples, defined router learning/stopping; not a general time-series theorem"
+    },
+    {
+      "title": "Tracking a Small Set of Experts by Mixing Past Posteriors",
+      "publication": "Bousquet and Warmuth, JMLR 3, 363\u2013396 (2002)",
+      "url": "https://www.jmlr.org/papers/v3/bousquet02b.html",
+      "support": "Full-information dense posterior mixing; not training allocation or skipped-inference evidence"
+    }
+  ],
+  "source_access_limits": [
+    "Jacobs publisher DOI endpoint returned HTTP 403; authors\u2019 original paper accessible",
+    "OpenReview forum returned browser verification; arXiv original full text/version and conference-paper search record used"
+  ],
+  "repository_sources": {
+    "trading_agents/v2/learning.py": "ca9b16576486c52cd5571f2683123de2e6e6047a61318bc60e42baee2477054d",
+    "trading_agents/v2/competence.py": "933251201750c67c28079d75c3239cb339a385f38d619785ba8ca5651ef26eff",
+    "trading_agents/v2/experts.py": "4f4cc5623dc7a198442b9aff0988a26aa78181ae9feb7cc1ddc44dd2c09a99dc",
+    "trading_agents/v2/synthetic.py": "81ff6f8e0caded658988ba35a2ce9f854f8c7714de60cea6f370f95b4826bcd4",
+    "trading_agents/v2/contracts.py": "c4f54743098d4c7c7db81c64d7f5b0432d1991da48e5485216d8ab00537c06f5",
+    "trading_agents/v2/hierarchy.py": "53ffcfaab33be070fd2cd9aec6c1a01140da4f7320d4adfea0d52c083b0f2008",
+    "trading_agents/v2/mpp.py": "066344b313fb7cba9cfbe3b46c39ee7124d3d95079327c60d8a0dcb4aad70285"
+  },
+  "decision": "F1 DEFERRED: no established costly complementary pool or informative compute trade-off yet",
+  "independent_human_review": false
+}

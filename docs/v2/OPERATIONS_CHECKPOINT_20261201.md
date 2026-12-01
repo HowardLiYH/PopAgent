@@ -84,3 +84,17 @@ or assume an API key/plan from this sketch.
 D1–D4 reporting/design is complete; operational changes and capture activation
 remain unapproved. No trading claim or new account charge results from this status
 check. Final package completion does not cancel the independently authorized pilot.
+
+## User clarification after the report
+
+The user asked what the Binance paper experiment is and stated that the VPN is on
+and Binance access should be available. The experiment was explained as the frozen
+forward simulation using public observations, with no real orders. No pause/closure
+was requested. Retain the active schedule and existing access authorization; a
+connectivity assumption is not a verified scheduled prediction or current health
+receipt. No new network probe or operational change accompanied this clarification.
+
+The user subsequently explicitly requested proceeding with the paper experiment
+and verifying access. That later operational invocation is recorded separately in
+[paper readiness](BINANCE_PAPER_READINESS_20261201.md); it does not change the dated
+D receipt or its no-probe scope. The active schedule and frozen model remain intact.
