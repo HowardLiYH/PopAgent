@@ -25,3 +25,7 @@ GAUSE/NicheMem-inspired allocation or retrieval remains optional and deferred. N
 implementation, citation identity, performance guarantee or integration is assumed
 from those project names. A separately identified source audit and new fixed-budget
 experiment would be required before adopting such components.
+
+## Package C: recurring-expert comparator (verified December 1, 2026 UTC)
+
+Bousquet and Warmuth, [Tracking a Small Set of Experts by Mixing Past Posteriors](https://www.jmlr.org/papers/v3/bousquet02b.html), JMLR 3 (2002), 363–396. Figure 1/Table 1 define loss-updated weights followed by a mixture of posteriors; section 4.3 gives uniform and inverse-age past variants. Appendix D adds parameters used in their experiments: our fixed gamma=1 form is not a reproduction of those tuned experiments. The paper's loss/realizability and feedback assumptions do not automatically cover our delayed, clipped synthetic adaptation or missing-forecast proxy. No regret, novelty, neural-learning or financial claim is imported. MPP is a weighting control; it never chooses expensive experts before inference. [Our precise adaptation and decision](M5_MPP_PROTOCOL.md) preserve the Stage 21 rejection.

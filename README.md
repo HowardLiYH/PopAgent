@@ -63,7 +63,7 @@ expensive inference; masking precomputed forecasts does not demonstrate compute 
 ## Next bounded work package
 
 - [x] **A:** evidence, scope, README, artifact budgets and research rules merged in [#10](https://github.com/HowardLiYH/PopAgent/pull/10).
-- [ ] **E:** diagnose immutable existing forecasts; no fitting, feature mining or new backtest.
+- [x] **E:** [existing-expert diagnostic](docs/v2/EXPERT_QUALITY_DIAGNOSTIC.md) merged in [#11](https://github.com/HowardLiYH/PopAgent/pull/11); no reliable zero-control advantage.
 - [ ] **C:** implement/reference-test MPP, establish design precision and preregister one
   bounded synthetic comparison; stop afterward or report insufficient precision.
 - [ ] **B−1:** verify free/public liquidation sources, availability, permissions and a capped

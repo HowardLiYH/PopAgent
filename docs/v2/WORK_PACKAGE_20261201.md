@@ -5,8 +5,8 @@ The user explicitly authorized execution of the [supplied specification](WORK_PA
 | Package | Status / acceptance | Next decision |
 |---|---|---|
 | A0–A4 | COMPLETE: evidence, README, governance, archive/CI policy | [PR #10](https://github.com/HowardLiYH/PopAgent/pull/10), merged `c078dfd` |
-| E | DIAGNOSTIC COMPLETE: [report](EXPERT_QUALITY_DIAGNOSTIC.md), `expert-quality-001` | CI/merge pending; no new fitting, search, download or trading run |
-| C | TODO after A: MPP reference implementation and design precision | Publish fixed protocol before one primary run; defer if underpowered |
+| E | COMPLETE: [report](EXPERT_QUALITY_DIAGNOSTIC.md), `expert-quality-001`, [PR #11](https://github.com/HowardLiYH/PopAgent/pull/11), merge `606ade5` | no new fitting, search, download or trading run |
+| C | IN PROGRESS: MPP reference implementation and design precision | Publish fixed protocol before one primary run; defer if underpowered |
 | B−1 | TODO: public-source/availability and cost planning | No requester-pays LIST/HEAD/GET |
 | B0–B5 | BLOCKED on required source evidence and paid-access approval where applicable | Bounded sample before larger acquisition; stop on timing/power failure |
 | B6 | DRAFT ONLY after applicable feasibility gates | Human checkpoint before held-out outcomes |
@@ -30,4 +30,13 @@ The full sequence is A, then bounded E/C/B−1/D, then a feasibility decision an
 - [x] E0: eligible published inputs and diagnostic arithmetic frozen before results.
 - [x] E1: matched-window errors, dependence-aware uncertainty and causal contexts.
 - [x] E2: redundancy, leave-one-out and explicitly unattainable oracle diagnostics.
-- [ ] E3: bounded interpretation/future hypotheses, checks, publication and merge.
+- [x] E3: bounded interpretation/future hypotheses, checks, publication and merge.
+
+## Package C checklist
+
+- [x] C1: primary paper checked; separate MPP class preserves original learning modules.
+- [x] C2a: independent arithmetic, fixed-share equivalence, delayed feedback and restore tests.
+- [ ] C2b: complete resource accounting and frozen runner checks.
+- [ ] C3a: design-only precision/power gate; publish protocol, code and seeds before primary.
+- [ ] C3b: one primary run if informative, otherwise formal underpowered stop.
+- [ ] C acceptance: complete report, evidence, CI, merge and stop decision.
