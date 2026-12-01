@@ -1,0 +1,447 @@
+{
+  "source_sha256": "07e6fddc655d3d4f1d2cebdd574a3050a07825421354174098fe05170af012aa",
+  "source_rows": 15060,
+  "symbols": {
+    "AAPLUSDT": {
+      "rows": 662,
+      "distinct_effective_instants": 662,
+      "gap_slots_between_equal_documented_intervals": [],
+      "same_hour_pairs": [
+        [
+          {
+            "effective_ms": 1778457600002,
+            "source_event_id": "9cd61c7f391c224fcf108a20f8d94491539446ad08a6d9070dd16135dc8d10de",
+            "source_hash": "5b4307e24a204ce9b1441ad68fdd12715bfb9727d0e802c477f938bc0642d935",
+            "receipt_ms": 1796140350425,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          },
+          {
+            "effective_ms": 1778457600005,
+            "source_event_id": "8cd451a85edff26b3513f168175da5e04d7098b368a145a94f07fdc362cde3d7",
+            "source_hash": "5b4307e24a204ce9b1441ad68fdd12715bfb9727d0e802c477f938bc0642d935",
+            "receipt_ms": 1796140350425,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          }
+        ],
+        [
+          {
+            "effective_ms": 1786320000002,
+            "source_event_id": "b181df3d6fb3c8d2b76a3b4026ecf06e3da77d36e39e1c7034a9d8f5e973339b",
+            "source_hash": "742a3e62d76f07177941fc0e16042eeb50ab570cb486e789f57eaecb05fa7c27",
+            "receipt_ms": 1796140353663,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          },
+          {
+            "effective_ms": 1786320001001,
+            "source_event_id": "bb117385ab6a0588b1722319aa6ea4fd16e5836f415502b20174bb5df9da3212",
+            "source_hash": "742a3e62d76f07177941fc0e16042eeb50ab570cb486e789f57eaecb05fa7c27",
+            "receipt_ms": 1796140353663,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          }
+        ]
+      ],
+      "missing_references": 662,
+      "unknown_types": 662,
+      "exceptional_completeness": "unverified; nominal grid is not an event inventory",
+      "forecast_information_set": "actual retrospective receipt, not historical live arrival",
+      "rate_unit": "dimensionless signed fraction per settlement event",
+      "exact_mode_blockers": [
+        "use-specific settlement-reference permission unresolved",
+        "missing actual event settlement reference",
+        "unknown ordinary/special event classification",
+        "dated instrument/account/fee/margin/session rules incomplete",
+        "exceptional event inventory incomplete"
+      ],
+      "original_XP_scope_unchanged": true
+    },
+    "BTCUSDT": {
+      "rows": 2007,
+      "distinct_effective_instants": 2007,
+      "gap_slots_between_equal_documented_intervals": [],
+      "same_hour_pairs": [],
+      "missing_references": 0,
+      "unknown_types": 0,
+      "exceptional_completeness": "unverified; nominal grid is not an event inventory",
+      "forecast_information_set": "actual retrospective receipt, not historical live arrival",
+      "rate_unit": "dimensionless signed fraction per settlement event",
+      "exact_mode_blockers": [
+        "dated instrument/account/fee/margin/session rules incomplete",
+        "exceptional event inventory incomplete"
+      ],
+      "original_XP_scope_unchanged": true
+    },
+    "BZUSDT": {
+      "rows": 1283,
+      "distinct_effective_instants": 1283,
+      "gap_slots_between_equal_documented_intervals": [
+        1782273600000
+      ],
+      "same_hour_pairs": [],
+      "missing_references": 1283,
+      "unknown_types": 1283,
+      "exceptional_completeness": "unverified; nominal grid is not an event inventory",
+      "forecast_information_set": "actual retrospective receipt, not historical live arrival",
+      "rate_unit": "dimensionless signed fraction per settlement event",
+      "exact_mode_blockers": [
+        "use-specific settlement-reference permission unresolved",
+        "missing actual event settlement reference",
+        "unknown ordinary/special event classification",
+        "missing nominal funding slots; no zero imputation",
+        "dated instrument/account/fee/margin/session rules incomplete",
+        "exceptional event inventory incomplete"
+      ],
+      "original_XP_scope_unchanged": true
+    },
+    "CLUSDT": {
+      "rows": 1283,
+      "distinct_effective_instants": 1283,
+      "gap_slots_between_equal_documented_intervals": [
+        1782273600000
+      ],
+      "same_hour_pairs": [],
+      "missing_references": 1283,
+      "unknown_types": 1283,
+      "exceptional_completeness": "unverified; nominal grid is not an event inventory",
+      "forecast_information_set": "actual retrospective receipt, not historical live arrival",
+      "rate_unit": "dimensionless signed fraction per settlement event",
+      "exact_mode_blockers": [
+        "use-specific settlement-reference permission unresolved",
+        "missing actual event settlement reference",
+        "unknown ordinary/special event classification",
+        "missing nominal funding slots; no zero imputation",
+        "dated instrument/account/fee/margin/session rules incomplete",
+        "exceptional event inventory incomplete"
+      ],
+      "original_XP_scope_unchanged": true
+    },
+    "ETHUSDT": {
+      "rows": 2007,
+      "distinct_effective_instants": 2007,
+      "gap_slots_between_equal_documented_intervals": [],
+      "same_hour_pairs": [],
+      "missing_references": 0,
+      "unknown_types": 0,
+      "exceptional_completeness": "unverified; nominal grid is not an event inventory",
+      "forecast_information_set": "actual retrospective receipt, not historical live arrival",
+      "rate_unit": "dimensionless signed fraction per settlement event",
+      "exact_mode_blockers": [
+        "dated instrument/account/fee/margin/session rules incomplete",
+        "exceptional event inventory incomplete"
+      ],
+      "original_XP_scope_unchanged": true
+    },
+    "NVDAUSDT": {
+      "rows": 656,
+      "distinct_effective_instants": 656,
+      "gap_slots_between_equal_documented_intervals": [],
+      "same_hour_pairs": [
+        [
+          {
+            "effective_ms": 1780531200001,
+            "source_event_id": "e75c343f9fa89a54343cdb9a94aadf3de5301ed5c7bb68b42b3216c2870f0e20",
+            "source_hash": "f777d98b896d8915a85d993215c6421a59999ccf4d7312d3751b97a4550a3074",
+            "receipt_ms": 1796140331166,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          },
+          {
+            "effective_ms": 1780531200007,
+            "source_event_id": "03c0fff9187a4874ec2a147c0e1842162e1aa5944092d74594d27445c0bb3af9",
+            "source_hash": "f777d98b896d8915a85d993215c6421a59999ccf4d7312d3751b97a4550a3074",
+            "receipt_ms": 1796140331166,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          }
+        ],
+        [
+          {
+            "effective_ms": 1788998400001,
+            "source_event_id": "814b93089fc5dda15fe42e6c7557be15facad6470b8e41f0c1405ffe0aa86540",
+            "source_hash": "1b328cd097923f9cd1051aed71e938261ee1158289f62e213f2c93109b247ba2",
+            "receipt_ms": 1796128697842,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          },
+          {
+            "effective_ms": 1788998401002,
+            "source_event_id": "89b20c8d66f08e4c0ae545b9734a1e28bfc6245bd4c7d2c75992ba56e55bd376",
+            "source_hash": "1b328cd097923f9cd1051aed71e938261ee1158289f62e213f2c93109b247ba2",
+            "receipt_ms": 1796128697842,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          }
+        ]
+      ],
+      "missing_references": 656,
+      "unknown_types": 656,
+      "exceptional_completeness": "unverified; nominal grid is not an event inventory",
+      "forecast_information_set": "actual retrospective receipt, not historical live arrival",
+      "rate_unit": "dimensionless signed fraction per settlement event",
+      "exact_mode_blockers": [
+        "use-specific settlement-reference permission unresolved",
+        "missing actual event settlement reference",
+        "unknown ordinary/special event classification",
+        "dated instrument/account/fee/margin/session rules incomplete",
+        "exceptional event inventory incomplete"
+      ],
+      "original_XP_scope_unchanged": true
+    },
+    "QQQUSDT": {
+      "rows": 649,
+      "distinct_effective_instants": 649,
+      "gap_slots_between_equal_documented_intervals": [],
+      "same_hour_pairs": [
+        [
+          {
+            "effective_ms": 1782086400001,
+            "source_event_id": "38a9a263ce1917309affa783e29d0997955b0adee27570bc781b98255fbf035a",
+            "source_hash": "0f2190b888bec93fd61de77b015d9999130c85323f9d6ca9454247cb46b9f57f",
+            "receipt_ms": 1796140343994,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          },
+          {
+            "effective_ms": 1782086400009,
+            "source_event_id": "9af4756bde7dff39742a635fa79d15e8e88621e5a37907d077aa2beeecf7af8a",
+            "source_hash": "0f2190b888bec93fd61de77b015d9999130c85323f9d6ca9454247cb46b9f57f",
+            "receipt_ms": 1796140343994,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          }
+        ],
+        [
+          {
+            "effective_ms": 1789948800001,
+            "source_event_id": "ae36b9a378c222d214d339d5b63a64e1cb8c1edf21b64a13bf74d67151f5ee7c",
+            "source_hash": "75df5f0dc1544c108d6b9375521a52caa55e9b4a537b7ad2b93825ecd445c0a1",
+            "receipt_ms": 1796140347155,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          },
+          {
+            "effective_ms": 1789948801002,
+            "source_event_id": "cb224ebf13a3802099439e957d685c1d04b3a576a7735ab2e9ea2b6dd83cfb3d",
+            "source_hash": "75df5f0dc1544c108d6b9375521a52caa55e9b4a537b7ad2b93825ecd445c0a1",
+            "receipt_ms": 1796140347155,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          }
+        ]
+      ],
+      "missing_references": 649,
+      "unknown_types": 649,
+      "exceptional_completeness": "unverified; nominal grid is not an event inventory",
+      "forecast_information_set": "actual retrospective receipt, not historical live arrival",
+      "rate_unit": "dimensionless signed fraction per settlement event",
+      "exact_mode_blockers": [
+        "use-specific settlement-reference permission unresolved",
+        "missing actual event settlement reference",
+        "unknown ordinary/special event classification",
+        "dated instrument/account/fee/margin/session rules incomplete",
+        "exceptional event inventory incomplete"
+      ],
+      "original_XP_scope_unchanged": true
+    },
+    "SOLUSDT": {
+      "rows": 2007,
+      "distinct_effective_instants": 2007,
+      "gap_slots_between_equal_documented_intervals": [],
+      "same_hour_pairs": [],
+      "missing_references": 0,
+      "unknown_types": 0,
+      "exceptional_completeness": "unverified; nominal grid is not an event inventory",
+      "forecast_information_set": "actual retrospective receipt, not historical live arrival",
+      "rate_unit": "dimensionless signed fraction per settlement event",
+      "exact_mode_blockers": [
+        "dated instrument/account/fee/margin/session rules incomplete",
+        "exceptional event inventory incomplete"
+      ],
+      "original_XP_scope_unchanged": true
+    },
+    "SPYUSDT": {
+      "rows": 649,
+      "distinct_effective_instants": 649,
+      "gap_slots_between_equal_documented_intervals": [],
+      "same_hour_pairs": [
+        [
+          {
+            "effective_ms": 1781740800001,
+            "source_event_id": "8fccde0c87ad95511eb4b768a8afe4020ccd4de5891c2b2097b6e1769dc353c3",
+            "source_hash": "eaf79cc15335d1f599aa2ece6769c41e908b250f02d1288ac12068fc1ec2ce7e",
+            "receipt_ms": 1796140337553,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          },
+          {
+            "effective_ms": 1781740800009,
+            "source_event_id": "a0b34a2895f927deaf970dce047b1ee7e94f026caadf4619cc5aa14be00daa35",
+            "source_hash": "eaf79cc15335d1f599aa2ece6769c41e908b250f02d1288ac12068fc1ec2ce7e",
+            "receipt_ms": 1796140337553,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          }
+        ],
+        [
+          {
+            "effective_ms": 1789689600001,
+            "source_event_id": "5f318cf950b73516e810f1977038b12647cd1a17efffbe8d147d9d76833d7b02",
+            "source_hash": "bee729f942eb412ee6f7c3f2908b37dc11b42622310162d71dcae6059f417b2c",
+            "receipt_ms": 1796128700247,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          },
+          {
+            "effective_ms": 1789689601002,
+            "source_event_id": "c4a48dd60fb43446e096bc4e4871f8b46d1e5f20c85a4f6e6d3e184b509e18f8",
+            "source_hash": "bee729f942eb412ee6f7c3f2908b37dc11b42622310162d71dcae6059f417b2c",
+            "receipt_ms": 1796128700247,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          }
+        ]
+      ],
+      "missing_references": 649,
+      "unknown_types": 649,
+      "exceptional_completeness": "unverified; nominal grid is not an event inventory",
+      "forecast_information_set": "actual retrospective receipt, not historical live arrival",
+      "rate_unit": "dimensionless signed fraction per settlement event",
+      "exact_mode_blockers": [
+        "use-specific settlement-reference permission unresolved",
+        "missing actual event settlement reference",
+        "unknown ordinary/special event classification",
+        "dated instrument/account/fee/margin/session rules incomplete",
+        "exceptional event inventory incomplete"
+      ],
+      "original_XP_scope_unchanged": true
+    },
+    "TSLAUSDT": {
+      "rows": 642,
+      "distinct_effective_instants": 642,
+      "gap_slots_between_equal_documented_intervals": [],
+      "same_hour_pairs": [],
+      "missing_references": 642,
+      "unknown_types": 642,
+      "exceptional_completeness": "unverified; nominal grid is not an event inventory",
+      "forecast_information_set": "actual retrospective receipt, not historical live arrival",
+      "rate_unit": "dimensionless signed fraction per settlement event",
+      "exact_mode_blockers": [
+        "use-specific settlement-reference permission unresolved",
+        "missing actual event settlement reference",
+        "unknown ordinary/special event classification",
+        "dated instrument/account/fee/margin/session rules incomplete",
+        "exceptional event inventory incomplete"
+      ],
+      "original_XP_scope_unchanged": true
+    },
+    "TSMUSDT": {
+      "rows": 649,
+      "distinct_effective_instants": 649,
+      "gap_slots_between_equal_documented_intervals": [],
+      "same_hour_pairs": [
+        [
+          {
+            "effective_ms": 1781136000001,
+            "source_event_id": "5fd26ecb8abf20b9f3465c0a0c918fe34a92cfca624cc44f895f4fc6df57b68b",
+            "source_hash": "f55ac0c1494e9aa57779ea1042bf5e1c1726f4e564bd6eab597bdb1418a8b6ff",
+            "receipt_ms": 1796140359048,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          },
+          {
+            "effective_ms": 1781136000012,
+            "source_event_id": "4d3c29558600b157050dd9125dd631b0a5080e439461551cb1b04e54427cefdd",
+            "source_hash": "f55ac0c1494e9aa57779ea1042bf5e1c1726f4e564bd6eab597bdb1418a8b6ff",
+            "receipt_ms": 1796140359048,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          }
+        ],
+        [
+          {
+            "effective_ms": 1789516800001,
+            "source_event_id": "8d8d3111bf88bc35e18bbbe5585c2d7dabceb2d7e96a777cd2da5e59c6878c94",
+            "source_hash": "9f8fe487ff0769f29fea3db9b555ecbe4792eedfa597d84dcf0a16e37e8c2335",
+            "receipt_ms": 1796140362257,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          },
+          {
+            "effective_ms": 1789516801002,
+            "source_event_id": "224e37c6e73cf1bfd7a6840644ad3054b531a281d221eca8849e179bbd13d3b3",
+            "source_hash": "9f8fe487ff0769f29fea3db9b555ecbe4792eedfa597d84dcf0a16e37e8c2335",
+            "receipt_ms": 1796140362257,
+            "availability_basis": "retrospective_effective_plus5min_assumption",
+            "classification": "UNKNOWN"
+          }
+        ]
+      ],
+      "missing_references": 649,
+      "unknown_types": 649,
+      "exceptional_completeness": "unverified; nominal grid is not an event inventory",
+      "forecast_information_set": "actual retrospective receipt, not historical live arrival",
+      "rate_unit": "dimensionless signed fraction per settlement event",
+      "exact_mode_blockers": [
+        "use-specific settlement-reference permission unresolved",
+        "missing actual event settlement reference",
+        "unknown ordinary/special event classification",
+        "dated instrument/account/fee/margin/session rules incomplete",
+        "exceptional event inventory incomplete"
+      ],
+      "original_XP_scope_unchanged": true
+    },
+    "XAGUSDT": {
+      "rows": 1283,
+      "distinct_effective_instants": 1283,
+      "gap_slots_between_equal_documented_intervals": [
+        1782273600000
+      ],
+      "same_hour_pairs": [],
+      "missing_references": 1283,
+      "unknown_types": 1283,
+      "exceptional_completeness": "unverified; nominal grid is not an event inventory",
+      "forecast_information_set": "actual retrospective receipt, not historical live arrival",
+      "rate_unit": "dimensionless signed fraction per settlement event",
+      "exact_mode_blockers": [
+        "use-specific settlement-reference permission unresolved",
+        "missing actual event settlement reference",
+        "unknown ordinary/special event classification",
+        "missing nominal funding slots; no zero imputation",
+        "dated instrument/account/fee/margin/session rules incomplete",
+        "exceptional event inventory incomplete"
+      ],
+      "original_XP_scope_unchanged": true
+    },
+    "XAUUSDT": {
+      "rows": 1283,
+      "distinct_effective_instants": 1283,
+      "gap_slots_between_equal_documented_intervals": [
+        1782273600000
+      ],
+      "same_hour_pairs": [],
+      "missing_references": 1283,
+      "unknown_types": 1283,
+      "exceptional_completeness": "unverified; nominal grid is not an event inventory",
+      "forecast_information_set": "actual retrospective receipt, not historical live arrival",
+      "rate_unit": "dimensionless signed fraction per settlement event",
+      "exact_mode_blockers": [
+        "use-specific settlement-reference permission unresolved",
+        "missing actual event settlement reference",
+        "unknown ordinary/special event classification",
+        "missing nominal funding slots; no zero imputation",
+        "dated instrument/account/fee/margin/session rules incomplete",
+        "exceptional event inventory incomplete"
+      ],
+      "original_XP_scope_unchanged": true
+    }
+  },
+  "market_requests": 0,
+  "external_usd": 0,
+  "source_commit": "9e9f2faf540d3b9aaa1f82fab6f52350c98aff2e",
+  "seconds": 0.15860695899755228,
+  "new_exact_reference_reconciliation": "not run: no new eligible reference input; preserve39 prior trials",
+  "source_gate": "TradFi reference rights unresolved; no mark-bearing API payload requested"
+}

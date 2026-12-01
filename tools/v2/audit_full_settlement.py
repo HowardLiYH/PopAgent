@@ -1,5 +1,6 @@
 """Read existing XP receipts only. No new market queries or financial replay."""
 
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -14,9 +15,8 @@ from trading_agents.v2.full_pipeline.readiness import (
 )
 
 
-def main():
+def main(out):
     started = time.monotonic()
-    out = Path("artifacts/v2/full-c2-001")
     out.mkdir(exist_ok=False)
     source = Path(".evidence/xpr-funding-001/events.parquet")
     digest = hashlib.sha256(source.read_bytes()).hexdigest()
@@ -70,4 +70,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--output", type=Path, required=True)
+    main(parser.parse_args().output)
