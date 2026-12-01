@@ -18,6 +18,8 @@ Verified using GitHub PR metadata and fetched Git trees on November 30, 2026:
 | #4 → main | Open; head `88f3c79` at inspection | V2 still needs propagation and integration review |
 | Stage 16 | New `codex/v2-long-utility-2026-11-30`, based on `5037319` | Carries forward merged history; live pilot worktrees unchanged |
 
+[Stage 17](INTEGRATION_REVIEW.md) adds the preservation audit, fresh pilot/migration tests and [draft integration PR #9](https://github.com/HowardLiYH/PopAgent/pull/9). No main merge has occurred.
+
 Thus the review's “four open draft PRs” is stale. Main still has status documentation without the V2 implementation. The README repository-map error is corrected. Merge status alone is not independent scientific review or acceptance. F07 stays open until the actual integration and preservation checks complete.
 
 ## Follow-up checklist mapped to the existing roadmap

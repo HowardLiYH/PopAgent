@@ -1,0 +1,55 @@
+{
+  "candidate_source": "aa535d99c2c3cd9c6ac4a10e258123b4f1193e4a",
+  "main_source": "6919c5136ba45676627bf08968ae25c0ce5c7afb",
+  "merge_base": "ad6a20f9807b2eeb28008b444a07fec4b0b620be",
+  "main_changed_files": [
+    "AGENTS.md",
+    "README.md",
+    "docs/v2/EXPERIMENT_IDENTITIES.md",
+    "docs/v2/GATES.md",
+    "docs/v2/MASTER_ROADMAP.md",
+    "docs/v2/PROGRESS.md",
+    "docs/v2/REVIEW_FOLLOWUP_20261130.md",
+    "docs/v2/status/2026-11-30.json"
+  ],
+  "all_main_changes_preserved_modulo_immutable_link_normalization": true,
+  "pilot_baseline": "a1ea777ad7513c4e0ace997e17246c300791ca90",
+  "unchanged_pilot_files": 115,
+  "frozen_locks": {
+    "pilots/free/forward": {
+      "source_lock_sha256": "7ec96b0a291b0b30099ea735c69d52ad7f323906db724ecf224ff624bdd3402d",
+      "checked_files": 13,
+      "live_and_candidate_match": true
+    },
+    "pilots/hyperliquid": {
+      "source_lock_sha256": "d14231dfc27e5e322e8c58b5e57b2ed5bd7712f93c7c2b80d778ca758ebda3d6",
+      "checked_files": 7,
+      "live_and_candidate_match": true
+    }
+  },
+  "prs": {
+    "4": {
+      "head": "88f3c79f51a922b6fb9a775688fbf9cd569a57ba",
+      "base": "main",
+      "open": true
+    },
+    "5": {
+      "merged": "88f3c79f51a922b6fb9a775688fbf9cd569a57ba",
+      "merged_head": "a1ea777ad7513c4e0ace997e17246c300791ca90"
+    },
+    "6": {
+      "merged": "5037319248fa1732a22f1638c6dc0e23d2b7b58a"
+    },
+    "7": {
+      "merged": "c3ccc781c42d3f1cacb536a18d7e854ca6ad9a28"
+    },
+    "8": {
+      "head": "aa535d99c2c3cd9c6ac4a10e258123b4f1193e4a",
+      "base": "codex/hyperliquid-pilot-2026-11-30",
+      "draft": true
+    }
+  },
+  "main_merged": false,
+  "live_worktrees_changed": false,
+  "independent_human_review": false
+}

@@ -1,0 +1,21 @@
+test_candle_gate (test_pilot.DataTests.test_candle_gate) ... ok
+test_dedup_and_conflicting_record (test_pilot.DataTests.test_dedup_and_conflicting_record) ... ok
+test_event_chain_corruption (test_pilot.DataTests.test_event_chain_corruption) ... ok
+test_flow_reconciliation_rejects_partial_hour (test_pilot.DataTests.test_flow_reconciliation_rejects_partial_hour) ... ok
+test_funding_uses_actual_availability_and_rejects_stale_rate (test_pilot.DataTests.test_funding_uses_actual_availability_and_rejects_stale_rate) ... ok
+test_orders_rejected_before_network (test_pilot.DataTests.test_orders_rejected_before_network) ... ok
+test_pagination_does_not_stop_at_short_page (test_pilot.DataTests.test_pagination_does_not_stop_at_short_page) ... ok
+test_pagination_rejects_nonadvancing_response (test_pilot.DataTests.test_pagination_rejects_nonadvancing_response) ... ok
+test_tamper_detection (test_pilot.DataTests.test_tamper_detection) ... ok
+test_transaction_rollback (test_pilot.DataTests.test_transaction_rollback) ... ok
+test_hourly_funding_uses_oracle_and_held_signed_quantity (test_pilot.LedgerTests.test_hourly_funding_uses_oracle_and_held_signed_quantity) ... ok
+test_missing_oracle_fails_closed (test_pilot.LedgerTests.test_missing_oracle_fails_closed) ... ok
+test_post_cost_exposure_and_cashflow_reconcile (test_pilot.LedgerTests.test_post_cost_exposure_and_cashflow_reconcile) ... ok
+test_future_mutation_cannot_change_past_features_or_predictions (test_pilot.ModelTests.test_future_mutation_cannot_change_past_features_or_predictions) ... ok
+test_minimum_training_is_enforced (test_pilot.ModelTests.test_minimum_training_is_enforced) ... ok
+test_ridge_matches_augmented_least_squares (test_pilot.ModelTests.test_ridge_matches_augmented_least_squares) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.234s
+
+OK
