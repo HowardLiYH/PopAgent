@@ -48,5 +48,5 @@ def test_restore_rejects_changed_schema_scale_and_bucket_order():
     )
     with pytest.raises(ValueError):
         restore_expert(buckets)
-    buckets["parameters"] = dict(edges=[0, 1], means=[0.1, 0.2, 0.3])
+    buckets["parameters"] = dict(edges=[0.0, 1.0], means=[0.1, 0.2, 0.3])
     assert np.allclose(restore_expert(buckets).predict([[0, 0, 0, 0, 0, 6, 0]]), [0.3])
