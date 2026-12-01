@@ -10,7 +10,7 @@ It cannot establish new alpha or complete historical venue certification.
 
 - [x] ER0: reconcile current status, verify cached inputs and archive hashes, freeze
   the full comparison and resource envelope before outcomes.
-- [ ] ER1: implement and validate additive rule-aware admission and rounding.
+- [x] ER1: implement and validate additive rule-aware admission and rounding.
 - [ ] ER2: execute all 13 original cases under both frozen B and C scenarios.
 - [ ] ER3: preserve complete journals, restore/reproduce results and pin backup dependencies.
 - [ ] ER4: resolve documentary access choices and prepare unsent clarification requests.
@@ -92,3 +92,26 @@ flowchart LR
  A[Original EF reference unchanged] --> X[All-case comparison; no promotion]
  V --> X
 ```
+
+## ER1 engineering acceptance
+
+The additive `trading_agents/v2/rule_execution/` package inherits the frozen EF
+ledger, independent admission and fill semantics, while recording a complete,
+recomputable rule-adapter decision in every proposal. Order delta quantization
+uses minQty + n × step and never increases magnitude. Rule rejections preserve
+current holdings; risk still evaluates the complete resulting targets. Partial
+execution fragments are not incorrectly treated as new minimum-size orders.
+The inherited 1e-8 fill-price arithmetic is a numerical research convention, not
+an exchange limit-order tick filter. Explicit reduceOnly is unsupported rather
+than inferred from a physically reducing quantity.
+
+Twenty-one additional tests cover hand-calculated BTC/ETH/SOL and offset-grid
+boundaries, the scheduled SOL transition, dated notional thresholds, unknown and
+future versions, missing marks, signed reversal, maximum size, independent risk,
+pending orders, early fills, partial execution, expiry, duplicate commands,
+tampering, exact checkpoint restore, funding/cashbook arithmetic and storage
+reserve boundaries. The full local suite passes 318 tests; the final version
+check also passes the targeted ER suite. Original EF/RA/XP files are unchanged.
+No new historical replay result was observed before this stage's code/protocol
+freeze. The runner stores full case journals and derived tables in deterministic
+XZ bundles and reserves archive, extraction and reproduction copies before writing.
