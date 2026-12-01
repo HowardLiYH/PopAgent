@@ -59,3 +59,71 @@ def test_most_recent_closed_bar_is_unavailable_until_publication_delay():
     assert volume_ratio("1", latest_available_hour("BTCUSDT", 2 * HOUR, rows)) == 0.1
     assert volume_ratio("1", None) is None
     assert volume_ratio("1", dict(volume="0")) is None
+
+
+def test_complete_order_audit_preserves_unknown_history_and_causal_mark():
+    from tools.v2.audit_ra_execution import audit_fill
+
+    symbol = "BTCUSDT"
+    bars = {
+        (symbol, i * HOUR): dict(
+            boundary_ms=(i + 1) * HOUR,
+            volume="10",
+            open="100",
+            high="101",
+            low="99",
+            quote_volume="1000",
+            trades=20,
+            source_sha256="source",
+        )
+        for i in range(5)
+    }
+    marks = {key: dict(row, close="90") for key, row in bars.items()}
+    fill = dict(
+        symbol=symbol,
+        quantity="1",
+        created_ms=2 * HOUR,
+        effective_ms=3 * HOUR,
+        order_id="id",
+        raw_trade_open="100",
+        source_hash="source",
+        price="100",
+        fee=".05",
+    )
+    order = dict(
+        quantity="1", remaining="0", status="filled", symbol=symbol, created_ms=2 * HOUR
+    )
+    metadata = {
+        symbol: dict(
+            filters=dict(
+                MARKET_LOT_SIZE=dict(minQty=".001", maxQty="10", stepSize=".001"),
+                MIN_NOTIONAL=dict(notional="50"),
+            )
+        )
+    }
+    row = audit_fill(
+        fill,
+        order,
+        Decimal(0),
+        dict(min_notional={symbol: "100"}),
+        metadata,
+        bars,
+        marks,
+        1,
+    )
+    assert row["historical_eligibility"] == "unknown"
+    assert row["historical_notional_scenario_flag"]
+    assert not row["current_only_notional_flag"]
+    assert row["submission_mark_boundary"] == HOUR
+    assert row["fill_prior_volume_boundary"] == 2 * HOUR
+    with pytest.raises(ValueError, match="complete later fill"):
+        audit_fill(
+            fill,
+            dict(order, quantity="2", remaining="1"),
+            Decimal(0),
+            dict(min_notional={symbol: "100"}),
+            metadata,
+            bars,
+            marks,
+            1,
+        )
