@@ -9,8 +9,8 @@ remains 66/126; XV IDs are separate. Earlier results/source locks are immutable.
 - [x] XV00 reconcile main, CI and reviewer files; exact `cross_asset_vol.py` absent.
 - [x] XV01 record tiers, settings and stopping rules before outcomes.
 - [x] XV10 inventory/hash eligible native caches and source rights.
-- [ ] XV11 freeze/acquire bounded native hourly history, verify checksums.
-- [ ] XV12 publish core/extension coverage and excluded candidate catalog.
+- [x] XV11 freeze/acquire bounded native hourly history, verify checksums.
+- [x] XV12 publish core/extension coverage and excluded candidate catalog.
 - [ ] XV20 implement additive panel, targets, models and offline runner.
 - [ ] XV21 preserve identity, units, source/receipt/assumed-availability clocks.
 - [ ] XV22 validate timing, missingness, maturity, refits and reproducibility.
@@ -37,7 +37,8 @@ error + .01 common slope squared norm + .1 deviation squared norm. V3 deviations
 are asset intercepts; V4 asset intercept/slopes; V5 class intercept/slopes. Deviations
 for assets/classes with fewer than 30 mature rows remain zero; unseen IDs use shared
 prediction. Empirical training residual smearing is global per fitted model (local
-for V1). Log prediction before exponentiation is clipped to [log(1e-12), log(10)],
+for V1); residuals are numerically clipped to [-50,50] before exponentiation,
+with counts reported. Log prediction before exponentiation is clipped to [log(1e-12), log(10)],
 with counts reported. No tuning. V0 last RV and recursively initialized EWMA(.94)
 use the full valid past-offset RV sequence; missing observations reset EWMA rather
 than fabricate history. For emulation, EWMA is recomputed inside the same cap.

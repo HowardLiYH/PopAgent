@@ -718,3 +718,7 @@ promotion. Final package checkpoint remains to publish.
 ### XV1 core batch
 
 Frozen manifest acquired 31 core monthly native-price ZIPs and checksums: 62 requests, 1,016,636 bytes, $0. With caches, 197,843 raw hourly bars / seven IDs; no time gaps. Three crypto no-trade bars and gold pre-public-launch rows require explicit exclusion in the target engine. Additional cohort remains pending. No forecast outcomes inspected. [Coverage](../../artifacts/v2/xv-data-001/coverage.json).
+
+### XV1 acquisition complete
+
+[XV native coverage](XV_DATA_COVERAGE.md): XV10–XV12 complete, 229,739 native bars / 13 IDs, 152 requests / 2,433,934 bytes / $0. Core merged PR #26 after both CI runs passed. No financial/scientific promotion; canonical 66/126 and cancelled schedules unchanged. Forecast implementation/results next.
