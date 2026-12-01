@@ -1,0 +1,179 @@
+{
+  "config_sha256": "2c8325ba3c4cede9571704ea93a377f58a5ee1e308643407cd21f79da6a9e3c1",
+  "source_commit": "16c090a12f99672ce8d30faf695dbe4b23e22745",
+  "per_asset": {
+    "BTCUSDT": {
+      "raw_mark_rows": 9504,
+      "required_valuation_rows": 8762,
+      "missing_marks": 0,
+      "missing_native_closes": 0,
+      "funding_events": 1095,
+      "first_boundary": 1735686000000,
+      "last_boundary": 1767225600000
+    },
+    "ETHUSDT": {
+      "raw_mark_rows": 9504,
+      "required_valuation_rows": 8762,
+      "missing_marks": 0,
+      "missing_native_closes": 0,
+      "funding_events": 1095,
+      "first_boundary": 1735686000000,
+      "last_boundary": 1767225600000
+    },
+    "SOLUSDT": {
+      "raw_mark_rows": 9504,
+      "required_valuation_rows": 8762,
+      "missing_marks": 0,
+      "missing_native_closes": 0,
+      "funding_events": 1095,
+      "first_boundary": 1735686000000,
+      "last_boundary": 1767225600000
+    }
+  },
+  "raw_mark_rows": 28512,
+  "mark_source_objects": 39,
+  "funding_rows": 3285,
+  "frozen_weight_tapes": [
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P0-cash-c1",
+      "rows": 365,
+      "sha256": "eb5cfff2df060338719bbb86ba3dccda83a714d2ecc8026ce69390717b1a7ef1"
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R0-c1",
+      "rows": 365,
+      "sha256": "4c57abd58b92d2c0d12a7b5a46a5857f45f43d3131fa29e9dfb584b3bd504960"
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R0-c2",
+      "rows": 365,
+      "sha256": "9b0c7b7dbba2cb899decbdbcb80a42be3d167e1a76e75b9a04eed81fd7240114"
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R1-c1",
+      "rows": 365,
+      "sha256": "2d544630f556a9a84bc278f8a4a9f54acc697495055738c31991ae8937af67c0"
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R1-c2",
+      "rows": 365,
+      "sha256": "034835ecaad548eb8dcf091d3b9e60ccf494fad95c51c026cbda47ad5e45fcde"
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R2-c1",
+      "rows": 365,
+      "sha256": "2d544630f556a9a84bc278f8a4a9f54acc697495055738c31991ae8937af67c0"
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P1-R2-c2",
+      "rows": 365,
+      "sha256": "034835ecaad548eb8dcf091d3b9e60ccf494fad95c51c026cbda47ad5e45fcde"
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R0-c1",
+      "rows": 365,
+      "sha256": "94c5237844f8019ef1006015463b1cd468e34e258a37bb12a1559c9b31143c7e"
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R0-c2",
+      "rows": 365,
+      "sha256": "9ce89b67b0a929ee6be09e82f1a1bcccf2d77bc77b52885c6307e12d7229c18d"
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R1-c1",
+      "rows": 365,
+      "sha256": "cfea722a273814b358f0ee98174fb49037d76d4383813e4fb7184f2bb9666f55"
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R1-c2",
+      "rows": 365,
+      "sha256": "7f1a868c55699b16efaf69986fff7db4437cfdc036329444bc8bb546e46a4b89"
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R2-c1",
+      "rows": 365,
+      "sha256": "cfea722a273814b358f0ee98174fb49037d76d4383813e4fb7184f2bb9666f55"
+    },
+    {
+      "run_id": "crypto2025-verified_funding_trade_valuation-P2-R2-c2",
+      "rows": 365,
+      "sha256": "7f1a868c55699b16efaf69986fff7db4437cfdc036329444bc8bb546e46a4b89"
+    }
+  ],
+  "files": {
+    "crypto2025-verified_funding_trade_valuation-P0-cash-c1-decisions.parquet": {
+      "sha256": "eb5cfff2df060338719bbb86ba3dccda83a714d2ecc8026ce69390717b1a7ef1",
+      "bytes": 5081
+    },
+    "crypto2025-verified_funding_trade_valuation-P1-R0-c1-decisions.parquet": {
+      "sha256": "4c57abd58b92d2c0d12a7b5a46a5857f45f43d3131fa29e9dfb584b3bd504960",
+      "bytes": 87891
+    },
+    "crypto2025-verified_funding_trade_valuation-P1-R0-c2-decisions.parquet": {
+      "sha256": "9b0c7b7dbba2cb899decbdbcb80a42be3d167e1a76e75b9a04eed81fd7240114",
+      "bytes": 90446
+    },
+    "crypto2025-verified_funding_trade_valuation-P1-R1-c1-decisions.parquet": {
+      "sha256": "2d544630f556a9a84bc278f8a4a9f54acc697495055738c31991ae8937af67c0",
+      "bytes": 90853
+    },
+    "crypto2025-verified_funding_trade_valuation-P1-R1-c2-decisions.parquet": {
+      "sha256": "034835ecaad548eb8dcf091d3b9e60ccf494fad95c51c026cbda47ad5e45fcde",
+      "bytes": 93623
+    },
+    "crypto2025-verified_funding_trade_valuation-P1-R2-c1-decisions.parquet": {
+      "sha256": "2d544630f556a9a84bc278f8a4a9f54acc697495055738c31991ae8937af67c0",
+      "bytes": 90853
+    },
+    "crypto2025-verified_funding_trade_valuation-P1-R2-c2-decisions.parquet": {
+      "sha256": "034835ecaad548eb8dcf091d3b9e60ccf494fad95c51c026cbda47ad5e45fcde",
+      "bytes": 93623
+    },
+    "crypto2025-verified_funding_trade_valuation-P2-R0-c1-decisions.parquet": {
+      "sha256": "94c5237844f8019ef1006015463b1cd468e34e258a37bb12a1559c9b31143c7e",
+      "bytes": 88602
+    },
+    "crypto2025-verified_funding_trade_valuation-P2-R0-c2-decisions.parquet": {
+      "sha256": "9ce89b67b0a929ee6be09e82f1a1bcccf2d77bc77b52885c6307e12d7229c18d",
+      "bytes": 91026
+    },
+    "crypto2025-verified_funding_trade_valuation-P2-R1-c1-decisions.parquet": {
+      "sha256": "cfea722a273814b358f0ee98174fb49037d76d4383813e4fb7184f2bb9666f55",
+      "bytes": 89330
+    },
+    "crypto2025-verified_funding_trade_valuation-P2-R1-c2-decisions.parquet": {
+      "sha256": "7f1a868c55699b16efaf69986fff7db4437cfdc036329444bc8bb546e46a4b89",
+      "bytes": 89856
+    },
+    "crypto2025-verified_funding_trade_valuation-P2-R2-c1-decisions.parquet": {
+      "sha256": "cfea722a273814b358f0ee98174fb49037d76d4383813e4fb7184f2bb9666f55",
+      "bytes": 89330
+    },
+    "crypto2025-verified_funding_trade_valuation-P2-R2-c2-decisions.parquet": {
+      "sha256": "7f1a868c55699b16efaf69986fff7db4437cfdc036329444bc8bb546e46a4b89",
+      "bytes": 89856
+    },
+    "funding.parquet": {
+      "sha256": "26c0cdd839d561915da6dfad33ba3a36ab8c00141835f38e723437cdcece3210",
+      "bytes": 298572
+    },
+    "marks.parquet": {
+      "sha256": "e4c7d7b778f8afcb95470278d963820cc07a2ffea1f3088e7894d511e64b5a31",
+      "bytes": 1434190
+    },
+    "trade_sources.json": {
+      "sha256": "5f4d6d408c594488641b8d9bfc24944efe839a7c63696c5b5e0d4d5d866046ba",
+      "bytes": 23676
+    },
+    "trades.parquet": {
+      "sha256": "122db80f613658c72e722a6e6cb2ba5f6058576fdbd0bc83f2466b18c0cec626",
+      "bytes": 564199
+    }
+  },
+  "requests": 78,
+  "received_bytes": 780188,
+  "usd": 0,
+  "seconds": 0.5558759580017067,
+  "historical_available_time": "modeled boundary+5min; actual receipt retained separately",
+  "result": "PASS for frozen hourly research use; no historical exchange-filter or intrahour liquidity certification"
+}

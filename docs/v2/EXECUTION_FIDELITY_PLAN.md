@@ -3,7 +3,7 @@
 The owner authorized a free execution-fidelity upgrade of the frozen2025 benchmark, fixed models, checklist updates, stage-by-stage push/merge, and disabled schedules/live trading. Starting main6054b50;271 V2 tests;74/126 master tasks. This new scope supersedes the SF stop only for EF0–EF3. No untouched scientific sample is opened.
 
 - [x] EF0: inventory and hash-lock original2025 inputs, all13 benchmark rows, scope and exact free acquisition manifest.
-- [ ] EF1: acquire/audit permitted native crypto hourly mark history; retain checksums, clocks, gaps and failed requests.
+- [x] EF1: acquire/audit permitted native crypto hourly mark history; retain checksums, clocks, gaps and failed requests.
 - [ ] EF2: implement additive mark-valued accounting/admission with separate trade execution and actual funding references; independent synthetic tests and causal guards.
 - [ ] EF3: execute all frozen comparisons, isolate fixed-fill valuation from adaptive sizing, report results/trades/equity/limits, reproduce from archive, update canonical acceptance and merge.
 
@@ -30,3 +30,5 @@ All relevant hourly marks must be complete and positive. Historical availability
 Require unchanged baseline hashes and exact daily weight tapes, strict decision/fill timing, zero-return cash control, all13 rows retained, fee/slippage/funding separation, independent cashbook error<=1e-18 and exact saved-command restore. Test missing/stale/invalid or misidentified marks, changed future values, mixed trade/mark/funding semantics, restart and cost accounting. This is an execution/valuation sensitivity on inspected development data: no new statistical superiority or profitability promotion.
 
 [Baseline inventory](../../artifacts/v2/ef0-scope-001/baseline.json) and [protected files](../../artifacts/v2/ef0-scope-001/protected.json) preserve1,687 pre-EF files except current-status documents. D05/P70/P86 may gain scoped evidence; no canonical checkbox changes until the full original acceptance is actually met. Schedules and live/test trading remain disabled throughout.
+
+EF1 [source audit](EXECUTION_FIDELITY_DATA.md):78requests/780,188bytes/$0,28,512 marks and all required boundaries complete;275 tests. Acquisition closed.
