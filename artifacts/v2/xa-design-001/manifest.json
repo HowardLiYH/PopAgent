@@ -1,0 +1,23 @@
+{
+  "run_id": "xa-design-001",
+  "phase_started_at": "2026-12-01T05:52:39+00:00",
+  "phase_start_basis": "Conservative lower-bound start: XA2 publication before design drafting",
+  "phase_completed_at": "2026-12-01T06:01:10.561171+00:00",
+  "phase_elapsed_seconds": 511.561171,
+  "scope": "XA3\u2013XA6 design and documentary liquidation delta only",
+  "market_requests": 0,
+  "external_cost_usd": 0,
+  "runtime_modules_changed": 0,
+  "files": [
+    {
+      "path": "artifacts/v2/xa-design-001/math_checks.json",
+      "bytes": 3014,
+      "sha256": "b410e1883cbe12ea74b9239baf820efc19447955bd5f5a54a611e4affaff2ec4"
+    },
+    {
+      "path": "artifacts/v2/xa-design-001/source_audit.json",
+      "bytes": 1004,
+      "sha256": "1af943d9690ec41172f3fcb55e12b67199d21ec95e4fbb1466e31fb8841a6d04"
+    }
+  ]
+}

@@ -50,3 +50,25 @@ state unsupported assumptions and independent expected fixture values.
 Completed A–F0 findings, disabled January–March 2027 reservation and unused MPP
 primary seeds are retained. Stopping on source/timing/power failure is a valid
 feasibility output. Design completion never checks an implementation task.
+
+## Evidence-informed continuation map
+
+XA0–XA2 audits are complete. [Five-reference native bars](CROSS_ASSET_DATA_FEASIBILITY.md)
+are schema-usable; full replay and independent power remain unresolved. Completed
+plans: [XA3 architecture](CROSS_ASSET_ARCHITECTURE.md),
+[XA4 first study](CROSS_ASSET_EXPERT_PROTOCOL_DRAFT.md),
+[XA5 solver ADR](CROSS_ASSET_OPTIMIZER_DESIGN.md),
+[XA6 shared/sparse extension](CROSS_ASSET_MOE_EXTENSION.md).
+[Liquidation clarification](LIQUIDATION_SOURCE_CLARIFICATION_XA.md) remains blocked.
+
+| Conditional next stage | Gate before new execution | Current decision |
+|---|---|---|
+| XA3 local implementation | Explicit scope, exact instrument rules or labeled synthetic fixtures; unchanged core regression | DESIGN COMPLETE / NOT AUTHORIZED TO IMPLEMENT |
+| XA4 design study | Licensed causal native panel, frozen masks/target/controls/budget and informative precision proposal | DRAFT COMPLETE / SOURCE-TIMING-POWER UNRESOLVED |
+| XA5 N-asset solver | Genuine approved workload, XA3 account contracts, independent mathematical fixtures | DESIGN COMPLETE / DEFERRED |
+| XA6 F1 | Complementary-information or measured-cost premise, matched controls, full-decision power and approval | DESIGN COMPLETE / F1 DEFERRED |
+| XA7 portfolio integration | Relevant engineering/scientific gates, account/execution fidelity, approved unused confirmation | DEFERRED / LOCKED |
+| M8/M9 prospective activation | Accepted integrated protocol and explicit schedule/operation authorization | LOCKED; all app schedules remain cancelled |
+
+No larger panel, fresh reserve, collector, solver or experiment begins automatically.
+The first source decision is contract/history clarification, with no purchase.

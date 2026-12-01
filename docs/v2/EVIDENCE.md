@@ -75,3 +75,14 @@ After the D checkpoint the user explicitly requested continuing the existing pap
 ## XA2 free-data feasibility checkpoint
 
 [Feasibility](CROSS_ASSET_DATA_FEASIBILITY.md): XA20–XA27 audit complete. Five fixed-day native trade-bar files pass provider checksums and schema checks (120 rows, one date); ready for this engineering use only. Total XA market batch: 15 requests / 1,507,068 bytes / $0. Full historical coverage, marks/reference rights, contract versions, availability and power remain unestablished. Financial replay BLOCKED; no GD/G6/G7 pass or master-task change.
+
+## XA3–XA6 design and XA-LIQ checkpoint
+
+[Architecture](CROSS_ASSET_ARCHITECTURE.md), [risk-study draft](CROSS_ASSET_EXPERT_PROTOCOL_DRAFT.md),
+[solver ADR](CROSS_ASSET_OPTIMIZER_DESIGN.md) and [MoE extension](CROSS_ASSET_MOE_EXTENSION.md)
+complete their design-only scope. Core three-asset code, existing MoE plan and frozen
+results remain unchanged. Independent synthetic arithmetic checks are not runtime
+acceptance. [Liquidation documentary clarification](LIQUIDATION_SOURCE_CLARIFICATION_XA.md)
+finds no resolution of original-version/availability and continuous mark/OI blockers;
+provider questions are drafted, not sent. No F1, XA7, GD/G6/G7, capacity or master-task
+promotion. Final package checkpoint remains to publish.
