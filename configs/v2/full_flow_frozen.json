@@ -1,0 +1,51 @@
+{
+  "run_id": "full-flow-001",
+  "decision": "whether absolute24h native taker imbalance adds next-day variance information beyond price and equal-added-own-history; distinct risk target from closed mean-return flow experiment",
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+  ],
+  "source_period": [
+    "2024-01-01",
+    "2025-12-31"
+  ],
+  "evaluation_period": [
+    "2025-01-01",
+    "2025-12-31"
+  ],
+  "feature": "abs(2*sum(taker_buy_base)/sum(base_volume)-1),24complete1h bars ending origin-1h; signed ratio retained descriptively",
+  "missing": "any missing/zero-activity/invalid bar makes feature unavailable; no forward fill or zero flow imputation",
+  "availability": "bar boundary+5minutes modeled; actual archive receipts retained separately",
+  "target": "existingXVnext24h native log-return realized variance; maturity target_end+5minutes",
+  "models": [
+    "localHAR",
+    "pooledintercepts"
+  ],
+  "variants": [
+    "price",
+    "price+flow",
+    "price+own1",
+    "price+static_zero"
+  ],
+  "training": "new separate dailyfits,strict maturity<origin,max365days,min60commonBTCETHdates,same masks/scalers; unchangedXVridge/smearing",
+  "evaluation_mask": "common finite features and matured valid target;2025only,2024training warmup",
+  "primary": "date-equalQLIKE flowminusprice and flowminusownlag forbothmodelscopes; require informative negative differences againstboth before lead",
+  "uncertainty": {
+    "primary_block_days": 14,
+    "sensitivity": [
+      7,
+      28
+    ],
+    "draws": 2000,
+    "seed": 20261201,
+    "independent_unit": "jointBTCETHdate,notassetrow"
+  },
+  "interpretation": "exploratory reuseddevelopment only,noalpha,promotion orindependentconfirmation",
+  "stopping": "ifincrement notdemonstrated closecandidate;no tuning/search or extra source afterresult",
+  "fits_max": 9000,
+  "max_seconds": 2700,
+  "external_usd": 0,
+  "market_requests_in_study": 0,
+  "source_manifest_sha256": "a8bd88141b2fac077cb72c8a448813dd134ac722db5d2bb3791609090f7693fd",
+  "price_input_sha256": "f170b270ba68600e97a3b1fb00e400667016ae1d4d70a924456e91b0c9ed3d68"
+}
