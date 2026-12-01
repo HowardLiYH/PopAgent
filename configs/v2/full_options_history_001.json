@@ -1,0 +1,1132 @@
+{
+  "batch_id": "full-options-history-001",
+  "budget_group": "options",
+  "permission": "Binance Vision native public archive metadata; CC BY-NC-SA4.0 noncommercial research; public non-requester-pays bucket linked by official HTML",
+  "source_document_sha256": "23f61ef363d5b3c13933dab23d776d5f176c873b0504440de5e424c23bcc6413",
+  "requests": [
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-09.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-09.zip",
+      "expected_bytes": 434001,
+      "max_bytes": 434002,
+      "expected_md5": "14ab69df06ed99c36d8af85080c49d04"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-10.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-10.zip",
+      "expected_bytes": 461826,
+      "max_bytes": 461827,
+      "expected_md5": "dd9ef2a893afd81065b49177845ae213"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-11.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-11.zip",
+      "expected_bytes": 461361,
+      "max_bytes": 461362,
+      "expected_md5": "de16610a7a2a54f6313cafaf041e4e90"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-12.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-12.zip",
+      "expected_bytes": 414477,
+      "max_bytes": 414478,
+      "expected_md5": "4cd9d4bd102db9b41d3d20ebc5b34c66"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-13.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-13.zip",
+      "expected_bytes": 425976,
+      "max_bytes": 425977,
+      "expected_md5": "6fab438335c672a3823ddf37b21218ec"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-14.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-14.zip",
+      "expected_bytes": 453513,
+      "max_bytes": 453514,
+      "expected_md5": "92121096952b6e02ff197abee1a3edaa"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-15.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-15.zip",
+      "expected_bytes": 464379,
+      "max_bytes": 464380,
+      "expected_md5": "ab1dea3cff6fe045e5e9a3954c5ba88c"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-16.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-16.zip",
+      "expected_bytes": 451435,
+      "max_bytes": 451436,
+      "expected_md5": "5371d3c7523dec82bf4cb8700ec73fda"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-17.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-17.zip",
+      "expected_bytes": 455469,
+      "max_bytes": 455470,
+      "expected_md5": "0b70e515cdec25f6154dbcdd891ff0b1"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-18.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-18.zip",
+      "expected_bytes": 461075,
+      "max_bytes": 461076,
+      "expected_md5": "73bdfb06b4b3081a5fa5b722b4fbe845"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-19.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-19.zip",
+      "expected_bytes": 407724,
+      "max_bytes": 407725,
+      "expected_md5": "2444150380c1ade12c7b89fb192a4e6f"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-20.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-20.zip",
+      "expected_bytes": 428098,
+      "max_bytes": 428099,
+      "expected_md5": "93ab47076ba0a84f5b9bc1c3e573bd88"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-21.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-21.zip",
+      "expected_bytes": 451634,
+      "max_bytes": 451635,
+      "expected_md5": "bd6f307497a7246c68b39a8c1657a4ba"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-22.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-22.zip",
+      "expected_bytes": 447654,
+      "max_bytes": 447655,
+      "expected_md5": "89988f8a446e33591032824cca3a0267"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-23.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-23.zip",
+      "expected_bytes": 425967,
+      "max_bytes": 425968,
+      "expected_md5": "1d57e672355562fba9b2c719582197ca"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-24.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-24.zip",
+      "expected_bytes": 443265,
+      "max_bytes": 443266,
+      "expected_md5": "181e09ec41ff90787f5d8d434e812643"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-25.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-25.zip",
+      "expected_bytes": 475265,
+      "max_bytes": 475266,
+      "expected_md5": "a6fded26f2af55f3c74ee728465e51a4"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-26.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-26.zip",
+      "expected_bytes": 427553,
+      "max_bytes": 427554,
+      "expected_md5": "7618f36cfb6e950fca0c6fafb12990f4"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-27.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-27.zip",
+      "expected_bytes": 432901,
+      "max_bytes": 432902,
+      "expected_md5": "fd11a3645678ff19da975aa803f7294e"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-28.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-28.zip",
+      "expected_bytes": 451071,
+      "max_bytes": 451072,
+      "expected_md5": "a8063f26576663bda965affaf5c308fe"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-29.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-29.zip",
+      "expected_bytes": 450600,
+      "max_bytes": 450601,
+      "expected_md5": "32f87f5e9561087d8bd4f08e8646966b"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-30.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-30.zip",
+      "expected_bytes": 476616,
+      "max_bytes": 476617,
+      "expected_md5": "0bdc246f23c4150bfa1b6a313f6cb8d1"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-07-31.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-07-31.zip",
+      "expected_bytes": 461976,
+      "max_bytes": 461977,
+      "expected_md5": "0a54683ac2da06d12b3b34e5332c1b35"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-01.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-01.zip",
+      "expected_bytes": 469601,
+      "max_bytes": 469602,
+      "expected_md5": "947e2e5e73205bac309bc96ed46485fc"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-02.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-02.zip",
+      "expected_bytes": 449798,
+      "max_bytes": 449799,
+      "expected_md5": "176e2605b83d953d048bcefb1c8f0951"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-03.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-03.zip",
+      "expected_bytes": 442662,
+      "max_bytes": 442663,
+      "expected_md5": "e6ae3b984ec34c3a5ed56f5a46a5b60f"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-04.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-04.zip",
+      "expected_bytes": 437927,
+      "max_bytes": 437928,
+      "expected_md5": "adc582c6b0fe6cb7b3a2b2ff3776fd95"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-05.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-05.zip",
+      "expected_bytes": 451420,
+      "max_bytes": 451421,
+      "expected_md5": "5b0db5d9b64f566fa136c299988d2012"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-06.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-06.zip",
+      "expected_bytes": 437471,
+      "max_bytes": 437472,
+      "expected_md5": "6d1229a6834e758984aeffbc59ecb8e5"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-07.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-07.zip",
+      "expected_bytes": 432314,
+      "max_bytes": 432315,
+      "expected_md5": "cdfee2d81264f783054c1333635e30c5"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-08.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-08.zip",
+      "expected_bytes": 437403,
+      "max_bytes": 437404,
+      "expected_md5": "1c63a8427bf9a2c6eb6b543cfec13e8c"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-09.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-09.zip",
+      "expected_bytes": 423479,
+      "max_bytes": 423480,
+      "expected_md5": "7671a26416309b0dbd44fe162cbad410"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-10.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-10.zip",
+      "expected_bytes": 443435,
+      "max_bytes": 443436,
+      "expected_md5": "241de7d95bdc82617cf4596cae4781d7"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-11.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-11.zip",
+      "expected_bytes": 467711,
+      "max_bytes": 467712,
+      "expected_md5": "8388248c583589b2117140ced44d6536"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-12.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-12.zip",
+      "expected_bytes": 449565,
+      "max_bytes": 449566,
+      "expected_md5": "d07ebf98088b4376e02956bd4c246868"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-13.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-13.zip",
+      "expected_bytes": 460853,
+      "max_bytes": 460854,
+      "expected_md5": "4b2a7feca1a03f0e8df5eeaadedfe3d0"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-14.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-14.zip",
+      "expected_bytes": 494451,
+      "max_bytes": 494452,
+      "expected_md5": "bc3023ab78f52235f19de4ebab52f46a"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-15.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-15.zip",
+      "expected_bytes": 491602,
+      "max_bytes": 491603,
+      "expected_md5": "d175abf68a3dbba8a1b65979ed45c598"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-16.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-16.zip",
+      "expected_bytes": 447798,
+      "max_bytes": 447799,
+      "expected_md5": "2233a9b2d4d7845f702e2d546539a4b5"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-17.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-17.zip",
+      "expected_bytes": 432166,
+      "max_bytes": 432167,
+      "expected_md5": "b8d4e1d4b7964072585524b28b75329c"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-18.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-18.zip",
+      "expected_bytes": 463130,
+      "max_bytes": 463131,
+      "expected_md5": "6f7734a1ee49d92e23dce0c6ea1cb281"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-19.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-19.zip",
+      "expected_bytes": 458982,
+      "max_bytes": 458983,
+      "expected_md5": "82a5bf05e54ad9a467766b761bd328d7"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-20.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-20.zip",
+      "expected_bytes": 454793,
+      "max_bytes": 454794,
+      "expected_md5": "8048298f10a17bffae845619cb58224c"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-21.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-21.zip",
+      "expected_bytes": 477674,
+      "max_bytes": 477675,
+      "expected_md5": "693d52407e9741fcc42255be136634b9"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-22.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-22.zip",
+      "expected_bytes": 473813,
+      "max_bytes": 473814,
+      "expected_md5": "037a145ee798e837cee17734346a7300"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-23.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-23.zip",
+      "expected_bytes": 481739,
+      "max_bytes": 481740,
+      "expected_md5": "2c5c7cb08afc25ab9104c3d74ce1817e"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-24.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-24.zip",
+      "expected_bytes": 448244,
+      "max_bytes": 448245,
+      "expected_md5": "63191f7b0731d45557845e2ba55d295f"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-25.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-25.zip",
+      "expected_bytes": 474820,
+      "max_bytes": 474821,
+      "expected_md5": "9bf4fd24894fb94e899b218835b2f276"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-26.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-26.zip",
+      "expected_bytes": 492069,
+      "max_bytes": 492070,
+      "expected_md5": "1dffc60f189ecf1d69ed6f35ecb34262"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-27.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-27.zip",
+      "expected_bytes": 461617,
+      "max_bytes": 461618,
+      "expected_md5": "e822c355f1c29e2e3faf93250af275fb"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-28.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-28.zip",
+      "expected_bytes": 449615,
+      "max_bytes": 449616,
+      "expected_md5": "36374d646893ea88d36e9d6dab816a5e"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-29.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-29.zip",
+      "expected_bytes": 471927,
+      "max_bytes": 471928,
+      "expected_md5": "429b3068b868350e1497036af6cd704e"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-30.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-30.zip",
+      "expected_bytes": 444712,
+      "max_bytes": 444713,
+      "expected_md5": "2b60cf2566b31b9fd0b695509fb40024"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-08-31.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-08-31.zip",
+      "expected_bytes": 442022,
+      "max_bytes": 442023,
+      "expected_md5": "e4780762999780b6d3b030c1788ca784"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-01.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-01.zip",
+      "expected_bytes": 453916,
+      "max_bytes": 453917,
+      "expected_md5": "201dfc703ce6abf906069f79b689ea76"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-02.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-02.zip",
+      "expected_bytes": 451026,
+      "max_bytes": 451027,
+      "expected_md5": "c5af36598c5c6050ea4f66b3e5cd4e04"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-03.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-03.zip",
+      "expected_bytes": 442257,
+      "max_bytes": 442258,
+      "expected_md5": "c6c0eef7ea481a3ec889ce6635b02172"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-04.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-04.zip",
+      "expected_bytes": 443161,
+      "max_bytes": 443162,
+      "expected_md5": "421a6c054ac5ffb1edc351c60832482a"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-05.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-05.zip",
+      "expected_bytes": 452722,
+      "max_bytes": 452723,
+      "expected_md5": "4ec31943ce6e80fe01f7adb0c476c3f6"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-06.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-06.zip",
+      "expected_bytes": 416815,
+      "max_bytes": 416816,
+      "expected_md5": "0eae9744359bc9d1c8e597e4f51102b5"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-07.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-07.zip",
+      "expected_bytes": 407193,
+      "max_bytes": 407194,
+      "expected_md5": "55a3644e8bffeeee0222c565995ddd60"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-08.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-08.zip",
+      "expected_bytes": 422449,
+      "max_bytes": 422450,
+      "expected_md5": "5e40b8f3d58ede94b0a5bb6455ecb51e"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-09.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-09.zip",
+      "expected_bytes": 423416,
+      "max_bytes": 423417,
+      "expected_md5": "c6c91946b8bb4e5dc225a6d59ab0c0ac"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-10.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-10.zip",
+      "expected_bytes": 431456,
+      "max_bytes": 431457,
+      "expected_md5": "e5a3707e841efa87bc2658236318bb6d"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-11.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-11.zip",
+      "expected_bytes": 483143,
+      "max_bytes": 483144,
+      "expected_md5": "30ad34f34b6478f38ec936311cd1fd93"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-12.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-12.zip",
+      "expected_bytes": 515096,
+      "max_bytes": 515097,
+      "expected_md5": "ddb682f3b512e0954a95ab009a81be0e"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-13.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-13.zip",
+      "expected_bytes": 478974,
+      "max_bytes": 478975,
+      "expected_md5": "8a760ba8146f0a6f8130dba1e7e34353"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-14.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-14.zip",
+      "expected_bytes": 495335,
+      "max_bytes": 495336,
+      "expected_md5": "9a09827e96df9afe479aa9d24a943711"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-15.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-15.zip",
+      "expected_bytes": 504726,
+      "max_bytes": 504727,
+      "expected_md5": "856662514c2af24be16de82e36568bde"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-16.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-16.zip",
+      "expected_bytes": 500853,
+      "max_bytes": 500854,
+      "expected_md5": "d092c6c00e17df895b2ff73b84ed1a18"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-17.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-17.zip",
+      "expected_bytes": 453497,
+      "max_bytes": 453498,
+      "expected_md5": "eb98fb1ddc0fe0e2a99becb6b14f9de1"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-18.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-18.zip",
+      "expected_bytes": 478963,
+      "max_bytes": 478964,
+      "expected_md5": "5f84b30b2a8e8eb7e68c4ce0bbd42ff3"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-19.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-19.zip",
+      "expected_bytes": 461341,
+      "max_bytes": 461342,
+      "expected_md5": "cd06799e07feb13a14f7ac4d2147e1d1"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-20.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-20.zip",
+      "expected_bytes": 388990,
+      "max_bytes": 388991,
+      "expected_md5": "bdd10e39077afe5b8f6b97ca866bb65c"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-21.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-21.zip",
+      "expected_bytes": 392659,
+      "max_bytes": 392660,
+      "expected_md5": "0a57fc8b1b16e3a30382a9dfd339b592"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-22.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-22.zip",
+      "expected_bytes": 464985,
+      "max_bytes": 464986,
+      "expected_md5": "07e8516c8323966067f5bd216458fe6f"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-23.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-23.zip",
+      "expected_bytes": 443920,
+      "max_bytes": 443921,
+      "expected_md5": "81b1bb798d3f5a4d7cdbc23c0fc5e42b"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-24.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-24.zip",
+      "expected_bytes": 450232,
+      "max_bytes": 450233,
+      "expected_md5": "7fd3a14ad19d548cdf15da3070a9cf48"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-25.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-25.zip",
+      "expected_bytes": 485277,
+      "max_bytes": 485278,
+      "expected_md5": "c779c23db6cce9354e40dbcb0c9044ed"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-26.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-26.zip",
+      "expected_bytes": 484286,
+      "max_bytes": 484287,
+      "expected_md5": "accf51dda409dcf87728065876056caa"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-27.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-27.zip",
+      "expected_bytes": 411525,
+      "max_bytes": 411526,
+      "expected_md5": "2bd9293b0f362a99fe62947a876f647d"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-28.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-28.zip",
+      "expected_bytes": 409973,
+      "max_bytes": 409974,
+      "expected_md5": "44f5c0e6af9bb432947f9d099367e8ad"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-29.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-29.zip",
+      "expected_bytes": 439217,
+      "max_bytes": 439218,
+      "expected_md5": "f2c5f313f7a990c9aa4d63e4b3a75eaf"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-09-30.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-09-30.zip",
+      "expected_bytes": 446816,
+      "max_bytes": 446817,
+      "expected_md5": "fb581cbc35cdd8731756bff6adef42da"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-01.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-01.zip",
+      "expected_bytes": 450233,
+      "max_bytes": 450234,
+      "expected_md5": "c0a8a44c4ad298779a6d464e88d31a36"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-02.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-02.zip",
+      "expected_bytes": 452458,
+      "max_bytes": 452459,
+      "expected_md5": "87336d24975263644f53bef97c0c3bde"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-03.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-03.zip",
+      "expected_bytes": 442428,
+      "max_bytes": 442429,
+      "expected_md5": "9936f00b285fd368330bc5025ef7d62f"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-04.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-04.zip",
+      "expected_bytes": 424896,
+      "max_bytes": 424897,
+      "expected_md5": "653c1a103da252f7b9484756dc6ec82d"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-05.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-05.zip",
+      "expected_bytes": 445179,
+      "max_bytes": 445180,
+      "expected_md5": "f9c58305a17cf734593cbf1978d56be6"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-06.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-06.zip",
+      "expected_bytes": 443454,
+      "max_bytes": 443455,
+      "expected_md5": "1aa7297397fee677cdd91dfbddce689b"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-07.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-07.zip",
+      "expected_bytes": 443644,
+      "max_bytes": 443645,
+      "expected_md5": "49841429cf386115087e2890609c64f7"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-08.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-08.zip",
+      "expected_bytes": 438030,
+      "max_bytes": 438031,
+      "expected_md5": "bd5caf61c6c1e9fd6bbc37b176734d40"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-09.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-09.zip",
+      "expected_bytes": 435640,
+      "max_bytes": 435641,
+      "expected_md5": "e82416c4d8933f13ffe31f3f54283800"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-10.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-10.zip",
+      "expected_bytes": 430076,
+      "max_bytes": 430077,
+      "expected_md5": "72ee1a0e2e3fdb2b8c593eaee2e90e9a"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-11.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-11.zip",
+      "expected_bytes": 483555,
+      "max_bytes": 483556,
+      "expected_md5": "acd56413f2a9790313acd5f8bd6e596a"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-12.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-12.zip",
+      "expected_bytes": 481857,
+      "max_bytes": 481858,
+      "expected_md5": "2f086562f7242fff514691c3a9252c58"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-13.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-13.zip",
+      "expected_bytes": 449214,
+      "max_bytes": 449215,
+      "expected_md5": "ec1bd44d5e08478551566fdf86f20640"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-14.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-14.zip",
+      "expected_bytes": 477802,
+      "max_bytes": 477803,
+      "expected_md5": "8efa835276f2d36379dd44c8eeb406eb"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-15.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-15.zip",
+      "expected_bytes": 459439,
+      "max_bytes": 459440,
+      "expected_md5": "e488f57e8b35e4d9ed860b42b063b867"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-16.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-16.zip",
+      "expected_bytes": 496354,
+      "max_bytes": 496355,
+      "expected_md5": "75cadcfeb98f41c62fc15bd65634da02"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-17.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-17.zip",
+      "expected_bytes": 499655,
+      "max_bytes": 499656,
+      "expected_md5": "e0e1fff542ad0fb496d6ee1ce0f290cd"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-18.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-18.zip",
+      "expected_bytes": 444148,
+      "max_bytes": 444149,
+      "expected_md5": "c6df3a5cfdc0cd81c5ef40111983dbab"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-19.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-19.zip",
+      "expected_bytes": 443126,
+      "max_bytes": 443127,
+      "expected_md5": "6317747300e37cad5ed1eb600b4ef3b9"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-20.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-20.zip",
+      "expected_bytes": 457381,
+      "max_bytes": 457382,
+      "expected_md5": "828724a8a303673ebfee4118a8b8bf37"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-21.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-21.zip",
+      "expected_bytes": 472332,
+      "max_bytes": 472333,
+      "expected_md5": "a66f663185b0cc168d835dd16ea7c8dd"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-22.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-22.zip",
+      "expected_bytes": 472471,
+      "max_bytes": 472472,
+      "expected_md5": "26e9e45aad31023844316e9f7c8b0b9a"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-23.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-23.zip",
+      "expected_bytes": 487370,
+      "max_bytes": 487371,
+      "expected_md5": "e343896b22aa65160e17160f5ab3a866"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-24.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-24.zip",
+      "expected_bytes": 497939,
+      "max_bytes": 497940,
+      "expected_md5": "7d1c92ca83672951fc72e2d00a725408"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-25.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-25.zip",
+      "expected_bytes": 482185,
+      "max_bytes": 482186,
+      "expected_md5": "3e77624c888b1532669b714d30c1bc87"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-26.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-26.zip",
+      "expected_bytes": 478268,
+      "max_bytes": 478269,
+      "expected_md5": "77e71221c7829008b9b9a6223ca76f4a"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-27.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-27.zip",
+      "expected_bytes": 450419,
+      "max_bytes": 450420,
+      "expected_md5": "bb7e16297316ee09b0f22375fb6f33a2"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-28.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-28.zip",
+      "expected_bytes": 448825,
+      "max_bytes": 448826,
+      "expected_md5": "9b3b7c959c87dd61663aae0e5e8f5863"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-29.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-29.zip",
+      "expected_bytes": 450926,
+      "max_bytes": 450927,
+      "expected_md5": "13f42515727c07aeb7e03ebcb8b24aa9"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-30.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-30.zip",
+      "expected_bytes": 479353,
+      "max_bytes": 479354,
+      "expected_md5": "0586a0676d8c6cc085618078d363ced4"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-10-31.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-10-31.zip",
+      "expected_bytes": 460995,
+      "max_bytes": 460996,
+      "expected_md5": "b5a9b6c87913816ef89cc331d8fad71d"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-01.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-01.zip",
+      "expected_bytes": 423232,
+      "max_bytes": 423233,
+      "expected_md5": "a26062eb2cb9e9eb728f0110b784b898"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-02.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-02.zip",
+      "expected_bytes": 422392,
+      "max_bytes": 422393,
+      "expected_md5": "2fa9ce7b8387415acb86ec6eedb215c8"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-03.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-03.zip",
+      "expected_bytes": 467824,
+      "max_bytes": 467825,
+      "expected_md5": "f05b89f3abf8e6128af27c1138677b8a"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-04.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-04.zip",
+      "expected_bytes": 482876,
+      "max_bytes": 482877,
+      "expected_md5": "044e6f8303361ee94d698ee11b5ed41e"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-05.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-05.zip",
+      "expected_bytes": 470157,
+      "max_bytes": 470158,
+      "expected_md5": "77cc8090098cc084a216216f2581e719"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-06.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-06.zip",
+      "expected_bytes": 475172,
+      "max_bytes": 475173,
+      "expected_md5": "d69e2090f6513f8d09cc3aa92e91c435"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-07.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-07.zip",
+      "expected_bytes": 471387,
+      "max_bytes": 471388,
+      "expected_md5": "1534363efc7f8f8a94993f12600600c9"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-08.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-08.zip",
+      "expected_bytes": 440212,
+      "max_bytes": 440213,
+      "expected_md5": "40631d599903b57a3e87b0683111841d"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-09.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-09.zip",
+      "expected_bytes": 454829,
+      "max_bytes": 454830,
+      "expected_md5": "8ad06947463500ecdb5833e717a05df1"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-10.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-10.zip",
+      "expected_bytes": 443765,
+      "max_bytes": 443766,
+      "expected_md5": "b500da6f8f5be76f36ad01d4b34911f8"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-11.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-11.zip",
+      "expected_bytes": 462004,
+      "max_bytes": 462005,
+      "expected_md5": "a008fc480adfbed95e9b15e40692137b"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-12.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-12.zip",
+      "expected_bytes": 452115,
+      "max_bytes": 452116,
+      "expected_md5": "b54b76d18b6a3dca14c3439105ff1b0d"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-13.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-13.zip",
+      "expected_bytes": 498160,
+      "max_bytes": 498161,
+      "expected_md5": "6289c5f23ac2958e3bbc4b50491c981a"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-14.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-14.zip",
+      "expected_bytes": 493639,
+      "max_bytes": 493640,
+      "expected_md5": "10dbea55e47b79c41ddc7fd522678ccc"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-15.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-15.zip",
+      "expected_bytes": 449270,
+      "max_bytes": 449271,
+      "expected_md5": "8c7178ccebed044952c6ba2d120fe2fc"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-16.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-16.zip",
+      "expected_bytes": 466024,
+      "max_bytes": 466025,
+      "expected_md5": "bd67fd95d5c5b6c252d0a6c24a605be9"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-17.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-17.zip",
+      "expected_bytes": 481423,
+      "max_bytes": 481424,
+      "expected_md5": "add42f2aea2a19f61d0a5b68f7cf9afc"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-18.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-18.zip",
+      "expected_bytes": 490596,
+      "max_bytes": 490597,
+      "expected_md5": "408c418335e7f428514818a6f3160908"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-19.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-19.zip",
+      "expected_bytes": 477205,
+      "max_bytes": 477206,
+      "expected_md5": "2a8e978dbab804de623e464a6f197a08"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-20.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-20.zip",
+      "expected_bytes": 492717,
+      "max_bytes": 492718,
+      "expected_md5": "df1d08cb98e33c899202b4013d6a95bb"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-21.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-21.zip",
+      "expected_bytes": 513266,
+      "max_bytes": 513267,
+      "expected_md5": "14752d21d934f26dff67eb1686eae5fd"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-22.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-22.zip",
+      "expected_bytes": 502785,
+      "max_bytes": 502786,
+      "expected_md5": "622abed46c7a143ebd46ff278be73a1b"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-23.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-23.zip",
+      "expected_bytes": 472143,
+      "max_bytes": 472144,
+      "expected_md5": "68aae418965a7d25a9bcb6e8d6e81692"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-24.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-24.zip",
+      "expected_bytes": 477995,
+      "max_bytes": 477996,
+      "expected_md5": "2d146f52b113026360ed0de60612db94"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-25.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-25.zip",
+      "expected_bytes": 469811,
+      "max_bytes": 469812,
+      "expected_md5": "ed570f86a0ffe499a51d8a027bc71a3b"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-26.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-26.zip",
+      "expected_bytes": 479348,
+      "max_bytes": 479349,
+      "expected_md5": "7a3efcd85630565c5aca04646d85db47"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-27.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-27.zip",
+      "expected_bytes": 447661,
+      "max_bytes": 447662,
+      "expected_md5": "0bedc56a4a10ae27e6fab1922fbe6eb4"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-28.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-28.zip",
+      "expected_bytes": 463481,
+      "max_bytes": 463482,
+      "expected_md5": "bebfd6909e2a33c67e23ae230a5fe590"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-29.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-29.zip",
+      "expected_bytes": 422225,
+      "max_bytes": 422226,
+      "expected_md5": "236a0e3d0bd8c20527fb6f9b0f9ed47b"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-11-30.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-11-30.zip",
+      "expected_bytes": 425307,
+      "max_bytes": 425308,
+      "expected_md5": "8976cf93f084bf96f147c31e043768b9"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-12-01.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-12-01.zip",
+      "expected_bytes": 484022,
+      "max_bytes": 484023,
+      "expected_md5": "032e3b6bb2c62e9da0efb9a26f412080"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-12-02.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-12-02.zip",
+      "expected_bytes": 462623,
+      "max_bytes": 462624,
+      "expected_md5": "8de0204faad67d7d1c3cad2f309668f0"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-12-03.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-12-03.zip",
+      "expected_bytes": 466786,
+      "max_bytes": 466787,
+      "expected_md5": "5d283c0094869d186d533add55e60feb"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-12-04.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-12-04.zip",
+      "expected_bytes": 455348,
+      "max_bytes": 455349,
+      "expected_md5": "cae4565756e1ab838b0b06de80d4a0c1"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-12-05.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-12-05.zip",
+      "expected_bytes": 462985,
+      "max_bytes": 462986,
+      "expected_md5": "21ed196a7e924043e675f03cc7f76e6a"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-12-06.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-12-06.zip",
+      "expected_bytes": 424739,
+      "max_bytes": 424740,
+      "expected_md5": "8bae99faba6d60f48bfc7d8ebf21e6ab"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-12-07.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-12-07.zip",
+      "expected_bytes": 448815,
+      "max_bytes": 448816,
+      "expected_md5": "79b4dad35cfea673f44feddeee6b421a"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-12-08.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-12-08.zip",
+      "expected_bytes": 454192,
+      "max_bytes": 454193,
+      "expected_md5": "2ca3548267c47aff4ebc0aebba618ff7"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-12-09.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-12-09.zip",
+      "expected_bytes": 442876,
+      "max_bytes": 442877,
+      "expected_md5": "e7fbb3d895c79fdaa2e251a8083ad2f8"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-12-10.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-12-10.zip",
+      "expected_bytes": 444012,
+      "max_bytes": 444013,
+      "expected_md5": "013a3e44b8fb2f062f7657585aa94770"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-12-11.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-12-11.zip",
+      "expected_bytes": 504594,
+      "max_bytes": 504595,
+      "expected_md5": "98a3b2a5f8a6ac8b619b23c20aa6cdf7"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-12-12.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-12-12.zip",
+      "expected_bytes": 491009,
+      "max_bytes": 491010,
+      "expected_md5": "c5e305fbe92db74ffa9baaee157dfcad"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-12-13.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-12-13.zip",
+      "expected_bytes": 396900,
+      "max_bytes": 396901,
+      "expected_md5": "71b9bf58399e8a0ba93ebc563dbc6af6"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-12-14.zip",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-12-14.zip",
+      "expected_bytes": 104037,
+      "max_bytes": 104038,
+      "expected_md5": "97da3079d9169e8735ad8303fd4cd4d4"
+    },
+    {
+      "name": "BTCBVOLUSDT-BVOLIndex-2025-12-14.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/option/daily/BVOLIndex/BTCBVOLUSDT/BTCBVOLUSDT-BVOLIndex-2025-12-14.zip.CHECKSUM",
+      "expected_bytes": 103,
+      "max_bytes": 104,
+      "expected_md5": "232cfc9c1486747f4a397b82dee9a5c8"
+    }
+  ],
+  "no_retries": true,
+  "redirects": false,
+  "source_stop_on_denial": true,
+  "next_step": "fixed160-day shared BTC index factor; no source choice by observed loss"
+}

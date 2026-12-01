@@ -1,0 +1,1548 @@
+{
+  "version": 1,
+  "run_id": "full-c1-001",
+  "source_commit": "c9699758ee211aac99cfd24adfb789f14444f4bf",
+  "dataset_permission": "Binance Vision noncommercial research CC BY-NC-SA4.0; raw records local only; source terms separately attributed",
+  "archive_file": "full-c1-001.tar.gz",
+  "archive_sha256": "e4c4be9d1d81120ddb3131de9dcc6bbd01103d8379a57a0fceabc97af5ac6a13",
+  "archive_bytes": 69165518,
+  "uncompressed_bytes": 80298655,
+  "files": [
+    {
+      "path": ".evidence/full-c1-tests.log",
+      "bytes": 340,
+      "sha256": "43f26e9370f0fefc75cc1756e47b4bd3dc254c7501a38e5b33aa260ce522bcbc"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-catalog-001/options-daily-catalog.xml",
+      "bytes": 443,
+      "sha256": "de640d0235a6b06070171d0936a1161e06eddd5867435b6694b77cc7317725f7"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-catalog-001/options-monthly-catalog.xml",
+      "bytes": 288,
+      "sha256": "4276ecc11ba5e5112aaf3e1e1a976eb436b429aebe457c6f625815d2c1661731"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-catalog-002/BVOLIndex-symbols.xml",
+      "bytes": 476,
+      "sha256": "9cbbbe8fedf16d93a3485913b233df24c150afe8e6ffd5e76c8f0b082c5dbf7f"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-catalog-002/EOHSummary-symbols.xml",
+      "bytes": 733,
+      "sha256": "023c145a8bc7d2906cc8faf0a2bb134e0bd4f97a3092cad543617e0422ce1878"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-catalog-003/BTCBVOLUSDT-BVOLIndex-2025.xml",
+      "bytes": 245903,
+      "sha256": "0a9db225d8eb59abc853aab6077bfead785de8cd4e6e7c27ddceb928ae8600f7"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-catalog-003/BTCUSDT-EOHSummary-2025.xml",
+      "bytes": 305,
+      "sha256": "b4c560ae0da09b118a90057e4e36db7656ad955a56a6cc5a6d9e0d8597f4c83e"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-catalog-003/ETHBVOLUSDT-BVOLIndex-2025.xml",
+      "bytes": 245903,
+      "sha256": "a13331060412e2268e77623aeabd5447c6f980739a9720a43c1bf6e00f2c15af"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-catalog-003/ETHUSDT-EOHSummary-2025.xml",
+      "bytes": 305,
+      "sha256": "e74de72348036feab56e6252827103b772f46a4593747fa00801f9b32553aef6"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-catalog-004/BTCUSDT-EOHSummary-2023.xml",
+      "bytes": 79979,
+      "sha256": "332af7fb0387f5947b37bba09b59a54fc344938279b832f297f2491bee4d92a3"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-catalog-004/ETHUSDT-EOHSummary-2023.xml",
+      "bytes": 79979,
+      "sha256": "d723bcd2d8784cf1253735aa77a57b447f888ec9de251f3f24c315a5c4479f83"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-09.zip",
+      "bytes": 434001,
+      "sha256": "759b94f6376b1fab4a5760e0fd89fa37ffca772dc197dad4df5c2c08b41a874d"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-10.zip",
+      "bytes": 461826,
+      "sha256": "1f575ee8106f79c187a52548c0382d2bcb2e8f6296065369e945fa0d96c569df"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-11.zip",
+      "bytes": 461361,
+      "sha256": "bc01aff6e2d1a716ab50b976c3f8517475aeedbd25dcea5001f38b4168834f51"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-12.zip",
+      "bytes": 414477,
+      "sha256": "194670fd25b9d664c06cb2cb5462355dce8cadd87221a07b6eaef4311d8da2c6"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-13.zip",
+      "bytes": 425976,
+      "sha256": "ba31faa9ed4d450919d35292b0f35ab776791d6085787c5cd4dab72d29f8bca8"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-14.zip",
+      "bytes": 453513,
+      "sha256": "8b1b643333c25ba0e18a58d99660ff36ddcb28b590ba4cd689875e94a0e7ff21"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-15.zip",
+      "bytes": 464379,
+      "sha256": "6238512e58994cf4651b1a8b46aa3af3da7b0f5822aeed0bcd63287575fb8ceb"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-16.zip",
+      "bytes": 451435,
+      "sha256": "01843936e46fa549ee6d9719de0c30da18823782ab97a90eccc203fd21ae6ab4"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-17.zip",
+      "bytes": 455469,
+      "sha256": "3ad2a43558e6f42403fbe85e9b3a13b26a6fd2ded5d856cb9de79e13135170e6"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-18.zip",
+      "bytes": 461075,
+      "sha256": "c70d1b260576e235f6299befb5ba7f33f16945128240e4420755c129b8945995"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-19.zip",
+      "bytes": 407724,
+      "sha256": "032623bc62705f5b658d9586bdaac009ddf1ea35fd51d2c6c838faa048182282"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-20.zip",
+      "bytes": 428098,
+      "sha256": "cc8446682429ac337701d5bfe32ed0b8d6c3f3733982eaa3f368f740351fe23c"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-21.zip",
+      "bytes": 451634,
+      "sha256": "d4495f9b8d791ea9e9188ff7394333ce33fae70f219ff3f6f76f8b91571a150a"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-22.zip",
+      "bytes": 447654,
+      "sha256": "d705f730a8e13b630ea5f478378f56675dd2d8b992fbfec62c5597bfe848788c"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-23.zip",
+      "bytes": 425967,
+      "sha256": "ded60f252d41380bc047152cb548096023553652d5890c0f376dfb7ede61938b"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-24.zip",
+      "bytes": 443265,
+      "sha256": "870b583bd9827788acb66fe1eab4aa6813cf0680514b5be776ead37ac82901f4"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-25.zip",
+      "bytes": 475265,
+      "sha256": "58fe5e2516053cb8928da56c63a618a1dd55721850673a4468c71edd3ca4e0e6"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-26.zip",
+      "bytes": 427553,
+      "sha256": "2b53f7cc5a3c9be0e4935376fc035e46f35a4b074c610fd559a6e655122efb04"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-27.zip",
+      "bytes": 432901,
+      "sha256": "4ac7c0cea4195233b940c99770984f5038ca2f3f05066438cc3b75e56dbb7edd"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-28.zip",
+      "bytes": 451071,
+      "sha256": "1805682c334d37ba8d91367d7da2205d7263b58a47f0d395dfe3b10bbaf760d3"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-29.zip",
+      "bytes": 450600,
+      "sha256": "3f7fa90ef8a2781aa185f2cf9adaa84def4e631059889340cfb765f255eaf2ba"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-30.zip",
+      "bytes": 476616,
+      "sha256": "2b4a188309e01714dd401ff260a7f207ecca1e826248b10053d8e3d9faa2091b"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-07-31.zip",
+      "bytes": 461976,
+      "sha256": "a2ad3746659cf48dd3cf6733aa69a3a68782d90d2c2019b3b059f3197a473180"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-01.zip",
+      "bytes": 469601,
+      "sha256": "376f31e7c22be6224cc27ebf26dbb982b74fdbc88caf59e05070176dcc890980"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-02.zip",
+      "bytes": 449798,
+      "sha256": "6e6d8fecf25cb2b9d2b47e8e6ef665181d4db752290226dc9ea5f24b099777e9"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-03.zip",
+      "bytes": 442662,
+      "sha256": "f1418c7d5e103d2bf86fd4f86e5777c70e90c6931c3c1341bd8f7357c1112efc"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-04.zip",
+      "bytes": 437927,
+      "sha256": "40ad4fca67b0cb84dda2b0b5f71b4d66f9c3cd7aef49b1c7d2b5a2a84d4493ed"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-05.zip",
+      "bytes": 451420,
+      "sha256": "5991afeea6f839ec60030466f21ec25d1f37f1aded31fa19eb82c83087f56ae6"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-06.zip",
+      "bytes": 437471,
+      "sha256": "fa09cc243d3eea75dd4dac5f799cceeaa01f5fc4cbcb11d14bcd2061f634566a"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-07.zip",
+      "bytes": 432314,
+      "sha256": "3426fa4ebb93874054786cbd9af5016171feb9835a57c6a6dce628514c2a7941"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-08.zip",
+      "bytes": 437403,
+      "sha256": "3c90a3a4c6f4b0509d3059b9dc75bbc295e85b854e49168d39bcab9ba3571915"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-09.zip",
+      "bytes": 423479,
+      "sha256": "d8f0fd310ccb0645f633f169cd251bd3476a88830f93ef33a92033711b835aef"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-10.zip",
+      "bytes": 443435,
+      "sha256": "bdf21ab16a89ef481ecb1a7691cbe64654a64f196024fa056035b6d7f44357a2"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-11.zip",
+      "bytes": 467711,
+      "sha256": "2bb51e170d1b81b88842559983109e4511c05556aa9ec99dc221f880a45a2666"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-12.zip",
+      "bytes": 449565,
+      "sha256": "275ab95514f12f3737b412fb9734e24cf709b89c2f0200254e2b08baec594cf6"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-13.zip",
+      "bytes": 460853,
+      "sha256": "e84e503a408f430d5abc4d0ca4754e6df312044c7a7ba87379e9c0c2f3cf9b5d"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-14.zip",
+      "bytes": 494451,
+      "sha256": "9b03175d684f6276ff1715a0416b3d46aa244f5a865185470cb5934aa831bc05"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-15.zip",
+      "bytes": 491602,
+      "sha256": "f205f44a78435a1011cce59a5645d0eedde1f7beb44bd343f293019c79d738af"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-16.zip",
+      "bytes": 447798,
+      "sha256": "bd653c6510d13c99007712ee3be1b9f8cf4a1a07ef1e1876844d83b675e8c935"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-17.zip",
+      "bytes": 432166,
+      "sha256": "3d37cfc5943bd0edf2ac4aad86184758cf683835679803a598d9a20da23e0b9c"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-18.zip",
+      "bytes": 463130,
+      "sha256": "f3a64d5c6d71e18e8404b0427eca46d70f2dead9037b53359b35c99c32d9d1a4"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-19.zip",
+      "bytes": 458982,
+      "sha256": "3f42eb5e4b24211430aa070d303076dee8f61c02a0b071b9f83b9f89bfc7a5dd"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-20.zip",
+      "bytes": 454793,
+      "sha256": "6af345a84c75464446e3bb112584f074db31d8ddeec0cfd32e806c094c16358e"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-21.zip",
+      "bytes": 477674,
+      "sha256": "8587820cd3d2a03cbae77f16214381a267dfdeb2be6ca9dd88e534a3e55bd435"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-22.zip",
+      "bytes": 473813,
+      "sha256": "dec2aad39060c7ac84d67511f5207a8c88cbb9373029272dd6db1a92fe486681"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-23.zip",
+      "bytes": 481739,
+      "sha256": "2f162e565efb9ea8b98b430b322e293c60f50487ab61d5914d105f2711f8ab24"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-24.zip",
+      "bytes": 448244,
+      "sha256": "9d6d3a7e31c5a83ec1c1df4ccbb1f068786f5a87f81f89f3d798a49366f599bf"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-25.zip",
+      "bytes": 474820,
+      "sha256": "ead83cca9eb63415f2b14790133c97472adb01aea91f203171a13b2fa4d66c24"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-26.zip",
+      "bytes": 492069,
+      "sha256": "9fb22464d28510d65e005512b54a7a90eabc05b9191466b9dd11a46836007bca"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-27.zip",
+      "bytes": 461617,
+      "sha256": "3e75740b2c273e2705750c62c589ff67b5ce672a0c0608f40d89f96c952e1395"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-28.zip",
+      "bytes": 449615,
+      "sha256": "a4631b94127704847e6beff5acc01f1b97be8225c0e7512eaa41f16ec340c199"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-29.zip",
+      "bytes": 471927,
+      "sha256": "51437ed09dff380c03b6401c541a4cfa28bab58c32501357efc692aaabf9e2d1"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-30.zip",
+      "bytes": 444712,
+      "sha256": "61dab258c255812b1e20e90f10b2fe946268f1b948e228a42f52737da7080981"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-08-31.zip",
+      "bytes": 442022,
+      "sha256": "e902607212dbf551417b980732418c2bc66f60b10f4f1503065aa2cb50e5853f"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-01.zip",
+      "bytes": 453916,
+      "sha256": "66fb23f82d84a3a64f81b5136f245ee3333a7156d5a73c3f4f2e3dc914d47ea7"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-02.zip",
+      "bytes": 451026,
+      "sha256": "24c7cd747fcb74eafb960b74241654051ddc0b9bed69baf0fa669df1e1c16574"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-03.zip",
+      "bytes": 442257,
+      "sha256": "7719391f1e026e9ad2c064da44b2ea17f3db06ea2a31b284e370198fda0ec479"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-04.zip",
+      "bytes": 443161,
+      "sha256": "133995d9454104f0c8b98c5db60405eabed4dacf8db39f1ef1ef37435be95605"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-05.zip",
+      "bytes": 452722,
+      "sha256": "ac544e39c307b3543c75b3f3129222a7c495f3e3223dcdaf539c21d503f23df9"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-06.zip",
+      "bytes": 416815,
+      "sha256": "996d7fbcdad42cd41fbbca2383c915cc66076f29f674d078d7dab93199fe8477"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-07.zip",
+      "bytes": 407193,
+      "sha256": "a0cef992368b320d998a5e36ab70a5cee6226a6351f3235004777ad0be163f8a"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-08.zip",
+      "bytes": 422449,
+      "sha256": "bbbb090531cd6e22cc7d4edafffdbad72a02a00083607307d6a79079be07218e"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-09.zip",
+      "bytes": 423416,
+      "sha256": "51a2032df7e2850173060744518fbdfb5939d0a42bb365746d8c43cae54147fe"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-10.zip",
+      "bytes": 431456,
+      "sha256": "d7a10107b8dd9e3195319226819d53d63fec6e2308a6f153446cf72bdfa6fd2c"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-11.zip",
+      "bytes": 483143,
+      "sha256": "207f3cdcee4a3a4fcb9aa424c80ab0a17694177325f2eb5e3ae76be081398811"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-12.zip",
+      "bytes": 515096,
+      "sha256": "b2bf984007f1d520db9107648d2cd26340e540b5543c1c9b4e6db8241264426b"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-13.zip",
+      "bytes": 478974,
+      "sha256": "7dbdb64924610c3d89f81264975589de50d1dd4463f69302a15ef57a6eb0db8e"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-14.zip",
+      "bytes": 495335,
+      "sha256": "b3b1f067bc0e5c0d6242921cbfbaa573313b8ea2be1be719e6c4602fce40a80a"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-15.zip",
+      "bytes": 504726,
+      "sha256": "b71a1b71e0175d3bb2bae04a071bd323ad9a469bed7634c515374d8179271f8d"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-16.zip",
+      "bytes": 500853,
+      "sha256": "1f5d62a33926349f7aff92eec78802acc745906907f2ee7eaeea4c33f9e6feac"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-17.zip",
+      "bytes": 453497,
+      "sha256": "d2a12bff2745a3282fc684fff9e7332027464a46ed00a647790643d77fff18e3"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-18.zip",
+      "bytes": 478963,
+      "sha256": "e764a6ef75b593463591f2b1f59146003897dc32740b1fd4126030d7cf79da50"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-19.zip",
+      "bytes": 461341,
+      "sha256": "b815627ce8d89c10476e90260c57b41aaad14879b5f86062109b2714ad1e99f9"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-20.zip",
+      "bytes": 388990,
+      "sha256": "4df110793b948339da32310f11cf686027e273d4f2cd0b5a1b4c18e61f6d8173"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-21.zip",
+      "bytes": 392659,
+      "sha256": "4ca9f6856d60f9ff735c749de59f49d72b6fd45643890ed59e157d4d425ac4b2"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-22.zip",
+      "bytes": 464985,
+      "sha256": "d5145986f8cb0ee49ccc9a0c488ce894975f0a97779f34b4961e6a39cc6ac119"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-23.zip",
+      "bytes": 443920,
+      "sha256": "333bd3411b7e33227ad9f8c1d9acb3cc43b5d7ce13e60856e22383813e81c4b0"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-24.zip",
+      "bytes": 450232,
+      "sha256": "3c8b6147e1855163d1c004748601805d6aae6ba79cf250fc1d0e1473d0056040"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-25.zip",
+      "bytes": 485277,
+      "sha256": "96515a7a7bb212e9c549ca6ba0da99b022dc1237f5d523ed9a273c9ee9f06cba"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-26.zip",
+      "bytes": 484286,
+      "sha256": "54e1855274e91d58e0aff7de55add2656926df7ba9afa4a4ac9b481355912bfa"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-27.zip",
+      "bytes": 411525,
+      "sha256": "256b8a69981b0f73e2efee2e486c21b397be833cdb291b5db0c0d1dfe7aceda1"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-28.zip",
+      "bytes": 409973,
+      "sha256": "068800d1225042d001b5cb7241315184768ecfb86b1869e0102555b679596c9f"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-29.zip",
+      "bytes": 439217,
+      "sha256": "684de6f764e017281a0f4b87372caa0e576c66de59784652c52a6c729c8f9ee6"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-09-30.zip",
+      "bytes": 446816,
+      "sha256": "7b26774fb314debb0ac083ef976ae8b76759768ae0d18a42e413cff92097c837"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-01.zip",
+      "bytes": 450233,
+      "sha256": "6b7b548a5a7a21ae7ce7f1883373c0ff3aeb374941bd7650967e5c8241d06038"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-02.zip",
+      "bytes": 452458,
+      "sha256": "05d573f050904cb131658b311f8980ce479c78c191fee82ac2acf0ccf764cd8d"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-03.zip",
+      "bytes": 442428,
+      "sha256": "208e49d52d164ed7c6399262c1214b1c6c0eb3c2afcc21fd0a1e0119e40904b3"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-04.zip",
+      "bytes": 424896,
+      "sha256": "72966172e66ff24b579963072d4084f6c84c35c0590d679817892363a5a5787f"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-05.zip",
+      "bytes": 445179,
+      "sha256": "250a4edb0183fc06b9d6aeeac1dcbfb67a7dbcabb1a2def99d0ba8deadcf58b7"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-06.zip",
+      "bytes": 443454,
+      "sha256": "b3c662929104f3f5b25c9d238c195fdec32f63b0be01cebc2c27a8f020c56d15"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-07.zip",
+      "bytes": 443644,
+      "sha256": "a627c452b6091a95e6e4d14265d18233465b59a66665dbe8ac9a5573eb6afeaa"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-08.zip",
+      "bytes": 438030,
+      "sha256": "3787213b06abd87c521f5658c63d8a8fba6b6d4dc38d1557419deda3b8362594"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-09.zip",
+      "bytes": 435640,
+      "sha256": "caab653d0dd75d639213fc622027aac33f45cb17015acb30edcd1249c9737188"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-10.zip",
+      "bytes": 430076,
+      "sha256": "5a0f919d1579a4d4940d255fc32872c0370b1124474245643233a54ad254cf70"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-11.zip",
+      "bytes": 483555,
+      "sha256": "ef380505ec496fc8793a0b6447abf328895c0fefd8616f8da8bc641dfe510102"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-12.zip",
+      "bytes": 481857,
+      "sha256": "d7cbfbf4f24cbb4ba73fba35f1214cfce1e5495ee2948d1a7fe62ba84df6c6dd"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-13.zip",
+      "bytes": 449214,
+      "sha256": "631070e3f37ea260b7c8e3244de29b747052cf1628b264042467baa0f1d84808"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-14.zip",
+      "bytes": 477802,
+      "sha256": "18072171aaf5344f72280f57c0eb63b018b2f4a590defd1a2037871c79770b10"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-15.zip",
+      "bytes": 459439,
+      "sha256": "1a67a535353dde0bce1c265c8dd28aa46dfcdc30edbcae06c95e3aa226b24832"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-16.zip",
+      "bytes": 496354,
+      "sha256": "978518f44f829ca7de5c6559cf390b7724a01f448223df4f1a5ad911733c5513"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-17.zip",
+      "bytes": 499655,
+      "sha256": "ffd1cc2871e8f65afae1ed581b6adfd6237a356d91bbe52b616a916f5b2e7aae"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-18.zip",
+      "bytes": 444148,
+      "sha256": "607058037a51d81179c1015a4c6709f074a867917aaf273d445dad3462974546"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-19.zip",
+      "bytes": 443126,
+      "sha256": "165950ff6d08b58d1156f99caeac851e949893088bb60299f73d741f53d50e42"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-20.zip",
+      "bytes": 457381,
+      "sha256": "e833227f7b960188dec5934d6d88a962d7a67d1ba0f3528db741d56ab3cc7aa8"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-21.zip",
+      "bytes": 472332,
+      "sha256": "6322c3fce1685989c06df592d6c3ee6852a6166153e72d9d7c69af00f73e8c44"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-22.zip",
+      "bytes": 472471,
+      "sha256": "fe83817c83aea567cdbd4882fa9946b2d995663c43374f88cffa4b46243d40a1"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-23.zip",
+      "bytes": 487370,
+      "sha256": "d2acb42b7304774959e5e237d5a0a29d8ece70f69fa7c1c82ce4ab38ca4fabd3"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-24.zip",
+      "bytes": 497939,
+      "sha256": "3ba415d67207239fbeb2c5f44e6b8f3a97deb4eab703fa17d42cb8d6cce05b5d"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-25.zip",
+      "bytes": 482185,
+      "sha256": "580c6dde3b957787f01d28b71d0ef6c5f04fcfa4413e008783eb3d2e84a29a1b"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-26.zip",
+      "bytes": 478268,
+      "sha256": "516513f6b651cd4b18892b0b82b4b3f66ba22fcac66596663db7acdce621d303"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-27.zip",
+      "bytes": 450419,
+      "sha256": "128af117aed87b236366fb33bc1ee3351137f1b786cf63de74068de248dd093f"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-28.zip",
+      "bytes": 448825,
+      "sha256": "64778b73d40a44b2d1c5c478d8a026944e1cc13835bd7e4fcbe32f74182ea815"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-29.zip",
+      "bytes": 450926,
+      "sha256": "a4069850ab62af95182125fd2ef1a395a84998dd4ca9a096c316b08f6f2257b5"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-30.zip",
+      "bytes": 479353,
+      "sha256": "509b98f2ba7c65954ce2d063d1bdb4d7d950d1a1ed51b8e772a92b8ad6427126"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-10-31.zip",
+      "bytes": 460995,
+      "sha256": "71637b8ec9e4f2a1bfb1ec153f7778ad2a5be2498269291c90c3505d80702c7d"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-01.zip",
+      "bytes": 423232,
+      "sha256": "d8922d23cd566cf10a0b2cbdc75c6bed4d403303abf76f5b9851c5e1d484cbaf"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-02.zip",
+      "bytes": 422392,
+      "sha256": "62e13cab94c1a8a59ab38a6b48611f4ddefff95ac5e84f4028944b46143fe5f4"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-03.zip",
+      "bytes": 467824,
+      "sha256": "e5ea8a9dea16a3ae20fbfa4e72ad5ca8be38747b716672135ccc11f6f667bf30"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-04.zip",
+      "bytes": 482876,
+      "sha256": "946b390a0703004dbef9479b32c123659777487cbc2fafdf710d5ce587ffc2a8"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-05.zip",
+      "bytes": 470157,
+      "sha256": "f8dfa5025bec7f1d0aa0621e06f71a14f84f7aa88979ded673652f4a63b65644"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-06.zip",
+      "bytes": 475172,
+      "sha256": "2ed28510ace4b8cc12d97ff4a3cd4827940b02738fded7e192dbdcbe2666f4a6"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-07.zip",
+      "bytes": 471387,
+      "sha256": "38f3cea44f3ea870b820c10fcd375efc8947c9e39e90fc7bc5f3bf97e59205d9"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-08.zip",
+      "bytes": 440212,
+      "sha256": "328b40c0df6b9b0f6c7413dfd92e8d9f34d85656a0f7e39e15e0d793ae4edb10"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-09.zip",
+      "bytes": 454829,
+      "sha256": "a53c91b96e765275a84a2c17a64cff46d018f1ba42103b106798eded7601f53b"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-10.zip",
+      "bytes": 443765,
+      "sha256": "6d370f868dc173487c5eb38b266edd676b6967ee7f1aa2f5cf355f3f32c936b1"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-11.zip",
+      "bytes": 462004,
+      "sha256": "4ca9144617e50e141930f6cc4e14a201a5d663d845ccc9842f4adcde2b92ab9d"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-12.zip",
+      "bytes": 452115,
+      "sha256": "4d761ded1b194ff780b5fa6e33d1122d7bbd9e2c8685bd844c7003c2eb0c850e"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-13.zip",
+      "bytes": 498160,
+      "sha256": "9fd61a06e998291e07c555baa70d030909c47d4ea7ea7c8816aa9f4da9dd49d3"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-14.zip",
+      "bytes": 493639,
+      "sha256": "40e6048df85deb0c4abc2a2ff04f0b4bf091e76e99fcf38b428c3c18349d7c5c"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-15.zip",
+      "bytes": 449270,
+      "sha256": "4f3b52b275a139fe75cf8d1b073b4fbc375e8c97f8eda88428928e249a87813f"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-16.zip",
+      "bytes": 466024,
+      "sha256": "a62fe063dbc66599428c8c3f36219f5b01940a5c360f2e108e415eb54748414a"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-17.zip",
+      "bytes": 481423,
+      "sha256": "634ed60c9cc3c5940a29ad402ebb2640edcda9a2daae85b91a1d46cc57bb84a6"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-18.zip",
+      "bytes": 490596,
+      "sha256": "2756310a667dbe5a963908cf916d015cdd8391402b0d6e2d47a515d4e1b7ec9f"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-19.zip",
+      "bytes": 477205,
+      "sha256": "2c5e892fe8b497d1562885acc3fb64a01bfb4ae4ae25f6c7bafb5eb6ce2a14d2"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-20.zip",
+      "bytes": 492717,
+      "sha256": "6f63fbf6b28b027aea6449fa40ec8c5b593bcbe0a3d54c39e343535b0d4adb26"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-21.zip",
+      "bytes": 513266,
+      "sha256": "40c9ed4e38471f69fcd69210860b631ad4f6bcc2ca9dd92a2cc9fec2488be107"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-22.zip",
+      "bytes": 502785,
+      "sha256": "60622846d7dfdb11ba2004b111ebc4d32e22fe75d6f13899bb3abc66cb403881"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-23.zip",
+      "bytes": 472143,
+      "sha256": "df590189926eecdfee834ec1a714789f1bd718354baff16201bfb803c029bc67"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-24.zip",
+      "bytes": 477995,
+      "sha256": "1fb552e71dc372d0d52e0dc57c79a0e9637a5ca98ad0a5dee33240babace5d69"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-25.zip",
+      "bytes": 469811,
+      "sha256": "fd29dfa038e786d9ee54b712623fce7a91094153abfcd5a10bfa358ab002de43"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-26.zip",
+      "bytes": 479348,
+      "sha256": "15a7388f91c53831a2bf832f490f2f364d015e8cab4e3825a8daec93a6a3769c"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-27.zip",
+      "bytes": 447661,
+      "sha256": "d39cc93aba9bd0973a2eb29eb988065a14c92e2d45ed148e55c67d9a1610eb9b"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-28.zip",
+      "bytes": 463481,
+      "sha256": "9ed8df9e96a451b7d26e9546f6b893c0155c16bb197896be0d888229e2866cc6"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-29.zip",
+      "bytes": 422225,
+      "sha256": "f5b6d59ebc31ae955420ec1448bd39dde62303d9c929b12190a8d7c20489beb4"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-11-30.zip",
+      "bytes": 425307,
+      "sha256": "7247ae0df64fa52708d5e5a20e127388c926061b61e7a5b0d7c2f7ca5eebefdb"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-01.zip",
+      "bytes": 484022,
+      "sha256": "22484376e5887065fef44ec5c040b3c02e69882362cf19a2e9ad8ebcfec681c2"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-02.zip",
+      "bytes": 462623,
+      "sha256": "79d73e83115db36b550132c74eba256f8a026bdd1b4f00fee4c56ace5aff6830"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-03.zip",
+      "bytes": 466786,
+      "sha256": "6c41136c5760c2210640f2ca4a6c3e2d9c1b68a46ffa154fefedb26fe907203f"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-04.zip",
+      "bytes": 455348,
+      "sha256": "edeb0948d27aa12e6d07910600cca785a7d3efb9816b864a0189a5d915c86368"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-05.zip",
+      "bytes": 462985,
+      "sha256": "3e484780d57f319c0bd3a7b0e478ac92083f69a42e9c27e029e6b16b557233ed"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-06.zip",
+      "bytes": 424739,
+      "sha256": "5c8cbc573cd24db8505365df4c69fa30fb03ed789f8c771c140bee04021c8668"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-07.zip",
+      "bytes": 448815,
+      "sha256": "e6b35b5b37655eb2c1102d92209b2e82aa879bf9c4e826e782f069e3e1f4b3e7"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-08.zip",
+      "bytes": 454192,
+      "sha256": "cd4e13b1d62f140179ae6b0d428e5d695235a298cc17bdfe3b02a9b80a55cd99"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-09.zip",
+      "bytes": 442876,
+      "sha256": "74d8d8d5c0373f7c9ae2721cb81327cd7ded91bd77fc3efc44d03f59146ce82c"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-10.zip",
+      "bytes": 444012,
+      "sha256": "a58472cf0f1a187156f84ccc047170c1d481942d1d77fe20714f0562bea469cb"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-11.zip",
+      "bytes": 504594,
+      "sha256": "5031a75dfcbbb4af6f2c8e5699ae52233a1ecee19247787e5c486f326e23beeb"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-12.zip",
+      "bytes": 491009,
+      "sha256": "7f8e0b90d78250c35194266338973d113b5ad7c0bbcf0e1e834cadc427f5908c"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-13.zip",
+      "bytes": 396900,
+      "sha256": "fa7349f1dc424ef794f60b16acb9a7e2c5f5dcba5132011459dbb297e80bcf5a"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-14.zip",
+      "bytes": 104037,
+      "sha256": "0f49e38d4b054ef4963643fcb0326eac1a7a8e57d4edf7e8f22a2122d022dab8"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-history-001/BTCBVOLUSDT-BVOLIndex-2025-12-14.zip.CHECKSUM",
+      "bytes": 103,
+      "sha256": "04c7d95f8117a377223426ebded518f0ad17de982ca34aeb76e501e325880576"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-sample-001/BTCBVOLUSDT-BVOLIndex-2025-07-08.zip",
+      "bytes": 422436,
+      "sha256": "4e5c2b55d0f80f4f1fab234ee8a131d9c1c81e661b015c858c3acf5e954f4923"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-sample-001/BTCBVOLUSDT-BVOLIndex-2025-07-08.zip.CHECKSUM",
+      "bytes": 103,
+      "sha256": "7e1eb0e4566e5d102b08118fd6a1ff73b9488d760c427233c3050cb89217b082"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-sample-001/BTCUSDT-EOHSummary-2023-10-23.zip",
+      "bytes": 402437,
+      "sha256": "6698f267c180be81c778ee3acc98686171b96874c88871503ac67ef67fb8b022"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-sample-001/BTCUSDT-EOHSummary-2023-10-23.zip.CHECKSUM",
+      "bytes": 100,
+      "sha256": "3fd15af63c690e828d28cb9ea2f926347692adff6cc69b3fcc771541b6d7b27d"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-sample-001/ETHUSDT-EOHSummary-2023-10-23.zip",
+      "bytes": 445631,
+      "sha256": "873ea4a14a33df1853eaec330d8f2990945324217b3ccdae57915fa2d8a8e0a6"
+    },
+    {
+      "path": ".evidence/full-market-001/full-options-sample-001/ETHUSDT-EOHSummary-2023-10-23.zip.CHECKSUM",
+      "bytes": 100,
+      "sha256": "3700301decc164548aea94527f807b82ae88867c9fbb9352368d957a99186825"
+    },
+    {
+      "path": ".evidence/full-market-001/requests.lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".evidence/full-o1-001/chains.parquet",
+      "bytes": 1025126,
+      "sha256": "6f746b2350b93ba0dbdba58d4f6a53bdd9215217755949eb7fa1cbbb320fa73c"
+    },
+    {
+      "path": ".evidence/full-o1-001/exclusions.json",
+      "bytes": 6275,
+      "sha256": "9b2d72c969c1d84e1faf6fa29b27301c936178edcf045deb25f9b5c918a7cc50"
+    },
+    {
+      "path": ".evidence/full-o1-001/fits.jsonl",
+      "bytes": 699799,
+      "sha256": "06b5e365cc8f2afdb45bb491c4b9d2e3f3ffd27aa46ca2c0d24870fd03afee2b"
+    },
+    {
+      "path": ".evidence/full-o1-001/index.parquet",
+      "bytes": 28587,
+      "sha256": "0c9b02c1056a467c4f0fa0eb5217035205ae2387b9cf2bc477fd88d923d93c0e"
+    },
+    {
+      "path": ".evidence/full-o1-001/panel.parquet",
+      "bytes": 49935,
+      "sha256": "2a11492136eed667a66480f3841a7342600d2bf831c00a8f643a3ebfa693e03d"
+    },
+    {
+      "path": ".evidence/full-o1-001/predictions.parquet",
+      "bytes": 102796,
+      "sha256": "4c9ee5ade4cd304ebd2e7e18038690075908b7acd698d62025424e99e8c9d2bd"
+    },
+    {
+      "path": ".evidence/full-o1-001/source_requests.json",
+      "bytes": 175025,
+      "sha256": "bab4f94ed4085e02a1db8ed6b972e9c60983da47f3021ccfa91c1a6dca49cce8"
+    },
+    {
+      "path": ".evidence/full-o1-repeat-001.log",
+      "bytes": 6848,
+      "sha256": "d1ce3008ed2478527f09467f9fd29575d075475840e1d3a4cb94a1b3d5f57d8a"
+    },
+    {
+      "path": ".evidence/full-o1-repeat-001/chains.parquet",
+      "bytes": 1025126,
+      "sha256": "6f746b2350b93ba0dbdba58d4f6a53bdd9215217755949eb7fa1cbbb320fa73c"
+    },
+    {
+      "path": ".evidence/full-o1-repeat-001/exclusions.json",
+      "bytes": 6275,
+      "sha256": "9b2d72c969c1d84e1faf6fa29b27301c936178edcf045deb25f9b5c918a7cc50"
+    },
+    {
+      "path": ".evidence/full-o1-repeat-001/fits.jsonl",
+      "bytes": 699799,
+      "sha256": "06b5e365cc8f2afdb45bb491c4b9d2e3f3ffd27aa46ca2c0d24870fd03afee2b"
+    },
+    {
+      "path": ".evidence/full-o1-repeat-001/index.parquet",
+      "bytes": 28587,
+      "sha256": "0c9b02c1056a467c4f0fa0eb5217035205ae2387b9cf2bc477fd88d923d93c0e"
+    },
+    {
+      "path": ".evidence/full-o1-repeat-001/panel.parquet",
+      "bytes": 49935,
+      "sha256": "2a11492136eed667a66480f3841a7342600d2bf831c00a8f643a3ebfa693e03d"
+    },
+    {
+      "path": ".evidence/full-o1-repeat-001/predictions.parquet",
+      "bytes": 102796,
+      "sha256": "4c9ee5ade4cd304ebd2e7e18038690075908b7acd698d62025424e99e8c9d2bd"
+    },
+    {
+      "path": ".evidence/full-o1-repeat-001/source_requests.json",
+      "bytes": 175025,
+      "sha256": "bab4f94ed4085e02a1db8ed6b972e9c60983da47f3021ccfa91c1a6dca49cce8"
+    },
+    {
+      "path": ".evidence/full-o1-repeat-summary-001/receipt.json",
+      "bytes": 47092,
+      "sha256": "ff7737779f17a0c8e8a853445cfe82df3fb3a16d845ea85e7c6595297f1c637c"
+    },
+    {
+      "path": ".evidence/full-o1-repeat-summary-001/results.json",
+      "bytes": 8304,
+      "sha256": "d643603fa9058cd6e32a47955714465a6144fda3d67a3f9ccd112d7677594ecd"
+    },
+    {
+      "path": ".evidence/xv-model-001/daily_examples.parquet",
+      "bytes": 981855,
+      "sha256": "f170b270ba68600e97a3b1fb00e400667016ae1d4d70a924456e91b0c9ed3d68"
+    },
+    {
+      "path": "artifacts/v2/full-o1-001/decision.json",
+      "bytes": 812,
+      "sha256": "4f5e2d1d3773dfa7e98133b49cd10a7b008db0cc24eba6720a0c31ec719289b7"
+    },
+    {
+      "path": "artifacts/v2/full-o1-001/receipt.json",
+      "bytes": 46863,
+      "sha256": "076972bcedd4cf181353e3d164405e613671902c36e61ed9a4f37e4e40761d6c"
+    },
+    {
+      "path": "artifacts/v2/full-o1-001/results.json",
+      "bytes": 8297,
+      "sha256": "ec3a069e5c6e4402b93232b85381bfae12804a54656e1cdb4115ebbca7a5ea6a"
+    },
+    {
+      "path": "artifacts/v2/xv-model-001/archive.json",
+      "bytes": 75031,
+      "sha256": "ec19f58fced553997204bd126af01bb7b4232fbb3949c6f7c53709b1f5bde5ed"
+    },
+    {
+      "path": "configs/v2/artifact_policy.json",
+      "bytes": 458,
+      "sha256": "d89e34cbf8115f0e04460cec3227f5b93bc1d27b4b5d4d4775238440ac996894"
+    },
+    {
+      "path": "configs/v2/experiments/confirmation_reservation.json",
+      "bytes": 684,
+      "sha256": "d1ecdb211e8c5f8a131c6637910879a222785820d0e9c61ff053b5d6e9ec9776"
+    },
+    {
+      "path": "configs/v2/experiments/mpp_control.json",
+      "bytes": 2158,
+      "sha256": "52e9a8a1b65ead986dded877385fd7e4359ee478c62b0b31e4b058f606428220"
+    },
+    {
+      "path": "configs/v2/experiments/run_registry.json",
+      "bytes": 6404,
+      "sha256": "24313bdb40469a8eaf55d6e24b49b54211bce3d3a065f41459acd130f7048bc8"
+    },
+    {
+      "path": "configs/v2/full_envelope.json",
+      "bytes": 1197,
+      "sha256": "5f070f0eb19bd23608a67759918999ffef2dd4497ad247c5d2b196517e4681d1"
+    },
+    {
+      "path": "configs/v2/full_o1_frozen.json",
+      "bytes": 2928,
+      "sha256": "7faaf28c6f17cc4bed1ae38dd8e0e57078030fe3153647baedfd444500f6f067"
+    },
+    {
+      "path": "configs/v2/full_options_catalog_001.json",
+      "bytes": 954,
+      "sha256": "bc54854161f4a2370910ae5a5fb54b2592c933690636d4a47271ebccd36460e1"
+    },
+    {
+      "path": "configs/v2/full_options_catalog_002.json",
+      "bytes": 968,
+      "sha256": "a931a7af0f5ec93795518b7ee46c8e5d3012bebfa82528ef3641e28dd6ff0bc1"
+    },
+    {
+      "path": "configs/v2/full_options_catalog_003.json",
+      "bytes": 1544,
+      "sha256": "e85b7c356d5cf6068fd0f357242cc7695e5db1c635cda6a4cef7328c68b7e558"
+    },
+    {
+      "path": "configs/v2/full_options_catalog_004.json",
+      "bytes": 1020,
+      "sha256": "f1cdf354a1dc86b1bbc7d22cdcccba5dfe94767fc7834ffbd733eb8cdb4f55bc"
+    },
+    {
+      "path": "configs/v2/full_options_history_001.json",
+      "bytes": 49171,
+      "sha256": "b8e664cd233935c670973d0d5f41023b6f11e9c4c7f3985ac6082c6b46c4bbdd"
+    },
+    {
+      "path": "configs/v2/full_options_sample_001.json",
+      "bytes": 2368,
+      "sha256": "38a287752dfc3d01323d887698d9af6c982d86e0d70c42a392130efad8af0101"
+    },
+    {
+      "path": "configs/v2/requirements.txt",
+      "bytes": 87,
+      "sha256": "d223993fe629c684bfbafdc2702692194082ada58750f104e21c40d99ef34373"
+    },
+    {
+      "path": "configs/v2/xpr_frozen.json",
+      "bytes": 6292,
+      "sha256": "7d4d9d7ff5c07e34a263f7ad39815d89293758047025b385ed8c171636b33f4f"
+    },
+    {
+      "path": "configs/v2/xpr_replay_sources.json",
+      "bytes": 2040,
+      "sha256": "2be30f082f341be6bdfdb29f4721bd22f0dc3a3f6ed03a7758dec75ab69094de"
+    },
+    {
+      "path": "configs/v2/xv_frozen.json",
+      "bytes": 1312,
+      "sha256": "0191e865aecec14b2ea3aa098f002e3acfb4d09b2e938902376c7a72f7d83bf9"
+    },
+    {
+      "path": "tools/v2/analyze_xv.py",
+      "bytes": 9768,
+      "sha256": "ebf8771ddb207eb5f02c9ba7508467948f95e09d1d9a888059022aa88bb67822"
+    },
+    {
+      "path": "tools/v2/artifact_policy.py",
+      "bytes": 3759,
+      "sha256": "a846cbfd54558b54495cae210812fc5285c1ad6de5162e8184b768b46cdec6ec"
+    },
+    {
+      "path": "tools/v2/audit_continual.py",
+      "bytes": 10054,
+      "sha256": "aff4d9b3f8bae298a458e01ba9637f6d8e4aedba7aa678d5e87d02afec52bd6d"
+    },
+    {
+      "path": "tools/v2/audit_long_utility.py",
+      "bytes": 17372,
+      "sha256": "58e5912f429bc8dda42110ef96b8efcb93189524098936fbe497dcfed8638df7"
+    },
+    {
+      "path": "tools/v2/audit_memory_resource.py",
+      "bytes": 11418,
+      "sha256": "7c27d05452bb3dd6528d2b10b10f7cd2d81ce6fcd24f1dd9717bebe94b0e999d"
+    },
+    {
+      "path": "tools/v2/audit_mpp.py",
+      "bytes": 5712,
+      "sha256": "a781275358dca5b27ea8bc40e970a6437e3ec4495cfaa866e527aed990bfe65d"
+    },
+    {
+      "path": "tools/v2/audit_result_logs.py",
+      "bytes": 7145,
+      "sha256": "2fc6edadc55daf85945123a0c37196d19fd3fdb743974fdc176d3a6f3b51851d"
+    },
+    {
+      "path": "tools/v2/audit_xpr_funding.py",
+      "bytes": 2926,
+      "sha256": "625e9149c79c359ec10c0100fec0cc6284eda28ec95e9dbd7468b9a7c225d0f6"
+    },
+    {
+      "path": "tools/v2/check.py",
+      "bytes": 533,
+      "sha256": "dcf03a39020fca7d00f470a95c92410e29086c28f556515e2a110b69d8f9f14e"
+    },
+    {
+      "path": "tools/v2/diagnose_experts.py",
+      "bytes": 13056,
+      "sha256": "e70e0a1e4933c5e2283d66613dee2be911f908c9b5b88e67c07396cb015f2ad7"
+    },
+    {
+      "path": "tools/v2/download_funding.py",
+      "bytes": 6816,
+      "sha256": "1d944470beebb13d8578229102ae62f212d9fd729d91637ef633f41dc7cf6bf5"
+    },
+    {
+      "path": "tools/v2/evidence_archive.py",
+      "bytes": 6681,
+      "sha256": "b5d4def016fed81d6d2b3d4330dcf21912342b579044841e18dccfd2b7e0b541"
+    },
+    {
+      "path": "tools/v2/extract_fixture.py",
+      "bytes": 8128,
+      "sha256": "5701a894c0fdca4abdea31540f2bb1e6448313f0159cae0a4476f702e8ec55a9"
+    },
+    {
+      "path": "tools/v2/fetch_full_batch.py",
+      "bytes": 8126,
+      "sha256": "f49065f0be11925a5daf139b0f6bc11ae2d84210da57d25b2c3af0ad60f1c64e"
+    },
+    {
+      "path": "tools/v2/fetch_xpr_funding.py",
+      "bytes": 4904,
+      "sha256": "c1bd5a1d22635317a110c80244fa8163395da62cb462c2b8b174bc1278b0190a"
+    },
+    {
+      "path": "tools/v2/plan_xpr_confirmation.py",
+      "bytes": 7525,
+      "sha256": "7c7b50822e03a0b24636cbc11645a495fdfc00fffe13d353f56cf0fbfc319609"
+    },
+    {
+      "path": "tools/v2/profile_memory.py",
+      "bytes": 4237,
+      "sha256": "f49c29d49fca2219ba0c190b0f3d5a0e42e503b75d8924d0b09fae48dadaa818"
+    },
+    {
+      "path": "tools/v2/report_long_utility.py",
+      "bytes": 13808,
+      "sha256": "f2ef1c2126051bb30a2fb169bd3e9f29e5c43b397e9ec1be26966e328c3be3d6"
+    },
+    {
+      "path": "tools/v2/report_memory_resource.py",
+      "bytes": 11212,
+      "sha256": "543d8c066e408138188e912f0662e7e40c15e198dd20309bdfe1943f8236e10a"
+    },
+    {
+      "path": "tools/v2/report_mpp.py",
+      "bytes": 1446,
+      "sha256": "d1c80f013121779af488a20391653e19d0a999c4da5b83701e42e90c45757098"
+    },
+    {
+      "path": "tools/v2/restore_xpr_inputs.py",
+      "bytes": 3896,
+      "sha256": "5cfbf566d6b69bd8c42aa4ebbcc3fe132e7cdd4668bca3ec5e2acaa3c7139ff9"
+    },
+    {
+      "path": "tools/v2/restore_xpr_replay.py",
+      "bytes": 1744,
+      "sha256": "24f266c6e732660deb7aa61d2d438da62edc07f8b69ecd6f3ad1f8a0bf9dcac2"
+    },
+    {
+      "path": "tools/v2/restore_xv_fits.py",
+      "bytes": 1754,
+      "sha256": "48c6db8bc4dc1a05eaf0756aa20df5247c2baaeb07a92a55f32ca4b1668ade4b"
+    },
+    {
+      "path": "tools/v2/run_cached.py",
+      "bytes": 12503,
+      "sha256": "3a850173c52f4dd0615708c47a4367a76f2d6338f37ac567af820e89d781b33f"
+    },
+    {
+      "path": "tools/v2/run_continual.py",
+      "bytes": 11163,
+      "sha256": "864fcbd42258396433f899d6b0ebd4b206233eec55b5ca8fabbd9dcfea1aa916"
+    },
+    {
+      "path": "tools/v2/run_full_options.py",
+      "bytes": 7144,
+      "sha256": "6c457adb322f10d2fa8c8cbcb41891e5f989eb33f3d2a992bd550235668e8ed3"
+    },
+    {
+      "path": "tools/v2/run_hierarchy.py",
+      "bytes": 14270,
+      "sha256": "f8dd1c02ed0732d35546a745a314e3cd0cdd6365400e1d57f7a30c230d975796"
+    },
+    {
+      "path": "tools/v2/run_joint.py",
+      "bytes": 26660,
+      "sha256": "b771e8b2f73121f658f4a5ea25702b729b00f88283677e911e62d9b311ff0c02"
+    },
+    {
+      "path": "tools/v2/run_long_utility.py",
+      "bytes": 16378,
+      "sha256": "cf7c7a22198f10b6237eca9bac342fda3bed747a4d72654df59d089c693a7407"
+    },
+    {
+      "path": "tools/v2/run_memory_resource.py",
+      "bytes": 13508,
+      "sha256": "9277a40b45898de51553219271cb52db84ddbd4a09af40cf85d2ea43f81da352"
+    },
+    {
+      "path": "tools/v2/run_mpp.py",
+      "bytes": 23337,
+      "sha256": "e62719b90cbe3090bb9c74a88ebd48485b3fa066da6be90293460efaead4c083"
+    },
+    {
+      "path": "tools/v2/run_replay.py",
+      "bytes": 3785,
+      "sha256": "eac4fee4e01b2f42f4f1a15f6a0e8ef2c48513bfdd8a7062987b04015eac3101"
+    },
+    {
+      "path": "tools/v2/run_sweep.py",
+      "bytes": 2628,
+      "sha256": "d6ea4f11f792723b764318225d8287b924079fd882c525e44f7ce826ea357e8f"
+    },
+    {
+      "path": "tools/v2/run_synthetic.py",
+      "bytes": 3870,
+      "sha256": "a1ca401075d1df2348b11220a02aa80045a1d6e1b3707a976ca847b1faf970ca"
+    },
+    {
+      "path": "tools/v2/run_vertical.py",
+      "bytes": 10882,
+      "sha256": "21f9d36fce10ee9a1eb8f0ccada3fa7a52d1bbb747eb9b37c4a38d5c0bc0ba36"
+    },
+    {
+      "path": "tools/v2/run_xpr_fixtures.py",
+      "bytes": 2382,
+      "sha256": "7a71c07ff38d6135a73c0532b86bf7d039f56e05dae3440a712881fa7f4052bc"
+    },
+    {
+      "path": "tools/v2/run_xpr_replay.py",
+      "bytes": 5707,
+      "sha256": "948350c5106ec9aa4d3fc6a3cd0f42d29cd7044de9662c3f866be85f6b99cd74"
+    },
+    {
+      "path": "tools/v2/run_xpr_risk.py",
+      "bytes": 7641,
+      "sha256": "da7de62e3b22ea77f1a327a535ae32c3d0bb28d7c0aea017a87ac9c4f7bea999"
+    },
+    {
+      "path": "tools/v2/run_xpr_weekend.py",
+      "bytes": 8742,
+      "sha256": "3894cf7339f8636d8d9a2b30d8146c0c4b1b865c46fae4984644f0550657a969"
+    },
+    {
+      "path": "tools/v2/run_xv.py",
+      "bytes": 7236,
+      "sha256": "7f68fe67811f16e5b8f2531cc9cc58f762770865d426ee47eb8a81653e310a64"
+    },
+    {
+      "path": "tools/v2/sample_funding.py",
+      "bytes": 1322,
+      "sha256": "ca20de9c51a7ff9ac33bb9257c7d7f9eb9436871d4527485db62cd6697bb9394"
+    },
+    {
+      "path": "tools/v2/xpr_forward_log.py",
+      "bytes": 3385,
+      "sha256": "515014dddd23e2978859d1f0e404c0876a33b25c686b396cc8b69615b6b3fe3f"
+    },
+    {
+      "path": "trading_agents/__init__.py",
+      "bytes": 1799,
+      "sha256": "9efbac2a84316f096f0552dfffb4d2269900285bf274f5dbbd975a4043776b88"
+    },
+    {
+      "path": "trading_agents/v2/__init__.py",
+      "bytes": 102,
+      "sha256": "ba5586878ca5b0c406b97e3ddcb3e61999723eb65b6eb28d5c947c3232952efc"
+    },
+    {
+      "path": "trading_agents/v2/__main__.py",
+      "bytes": 884,
+      "sha256": "2d72272f23b553d715f8e02b66b5f33b9c7202d92360c8bf20f0f82b3254ca35"
+    },
+    {
+      "path": "trading_agents/v2/cached.py",
+      "bytes": 4200,
+      "sha256": "a677afb282021dad8bc93db978f9677f4e66d3699ecf793630b6e5832b6a56ac"
+    },
+    {
+      "path": "trading_agents/v2/competence.py",
+      "bytes": 12405,
+      "sha256": "933251201750c67c28079d75c3239cb339a385f38d619785ba8ca5651ef26eff"
+    },
+    {
+      "path": "trading_agents/v2/config.py",
+      "bytes": 4716,
+      "sha256": "256e960a97f7e50d8a335c13dc01b497960a120bb927ec72c785ee48f7ea3f3c"
+    },
+    {
+      "path": "trading_agents/v2/continual_study.py",
+      "bytes": 7663,
+      "sha256": "6d29e27ce1b87ae776874cecf258bbf8375dd30fed47be5d0b3a9874ed082ecb"
+    },
+    {
+      "path": "trading_agents/v2/contracts.py",
+      "bytes": 9242,
+      "sha256": "c4f54743098d4c7c7db81c64d7f5b0432d1991da48e5485216d8ab00537c06f5"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/__init__.py",
+      "bytes": 83,
+      "sha256": "d1aa01d0a94dd001fe0a476a957bcac1375e65c52c186fd5a11e6218b4ab10ca"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/models.py",
+      "bytes": 4373,
+      "sha256": "cab52d5a3baaf0c071ad2a302880ea7f23e369c74b1fa7e405d15c3462c43613"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/panel.py",
+      "bytes": 7709,
+      "sha256": "10b19834e8d83dd9edc187bd96f35cdfe2c35124c541ce2d96bff659d85774ee"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/runner.py",
+      "bytes": 5725,
+      "sha256": "35ed7ef2a8997033487a3759b895101226bfae3cbac79dc59451b55714704768"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/statistics.py",
+      "bytes": 5197,
+      "sha256": "53e40054eec474f6e581b424be50be044655f7a5b1223d6a2624de8564453a2f"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/__init__.py",
+      "bytes": 84,
+      "sha256": "d1e765c13e59e7ff0bc06b62cc8807ecba7ce757592642ea7435459b437d599e"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/account.py",
+      "bytes": 10401,
+      "sha256": "db1c34a63768a3f34e01979064df7bb68309484b3d660e7e543059d55c8c3876"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/allocation.py",
+      "bytes": 13645,
+      "sha256": "6535b7746be4acd233dd281d8a940759275cb162b0feba82f5528b846c411ad9"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/data.py",
+      "bytes": 11804,
+      "sha256": "7e6d74a6b16491bceee7e811806664cb8a60f4eb1d2c1e8d4c0c0dc35bff180f"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/fixtures.py",
+      "bytes": 6348,
+      "sha256": "7b390f96fd3ff4a6bcae71ca2e9fa101eb1bcc3ed1312033098a84b62c354220"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/forward.py",
+      "bytes": 10750,
+      "sha256": "951d23254b6ce64591087d4f947976f9f5efd80f072039f92c41d5ef176e2224"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/historical.py",
+      "bytes": 20424,
+      "sha256": "2535dec92e32e3a17feafb390b25803ca91746fb7255d0be72c1a0c36dcac761"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/risk.py",
+      "bytes": 9377,
+      "sha256": "b2295e933d55dab1438ed2375c0c4b1c4568d2a701364079d9df7a99bed6e15e"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/scoring.py",
+      "bytes": 3976,
+      "sha256": "f5fbb8f94482a344b6d2de2940cda67519efaac521aad99cabc8331a2c802ffc"
+    },
+    {
+      "path": "trading_agents/v2/cross_asset/xpr/weekend.py",
+      "bytes": 5451,
+      "sha256": "e1510753f7fa90b3bb18e1f0753215d5c0f7c4ad6e45627328fe52da471c1846"
+    },
+    {
+      "path": "trading_agents/v2/data.py",
+      "bytes": 1209,
+      "sha256": "c5134fdf13cf8eff36199cdde1e6e443f31df027285ce3eef1463700d497e112"
+    },
+    {
+      "path": "trading_agents/v2/execution.py",
+      "bytes": 15206,
+      "sha256": "4f4e26d2b2de48b7009766c68db0fca9813c46bfbb7813725ac8cd5d6fb0536c"
+    },
+    {
+      "path": "trading_agents/v2/experts.py",
+      "bytes": 4816,
+      "sha256": "4f4cc5623dc7a198442b9aff0988a26aa78181ae9feb7cc1ddc44dd2c09a99dc"
+    },
+    {
+      "path": "trading_agents/v2/fast_memory.py",
+      "bytes": 6200,
+      "sha256": "9d7b50f329adc37350bf11afd886a345bf6726348fa7a769e4d34e521befd00f"
+    },
+    {
+      "path": "trading_agents/v2/guards.py",
+      "bytes": 2087,
+      "sha256": "3ed180a62fc098f66ea2ccd006dbebf69927f045b0bea4f363cd6d7cfe88c5c2"
+    },
+    {
+      "path": "trading_agents/v2/hierarchy.py",
+      "bytes": 6103,
+      "sha256": "53ffcfaab33be070fd2cd9aec6c1a01140da4f7320d4adfea0d52c083b0f2008"
+    },
+    {
+      "path": "trading_agents/v2/integration.py",
+      "bytes": 2591,
+      "sha256": "6263969ecaffdcaf68f3dc93763ca9b3dbede78eb2df9e29fca392025598eaaf"
+    },
+    {
+      "path": "trading_agents/v2/joint.py",
+      "bytes": 19181,
+      "sha256": "68fcdd7ee23bfd7ae4a48fc5305e24972a6e8a68a733bdabb5e18bc2312e5ea3"
+    },
+    {
+      "path": "trading_agents/v2/learning.py",
+      "bytes": 8574,
+      "sha256": "ca9b16576486c52cd5571f2683123de2e6e6047a61318bc60e42baee2477054d"
+    },
+    {
+      "path": "trading_agents/v2/ledger.py",
+      "bytes": 9933,
+      "sha256": "04ce5e9c182959d6dc7d344036e30d7e631352d8a0683b5b4eb79d4ceb30e653"
+    },
+    {
+      "path": "trading_agents/v2/metrics.py",
+      "bytes": 2210,
+      "sha256": "74980b4757d3117e01215f1115cccd9c8c69468311adcdb9c89c2a28c6242b2c"
+    },
+    {
+      "path": "trading_agents/v2/mpp.py",
+      "bytes": 7022,
+      "sha256": "066344b313fb7cba9cfbe3b46c39ee7124d3d95079327c60d8a0dcb4aad70285"
+    },
+    {
+      "path": "trading_agents/v2/options_intelligence/__init__.py",
+      "bytes": 78,
+      "sha256": "02926d59bb01a894fc43177ef5752392b031fa9223e12d2d5e95499db2f03bc8"
+    },
+    {
+      "path": "trading_agents/v2/options_intelligence/contracts.py",
+      "bytes": 6662,
+      "sha256": "d446d3e82da43daa232f12067ba5b6a6705ca2470cad24532d41c2c5b002a22e"
+    },
+    {
+      "path": "trading_agents/v2/options_intelligence/data.py",
+      "bytes": 5859,
+      "sha256": "aaf87b2f29c2c12359e66d38beda67c6c09c6be676f65631cc182a59ec1a0fe7"
+    },
+    {
+      "path": "trading_agents/v2/options_intelligence/features.py",
+      "bytes": 3701,
+      "sha256": "c2d68d51e631879a0b4ea3e4ec7ceccd82c9850f3ccd0f6ac5a6d7f11382f92e"
+    },
+    {
+      "path": "trading_agents/v2/options_intelligence/study.py",
+      "bytes": 6246,
+      "sha256": "84df6df84668414463bda150d0e02f2a8e6065ceb19bd3e50b27d197c37873a6"
+    },
+    {
+      "path": "trading_agents/v2/portfolio.py",
+      "bytes": 5039,
+      "sha256": "2b8ed3d531c61d62def1d47e9c8a73c2f4af50837ee546a5709bb8a31acf6c08"
+    },
+    {
+      "path": "trading_agents/v2/provenance.py",
+      "bytes": 1421,
+      "sha256": "19c37b24fa3d909e4b663a205d47c57152c68d94f61368323a402160b82ae998"
+    },
+    {
+      "path": "trading_agents/v2/public_data.py",
+      "bytes": 3912,
+      "sha256": "485365a6dced63d17dffdbe1e21ee6b69e576141f3b777864fe469a9da66761a"
+    },
+    {
+      "path": "trading_agents/v2/replay.py",
+      "bytes": 9302,
+      "sha256": "6e082fa5d17262b9ac4a31223ed83db4e86c6a134d57bf938c6ffafb5b6b742d"
+    },
+    {
+      "path": "trading_agents/v2/retention.py",
+      "bytes": 15659,
+      "sha256": "cba851b896c31b8638efb00cbd334a465850ad15879964bbd20730485d9b40ac"
+    },
+    {
+      "path": "trading_agents/v2/structural_study.py",
+      "bytes": 5965,
+      "sha256": "d7f1098b6231b0ccba141297b6761c996fbe68ed551a2e4c4d32517c458f5088"
+    },
+    {
+      "path": "trading_agents/v2/synthetic.py",
+      "bytes": 9299,
+      "sha256": "81ff6f8e0caded658988ba35a2ce9f854f8c7714de60cea6f370f95b4826bcd4"
+    },
+    {
+      "path": "trading_agents/v2/timing.py",
+      "bytes": 4747,
+      "sha256": "7d312201edf692978d9176c96183d61e0cb94046c2e64729290ab160c20b8364"
+    },
+    {
+      "path": "trading_agents/v2/utility.py",
+      "bytes": 4896,
+      "sha256": "9bb37f46d46f854b1401170a693cba67a20acef176276b652dea98ab03185839"
+    }
+  ],
+  "publication": "local only; no upload authorization implied"
+}
