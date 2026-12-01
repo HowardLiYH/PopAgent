@@ -8,6 +8,20 @@ from ..experts import REGISTRY, FittedExpert
 from ..guards import ExecutionMode, offline_runtime
 from ..provenance import digest
 
+_WORKER_GUARD = None
+
+
+def initialize_worker():
+    global _WORKER_GUARD
+    if _WORKER_GUARD is not None:
+        raise RuntimeError("one guard per worker lifetime")
+    _WORKER_GUARD = offline_runtime(ExecutionMode())
+    _WORKER_GUARD.__enter__()
+
+
+def worker_ready(_):
+    return True
+
 
 def restore_expert(snapshot):
     spec = next((s for s in REGISTRY if s.expert_id == snapshot["expert_id"]), None)
@@ -62,11 +76,8 @@ def restore_expert(snapshot):
 def job(payload):
     """Pure local inference; identity and output separated from timing/resource metrics."""
     started, cpu = time.perf_counter(), time.process_time()
-    with offline_runtime(ExecutionMode()):
-        model = restore_expert(payload["snapshot"])
-        prediction = model.predict(
-            np.asarray(payload["features"], dtype=float)
-        ).tolist()
+    model = restore_expert(payload["snapshot"])
+    prediction = model.predict(np.asarray(payload["features"], dtype=float)).tolist()
     rss = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
     return (
         dict(
