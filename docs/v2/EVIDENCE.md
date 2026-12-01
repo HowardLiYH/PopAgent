@@ -1,0 +1,40 @@
+# PopAgent evidence register
+
+Reconciled against main `0e3cd3442ccf834b3b59e5d73fdf72df2676f189`.
+[Current scope](SCOPE_DECISION_20261201.md) controls further work. Original reports,
+parameters, results and promotion decisions are preserved. An effect is conditional
+on its target, controls, sample and assumptions; none below establishes live alpha.
+
+| Question / target | Method and comparator | Data/window; run | Effect / uncertainty | Decision and principal limit |
+|---|---|---|---|---|
+| Does flow add forecast/trading information? | A2 flow vs A1 funding, matched four-hour task | BTC Apr 1–Oct 31 2026 endpoint, 1,278 decisions; pilot Stage 2 | MSE worsens by 0.627% of zero-MSE; improvement CI [−1.548%, +0.442%]. Hourly utility +0.095 bp [−0.452, +0.715]. | Primary gate failed; secondary equal return +11.93% is not a replacement primary. [Report](../../pilots/free/results/STAGE2_RESULTS.md). Bar execution, inspected history. |
+| Does equal's BTC result transfer? | Frozen equal vs cash/price, ETH/SOL four contrasts | 2022–Oct 2026; equal robustness | Cumulative BTC/ETH/SOL +15.93/−31.19/−38.47%; all four adjusted ETH/SOL intervals include zero | Insufficient transfer evidence. Overlapping periods/crypto assets dependent; no prospective claim. [Report](../../pilots/free/equal_robustness/results/FINAL_ROBUSTNESS.md). |
+| Can free liquidation maps support a daily task? | Schemas, coverage, signed sizes, aggregate maps | 13 snapshot dates, 15 files/201,689,265 bytes; pilot Stage 3 | BTC/ETH/SOL median threshold coverage 95.35/95.98/85.79%; zero consecutive-day pairs; no exact snapshot/publication times | Prototype support, daily predictive task not ready. No inferential CI invented for schema checks. [Report](../../pilots/free/results/STAGE3_LIQUIDATION.md). |
+| Can HL price/funding forecasts improve on zero? | Price, price/funding, two-component mean | 359 matched four-hour decisions/asset; Oct–Nov 2026 diagnostic | All tested models slightly higher MSE than zero; all six adjusted improvement intervals include zero | No established advantage; separate 3,000-row diagnostic, not frozen 5,000-row three-component activation. [Results](../../pilots/hyperliquid/results/diagnostic_results.json). |
+| Is the frozen paper infrastructure running causally? | Prediction-before-fill, immutable lock, public observations | equal-forward-2026-11-30; latest published 2026-12-01 03:03 UTC | 231 events, 4,611 observations, five missed slots, zero predictions/fills | Operational evidence only; no efficacy interval or conclusion. [Status](../../pilots/free/forward/results/status.json). |
+| Does four-expert aggregation improve mark-return MSE? | Equal/best/Hedge/FS/discounted/contextual vs zero and individual experts | BTC/ETH/SOL 2025 and Jan–Oct 2026, 4,013 rows/asset; m2-cached-001-r4 | Equal worse in 6/6 slices; 5/6 descriptive seven-day-block intervals cross zero | No robust equal advantage. Frozen pre-2024 experts, modeled availability, reused history. [M2](M2_BASELINE_REPORT.md). |
+| Does the causal forecast-to-ledger loop reconcile? | Cash/equal/Hedge/FS, three cost/latency profiles | One BTC week, 12 trials; m2-vertical-001-r3 | All repeats exact; active base controls same three fills and 10023.650700202259275785 final equity from 10000 | G2 scoped engineering pass; no annualized efficacy inference. [M2](M2_BASELINE_REPORT.md). |
+| Do learning controls behave under known shifts? | Conventional gates, oracle reference and masks | 96 main + 144 sensitivity cases; m3-synthetic-001-r2, m3-sweep-001 | Fixed-share strongest in six main families; contextual in frequent/rare; family means and descriptive seed intervals retained | G3 control pass, rankings generator-dependent. Sweep is coverage supplement. [M3](M3_SYNTHETIC_REPORT.md). |
+| Does the frozen hierarchy improve learning? | Slow/shrunk hierarchy vs FS and flat contextual | 96 cases, 12 seed clusters; m4-structural-001 | MSE +24.74% [20.87,29.14] vs FS; +13.23% [12.55,13.94] vs contextual; CPU 4.42× contextual | Rejected under frozen criteria. Twelve reused-market intervals all cross zero; faster ablations not promoted. [M4](M4_HIERARCHY_ABLATION.md). |
+| Does competence memory help recurrence? | Memory vs FS/discounted | 96 routing cases; m5-routing-001 | Recurrence MSE −2.65% [−2.99,−2.32] vs FS, −26.64% [−28.31,−24.82] vs discounted; CPU 2.013×/2.516× | No promotion: resource fails. Twelve seed clusters, synthetic full-information convention. [M5](M5_CONTINUAL_LEARNING_REPORT.md). |
+| Does archived activation preserve accuracy? | Archive vs random/round-robin/full registry; memory+archive controls | Same 96 routing cases | Archive +12.98% [10.85,15.38] vs full registry; combination −0.51% [−3.25,2.64] vs full registry | Archive not supported; combination protected/noninferiority bounds fail or inconclusive. Precomputed masking is not inference savings. [M5](M5_CONTINUAL_LEARNING_REPORT.md). |
+| Do parameter checkpoints avoid adaptation loss? | Checkpoint bank vs rolling and replay refits | 48 cases; m5-parameters-001 | +24.10% [12.04,40.14] vs rolling; +2.04% [−5.85,11.75] vs replay | No promotion. True coefficient updates, context dependence/capacity mismatch disclosed. [M5](M5_CONTINUAL_LEARNING_REPORT.md). |
+| Does gated transfer help? | Gated vs none/unconditional partial pooling | 48 cases; m5-transfer-001; 96 attempts | Recurrence −18.35% [−26.22,−2.90] vs none; −21.51% [−37.51,−10.56] vs pooling; CPU 6.65×/6.71× | No promotion: cost and protected stationary coverage fail. 79 eligible/19 accepted/60 exact rollbacks. [M5](M5_CONTINUAL_LEARNING_REPORT.md). |
+| Can equivalent memory implementation meet cost/context gates? | Fast memory vs original, FS, discounted | 384 cases, 7,680 episodes, 12 clusters; m5-memory-resource-002 | CPU fast/original .8286 [.8247,.8329]; fast/discounted 2.1865 [2.1762,2.1970]. Remapped recurrence +1.041% [.835,1.310] vs FS | Exact semantics; no continuation: cost and context protection fail. 15/16 accuracy protections pass; host/synthetic scope only. [Stage 21](M5_MEMORY_RESOURCE_REPORT.md). |
+| Is the shared portfolio engine consistent? | Seven controls, three profiles; one authoritative account | 21 one-week trials; m7-joint-week-001-r2 | Deterministic replay/restore, funding/risk/OMS invariants and golden cases pass | G7 engineering scope, not alpha. USDT cross 1× conservative approximation. [Validation](M7_PORTFOLIO_VALIDATION.md). |
+| Do longer matched portfolios support hierarchy? | Nine policies × two periods × three profiles | 54 trials; m7-long-utility-001, 2025 and Jan–Oct 2026 | Hierarchy 0/8 required contrasts; equal base returns −6.49%/−1.87%; 433,512 states independently reconciled | No hierarchy continuation or robust ensemble edge. Common proposal caps do not equal realized risk; 18 late profiles never fill. [Report](M7_LONG_UTILITY_REPORT.md). |
+
+Intervals above retain their original definitions. Most synthetic/long-utility
+intervals are pointwise and exploratory; they are not new simultaneous guarantees.
+Compounded returns are not the paired mean-return estimands used in bootstrap tests.
+Read each report for all controls, protected conditions, timing and cost exclusions.
+
+## Evidence integrity and review status
+
+All results are same-agent implementation/audit evidence. Separate mathematical
+references and deterministic repetitions strengthen checks, but do not constitute
+independent human replication. [Review package](REPRODUCIBILITY_PACKAGE.md) identifies
+commands, dependencies, fixture hashes, expected values and local-data limitations.
+The master and confirmation reservation remain unchanged. Future research follows
+the [design and multiplicity rules](EXPERIMENT_PROTOCOL.md#reconciled-research-rules-for-new-studies),
+without relabeling prior inspected windows as untouched.

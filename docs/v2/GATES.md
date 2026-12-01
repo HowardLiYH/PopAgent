@@ -1,5 +1,7 @@
 # V2.2 acceptance gates and research decisions
 
+**Current ordering:** [reconciled scope decision](SCOPE_DECISION_20261201.md) and [bounded package](WORK_PACKAGE_20261201.md) supersede earlier next-work suggestions. [Evidence index](EVIDENCE.md). Historical results and gate decisions below are preserved.
+
 **Updated November 30, 2026.** Source: [master roadmap](MASTER_ROADMAP.md); execution checklist: [PROGRESS](PROGRESS.md). **G0–G3 pass within their documented engineering/control scope; no scientific promotion or capacity tier is certified.** Existing pilot reports are prior evidence, not acceptance of a new V2 protocol.
 
 ## Decision rules and required record

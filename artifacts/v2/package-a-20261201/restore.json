@@ -1,0 +1,12 @@
+{
+  "verified_files": 391,
+  "verified_bytes": 57907384,
+  "restored": true,
+  "report_sha256": "c2bdcf8e789906f406d5286c5eaf1380bcfd5ff07a9a82f63bba72eeefb82539",
+  "report_reconstructed_exactly": true,
+  "cpu_diagnostics_exact": true,
+  "efficacy_rerun": false,
+  "independent_reviewer": false,
+  "archive_tool_sha256": "b5d4def016fed81d6d2b3d4330dcf21912342b579044841e18dccfd2b7e0b541",
+  "final_verifier_repeated_restore_and_report": true
+}

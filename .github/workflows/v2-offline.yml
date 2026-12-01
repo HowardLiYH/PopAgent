@@ -10,6 +10,8 @@ jobs:
         python: ['3.11', '3.12']
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '${{ matrix.python }}'
@@ -17,3 +19,13 @@ jobs:
       - run: python -m ruff check trading_agents/v2 tests/v2 tools/v2
       - run: python -m ruff format --check trading_agents/v2 tests/v2 tools/v2
       - run: python tools/v2/check.py
+      - name: Check forward-only research artifact budgets
+        env:
+          ARTIFACT_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          ARTIFACT_HEAD: ${{ github.sha }}
+        shell: bash
+        run: |
+          if [[ -z "$ARTIFACT_BASE" || "$ARTIFACT_BASE" =~ ^0+$ ]]; then
+            ARTIFACT_BASE=$(python -c 'import json; print(json.load(open("configs/v2/artifact_policy.json"))["grandfather_commit"])')
+          fi
+          python tools/v2/artifact_policy.py --base "$ARTIFACT_BASE" --head "$ARTIFACT_HEAD"

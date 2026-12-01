@@ -1,0 +1,14 @@
+{
+  "v2_tests": 139,
+  "migration_tests": 24,
+  "pilot_tests": 44,
+  "legacy_known_failure_retained": true,
+  "all_existing_research_artifact_hashes_unchanged": true,
+  "master_tasks": 126,
+  "checked_tasks": 66,
+  "readme_lines": 131,
+  "eight_original_mermaid_blocks_identical": true,
+  "new_readme_overview_diagrams": 1,
+  "relative_links_resolve": true,
+  "frozen_source_files_unchanged": true
+}

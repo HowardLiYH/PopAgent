@@ -94,10 +94,46 @@ def test_explicit_local_cash_reproduction_is_labelled():
 
 
 def test_frozen_pilot_sources_configs_and_reports_are_unchanged():
+    from tools.audit.checkpoint_exports import verify_forward_exports
     baseline = json.loads((ROOT / "artifacts/v2/m0-audit-20261130/baseline/source_snapshot.json").read_text())
     for item in baseline["files"]:
+        # Runtime exports grow under the frozen protocol. Verify their old prefix,
+        # full hash chain and derived status below; source and static reports stay exact.
+        if item["path"].startswith("pilots/free/forward/results/daily/") or item["path"] in {
+            "pilots/free/forward/results/status.json",
+            "pilots/free/forward/results/predictions.csv",
+            "pilots/free/forward/results/simulated_trades.csv",
+        }:
+            continue
         if item["path"].startswith(("pilots/", "configs/single/")) or item["path"] == "configs/multi_asset.yaml":
             assert hashlib.sha256((ROOT / item["path"]).read_bytes()).hexdigest() == item["sha256"], item["path"]
+    verify_forward_exports(ROOT, baseline["files"])
+
+
+@pytest.mark.parametrize("corruption", ("journal_prefix", "status_count", "csv_row"))
+def test_checkpoint_validation_rejects_history_or_export_changes(tmp_path, corruption):
+    import shutil
+    from tools.audit.checkpoint_exports import verify_forward_exports
+    prefix = Path("pilots/free/forward")
+    target = tmp_path / prefix
+    target.mkdir(parents=True)
+    for name in ("source_lock.json", "protocol.json"):
+        shutil.copyfile(ROOT / prefix / name, target / name)
+    shutil.copytree(ROOT / prefix / "results", target / "results")
+    baseline = json.loads((ROOT / "artifacts/v2/m0-audit-20261130/baseline/source_snapshot.json").read_text())
+    verify_forward_exports(tmp_path, baseline["files"])
+    if corruption == "journal_prefix":
+        path = target / "results/daily/2026-11-30.jsonl"
+        path.write_text(path.read_text().replace("initial_flat_paper_balance", "changed_initial_balance", 1))
+    elif corruption == "status_count":
+        path = target / "results/status.json"
+        value = json.loads(path.read_text()); value["prediction_batches"] += 1
+        path.write_text(json.dumps(value))
+    else:
+        path = target / "results/predictions.csv"
+        path.write_text(path.read_text() + "fake,now,BTCUSDT,0,0,0,0,0,0,fit,forged\n")
+    with pytest.raises(ValueError):
+        verify_forward_exports(tmp_path, baseline["files"])
 
 
 def test_registry_reserves_separate_disabled_run_and_journal_identities():

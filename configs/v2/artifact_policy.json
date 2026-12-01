@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "units": "decimal bytes (1 MB = 1000000 bytes)",
+  "scope": "New or changed research evidence under artifacts/; new research output must use artifacts/v2/<run_id>/. Existing frozen operational pilot exports retain their separate publication rules.",
+  "grandfather_commit": "0e3cd3442ccf834b3b59e5d73fdf72df2676f189",
+  "per_file_bytes": 1000000,
+  "per_run_bytes": 5000000,
+  "approved_exceptions": {},
+  "approved_run_exceptions": {}
+}
