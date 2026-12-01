@@ -1,0 +1,59 @@
+{
+  "run_id": "free-settlement-source-001",
+  "purpose": "one revision check of four known missing June24 slots; no new price/reference data or efficacy",
+  "permission": "Vision CC BY-NC-SA4.0 noncommercial historical research; native funding-rate-only archive. Vendor marks and signed API excluded.",
+  "terms_url": "https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md",
+  "terms_sha256": "e0e663011b5aca448b0076fd09724491352a5dec6bcd50d8059c9cc1bf0cdedd",
+  "no_retries": true,
+  "no_redirects": true,
+  "requests": [
+    {
+      "symbol": "XAUUSDT",
+      "name": "XAUUSDT-fundingRate-2026-06.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 65536
+    },
+    {
+      "symbol": "XAUUSDT",
+      "name": "XAUUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAUUSDT/XAUUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "XAGUSDT",
+      "name": "XAGUSDT-fundingRate-2026-06.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 65536
+    },
+    {
+      "symbol": "XAGUSDT",
+      "name": "XAGUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/XAGUSDT/XAGUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "CLUSDT",
+      "name": "CLUSDT-fundingRate-2026-06.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 65536
+    },
+    {
+      "symbol": "CLUSDT",
+      "name": "CLUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/CLUSDT/CLUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 512
+    },
+    {
+      "symbol": "BZUSDT",
+      "name": "BZUSDT-fundingRate-2026-06.zip",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-06.zip",
+      "max_bytes": 65536
+    },
+    {
+      "symbol": "BZUSDT",
+      "name": "BZUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BZUSDT/BZUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "max_bytes": 512
+    }
+  ]
+}
