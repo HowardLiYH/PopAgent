@@ -1,0 +1,285 @@
+{
+  "selection_frozen_in": "acquisition_plan.json",
+  "catalog": [
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "BTCUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "selected": true,
+      "reason": "selected native cache/core/extension"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "ETHUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "selected": true,
+      "reason": "selected native cache/core/extension"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "SOLUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "selected": true,
+      "reason": "selected native cache/core/extension"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "XAUUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "selected": true,
+      "reason": "selected native cache/core/extension"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "XAGUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "selected": true,
+      "reason": "selected native cache/core/extension"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "TSLAUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "selected": true,
+      "reason": "selected native cache/core/extension"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "NVDAUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "selected": true,
+      "reason": "selected native cache/core/extension"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "CLUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "selected": true,
+      "reason": "selected native cache/core/extension"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "BZUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "selected": true,
+      "reason": "selected native cache/core/extension"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "QQQUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "selected": true,
+      "reason": "selected native cache/core/extension"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "SPYUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "selected": true,
+      "reason": "selected native cache/core/extension"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "AAPLUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "selected": true,
+      "reason": "selected native cache/core/extension"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "MSFTUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "selected": false,
+      "reason": "launch/unit evidence not verified within frozen frame"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "AMDUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "selected": false,
+      "reason": "launch/unit evidence not verified within frozen frame"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "native",
+        "native_instrument_id": "BTC",
+        "metadata_version": "5fd702bf8f83141765a66c21b12be7abb54d6184da88198e9693ca2447326701"
+      },
+      "selected": false,
+      "reason": "native source eligibility/listing ledger not established in bounded frame; no price acquisition"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "native",
+        "native_instrument_id": "ETH",
+        "metadata_version": "5fd702bf8f83141765a66c21b12be7abb54d6184da88198e9693ca2447326701"
+      },
+      "selected": false,
+      "reason": "native source eligibility/listing ledger not established in bounded frame; no price acquisition"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "native",
+        "native_instrument_id": "SOL",
+        "metadata_version": "5fd702bf8f83141765a66c21b12be7abb54d6184da88198e9693ca2447326701"
+      },
+      "selected": false,
+      "reason": "native source eligibility/listing ledger not established in bounded frame; no price acquisition"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:XYZ100",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "selected": false,
+      "reason": "native source eligibility/listing ledger not established in bounded frame; no price acquisition"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:TSLA",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "selected": false,
+      "reason": "native source eligibility/listing ledger not established in bounded frame; no price acquisition"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:NVDA",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "selected": false,
+      "reason": "native source eligibility/listing ledger not established in bounded frame; no price acquisition"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:GOLD",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "selected": false,
+      "reason": "native source eligibility/listing ledger not established in bounded frame; no price acquisition"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:SILVER",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "selected": false,
+      "reason": "native source eligibility/listing ledger not established in bounded frame; no price acquisition"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:CL",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "selected": false,
+      "reason": "native source eligibility/listing ledger not established in bounded frame; no price acquisition"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:SP500",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "selected": false,
+      "reason": "native source eligibility/listing ledger not established in bounded frame; no price acquisition"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:SPY",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "selected": false,
+      "reason": "absent alias"
+    },
+    {
+      "identity": {
+        "venue": "hyperliquid",
+        "deployer_or_market": "xyz",
+        "native_instrument_id": "xyz:QQQ",
+        "metadata_version": "32096710edff766b6310c32276bca6423d395107909b1b54970bb1d74c4814dd"
+      },
+      "selected": false,
+      "reason": "absent alias"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "NGUSDT",
+        "metadata_version": "3e07d64bb074c818053f9ca65f4f9d85db831aadacc20a9b943f73e6280b622e"
+      },
+      "selected": false,
+      "reason": "absent alias"
+    },
+    {
+      "identity": {
+        "venue": "binance",
+        "deployer_or_market": "usdsm",
+        "native_instrument_id": "TSMUSDT"
+      },
+      "selected": true,
+      "reason": "same primary listing notice as QQQ/AAPL/SPY; native metadata verified"
+    }
+  ],
+  "bias": "Current-source availability/survivorship frame, not exhaustive historical listings."
+}
