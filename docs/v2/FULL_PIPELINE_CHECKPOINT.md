@@ -38,7 +38,7 @@ inventory again contains 0 entries; no scheduler action was taken.
 A temporary free-space reading of 4.44 GB blocked C6. The owner explicitly permitted a
 3 GB reserve and100 MB aggregate new C6–C7 evidence including restore copies. The OS later
 reported more free space; accepted runs preserved the stricter 6 GB guard. All evidence,
-archive, restore and test-temporary bytes are measured in the final receipt below;
+archive, restore and test-temporary bytes are measured in the [final storage receipt](../../artifacts/v2/full-c7-001/storage_budget.json);
 no prior data was deleted by this work. Same-disk archives are not off-host backups.
 
 ## Canonical tasks and research gates
@@ -72,3 +72,5 @@ is not an approval or powered financial experiment. Any independent scientific s
 requires its own frozen hypothesis, informative power and explicit approval before
 opening. Do not activate schedules, collect reserved data, buy history or reopen a
 closed candidate automatically.
+
+Final stage artifacts: [readiness](../../artifacts/v2/full-c7-001/readiness.json), [verification](../../artifacts/v2/full-c7-001/verification.json), [complete local archive manifest](../../artifacts/v2/full-c7-001/archive.json), [fresh restore](../../artifacts/v2/full-c7-001/restore.json). The C6–C7 combined evidence has a conservative bound of9.06MB including a1MB final-metadata allowance, below the100MB owner cap.

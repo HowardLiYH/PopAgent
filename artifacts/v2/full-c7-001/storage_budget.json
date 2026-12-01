@@ -1,0 +1,15 @@
+{
+  "measured_bytes": 8053970,
+  "final_receipt_and_git_publication_manifest_allowance_bytes": 1000000,
+  "conservative_total_bound_bytes": 9053970,
+  "approved_limit_bytes": 100000000,
+  "free_disk_bytes": 9115959296,
+  "owner_approved_floor_bytes": 3000000000,
+  "actual_run_guard_bytes": 6000000000,
+  "deleted_existing_files": false,
+  "scope": "C6/C7 output, artifacts, source-list/script/paper/test logs, complete archives and restores, plus all currently retained pytest temporary files; code/git storage is not evidence",
+  "archives": {
+    "full-c7-001.tar.gz": "c6d8010a6196bd24770bbbbd18f85a70d81b2127fe3b881c65853b5619a09590",
+    "full-c6-001.tar.gz": "7c9a94bf5540945747f20621d6bbec9b636ec441662d12708c352893e7bde625"
+  }
+}
