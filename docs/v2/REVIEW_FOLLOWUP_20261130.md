@@ -18,6 +18,8 @@ Verified using GitHub PR metadata and fetched Git trees on November 30, 2026:
 | #4 → main | Open; head `88f3c79` at inspection | V2 still needs propagation and integration review |
 | Stage 16 | New `codex/v2-long-utility-2026-11-30`, based on `5037319` | Carries forward merged history; live pilot worktrees unchanged |
 
+[Stage 17](INTEGRATION_REVIEW.md) adds the preservation audit, fresh pilot/migration tests and [draft integration PR #9](https://github.com/HowardLiYH/PopAgent/pull/9). No main merge has occurred.
+
 Thus the review's “four open draft PRs” is stale. Main still has status documentation without the V2 implementation. The README repository-map error is corrected. Merge status alone is not independent scientific review or acceptance. F07 stays open until the actual integration and preservation checks complete.
 
 ## Follow-up checklist mapped to the existing roadmap
@@ -26,10 +28,10 @@ These 26 review actions are a working priority list, not 26 additional master ta
 
 ### P0: frozen portfolio study
 
-- [x] Implement and validate the longer runner — L46/P75; [Stage 16 evidence](https://github.com/HowardLiYH/PopAgent/blob/aa535d99c2c3cd9c6ac4a10e258123b4f1193e4a/docs/v2/M7_LONG_RUNNER_VALIDATION.md). External independent replication remains open.
+- [x] Implement and validate the longer runner — L46/P75; [Stage 16 evidence](https://github.com/HowardLiYH/PopAgent/blob/f41338445767f43902bbd2e9204d846f0b915953/docs/v2/M7_LONG_RUNNER_VALIDATION.md). External independent replication remains open.
 - [ ] Execute all 54 declared trials without outcome-driven tuning — L46/P75.
 - [ ] Audit/report net return, drawdown, realized exposure, turnover and uncertainty — L46/P75.
-- [x] Keep reused history separate from confirmation — F09; [frozen protocol](https://github.com/HowardLiYH/PopAgent/blob/aa535d99c2c3cd9c6ac4a10e258123b4f1193e4a/docs/v2/M7_LONG_UTILITY_PROTOCOL.md).
+- [x] Keep reused history separate from confirmation — F09; [frozen protocol](https://github.com/HowardLiYH/PopAgent/blob/f41338445767f43902bbd2e9204d846f0b915953/docs/v2/M7_LONG_UTILITY_PROTOCOL.md).
 
 ### P0: integration and review
 
