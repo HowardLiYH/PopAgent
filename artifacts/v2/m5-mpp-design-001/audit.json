@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "cases": 384,
+  "method_episodes": 2304,
+  "independent_posterior_updates": 393216,
+  "maximum_mpp_reference_error": 2.4424906541753444e-15,
+  "absolute_tolerance": 1e-12,
+  "learner_reruns": 0,
+  "primary_seeds_opened": false,
+  "independently_replicated": false,
+  "scope": "Same-agent independent arithmetic implementation on complete saved evidence"
+}
