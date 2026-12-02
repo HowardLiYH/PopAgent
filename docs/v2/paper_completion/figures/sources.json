@@ -16,8 +16,8 @@
     "forecast_table.tex": "1252db362732d8b41b2cd2f318de4ff0cf29eeb427eaa3b88b4094b6e5f3d4fb",
     "control_diagnostic.png": "21eb598f141ad3f72a3bf0ce12afbd2e336f5cbccccffff4b4be908c43bc9637",
     "operational_table.tex": "1afe5a853ab8ec79bf6d4071673926eaab9c864886c21f4bfd97f612091b66fa",
-    "architecture.pdf": "bc65d4c46c9c7828203a65f8cce11b1ac3b9c7b6650d3502099967e95267126f",
-    "architecture.png": "74e08ef6b2035ac93e71ff78d9bb7a7ccb18362491237ad4af22631ad8857600"
+    "architecture.pdf": "b0d277760169a5ca472ef44a178b31df1d49cae36c62877bfee2d2af5db03673",
+    "architecture.png": "09dc2d774480b07d66c8cabd2e69e4257be150dc5dde0b4572c2e8cb6c30b6db"
   },
   "architecture": "schematic; all other figures use named derived data"
 }

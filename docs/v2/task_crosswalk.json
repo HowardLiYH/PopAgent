@@ -2,7 +2,7 @@
   "baseline_commit": "a8fd5eb49728fae266b8b0a0a968541cf59d3123",
   "canonical_total": 126,
   "baseline_validated": 66,
-  "updated_date": "2026-12-01",
+  "updated_date": "2026-12-02",
   "tasks": [
     {
       "task": "L56",
@@ -961,5 +961,5 @@
   ],
   "current_validated": 78,
   "remaining_unchecked": 48,
-  "current_checkpoint": "MR working prototype and bounded experiments complete; 78/126 validated, 48 dependencies; no promotion or operation"
+  "current_checkpoint": "PC0-PC4 paper and source-reproduced control study complete for author review;78/126 validated,48 remaining; no model promotion or operation. See docs/v2/paper_completion/PAPER_COMPLETION_CHECKPOINT.md"
 }

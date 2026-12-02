@@ -10,7 +10,10 @@
     "status_and_read_depth": "Published; introductory text",
     "target_inputs_architecture_comparators_sample_cost_findings": "Vowel discrimination; input-gated independent neural experts; classical specialization. Detailed split and comparators not inspected; financial costs not applicable.",
     "relation": "Establishes conditional gating; no novelty claim for MR gate.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "3",
+    "number": "1",
+    "pages": "79--87"
   },
   {
     "key": "jordan1994",
@@ -23,7 +26,10 @@
     "status_and_read_depth": "Published; metadata; related 1993 conference introduction only",
     "target_inputs_architecture_comparators_sample_cost_findings": "Hierarchical mixture/EM background. The accessible hme.pdf is the earlier conference paper, not this journal text. Journal sample, baselines and results not audited; financial costs not applicable.",
     "relation": "Hierarchy is established; do not infer journal details from the conference version.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "6",
+    "number": "2",
+    "pages": "181--214"
   },
   {
     "key": "shazeer2017",
@@ -114,7 +120,10 @@
     "status_and_read_depth": "Published; v3 abstract/metadata",
     "target_inputs_architecture_comparators_sample_cost_findings": "Grouped time series; local/global representation and complexity comparison. Detailed benchmark splits not read; financial costs not applicable.",
     "relation": "Motivates pooling controls without a universal finite-sample dominance claim.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "37",
+    "number": "4",
+    "pages": "1632--1653"
   },
   {
     "key": "hamilton1994",
@@ -127,7 +136,10 @@
     "status_and_read_depth": "Published; indexed primary abstract",
     "target_inputs_architecture_comparators_sample_cost_findings": "US weekly returns; Markov switching ARCH, Gaussian/Student innovations and multiple regimes. Exact split/costs not read.",
     "relation": "Latent financial regimes precede neural gates; MR does not estimate this Markov model.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "64",
+    "number": "1--2",
+    "pages": "307--333"
   },
   {
     "key": "corsi2009",
@@ -140,7 +152,10 @@
     "status_and_read_depth": "Published; indexed first-page abstract",
     "target_inputs_architecture_comparators_sample_cost_findings": "Multi-horizon realized-volatility regression; detailed sample/baseline tables not read in this pass; financial execution not audited.",
     "relation": "Our 1/7/30-day log-variance ridge/smearing model is a declared adaptation, not exact replication.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "7",
+    "number": "2",
+    "pages": "174--196"
   },
   {
     "key": "patton2011",
@@ -153,7 +168,10 @@
     "status_and_read_depth": "Published author copy; introduction, section3 assumptions/propositions",
     "target_inputs_architecture_comparators_sample_cost_findings": "Noisy volatility proxies and loss-ranking robustness under conditional unbiasedness/regularity; QLIKE/MSE examples. Empirical tables not re-audited; no execution controller.",
     "relation": "Our hourly RV is a proxy; do not transfer robustness to the nonlinear risk-target loss.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "160",
+    "number": "1",
+    "pages": "246--256"
   },
   {
     "key": "bollerslev2018",
@@ -166,7 +184,10 @@
     "status_and_read_depth": "Published VOR; introduction and section5 utility equations11–19, selected methods",
     "target_inputs_architecture_comparators_sample_cost_findings": "58 instruments across four classes, over20years; HAR/HExp/global models from daily/intraday information. Conditional constant Sharpe and mean-variance utility imply inverse-standard-deviation scaling; cost/speed analysis included. Reports pooling gains. Exact replication not performed.",
     "relation": "Prior art for pooling and economic evaluation; our10% target is fixed, not empirically optimal utility.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "31",
+    "number": "7",
+    "pages": "2729--2773"
   },
   {
     "key": "ye2026",
@@ -192,7 +213,10 @@
     "status_and_read_depth": "Published78:101524; indexed primary abstract/snippets; full access blocked",
     "target_inputs_architecture_comparators_sample_cost_findings": "Ten global stock indices, Jan2000–Dec2021; daily/weekly/monthly RV, linear/nonlinear and macro/financial/sentiment inputs. Reports no general nonlinear advantage and different statistical/economic rankings. Exact splits, timing policy and costs not verified.",
     "relation": "Strong precedent for negative comparisons; do not invent method details from abstract.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "78",
+    "number": "",
+    "pages": "101524"
   },
   {
     "key": "wade2026",
@@ -218,7 +242,10 @@
     "status_and_read_depth": "Published89:101779; primary indexed abstract and author publication list; full access blocked",
     "target_inputs_architecture_comparators_sample_cost_findings": "Spot Bitcoin daily/weekly/monthly volatility; HAR with perpetual funding/volatility inputs. Reports funding information. Exact sample, feature clocks, comparison grid and costs not verified.",
     "relation": "Supports FI motivation, not a native-perpetual replication; FI not started.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "89",
+    "number": "",
+    "pages": "101779"
   },
   {
     "key": "event2026",
@@ -231,7 +258,10 @@
     "status_and_read_depth": "Publisher research article, published2026-11-09,34(12):9317–9351; abstract/references",
     "target_inputs_architecture_comparators_sample_cost_findings": "Return forecasting; FOMC/CPI/NFP information; LSTM/GRU/Transformer gate and regime blending; linear/HAR/GARCH controls and long-only cost-bearing portfolio. Exact sample/splits/cost magnitude not verified.",
     "relation": "MoE plus portfolio outcomes already studied. Publisher page had no identified correction/retraction notice; this is not exhaustive clearance. No decisive reliance on positive result.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "34",
+    "number": "12",
+    "pages": "9317--9351"
   },
   {
     "key": "liu2026",
@@ -257,7 +287,10 @@
     "status_and_read_depth": "Published109:110572 per author record; indexed publisher abstract/excerpts",
     "target_inputs_architecture_comparators_sample_cost_findings": "LLM volatility estimates and portfolio construction; discusses scaling/covariance geometry and costs. Exact samples/training/splits and numerical effects not independently verified.",
     "relation": "Additional recent forecast-to-portfolio precedent; no LLM benchmark added.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "109",
+    "number": "",
+    "pages": "110572"
   },
   {
     "key": "ackerer2026",
@@ -270,7 +303,10 @@
     "status_and_read_depth": "Published36(3):481–499; NBERw32936 abstract/published-version record",
     "target_inputs_architecture_comparators_sample_cost_findings": "Linear/inverse/quanto perpetual pricing and funding anchoring; no-arbitrage theory. No empirical forecast train/test or portfolio-cost benchmark relevant here.",
     "relation": "Contract mechanics are distinct from alpha and realized funding settlement.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "36",
+    "number": "3",
+    "pages": "481--499"
   },
   {
     "key": "boyd2017",
@@ -283,7 +319,10 @@
     "status_and_read_depth": "Published3(1):1–76; author abstract, PDF section4.1/equation4.5",
     "target_inputs_architecture_comparators_sample_cost_findings": "Risk/return/cost constrained single/multiperiod trading; forecast horizons and transaction/holding costs. Selected formulation read, not all experiments or data splits.",
     "relation": "Our repeated scalar/XP rule is not MPC or a solved multistep optimal-control problem.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "3",
+    "number": "1",
+    "pages": "1--76"
   },
   {
     "key": "nystrup2019",
@@ -296,7 +335,10 @@
     "status_and_read_depth": "Published282:245–271; sections2.2–2.3/formulation",
     "target_inputs_architecture_comparators_sample_cost_findings": "HMM forecasts, receding horizon, drawdown-sensitive risk aversion, transaction/holding costs. Multi-decade experiment described; exact split/results not re-audited.",
     "relation": "Genuine MPC prior art; not implemented or validated by our risk-scale derivation.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "282",
+    "number": "",
+    "pages": "245--271"
   },
   {
     "key": "moreira2017",
@@ -309,7 +351,10 @@
     "status_and_read_depth": "Published72(4):1611–1644; NBER abstract and author data description",
     "target_inputs_architecture_comparators_sample_cost_findings": "Factor returns scaled by inverse variance. Detailed historical split/cost tables not read; reported risk-adjusted gains are in a different setting.",
     "relation": "Inverse variance differs from our inverse standard deviation; no transfer of alpha.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "72",
+    "number": "4",
+    "pages": "1611--1644"
   },
   {
     "key": "harvey2018",
@@ -322,7 +367,10 @@
     "status_and_read_depth": "Published45(1):14–33; institutional metadata/author first-page extract",
     "target_inputs_architecture_comparators_sample_cost_findings": "Volatility targeting across asset classes; tail/risk effects. Exact samples/comparators/costs not audited in this pass.",
     "relation": "Avoid universal Sharpe/utility claims; report exposure and costs.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "45",
+    "number": "1",
+    "pages": "14--33"
   },
   {
     "key": "elmachtoub2022",
@@ -335,7 +383,10 @@
     "status_and_read_depth": "Published68(1):9–26; v5 abstract,2020-11-19",
     "target_inputs_architecture_comparators_sample_cost_findings": "Predicted linear costs passed to optimization, SPO/SPO+ decision-induced training loss. Detailed empirical splits not read; financial cost controller not our setting.",
     "relation": "Our models are QLIKE-trained and decision-evaluated, not SPO-trained; no imported consistency theorem.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "68",
+    "number": "1",
+    "pages": "9--26"
   },
   {
     "key": "politis1992",
@@ -361,6 +412,9 @@
     "status_and_read_depth": "Published20(4); author repository abstract/conclusion from working version",
     "target_inputs_architecture_comparators_sample_cost_findings": "Selection bias/CSCV in strategy evaluation; exact experiments not re-audited, no PC implementation of PBO.",
     "relation": "Date bootstrap does not undo prior model/sample inspection; label all PC evidence exploratory.",
-    "verified_on": "2026-12-02"
+    "verified_on": "2026-12-02",
+    "volume": "20",
+    "number": "4",
+    "pages": ""
   }
 ]

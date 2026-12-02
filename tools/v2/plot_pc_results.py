@@ -43,7 +43,7 @@ def main():
         plt.close(fig)
 
     fig, ax = plt.subplots(figsize=(10, 3.25))
-    ax.set_xlim(0, 10)
+    ax.set_xlim(0, 10.2)
     ax.set_ylim(0, 3.3)
     ax.axis("off")
     nodes = [
