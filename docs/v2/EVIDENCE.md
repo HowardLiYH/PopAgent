@@ -1,6 +1,6 @@
 # PopAgent evidence register
 
-**Current ER2a checkpoint:** [Frozen execution package](ER_EXECUTION_PLAN.md), 78/126 canonical tasks validated and 48 remaining. Cached inputs/archives verified; B/C all-case protocol frozen before outcomes. All 13 B cases completed; C and source reproduction pending. Lossless archive refinement preserves every case and the unchanged resource limits; 319 offline tests pass locally. Models fixed; schedules/loggers/live and test trading disabled. ER uses a 6 GB reserve and 150 MB total evidence cap. Latest completed full CI: 297 offline tests on Python 3.11/3.12 at RA4.
+**Current ER3 checkpoint:** [Complete rule-aware result](ER_RULE_AWARE_RESULTS.md): all 26 B/C cases and full source reproduction pass; 320 local offline tests. Canonical **78/126 validated, 48 remaining**. Original models/results are intact; schedules/loggers/live/test transport remain disabled. ER retains the 6 GB reserve and 150 MB cap. Large journals remain local with public manifests; independent backup is still missing. Source decisions/final reconciliation follow. Latest completed CI at ER2a passed 319 tests on Python 3.11/3.12.
 
 <details>
 <summary>Historical checkpoint summaries; earlier counts and next steps are superseded</summary>

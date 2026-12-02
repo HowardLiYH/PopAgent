@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "run_id": "er3-reproducer-v2-001",
+  "source_commit": "19c630e1707f81c6a1fb57479d633e1e417fd23e",
+  "dataset_permission": "project code and explanation only; no data changes",
+  "archive_file": "er3-reproducer-v2-001.tar.gz",
+  "archive_sha256": "29bd282384a6f8ee6dfc293a011098286cd2a1be18a48486b09373de56f7e482",
+  "archive_bytes": 4050,
+  "uncompressed_bytes": 10322,
+  "files": [
+    {
+      "path": "docs/v2/ER_BACKUP_AND_REPRODUCTION.md",
+      "bytes": 3688,
+      "sha256": "689cbb633cee557e9e5762c6d75240e9d23ac13d496454681731a799c0dbb796"
+    },
+    {
+      "path": "tests/v2/test_er_bundle.py",
+      "bytes": 1521,
+      "sha256": "8910465f6a6f146e20735593984a08e7797246bb14f7cbd809b3259aacd2c61f"
+    },
+    {
+      "path": "tools/v2/reproduce_er_v2.py",
+      "bytes": 5113,
+      "sha256": "e94cc6bd0e81937e797ebd149a2aa4a5bb6809ed184fd4afaaf8b213aa9ec87b"
+    }
+  ],
+  "publication": "local only; no upload authorization implied"
+}

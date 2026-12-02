@@ -29,3 +29,15 @@ def test_lossless_dedup_preserves_distinct_case_identity_and_every_field():
         decode_case(objects, broken)
     with pytest.raises(ValueError, match="conflicting"):
         add_case(objects, cases, "a", b)
+
+
+def test_decimal_journals_round_trip_by_canonical_content_not_python_type():
+    from decimal import Decimal
+    from trading_agents.v2.provenance import canonical
+
+    original = {"orders": {"one": {"quantity": Decimal("0.001000")}}}
+    objects, cases = {}, {}
+    add_case(objects, cases, "decimal", original)
+    restored = decode_case(objects, cases["decimal"])
+    assert restored != original
+    assert canonical(restored) == canonical(original)

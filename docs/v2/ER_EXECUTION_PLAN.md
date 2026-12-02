@@ -11,8 +11,8 @@ It cannot establish new alpha or complete historical venue certification.
 - [x] ER0: reconcile current status, verify cached inputs and archive hashes, freeze
   the full comparison and resource envelope before outcomes.
 - [x] ER1: implement and validate additive rule-aware admission and rounding.
-- [ ] ER2: execute all 13 original cases under both frozen B and C scenarios.
-- [ ] ER3: preserve complete journals, restore/reproduce results and pin backup dependencies.
+- [x] ER2: execute all 13 original cases under both frozen B and C scenarios.
+- [x] ER3: preserve complete journals, restore/reproduce results and pin backup dependencies.
 - [ ] ER4: resolve documentary access choices and prepare unsent clarification requests.
 - [ ] ER5: record the conditional scientific decision, without new model fitting.
 - [ ] ER6: reconcile all 48 remaining canonical tasks and close this bounded package.
@@ -142,3 +142,25 @@ final write, check actual archive and extraction sizes. The 6 GB free reserve,
 150 MB total including failed attempts, 45-minute phase limit and no-deletion
 rule stay unchanged. A failure to fit is a hard stop, never a partial-data result.
 The added corruption/deduplication test brings the offline suite to 319 tests.
+
+
+Reproducer serialization clarification: the archived first reproducer included a
+Python-object equality check between in-memory Decimal quantities and decoded JSON
+strings. These are different Python types despite identical canonical evidence.
+The additive `tools/v2/reproduce_er_v2.py` compares canonical representations, while
+retaining full canonical hashes, original compressed hashes, original source replay
+and all cashbook checks. Its small companion archive accompanies the untouched
+main bundle. This is a serialization correction, not an economics or result change.
+
+
+## ER2–ER3 completed result
+
+All 26 B/C cases completed and all 26 full journals reproduced byte-for-byte from
+freshly restored source inputs, including every derived table, canonical checksum
+and original compressed checksum. The main archive is 47,743,800 bytes and restores
+327 members / 49,030,893 bytes, with 215 lossless sections preserving every case.
+The corrected reproducer companion is 4,050 bytes; the original archive is intact.
+[Full results](ER_RULE_AWARE_RESULTS.md), [archive](../../artifacts/v2/er3-final-001/archive.json),
+[reproduction receipt](../../artifacts/v2/er3-final-001/reproduction.json) and
+[backup dependency manifest](../../artifacts/v2/er3-backup-001/dependencies.json).
+The suite passes 320 offline tests. No model, source, schedule or transport changes.

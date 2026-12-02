@@ -5,15 +5,29 @@ can improve financial forecasts and risk decisions. The long-term target remains
 six-domain, multi-asset research system with a coordinated portfolio view, separate
 collateral ledgers, independent risk controls and causal execution. Only supported components should earn inclusion.
 
-**Current status — December 1, 2026:** [ER0–ER6 rule-aware execution package](docs/v2/ER_EXECUTION_PLAN.md) is in progress. **78/126 canonical tasks validated; 48 remain.** ER0/ER1 are complete. All 13 dated-rule B cases have run; current-rule C and full archive reproduction are next. The adapter and lossless archive layout pass 319 offline tests. The 6 GB reserve is satisfied after the owner freed space; the ER evidence cap is 150 MB. Models remain fixed; schedules and live trading remain disabled. No candidate is promoted.
+**Current status — December 1, 2026:** [ER0–ER6 rule-aware execution package](docs/v2/ER_EXECUTION_PLAN.md) is in progress. **78/126 canonical tasks validated; 48 remain.** ER0–ER3 are complete: all 26 B/C cases ran and reproduced byte-for-byte from a fresh restore. The directional cases remain positive under the tested assumptions; long-only cases remain negative. **320 offline tests pass.** Source decisions and final reconciliation are next. The 6 GB reserve is satisfied after the owner freed space; the ER evidence cap is 150 MB. Models remain fixed; schedules and live trading remain disabled. No candidate is promoted.
 
 - [x] ER0: reconcile status, verify inputs and freeze protocol.
 - [x] ER1: validate the additive rule-aware execution adapter.
-- [ ] ER2: run all 13 cases for both frozen scenarios.
-- [ ] ER3: archive, restore, reproduce and document backup dependencies.
+- [x] ER2: run all 13 cases for both frozen scenarios.
+- [x] ER3: archive, restore, reproduce and document backup dependencies.
 - [ ] ER4: clarify free/academic data access using documentation only.
 - [ ] ER5: record the conditional scientific next step.
 - [ ] ER6: reconcile the remaining tasks and close the package.
+
+[All-case results](docs/v2/ER_RULE_AWARE_RESULTS.md) · [Archive and backup procedure](docs/v2/ER_BACKUP_AND_REPRODUCTION.md)
+
+```mermaid
+flowchart LR
+ W[Frozen model weights and 13 cases] --> B[Dated rules plus named assumptions]
+ W --> C[Current rules as counterfactual]
+ B --> R[Round deltas and independently admit risk]
+ C --> R
+ R --> F[Later native fills, actual funding, mark ledger]
+ F --> J[All 26 journals and independent cashbooks]
+ J --> V[Fresh restore and byte-exact source reproduction]
+ V --> G[Historical depth and complete rules still required]
+```
 
 [Live checklist](docs/v2/PROGRESS.md) · [ER protocol and limits](docs/v2/ER_EXECUTION_PLAN.md) · [RA remaining dependencies](docs/v2/RA_REMAINING_TASKS.md)
 
@@ -290,7 +304,7 @@ dynamic populations, learned distributions and higher capacity tiers remain defe
 experimental and planned components. A future sparse MoE must route **before**
 expensive inference; masking precomputed forecasts does not demonstrate compute savings.
 
-## Cross-asset checklist and next decision
+## Historical cross-asset deliveries and unresolved gates
 
 - [x] **XA0:** reconcile main, baseline tests, frozen evidence and cancelled schedules.
 - [x] **XA1:** verify 24 current native identifiers and retain three absent aliases.
@@ -310,7 +324,7 @@ expensive inference; masking precomputed forecasts does not demonstrate compute 
 
 XA/XC were audit/design stages; XV and XP-R now add implemented offline research
 and actual exploratory results. Their checkpoint retained **66/126** canonical tasks;
-the later C0–C7 acceptance reconciliation raises the current count to **73/126**. New XP funding acquisition: **132 requests / 71,877 bytes / $0**.
+C0–C7 later reached **73/126**. These are historical counts; the current total is **78/126**. New XP funding acquisition: **132 requests / 71,877 bytes / $0**.
 The source batch is closed. Forecast and financial confirmation remain deferred.
 
 ```mermaid
@@ -354,12 +368,12 @@ flowchart LR
  X["Jan–Mar 2027 reserve: LOCKED"] -.-> N
 ```
 
-The final C0–C7 suite passes **257 V2 tests**. Earlier migration/pilot baselines were
+The historical C0–C7 suite passed **257 V2 tests**. The ER suite now passes **320 offline tests**. Earlier migration/pilot baselines were
 24 and 44 passes; the legacy baseline had 40 passes and one known transfer-timing
 failure. Those historical suites were not rerun or altered by this final stage.
-Complete archive/restore receipts are linked in the [current checkpoint](docs/v2/FULL_PIPELINE_CHECKPOINT.md).
+Complete archive/restore receipts are linked in the [historical C0–C7 checkpoint](docs/v2/FULL_PIPELINE_CHECKPOINT.md).
 
-## Completed bounded checkpoint
+## Historical bounded checkpoint
 
 - [x] **A:** evidence, scope, README, artifact budgets and research rules merged in [#10](https://github.com/HowardLiYH/PopAgent/pull/10).
 - [x] **E:** [existing-expert diagnostic](docs/v2/EXPERT_QUALITY_DIAGNOSTIC.md) merged in [#11](https://github.com/HowardLiYH/PopAgent/pull/11); no reliable zero-control advantage.
@@ -369,7 +383,7 @@ Complete archive/restore receipts are linked in the [current checkpoint](docs/v2
 - [x] **F0:** [conditional MoE design](docs/v2/MOE_RESEARCH_PLAN.md); **F1 deferred**, no MoE experiment or implementation.
 
 [Package checklist and stopping points](docs/v2/WORK_PACKAGE_20261201.md) govern this
-sequence. The [C0–C7 checkpoint](docs/v2/FULL_PIPELINE_CHECKPOINT.md) now governs the stopping
+sequence. The [ER execution plan](docs/v2/ER_EXECUTION_PLAN.md) governs the current stopping
 point. Original liquidation snapshot availability and compatible marks remain
 unresolved; a larger archive alone does not resolve those gaps. Paid access, new collection, held-out outcomes, prospective activation and
 MoE implementation require their own stated decisions. The January–March 2027
@@ -379,7 +393,7 @@ remains disabled. No work package silently opens it or promotes a candidate.
 ## Current operations
 
 **All app schedules were cancelled at the user's request.** The Binance paper schedule
-and Hyperliquid health schedule remain absent; XP-R does not restart them.
+and Hyperliquid health schedule remain absent; ER does not restart them.
 The last local Binance export at **November 30, 23:49 EST / December 1, 04:49 UTC**
 records a successful refresh, 4,617 observations, six missed decisions and no
 predictions/fills. This is dated evidence, not current connectivity or a future run.
@@ -388,12 +402,13 @@ predictions/fills. This is dated evidence, not current connectivity or a future 
 Hyperliquid's existing collector has a **5 GB cap** and requires **5,000 usable
 matched hourly rows** before its full frozen model can run. Its cancelled health
 schedule stays cancelled. [Published status](pilots/hyperliquid/results/status.json)
-is dated evidence, not verified live uptime. The [December 1 operations receipt](docs/v2/OPERATIONS_CHECKPOINT_20261201.md)
-records recent collector activity and about 194 MB local evidence; current usable
-hours were not recomputed. No collector/settings change is made here.
+is dated evidence, not verified live uptime. The [dated RA3 snapshot](docs/v2/FREE_CAPACITY_READINESS.md)
+records 444.120 MB at December 1, 22:07 UTC and the remaining matched-flow/history
+blockers. ER performs no fresh collector read or setting change; these are dated
+observations, not a claim about its current size or connection.
 
 The prior research checkpoint and its authorized paper refresh remain historical
-evidence. XP-R makes no operational change and preserves frozen pilot settings.
+evidence. ER makes no operational change and preserves frozen pilot settings.
 No real orders, exchange credentials, paid data or
 cloud services are enabled. Current external data/API spend is $0; local compute,
 storage and existing app capacity are resources.

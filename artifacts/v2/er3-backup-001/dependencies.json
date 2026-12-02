@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-01",
+  "scope": "RA1/RA2/RA4/EF3/XV/XP/C6 complete local dependency set; new ER archive listed separately",
+  "archives": [
+    {
+      "bundle": "ef3-replay-001",
+      "local_archive": ".evidence/archives/ef3-replay-001.tar.gz",
+      "archive_bytes": 86217338,
+      "archive_sha256": "723956f12f69f4b6ac9c5fe93b29117631b888b6c81dfd79f6f2194ee3f67fa1",
+      "public_manifest": "artifacts/v2/ef3-replay-001/archive.json",
+      "manifest_sha256": "69b1fd2cf6f4c910f6cc0173cef89cee8db22c57eef03017a5cbbbec72a4dda8",
+      "local_hash_verified": true,
+      "independent_copy_verified": false,
+      "required_for": "frozen lineage and complete historical reproduction; preserve original source rights"
+    },
+    {
+      "bundle": "full-c6-001",
+      "local_archive": ".evidence/archives/full-c6-001.tar.gz",
+      "archive_bytes": 522223,
+      "archive_sha256": "7c9a94bf5540945747f20621d6bbec9b636ec441662d12708c352893e7bde625",
+      "public_manifest": "artifacts/v2/full-c6-001/archive.json",
+      "manifest_sha256": "c663477968fb1ae3bb62975e01728f26016c0fbd0956b4cfe7278be9a8707f34",
+      "local_hash_verified": true,
+      "independent_copy_verified": false,
+      "required_for": "frozen lineage and complete historical reproduction; preserve original source rights"
+    },
+    {
+      "bundle": "ra1-sources-001",
+      "local_archive": ".evidence/archives/ra1-sources-001.tar.gz",
+      "archive_bytes": 315631,
+      "archive_sha256": "fd594a12f817b8ee1c3298e4a8613bb4e0fddca38cc23fcad70a724033115b5e",
+      "public_manifest": "artifacts/v2/ra1-sources-001/archive.json",
+      "manifest_sha256": "fcb3542c705f08ceb64573fb0ded733a4f0daa0c5111377cb07f03b84458cbc0",
+      "local_hash_verified": true,
+      "independent_copy_verified": false,
+      "required_for": "frozen lineage and complete historical reproduction; preserve original source rights"
+    },
+    {
+      "bundle": "ra2-audit-001",
+      "local_archive": ".evidence/archives/ra2-audit-001.tar.gz",
+      "archive_bytes": 32205497,
+      "archive_sha256": "9183c76177ae3835afea56276351658bc587b23b2d4c082fca0268d4c8bf2b19",
+      "public_manifest": "artifacts/v2/ra2-audit-001/archive.json",
+      "manifest_sha256": "460d7c1429730027f3f15651ef53c72fbd94bef3bd790dd5f1437188f0fdf334",
+      "local_hash_verified": true,
+      "independent_copy_verified": false,
+      "required_for": "frozen lineage and complete historical reproduction; preserve original source rights"
+    },
+    {
+      "bundle": "ra4-final-001",
+      "local_archive": ".evidence/archives/ra4-final-001.tar.gz",
+      "archive_bytes": 21891230,
+      "archive_sha256": "42ca77c96d70068c68cb5d7c33c85dcc81dcd0b76bf6cce25c4940e3ee672bd9",
+      "public_manifest": "artifacts/v2/ra4-final-001/archive.json",
+      "manifest_sha256": "fc9684e8c8a668412d5efdd74b2d7f77798ac472af98061b1d51cc1c52aa7ee3",
+      "local_hash_verified": true,
+      "independent_copy_verified": false,
+      "required_for": "frozen lineage and complete historical reproduction; preserve original source rights"
+    },
+    {
+      "bundle": "xpr-engineering-001",
+      "local_archive": ".evidence/xpr-engineering-001.tar.gz",
+      "archive_bytes": 75856,
+      "archive_sha256": "0dae91161116ee29f0ef9fd956cd3440cb2bb7fbb917103ae3de00c2562d5db2",
+      "public_manifest": "artifacts/v2/xpr-engineering-001/archive.json",
+      "manifest_sha256": "3c980376394e1723cd7139cdd3660a6a35d613de70d7205c37869ff578dadefc",
+      "local_hash_verified": true,
+      "independent_copy_verified": false,
+      "required_for": "frozen lineage and complete historical reproduction; preserve original source rights"
+    },
+    {
+      "bundle": "xpr-final-001",
+      "local_archive": ".evidence/xpr-final-001.tar.gz",
+      "archive_bytes": 5532121,
+      "archive_sha256": "2c18f5cf726f0ffacb54894b74fab92fee1b4ff453fd1ba99faa5ee1dd572926",
+      "public_manifest": "artifacts/v2/xpr-final-001/archive.json",
+      "manifest_sha256": "d9859131ef60767ef8cb714577a59c295c4a97aae7671a8952be0899efb382c2",
+      "local_hash_verified": true,
+      "independent_copy_verified": false,
+      "required_for": "frozen lineage and complete historical reproduction; preserve original source rights"
+    },
+    {
+      "bundle": "xpr-funding-001-r2",
+      "local_archive": ".evidence/xpr-funding-001.tar.gz",
+      "archive_bytes": 970175,
+      "archive_sha256": "74a4adae013fb025047d4f4f28e52b7ebbdbd27f5f38439573c5f024067a0b7e",
+      "public_manifest": "artifacts/v2/xpr-funding-001-r2/archive.json",
+      "manifest_sha256": "56c87ba437ecaff7123e1f976f4987cf6deaf8a2054cd5293b862c6c811576c2",
+      "local_hash_verified": true,
+      "independent_copy_verified": false,
+      "required_for": "frozen lineage and complete historical reproduction; preserve original source rights"
+    },
+    {
+      "bundle": "xpr-logger-001-r2",
+      "local_archive": ".evidence/xpr-logger-001.tar.gz",
+      "archive_bytes": 9882,
+      "archive_sha256": "3c77996f6d033a4c2111e573feadb77f160a3074acd8b2a07aedf8458bf6afc6",
+      "public_manifest": "artifacts/v2/xpr-logger-001-r2/archive.json",
+      "manifest_sha256": "3f52187c8a469980f4eb2e2a8f77a7a8e6295cedea013ce6ebc7be68c500b18c",
+      "local_hash_verified": true,
+      "independent_copy_verified": false,
+      "required_for": "frozen lineage and complete historical reproduction; preserve original source rights"
+    },
+    {
+      "bundle": "xpr-planning-001-r2",
+      "local_archive": ".evidence/xpr-planning-001.tar.gz",
+      "archive_bytes": 907619,
+      "archive_sha256": "bb588cfac98d1762b0d20c6bf20c02b46f03227e53d6b95f0b876fb889593496",
+      "public_manifest": "artifacts/v2/xpr-planning-001-r2/archive.json",
+      "manifest_sha256": "72ed9e929cdc32874f2de5a080149131503d98a1226984b3b8bd91ad3e05bc12",
+      "local_hash_verified": true,
+      "independent_copy_verified": false,
+      "required_for": "frozen lineage and complete historical reproduction; preserve original source rights"
+    },
+    {
+      "bundle": "xpr-replay-001-r2",
+      "local_archive": ".evidence/xpr-replay-complete-001.tar.gz",
+      "archive_bytes": 309764197,
+      "archive_sha256": "7529d32e4930fef9e1a2a125eaca4cbd089ad0b5dac29da22afff61bdab52b39",
+      "public_manifest": "artifacts/v2/xpr-replay-001-r2/archive.json",
+      "manifest_sha256": "01e9088ab1cbe5ec3bde5627efe00b7fe37d6e2d180fd34c4035ed1089857ec9",
+      "local_hash_verified": true,
+      "independent_copy_verified": false,
+      "required_for": "frozen lineage and complete historical reproduction; preserve original source rights"
+    },
+    {
+      "bundle": "xpr-risk-001-r2",
+      "local_archive": ".evidence/xpr-risk-bundle-001.tar.gz",
+      "archive_bytes": 1163820,
+      "archive_sha256": "f2294808037627ba3b1be8b5922ddbe8fd155163adf93f8862c5a20f50530777",
+      "public_manifest": "artifacts/v2/xpr-risk-001-r2/archive.json",
+      "manifest_sha256": "3b1d8e3d492cfc79111da00dee61b5de8fd7e11e92b0bf65fc6e0675b31e183c",
+      "local_hash_verified": true,
+      "independent_copy_verified": false,
+      "required_for": "frozen lineage and complete historical reproduction; preserve original source rights"
+    },
+    {
+      "bundle": "xpr-weekend-001",
+      "local_archive": ".evidence/xpr-weekend-001.tar.gz",
+      "archive_bytes": 61407,
+      "archive_sha256": "609e174d6e012997451e88725f071ec2364841214bfb14cfc661779c7711c6f3",
+      "public_manifest": "artifacts/v2/xpr-weekend-001/archive.json",
+      "manifest_sha256": "c83b479f9974df0ae1e981f54773fac3683b81b3aa892e535754d4dea14364bc",
+      "local_hash_verified": true,
+      "independent_copy_verified": false,
+      "required_for": "frozen lineage and complete historical reproduction; preserve original source rights"
+    },
+    {
+      "bundle": "xv-model-001",
+      "local_archive": ".evidence/xv-model-001.tar.gz",
+      "archive_bytes": 24179725,
+      "archive_sha256": "e4ce9353028feb71432358b76bbd944afbcd99e56d77e66265319faf1308703e",
+      "public_manifest": "artifacts/v2/xv-model-001/archive.json",
+      "manifest_sha256": "ec19f58fced553997204bd126af01bb7b4232fbb3949c6f7c53709b1f5bde5ed",
+      "local_hash_verified": true,
+      "independent_copy_verified": false,
+      "required_for": "frozen lineage and complete historical reproduction; preserve original source rights"
+    },
+    {
+      "bundle": "xv-analysis-001",
+      "local_archive": ".evidence/xv-analysis-001.tar.gz",
+      "archive_bytes": 8615390,
+      "archive_sha256": "faf3ae6c238a45182c4d05841e66663ed17c3b18bc4a39f88434247aa2952c5b",
+      "public_manifest": "artifacts/v2/xv-model-001/analysis_archive.json",
+      "manifest_sha256": "a835e233919d89172591df1fd91c0e74c38f814cda830570f2f3c5e08c0e414e",
+      "local_hash_verified": true,
+      "independent_copy_verified": false,
+      "required_for": "complete XV exploratory analysis lineage"
+    }
+  ],
+  "total_existing_archive_bytes": 492432111,
+  "external_copy_authorized": false,
+  "external_copy_performed": false,
+  "S02_complete": false
+}

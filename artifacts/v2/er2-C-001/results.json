@@ -1,0 +1,1209 @@
+[
+  {
+    "final_equity": 10000.0,
+    "return_pct": 0.0,
+    "max_hourly_drawdown_pct": 0.0,
+    "annualized_daily_vol": 0.0,
+    "days": 365,
+    "run_id": "er-C-crypto2025-verified_funding_trade_valuation-P0-cash-c1",
+    "original_run_id": "crypto2025-verified_funding_trade_valuation-P0-cash-c1",
+    "policy": "P0",
+    "risk_policy": "cash",
+    "cost_multiplier": 1,
+    "states": 12412,
+    "fills": 0,
+    "funding_events": 3285,
+    "fees": "0",
+    "slippage_cost": "0",
+    "funding": "0E-16",
+    "gross_reference_price_pnl": "0E-16",
+    "net_execution_price_pnl": "0E-16",
+    "realized": "0",
+    "unrealized": "0E-16",
+    "max_external_error": "0",
+    "max_internal_error": "0",
+    "restore": "exact",
+    "max_gross": 0.0,
+    "mean_gross": 0.0,
+    "mean_net": 0.0,
+    "turnover": "0",
+    "rejected_proposals": 0,
+    "rejected_prints": 0,
+    "expired_orders": 0,
+    "fixed_intent_double_cost_equity": "10000.0000000000000000",
+    "final_positions": {
+      "BTCUSDT": {
+        "q": "0",
+        "entry": "0"
+      },
+      "ETHUSDT": {
+        "q": "0",
+        "entry": "0"
+      },
+      "SOLUSDT": {
+        "q": "0",
+        "entry": "0"
+      }
+    },
+    "final_chain": "cde0c595235645243ff0edd323c06121b7d06022f4cc844ae2a10e9192054c14",
+    "terminal_inventory": "unliquidated native mark valuation",
+    "frozen_weight_sequence_hash": "17cd66a796508f2af1f91d9d3b2ed7495c0574a6db737ced30ca4913ed9dbdea",
+    "scenario": "C",
+    "fixed_fill_fee_only_double_equity": "10000.0000000000000000",
+    "fraction_hourly_observations_in_cash": 1.0,
+    "order_attempts": 0,
+    "rounded_attempts": 0,
+    "order_status_counts": {},
+    "rejection_reasons": {},
+    "admitted_orders": 0,
+    "mean_absolute_tracking_notional": "0",
+    "max_absolute_tracking_notional": "0",
+    "tracking_basis": "per asset at each daily decision; original decision mark; actual after expiry",
+    "per_asset": {
+      "BTCUSDT": {
+        "net_pnl": "0E-16",
+        "fees": "0",
+        "slippage": "0",
+        "funding": "0E-16",
+        "final_quantity": "0",
+        "fills": 0
+      },
+      "ETHUSDT": {
+        "net_pnl": "0E-16",
+        "fees": "0",
+        "slippage": "0",
+        "funding": "0E-16",
+        "final_quantity": "0",
+        "fills": 0
+      },
+      "SOLUSDT": {
+        "net_pnl": "0E-16",
+        "fees": "0",
+        "slippage": "0",
+        "funding": "0E-16",
+        "final_quantity": "0",
+        "fills": 0
+      }
+    }
+  },
+  {
+    "final_equity": 9936.204716350323,
+    "return_pct": -0.637952836496769,
+    "max_hourly_drawdown_pct": -10.015426874384481,
+    "annualized_daily_vol": 0.10986052839167164,
+    "days": 365,
+    "run_id": "er-C-crypto2025-verified_funding_trade_valuation-P1-R0-c1",
+    "original_run_id": "crypto2025-verified_funding_trade_valuation-P1-R0-c1",
+    "policy": "P1",
+    "risk_policy": "R0",
+    "cost_multiplier": 1,
+    "states": 13194,
+    "fills": 417,
+    "funding_events": 3285,
+    "fees": "6.851658480117500000",
+    "slippage_cost": "1.37031242500000",
+    "funding": "-82.7739477098098566428000",
+    "gross_reference_price_pnl": "27.200634965249999999999999999999999987",
+    "net_execution_price_pnl": "25.830322540249999999999999999999999987",
+    "realized": "323.9629538096025565873954997410825923708",
+    "unrealized": "-298.132631269352556587395499741082592373",
+    "max_external_error": "1.3E-35",
+    "max_internal_error": "1.3E-35",
+    "restore": "exact",
+    "max_gross": 0.2833578622483075,
+    "mean_gross": 0.19392138879108772,
+    "mean_net": 0.19392138879108772,
+    "turnover": "13703.31696023500000",
+    "rejected_proposals": 0,
+    "rejected_prints": 0,
+    "expired_orders": 0,
+    "fixed_intent_double_cost_equity": "9927.982552734970143357199999999999999987",
+    "final_positions": {
+      "BTCUSDT": {
+        "q": "0.009000",
+        "entry": "100059.3036715645773979107312440645773980"
+      },
+      "ETHUSDT": {
+        "q": "0.205000",
+        "entry": "3270.314799921889121221472345941520951177"
+      },
+      "SOLUSDT": {
+        "q": "4.470000",
+        "entry": "152.4580199567190358290373797822124386577"
+      }
+    },
+    "final_chain": "1f54347cc316118b39a8dea5ba18babc50a691e7fce575e5ae84498f7e63f0ca",
+    "terminal_inventory": "unliquidated native mark valuation",
+    "frozen_weight_sequence_hash": "7eee4d0a8b2a33023e6a4f1d77079f79a9b002bf2c6770f79ab043ef11eb1dea",
+    "scenario": "C",
+    "fixed_fill_fee_only_double_equity": "9929.353057870205143357199999999999999987",
+    "fraction_hourly_observations_in_cash": 0.0001141422212076247,
+    "order_attempts": 1095,
+    "rounded_attempts": 1095,
+    "order_status_counts": {
+      "filled": 417,
+      "rule_rejected": 678
+    },
+    "rejection_reasons": {
+      "below_minimum_quantity": 388,
+      "below_minimum_notional": 290
+    },
+    "admitted_orders": 417,
+    "mean_absolute_tracking_notional": "15.85767505857060895164026832928614037831",
+    "max_absolute_tracking_notional": "119.4355011604686915986748221367182817499",
+    "tracking_basis": "per asset at each daily decision; original decision mark; actual after expiry",
+    "per_asset": {
+      "BTCUSDT": {
+        "net_pnl": "-95.0105335351878392851000",
+        "fees": "1.756906167935000000",
+        "slippage": "0.35137293000000",
+        "funding": "-51.0182544372528392851000",
+        "final_quantity": "0.009000",
+        "fills": 29
+      },
+      "ETHUSDT": {
+        "net_pnl": "53.3468377360993848633000",
+        "fees": "2.298288105062500000",
+        "slippage": "0.45965237500000",
+        "funding": "-28.2409515581881151367000",
+        "final_quantity": "0.205000",
+        "fills": 113
+      },
+      "SOLUSDT": {
+        "net_pnl": "-22.1315878505889022210000",
+        "fees": "2.796464207120000000",
+        "slippage": "0.55928712000000",
+        "funding": "-3.5147417143689022210000",
+        "final_quantity": "4.470000",
+        "fills": 275
+      }
+    }
+  },
+  {
+    "final_equity": 9927.921459489005,
+    "return_pct": -0.7207854051099472,
+    "max_hourly_drawdown_pct": -10.024964656137858,
+    "annualized_daily_vol": 0.10987769514188492,
+    "days": 365,
+    "run_id": "er-C-crypto2025-verified_funding_trade_valuation-P1-R0-c2",
+    "original_run_id": "crypto2025-verified_funding_trade_valuation-P1-R0-c2",
+    "policy": "P1",
+    "risk_policy": "R0",
+    "cost_multiplier": 2,
+    "states": 13190,
+    "fills": 413,
+    "funding_events": 3285,
+    "fees": "13.659191430620000000",
+    "slippage_cost": "2.73176119600000",
+    "funding": "-82.7374728496243631747000",
+    "gross_reference_price_pnl": "27.049884965250000000000000000000000056",
+    "net_execution_price_pnl": "24.318123769250000000000000000000000056",
+    "realized": "322.4636677614472346685476448952834228841",
+    "unrealized": "-298.145543992197234668547644895283422884",
+    "max_external_error": "5.6E-35",
+    "max_internal_error": "6.0E-35",
+    "restore": "exact",
+    "max_gross": 0.2835099121188142,
+    "mean_gross": 0.1939071344783253,
+    "mean_net": 0.1939071344783253,
+    "turnover": "13659.19143062000000",
+    "rejected_proposals": 0,
+    "rejected_prints": 0,
+    "expired_orders": 0,
+    "fixed_intent_double_cost_equity": null,
+    "final_positions": {
+      "BTCUSDT": {
+        "q": "0.009000",
+        "entry": "99983.71883733618233618233618233618233618"
+      },
+      "ETHUSDT": {
+        "q": "0.205000",
+        "entry": "3273.851822901889959352426356276180942710"
+      },
+      "SOLUSDT": {
+        "q": "4.470000",
+        "entry": "152.4508804757347096142414353954453442064"
+      }
+    },
+    "final_chain": "9ccc30223b28f3b5c23f7a8bcc93292db3fbfa86558d8d3a547983d6677b2323",
+    "terminal_inventory": "unliquidated native mark valuation",
+    "frozen_weight_sequence_hash": "7eee4d0a8b2a33023e6a4f1d77079f79a9b002bf2c6770f79ab043ef11eb1dea",
+    "scenario": "C",
+    "fixed_fill_fee_only_double_equity": null,
+    "fraction_hourly_observations_in_cash": 0.0001141422212076247,
+    "order_attempts": 1095,
+    "rounded_attempts": 1095,
+    "order_status_counts": {
+      "filled": 413,
+      "rule_rejected": 682
+    },
+    "rejection_reasons": {
+      "below_minimum_quantity": 395,
+      "below_minimum_notional": 287
+    },
+    "admitted_orders": 413,
+    "mean_absolute_tracking_notional": "15.86806758720773511566709650320034359193",
+    "max_absolute_tracking_notional": "120.2268123199461013090066025226908657645",
+    "tracking_basis": "per asset at each daily decision; original decision mark; actual after expiry",
+    "per_asset": {
+      "BTCUSDT": {
+        "net_pnl": "-98.2119204510372236019000",
+        "fees": "3.510275595140000000",
+        "slippage": "0.70202186000000",
+        "funding": "-50.9986229958972236019000",
+        "final_quantity": "0.009000",
+        "fills": 29
+      },
+      "ETHUSDT": {
+        "net_pnl": "51.1923329221738761732000",
+        "fees": "4.573849385020000000",
+        "slippage": "0.91474891600000",
+        "funding": "-28.2409485511561238268000",
+        "final_quantity": "0.205000",
+        "fills": 111
+      },
+      "SOLUSDT": {
+        "net_pnl": "-25.0589529821310157460000",
+        "fees": "5.575066450460000000",
+        "slippage": "1.11499042000000",
+        "funding": "-3.4979013025710157460000",
+        "final_quantity": "4.470000",
+        "fills": 273
+      }
+    }
+  },
+  {
+    "final_equity": 9816.766103331089,
+    "return_pct": -1.8323389666891177,
+    "max_hourly_drawdown_pct": -10.23562735137926,
+    "annualized_daily_vol": 0.10678338234094699,
+    "days": 365,
+    "run_id": "er-C-crypto2025-verified_funding_trade_valuation-P1-R1-c1",
+    "original_run_id": "crypto2025-verified_funding_trade_valuation-P1-R1-c1",
+    "policy": "P1",
+    "risk_policy": "R1",
+    "cost_multiplier": 1,
+    "states": 13578,
+    "fills": 801,
+    "funding_events": 3285,
+    "fees": "40.369863685885500000",
+    "slippage_cost": "8.07394704700000",
+    "funding": "-80.8984267056052040858000",
+    "gross_reference_price_pnl": "-53.891659230420000000000000000000000095",
+    "net_execution_price_pnl": "-61.965606277420000000000000000000000095",
+    "realized": "-18.38546486480834783270054884163070922446",
+    "unrealized": "-43.580141412611652167299451158369290774",
+    "max_external_error": "9.5E-35",
+    "max_internal_error": "1.01E-34",
+    "restore": "exact",
+    "max_gross": 0.35836124724775165,
+    "mean_gross": 0.1923243978533965,
+    "mean_net": 0.1923243978533965,
+    "turnover": "80739.72737177100000",
+    "rejected_proposals": 0,
+    "rejected_prints": 0,
+    "expired_orders": 0,
+    "fixed_intent_double_cost_equity": "9768.322035696432795914199999999999999905",
+    "final_positions": {
+      "BTCUSDT": {
+        "q": "0.011000",
+        "entry": "89820.80010426231460054153661287310530557"
+      },
+      "ETHUSDT": {
+        "q": "0.274000",
+        "entry": "2992.037841044805053352292571109059301423"
+      },
+      "SOLUSDT": {
+        "q": "5.920000",
+        "entry": "126.8342943562550011727726999886626492944"
+      }
+    },
+    "final_chain": "5babe4c1e2aededb1f372b4da9b49b22476807fd575c7b4454399033cb48090c",
+    "terminal_inventory": "unliquidated native mark valuation",
+    "frozen_weight_sequence_hash": "c22ec47cde470fb012e7825667c9fc9811bfd26be94beb20bc182dff010fb35d",
+    "scenario": "C",
+    "fixed_fill_fee_only_double_equity": "9776.396239645203795914199999999999999905",
+    "fraction_hourly_observations_in_cash": 0.0001141422212076247,
+    "order_attempts": 1095,
+    "rounded_attempts": 1095,
+    "order_status_counts": {
+      "filled": 801,
+      "rule_rejected": 294
+    },
+    "rejection_reasons": {
+      "below_minimum_quantity": 215,
+      "below_minimum_notional": 79
+    },
+    "admitted_orders": 801,
+    "mean_absolute_tracking_notional": "16.20313240754759581428493550413960436240",
+    "max_absolute_tracking_notional": "109.3001343251378119482762213539014958420",
+    "tracking_basis": "per asset at each daily decision; original decision mark; actual after expiry",
+    "per_asset": {
+      "BTCUSDT": {
+        "net_pnl": "-110.6871898239239507346000",
+        "fees": "13.387408089680000000",
+        "slippage": "2.67747152000000",
+        "funding": "-48.5200102142439507346000",
+        "final_quantity": "0.011000",
+        "fills": 164
+      },
+      "ETHUSDT": {
+        "net_pnl": "27.6500981167329645848000",
+        "fees": "13.377482734855500000",
+        "slippage": "2.67548912700000",
+        "funding": "-28.2094417685915354152000",
+        "final_quantity": "0.274000",
+        "fills": 291
+      },
+      "SOLUSDT": {
+        "net_pnl": "-100.1968049617197179360000",
+        "fees": "13.604972861350000000",
+        "slippage": "2.72098640000000",
+        "funding": "-4.1689747227697179360000",
+        "final_quantity": "5.920000",
+        "fills": 346
+      }
+    }
+  },
+  {
+    "final_equity": 9778.553895187,
+    "return_pct": -2.214461048130001,
+    "max_hourly_drawdown_pct": -10.297638230212169,
+    "annualized_daily_vol": 0.10674237022565829,
+    "days": 365,
+    "run_id": "er-C-crypto2025-verified_funding_trade_valuation-P1-R1-c2",
+    "original_run_id": "crypto2025-verified_funding_trade_valuation-P1-R1-c2",
+    "policy": "P1",
+    "risk_policy": "R1",
+    "cost_multiplier": 2,
+    "states": 13584,
+    "fills": 807,
+    "funding_events": 3285,
+    "fees": "80.668685017512000000",
+    "slippage_cost": "16.13363486000000",
+    "funding": "-80.7201636835983345207000",
+    "gross_reference_price_pnl": "-43.923621251889999999999999999999999987",
+    "net_execution_price_pnl": "-60.057256111889999999999999999999999987",
+    "realized": "-16.72701041058024859327835102463731349256",
+    "unrealized": "-43.330245701309751406721648975362686505",
+    "max_external_error": "4E-35",
+    "max_internal_error": "4E-35",
+    "restore": "exact",
+    "max_gross": 0.35874740098405233,
+    "mean_gross": 0.19236661926711027,
+    "mean_net": 0.19236661926711027,
+    "turnover": "80668.68501751200000",
+    "rejected_proposals": 0,
+    "rejected_prints": 0,
+    "expired_orders": 0,
+    "fixed_intent_double_cost_equity": null,
+    "final_positions": {
+      "BTCUSDT": {
+        "q": "0.011000",
+        "entry": "89780.37524216329823892214564973445845388"
+      },
+      "ETHUSDT": {
+        "q": "0.273000",
+        "entry": "2992.473914366845081248651830334175491464"
+      },
+      "SOLUSDT": {
+        "q": "5.900000",
+        "entry": "126.8584200277075870504569656181447007361"
+      }
+    },
+    "final_chain": "84a3142b2e601b84028af9343ff57b783312cd80607d70450aa8c521e75fb25c",
+    "terminal_inventory": "unliquidated native mark valuation",
+    "frozen_weight_sequence_hash": "c22ec47cde470fb012e7825667c9fc9811bfd26be94beb20bc182dff010fb35d",
+    "scenario": "C",
+    "fixed_fill_fee_only_double_equity": null,
+    "fraction_hourly_observations_in_cash": 0.0001141422212076247,
+    "order_attempts": 1095,
+    "rounded_attempts": 1095,
+    "order_status_counts": {
+      "filled": 807,
+      "rule_rejected": 288
+    },
+    "rejection_reasons": {
+      "below_minimum_quantity": 215,
+      "below_minimum_notional": 73
+    },
+    "admitted_orders": 807,
+    "mean_absolute_tracking_notional": "16.16665793597578225895248154583536035893",
+    "max_absolute_tracking_notional": "112.3321917603362658825863939799440322829",
+    "tracking_basis": "per asset at each daily decision; original decision mark; actual after expiry",
+    "per_asset": {
+      "BTCUSDT": {
+        "net_pnl": "-117.5184126445598191357000",
+        "fees": "26.752054943200000000",
+        "slippage": "5.35037096000000",
+        "funding": "-48.3912867413598191357000",
+        "final_quantity": "0.011000",
+        "fills": 167
+      },
+      "ETHUSDT": {
+        "net_pnl": "12.5002218333790224330000",
+        "fees": "26.766552131032000000",
+        "slippage": "5.35328090000000",
+        "funding": "-28.1639338106989775670000",
+        "final_quantity": "0.273000",
+        "fills": 294
+      },
+      "SOLUSDT": {
+        "net_pnl": "-116.4279140018195378180000",
+        "fees": "27.150077943280000000",
+        "slippage": "5.42998300000000",
+        "funding": "-4.1649431315395378180000",
+        "final_quantity": "5.900000",
+        "fills": 346
+      }
+    }
+  },
+  {
+    "final_equity": 9816.766103331089,
+    "return_pct": -1.8323389666891177,
+    "max_hourly_drawdown_pct": -10.23562735137926,
+    "annualized_daily_vol": 0.10678338234094699,
+    "days": 365,
+    "run_id": "er-C-crypto2025-verified_funding_trade_valuation-P1-R2-c1",
+    "original_run_id": "crypto2025-verified_funding_trade_valuation-P1-R2-c1",
+    "policy": "P1",
+    "risk_policy": "R2",
+    "cost_multiplier": 1,
+    "states": 13578,
+    "fills": 801,
+    "funding_events": 3285,
+    "fees": "40.369863685885500000",
+    "slippage_cost": "8.07394704700000",
+    "funding": "-80.8984267056052040858000",
+    "gross_reference_price_pnl": "-53.891659230420000000000000000000000095",
+    "net_execution_price_pnl": "-61.965606277420000000000000000000000095",
+    "realized": "-18.38546486480834783270054884163070922446",
+    "unrealized": "-43.580141412611652167299451158369290774",
+    "max_external_error": "9.5E-35",
+    "max_internal_error": "1.01E-34",
+    "restore": "exact",
+    "max_gross": 0.35836124724775165,
+    "mean_gross": 0.1923243978533965,
+    "mean_net": 0.1923243978533965,
+    "turnover": "80739.72737177100000",
+    "rejected_proposals": 0,
+    "rejected_prints": 0,
+    "expired_orders": 0,
+    "fixed_intent_double_cost_equity": "9768.322035696432795914199999999999999905",
+    "final_positions": {
+      "BTCUSDT": {
+        "q": "0.011000",
+        "entry": "89820.80010426231460054153661287310530557"
+      },
+      "ETHUSDT": {
+        "q": "0.274000",
+        "entry": "2992.037841044805053352292571109059301423"
+      },
+      "SOLUSDT": {
+        "q": "5.920000",
+        "entry": "126.8342943562550011727726999886626492944"
+      }
+    },
+    "final_chain": "5babe4c1e2aededb1f372b4da9b49b22476807fd575c7b4454399033cb48090c",
+    "terminal_inventory": "unliquidated native mark valuation",
+    "frozen_weight_sequence_hash": "c22ec47cde470fb012e7825667c9fc9811bfd26be94beb20bc182dff010fb35d",
+    "scenario": "C",
+    "fixed_fill_fee_only_double_equity": "9776.396239645203795914199999999999999905",
+    "fraction_hourly_observations_in_cash": 0.0001141422212076247,
+    "order_attempts": 1095,
+    "rounded_attempts": 1095,
+    "order_status_counts": {
+      "filled": 801,
+      "rule_rejected": 294
+    },
+    "rejection_reasons": {
+      "below_minimum_quantity": 215,
+      "below_minimum_notional": 79
+    },
+    "admitted_orders": 801,
+    "mean_absolute_tracking_notional": "16.20313240754759581428493550413960436240",
+    "max_absolute_tracking_notional": "109.3001343251378119482762213539014958420",
+    "tracking_basis": "per asset at each daily decision; original decision mark; actual after expiry",
+    "per_asset": {
+      "BTCUSDT": {
+        "net_pnl": "-110.6871898239239507346000",
+        "fees": "13.387408089680000000",
+        "slippage": "2.67747152000000",
+        "funding": "-48.5200102142439507346000",
+        "final_quantity": "0.011000",
+        "fills": 164
+      },
+      "ETHUSDT": {
+        "net_pnl": "27.6500981167329645848000",
+        "fees": "13.377482734855500000",
+        "slippage": "2.67548912700000",
+        "funding": "-28.2094417685915354152000",
+        "final_quantity": "0.274000",
+        "fills": 291
+      },
+      "SOLUSDT": {
+        "net_pnl": "-100.1968049617197179360000",
+        "fees": "13.604972861350000000",
+        "slippage": "2.72098640000000",
+        "funding": "-4.1689747227697179360000",
+        "final_quantity": "5.920000",
+        "fills": 346
+      }
+    }
+  },
+  {
+    "final_equity": 9778.553895187,
+    "return_pct": -2.214461048130001,
+    "max_hourly_drawdown_pct": -10.297638230212169,
+    "annualized_daily_vol": 0.10674237022565829,
+    "days": 365,
+    "run_id": "er-C-crypto2025-verified_funding_trade_valuation-P1-R2-c2",
+    "original_run_id": "crypto2025-verified_funding_trade_valuation-P1-R2-c2",
+    "policy": "P1",
+    "risk_policy": "R2",
+    "cost_multiplier": 2,
+    "states": 13584,
+    "fills": 807,
+    "funding_events": 3285,
+    "fees": "80.668685017512000000",
+    "slippage_cost": "16.13363486000000",
+    "funding": "-80.7201636835983345207000",
+    "gross_reference_price_pnl": "-43.923621251889999999999999999999999987",
+    "net_execution_price_pnl": "-60.057256111889999999999999999999999987",
+    "realized": "-16.72701041058024859327835102463731349256",
+    "unrealized": "-43.330245701309751406721648975362686505",
+    "max_external_error": "4E-35",
+    "max_internal_error": "4E-35",
+    "restore": "exact",
+    "max_gross": 0.35874740098405233,
+    "mean_gross": 0.19236661926711027,
+    "mean_net": 0.19236661926711027,
+    "turnover": "80668.68501751200000",
+    "rejected_proposals": 0,
+    "rejected_prints": 0,
+    "expired_orders": 0,
+    "fixed_intent_double_cost_equity": null,
+    "final_positions": {
+      "BTCUSDT": {
+        "q": "0.011000",
+        "entry": "89780.37524216329823892214564973445845388"
+      },
+      "ETHUSDT": {
+        "q": "0.273000",
+        "entry": "2992.473914366845081248651830334175491464"
+      },
+      "SOLUSDT": {
+        "q": "5.900000",
+        "entry": "126.8584200277075870504569656181447007361"
+      }
+    },
+    "final_chain": "84a3142b2e601b84028af9343ff57b783312cd80607d70450aa8c521e75fb25c",
+    "terminal_inventory": "unliquidated native mark valuation",
+    "frozen_weight_sequence_hash": "c22ec47cde470fb012e7825667c9fc9811bfd26be94beb20bc182dff010fb35d",
+    "scenario": "C",
+    "fixed_fill_fee_only_double_equity": null,
+    "fraction_hourly_observations_in_cash": 0.0001141422212076247,
+    "order_attempts": 1095,
+    "rounded_attempts": 1095,
+    "order_status_counts": {
+      "filled": 807,
+      "rule_rejected": 288
+    },
+    "rejection_reasons": {
+      "below_minimum_quantity": 215,
+      "below_minimum_notional": 73
+    },
+    "admitted_orders": 807,
+    "mean_absolute_tracking_notional": "16.16665793597578225895248154583536035893",
+    "max_absolute_tracking_notional": "112.3321917603362658825863939799440322829",
+    "tracking_basis": "per asset at each daily decision; original decision mark; actual after expiry",
+    "per_asset": {
+      "BTCUSDT": {
+        "net_pnl": "-117.5184126445598191357000",
+        "fees": "26.752054943200000000",
+        "slippage": "5.35037096000000",
+        "funding": "-48.3912867413598191357000",
+        "final_quantity": "0.011000",
+        "fills": 167
+      },
+      "ETHUSDT": {
+        "net_pnl": "12.5002218333790224330000",
+        "fees": "26.766552131032000000",
+        "slippage": "5.35328090000000",
+        "funding": "-28.1639338106989775670000",
+        "final_quantity": "0.273000",
+        "fills": 294
+      },
+      "SOLUSDT": {
+        "net_pnl": "-116.4279140018195378180000",
+        "fees": "27.150077943280000000",
+        "slippage": "5.42998300000000",
+        "funding": "-4.1649431315395378180000",
+        "final_quantity": "5.900000",
+        "fills": 346
+      }
+    }
+  },
+  {
+    "final_equity": 10405.624969774348,
+    "return_pct": 4.056249697743475,
+    "max_hourly_drawdown_pct": -7.7972918511048706,
+    "annualized_daily_vol": 0.10818715535015119,
+    "days": 365,
+    "run_id": "er-C-crypto2025-verified_funding_trade_valuation-P2-R0-c1",
+    "original_run_id": "crypto2025-verified_funding_trade_valuation-P2-R0-c1",
+    "policy": "P2",
+    "risk_policy": "R0",
+    "cost_multiplier": 1,
+    "states": 13302,
+    "fills": 525,
+    "funding_events": 3285,
+    "fees": "78.734540056112000000",
+    "slippage_cost": "15.74693431000000",
+    "funding": "-31.9930912048910532103000",
+    "gross_reference_price_pnl": "532.09953534534999999999999999999999998",
+    "net_execution_price_pnl": "516.35260103534999999999999999999999998",
+    "realized": "127.5615335468848671088442094300756854619",
+    "unrealized": "388.79106748846513289115579056992431454",
+    "max_external_error": "4E-35",
+    "max_internal_error": "4E-35",
+    "restore": "exact",
+    "max_gross": 0.5128765160978149,
+    "mean_gross": 0.24289502174239083,
+    "mean_net": 0.023350173170741378,
+    "turnover": "157469.08011222400000",
+    "rejected_proposals": 2,
+    "rejected_prints": 0,
+    "expired_orders": 0,
+    "fixed_intent_double_cost_equity": "10311.14375839601094678969999999999999998",
+    "final_positions": {
+      "BTCUSDT": {
+        "q": "-0.010000",
+        "entry": "104253.320292000000000000000000000000"
+      },
+      "ETHUSDT": {
+        "q": "-0.215000",
+        "entry": "3438.636613102530165127095900418311371450"
+      },
+      "SOLUSDT": {
+        "q": "-4.680000",
+        "entry": "150.5831661124083648266731136709374721534"
+      }
+    },
+    "final_chain": "dbece93aa3ed13ae78eea23eaa18612a6690d2a92fdd7d3c9f1e1213d1ebf90a",
+    "terminal_inventory": "unliquidated native mark valuation",
+    "frozen_weight_sequence_hash": "bf66d1d299bb72c692cec12e3964b50ec488cd9e241a6ec10a45b583c917e2ce",
+    "scenario": "C",
+    "fixed_fill_fee_only_double_equity": "10326.89042971823494678969999999999999998",
+    "fraction_hourly_observations_in_cash": 0.0001141422212076247,
+    "order_attempts": 1095,
+    "rounded_attempts": 1095,
+    "order_status_counts": {
+      "filled": 525,
+      "rule_rejected": 564,
+      "risk_rejected": 6
+    },
+    "rejection_reasons": {
+      "below_minimum_quantity": 335,
+      "below_minimum_notional": 231,
+      "risk:concentration:BTCUSDT": 6
+    },
+    "admitted_orders": 525,
+    "mean_absolute_tracking_notional": "17.36215470635467047877618652767100018796",
+    "max_absolute_tracking_notional": "115.3714134798998142923217159085623915295",
+    "tracking_basis": "per asset at each daily decision; original decision mark; actual after expiry",
+    "per_asset": {
+      "BTCUSDT": {
+        "net_pnl": "347.1115064764987113095000",
+        "fees": "32.519313374830000000",
+        "slippage": "6.50387550000000",
+        "funding": "-20.2857046486712886905000",
+        "final_quantity": "-0.010000",
+        "fills": 66
+      },
+      "ETHUSDT": {
+        "net_pnl": "676.3299398102938160782000",
+        "fees": "18.536790805577000000",
+        "slippage": "3.70737164000000",
+        "funding": "-10.6626472490791839218000",
+        "final_quantity": "-0.215000",
+        "fills": 163
+      },
+      "SOLUSDT": {
+        "net_pnl": "-617.8164765124455805980000",
+        "fees": "27.678435875705000000",
+        "slippage": "5.53568717000000",
+        "funding": "-1.0447393071405805980000",
+        "final_quantity": "-4.680000",
+        "fills": 296
+      }
+    }
+  },
+  {
+    "final_equity": 10312.04519773374,
+    "return_pct": 3.1204519773373907,
+    "max_hourly_drawdown_pct": -8.030500145671404,
+    "annualized_daily_vol": 0.10834916236241433,
+    "days": 365,
+    "run_id": "er-C-crypto2025-verified_funding_trade_valuation-P2-R0-c2",
+    "original_run_id": "crypto2025-verified_funding_trade_valuation-P2-R0-c2",
+    "policy": "P2",
+    "risk_policy": "R0",
+    "cost_multiplier": 2,
+    "states": 13308,
+    "fills": 531,
+    "funding_events": 3285,
+    "fees": "156.568690264964000000",
+    "slippage_cost": "31.31384280000000",
+    "funding": "-31.8934485895868881867000",
+    "gross_reference_price_pnl": "531.82117938828999999999999999999999997",
+    "net_execution_price_pnl": "500.50733658828999999999999999999999997",
+    "realized": "113.2143126933308600178709387990886402378",
+    "unrealized": "387.293023894959139982129061200911359762",
+    "max_external_error": "3E-35",
+    "max_internal_error": "4E-35",
+    "restore": "exact",
+    "max_gross": 0.514714808111304,
+    "mean_gross": 0.24303237315463425,
+    "mean_net": 0.02337717373176668,
+    "turnover": "156568.69026496400000",
+    "rejected_proposals": 2,
+    "rejected_prints": 0,
+    "expired_orders": 0,
+    "fixed_intent_double_cost_equity": null,
+    "final_positions": {
+      "BTCUSDT": {
+        "q": "-0.010000",
+        "entry": "104287.9249093333333333333333333333333333"
+      },
+      "ETHUSDT": {
+        "q": "-0.213000",
+        "entry": "3438.669009425324041620032154945482710416"
+      },
+      "SOLUSDT": {
+        "q": "-4.640000",
+        "entry": "150.6101888805477986602863963069375450673"
+      }
+    },
+    "final_chain": "7aebc91744de3689aa551be425d985e7e4f830caf671fd66e98e639e0292b0de",
+    "terminal_inventory": "unliquidated native mark valuation",
+    "frozen_weight_sequence_hash": "bf66d1d299bb72c692cec12e3964b50ec488cd9e241a6ec10a45b583c917e2ce",
+    "scenario": "C",
+    "fixed_fill_fee_only_double_equity": null,
+    "fraction_hourly_observations_in_cash": 0.0001141422212076247,
+    "order_attempts": 1095,
+    "rounded_attempts": 1095,
+    "order_status_counts": {
+      "filled": 531,
+      "rule_rejected": 558,
+      "risk_rejected": 6
+    },
+    "rejection_reasons": {
+      "below_minimum_quantity": 342,
+      "below_minimum_notional": 218,
+      "risk:concentration:BTCUSDT": 6
+    },
+    "admitted_orders": 531,
+    "mean_absolute_tracking_notional": "17.46674388744107858264355335422703470961",
+    "max_absolute_tracking_notional": "117.6149432455878704415720722678763896625",
+    "tracking_basis": "per asset at each daily decision; original decision mark; actual after expiry",
+    "per_asset": {
+      "BTCUSDT": {
+        "net_pnl": "312.1805685986277539687000",
+        "fees": "64.423556234880000000",
+        "slippage": "12.88476268000000",
+        "funding": "-20.2537124864922460313000",
+        "final_quantity": "-0.010000",
+        "fills": 65
+      },
+      "ETHUSDT": {
+        "net_pnl": "647.5535822830500051566000",
+        "fees": "37.033281539044000000",
+        "slippage": "7.40670972000000",
+        "funding": "-10.6004421069959948434000",
+        "final_quantity": "-0.213000",
+        "fills": 168
+      },
+      "SOLUSDT": {
+        "net_pnl": "-647.6889531479386473120000",
+        "fees": "55.111852491040000000",
+        "slippage": "11.02237040000000",
+        "funding": "-1.0392939960986473120000",
+        "final_quantity": "-4.640000",
+        "fills": 298
+      }
+    }
+  },
+  {
+    "final_equity": 10457.868695140869,
+    "return_pct": 4.578686951408684,
+    "max_hourly_drawdown_pct": -7.051812055472261,
+    "annualized_daily_vol": 0.10442419092582128,
+    "days": 365,
+    "run_id": "er-C-crypto2025-verified_funding_trade_valuation-P2-R1-c1",
+    "original_run_id": "crypto2025-verified_funding_trade_valuation-P2-R1-c1",
+    "policy": "P2",
+    "risk_policy": "R1",
+    "cost_multiplier": 1,
+    "states": 13629,
+    "fills": 852,
+    "funding_events": 3285,
+    "fees": "111.034170454804000000",
+    "slippage_cost": "22.20686642600000",
+    "funding": "-29.4289549449561413346000",
+    "gross_reference_price_pnl": "620.53868696662999999999999999999999999",
+    "net_execution_price_pnl": "598.33182054062999999999999999999999999",
+    "realized": "549.6849624526946244733027272887906160046",
+    "unrealized": "48.64685808793537552669727271120938400",
+    "max_external_error": "5E-35",
+    "max_internal_error": "5E-35",
+    "restore": "exact",
+    "max_gross": 0.5800269329663353,
+    "mean_gross": 0.24064083842224446,
+    "mean_net": 0.019537925095100273,
+    "turnover": "222068.34090960800000",
+    "rejected_proposals": 0,
+    "rejected_prints": 0,
+    "expired_orders": 0,
+    "fixed_intent_double_cost_equity": "10324.62798161045785866539999999999999999",
+    "final_positions": {
+      "BTCUSDT": {
+        "q": "-0.011000",
+        "entry": "90215.52048262760416666666666666666666669"
+      },
+      "ETHUSDT": {
+        "q": "-0.291000",
+        "entry": "2990.233668133069547238856664396471429480"
+      },
+      "SOLUSDT": {
+        "q": "-6.300000",
+        "entry": "126.8386299024886494360089920696036293152"
+      }
+    },
+    "final_chain": "0c626860fe86bba29e0e6d683cce1fde76875a48b1d320ca3d3d950b1bd3c84f",
+    "terminal_inventory": "unliquidated native mark valuation",
+    "frozen_weight_sequence_hash": "260d5174abb8df85907e1997a8932cd705cdd051fb537095692d259e157c865f",
+    "scenario": "C",
+    "fixed_fill_fee_only_double_equity": "10346.83452468606585866539999999999999999",
+    "fraction_hourly_observations_in_cash": 0.0001141422212076247,
+    "order_attempts": 1095,
+    "rounded_attempts": 1095,
+    "order_status_counts": {
+      "filled": 852,
+      "rule_rejected": 243
+    },
+    "rejection_reasons": {
+      "below_minimum_quantity": 182,
+      "below_minimum_notional": 61
+    },
+    "admitted_orders": 852,
+    "mean_absolute_tracking_notional": "16.37580121921681015410018018397038367927",
+    "max_absolute_tracking_notional": "109.7085833479569085342269491101891003042",
+    "tracking_basis": "per asset at each daily decision; original decision mark; actual after expiry",
+    "per_asset": {
+      "BTCUSDT": {
+        "net_pnl": "304.6778740615812977492000",
+        "fees": "42.457863072430000000",
+        "slippage": "8.49158598000000",
+        "funding": "-17.2327768859887022508000",
+        "final_quantity": "-0.011000",
+        "fills": 195
+      },
+      "ETHUSDT": {
+        "net_pnl": "538.5184197246289471942000",
+        "fees": "29.503964374139000000",
+        "slippage": "5.90080735600000",
+        "funding": "-9.7863645728620528058000",
+        "final_quantity": "-0.291000",
+        "fills": 308
+      },
+      "SOLUSDT": {
+        "net_pnl": "-385.3275986453403862780000",
+        "fees": "39.072343008235000000",
+        "slippage": "7.81447309000000",
+        "funding": "-2.4098134861053862780000",
+        "final_quantity": "-6.300000",
+        "fills": 349
+      }
+    }
+  },
+  {
+    "final_equity": 10312.111089375032,
+    "return_pct": 3.121110893750312,
+    "max_hourly_drawdown_pct": -7.286720237315136,
+    "annualized_daily_vol": 0.10439141009222631,
+    "days": 365,
+    "run_id": "er-C-crypto2025-verified_funding_trade_valuation-P2-R1-c2",
+    "original_run_id": "crypto2025-verified_funding_trade_valuation-P2-R1-c2",
+    "policy": "P2",
+    "risk_policy": "R1",
+    "cost_multiplier": 2,
+    "states": 13635,
+    "fills": 858,
+    "funding_events": 3285,
+    "fees": "222.198035833102000000",
+    "slippage_cost": "44.43973508600000",
+    "funding": "-29.3646642330758243466000",
+    "gross_reference_price_pnl": "608.11352452721000000000000000000000000",
+    "net_execution_price_pnl": "563.67378944121000000000000000000000000",
+    "realized": "521.8290187259463416037641608020169859940",
+    "unrealized": "41.84477071526365839623583919798301401",
+    "max_external_error": "2E-35",
+    "max_internal_error": "2E-35",
+    "restore": "exact",
+    "max_gross": 0.5825249566620934,
+    "mean_gross": 0.240650127165803,
+    "mean_net": 0.019344886286814123,
+    "turnover": "222198.03583310200000",
+    "rejected_proposals": 0,
+    "rejected_prints": 0,
+    "expired_orders": 0,
+    "fixed_intent_double_cost_equity": null,
+    "final_positions": {
+      "BTCUSDT": {
+        "q": "-0.011000",
+        "entry": "89637.95366428280197811447811447811447813"
+      },
+      "ETHUSDT": {
+        "q": "-0.287000",
+        "entry": "2989.989803975728775109026265460816987846"
+      },
+      "SOLUSDT": {
+        "q": "-6.210000",
+        "entry": "126.8230550949933459228157877216536681541"
+      }
+    },
+    "final_chain": "9fb507efd16651a350fc99dbfff97ef288ab76d036de032e6fc927a8a6133735",
+    "terminal_inventory": "unliquidated native mark valuation",
+    "frozen_weight_sequence_hash": "260d5174abb8df85907e1997a8932cd705cdd051fb537095692d259e157c865f",
+    "scenario": "C",
+    "fixed_fill_fee_only_double_equity": null,
+    "fraction_hourly_observations_in_cash": 0.0001141422212076247,
+    "order_attempts": 1095,
+    "rounded_attempts": 1095,
+    "order_status_counts": {
+      "filled": 858,
+      "rule_rejected": 237
+    },
+    "rejection_reasons": {
+      "below_minimum_quantity": 172,
+      "below_minimum_notional": 65
+    },
+    "admitted_orders": 858,
+    "mean_absolute_tracking_notional": "15.87465653215876973233587070349163096288",
+    "max_absolute_tracking_notional": "111.4349362554428256683273960694180389600",
+    "tracking_basis": "per asset at each daily decision; original decision mark; actual after expiry",
+    "per_asset": {
+      "BTCUSDT": {
+        "net_pnl": "244.9289963915096137979000",
+        "fees": "85.824539734860000000",
+        "slippage": "17.16496110000000",
+        "funding": "-17.2159027736303862021000",
+        "final_quantity": "-0.011000",
+        "fills": 204
+      },
+      "ETHUSDT": {
+        "net_pnl": "499.6828832322698031325000",
+        "fees": "58.703410351342000000",
+        "slippage": "11.74073936600000",
+        "funding": "-9.7404853662981968675000",
+        "final_quantity": "-0.287000",
+        "fills": 306
+      },
+      "SOLUSDT": {
+        "net_pnl": "-432.5007902487472412770000",
+        "fees": "77.670085746900000000",
+        "slippage": "15.53403462000000",
+        "funding": "-2.4082760931472412770000",
+        "final_quantity": "-6.210000",
+        "fills": 348
+      }
+    }
+  },
+  {
+    "final_equity": 10457.868695140869,
+    "return_pct": 4.578686951408684,
+    "max_hourly_drawdown_pct": -7.051812055472261,
+    "annualized_daily_vol": 0.10442419092582128,
+    "days": 365,
+    "run_id": "er-C-crypto2025-verified_funding_trade_valuation-P2-R2-c1",
+    "original_run_id": "crypto2025-verified_funding_trade_valuation-P2-R2-c1",
+    "policy": "P2",
+    "risk_policy": "R2",
+    "cost_multiplier": 1,
+    "states": 13629,
+    "fills": 852,
+    "funding_events": 3285,
+    "fees": "111.034170454804000000",
+    "slippage_cost": "22.20686642600000",
+    "funding": "-29.4289549449561413346000",
+    "gross_reference_price_pnl": "620.53868696662999999999999999999999999",
+    "net_execution_price_pnl": "598.33182054062999999999999999999999999",
+    "realized": "549.6849624526946244733027272887906160046",
+    "unrealized": "48.64685808793537552669727271120938400",
+    "max_external_error": "5E-35",
+    "max_internal_error": "5E-35",
+    "restore": "exact",
+    "max_gross": 0.5800269329663353,
+    "mean_gross": 0.24064083842224446,
+    "mean_net": 0.019537925095100273,
+    "turnover": "222068.34090960800000",
+    "rejected_proposals": 0,
+    "rejected_prints": 0,
+    "expired_orders": 0,
+    "fixed_intent_double_cost_equity": "10324.62798161045785866539999999999999999",
+    "final_positions": {
+      "BTCUSDT": {
+        "q": "-0.011000",
+        "entry": "90215.52048262760416666666666666666666669"
+      },
+      "ETHUSDT": {
+        "q": "-0.291000",
+        "entry": "2990.233668133069547238856664396471429480"
+      },
+      "SOLUSDT": {
+        "q": "-6.300000",
+        "entry": "126.8386299024886494360089920696036293152"
+      }
+    },
+    "final_chain": "0c626860fe86bba29e0e6d683cce1fde76875a48b1d320ca3d3d950b1bd3c84f",
+    "terminal_inventory": "unliquidated native mark valuation",
+    "frozen_weight_sequence_hash": "260d5174abb8df85907e1997a8932cd705cdd051fb537095692d259e157c865f",
+    "scenario": "C",
+    "fixed_fill_fee_only_double_equity": "10346.83452468606585866539999999999999999",
+    "fraction_hourly_observations_in_cash": 0.0001141422212076247,
+    "order_attempts": 1095,
+    "rounded_attempts": 1095,
+    "order_status_counts": {
+      "filled": 852,
+      "rule_rejected": 243
+    },
+    "rejection_reasons": {
+      "below_minimum_quantity": 182,
+      "below_minimum_notional": 61
+    },
+    "admitted_orders": 852,
+    "mean_absolute_tracking_notional": "16.37580121921681015410018018397038367927",
+    "max_absolute_tracking_notional": "109.7085833479569085342269491101891003042",
+    "tracking_basis": "per asset at each daily decision; original decision mark; actual after expiry",
+    "per_asset": {
+      "BTCUSDT": {
+        "net_pnl": "304.6778740615812977492000",
+        "fees": "42.457863072430000000",
+        "slippage": "8.49158598000000",
+        "funding": "-17.2327768859887022508000",
+        "final_quantity": "-0.011000",
+        "fills": 195
+      },
+      "ETHUSDT": {
+        "net_pnl": "538.5184197246289471942000",
+        "fees": "29.503964374139000000",
+        "slippage": "5.90080735600000",
+        "funding": "-9.7863645728620528058000",
+        "final_quantity": "-0.291000",
+        "fills": 308
+      },
+      "SOLUSDT": {
+        "net_pnl": "-385.3275986453403862780000",
+        "fees": "39.072343008235000000",
+        "slippage": "7.81447309000000",
+        "funding": "-2.4098134861053862780000",
+        "final_quantity": "-6.300000",
+        "fills": 349
+      }
+    }
+  },
+  {
+    "final_equity": 10312.111089375032,
+    "return_pct": 3.121110893750312,
+    "max_hourly_drawdown_pct": -7.286720237315136,
+    "annualized_daily_vol": 0.10439141009222631,
+    "days": 365,
+    "run_id": "er-C-crypto2025-verified_funding_trade_valuation-P2-R2-c2",
+    "original_run_id": "crypto2025-verified_funding_trade_valuation-P2-R2-c2",
+    "policy": "P2",
+    "risk_policy": "R2",
+    "cost_multiplier": 2,
+    "states": 13635,
+    "fills": 858,
+    "funding_events": 3285,
+    "fees": "222.198035833102000000",
+    "slippage_cost": "44.43973508600000",
+    "funding": "-29.3646642330758243466000",
+    "gross_reference_price_pnl": "608.11352452721000000000000000000000000",
+    "net_execution_price_pnl": "563.67378944121000000000000000000000000",
+    "realized": "521.8290187259463416037641608020169859940",
+    "unrealized": "41.84477071526365839623583919798301401",
+    "max_external_error": "2E-35",
+    "max_internal_error": "2E-35",
+    "restore": "exact",
+    "max_gross": 0.5825249566620934,
+    "mean_gross": 0.240650127165803,
+    "mean_net": 0.019344886286814123,
+    "turnover": "222198.03583310200000",
+    "rejected_proposals": 0,
+    "rejected_prints": 0,
+    "expired_orders": 0,
+    "fixed_intent_double_cost_equity": null,
+    "final_positions": {
+      "BTCUSDT": {
+        "q": "-0.011000",
+        "entry": "89637.95366428280197811447811447811447813"
+      },
+      "ETHUSDT": {
+        "q": "-0.287000",
+        "entry": "2989.989803975728775109026265460816987846"
+      },
+      "SOLUSDT": {
+        "q": "-6.210000",
+        "entry": "126.8230550949933459228157877216536681541"
+      }
+    },
+    "final_chain": "9fb507efd16651a350fc99dbfff97ef288ab76d036de032e6fc927a8a6133735",
+    "terminal_inventory": "unliquidated native mark valuation",
+    "frozen_weight_sequence_hash": "260d5174abb8df85907e1997a8932cd705cdd051fb537095692d259e157c865f",
+    "scenario": "C",
+    "fixed_fill_fee_only_double_equity": null,
+    "fraction_hourly_observations_in_cash": 0.0001141422212076247,
+    "order_attempts": 1095,
+    "rounded_attempts": 1095,
+    "order_status_counts": {
+      "filled": 858,
+      "rule_rejected": 237
+    },
+    "rejection_reasons": {
+      "below_minimum_quantity": 172,
+      "below_minimum_notional": 65
+    },
+    "admitted_orders": 858,
+    "mean_absolute_tracking_notional": "15.87465653215876973233587070349163096288",
+    "max_absolute_tracking_notional": "111.4349362554428256683273960694180389600",
+    "tracking_basis": "per asset at each daily decision; original decision mark; actual after expiry",
+    "per_asset": {
+      "BTCUSDT": {
+        "net_pnl": "244.9289963915096137979000",
+        "fees": "85.824539734860000000",
+        "slippage": "17.16496110000000",
+        "funding": "-17.2159027736303862021000",
+        "final_quantity": "-0.011000",
+        "fills": 204
+      },
+      "ETHUSDT": {
+        "net_pnl": "499.6828832322698031325000",
+        "fees": "58.703410351342000000",
+        "slippage": "11.74073936600000",
+        "funding": "-9.7404853662981968675000",
+        "final_quantity": "-0.287000",
+        "fills": 306
+      },
+      "SOLUSDT": {
+        "net_pnl": "-432.5007902487472412770000",
+        "fees": "77.670085746900000000",
+        "slippage": "15.53403462000000",
+        "funding": "-2.4082760931472412770000",
+        "final_quantity": "-6.210000",
+        "fills": 348
+      }
+    }
+  }
+]
