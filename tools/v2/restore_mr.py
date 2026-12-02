@@ -1,6 +1,7 @@
 """Complete verified streaming restore and saved-state reproduction, offline only."""
 
 import argparse
+from decimal import Decimal
 import io
 import json
 import lzma
@@ -8,6 +9,7 @@ from pathlib import Path
 import sys
 import tarfile
 import time
+import traceback
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
@@ -26,7 +28,7 @@ from trading_agents.v2.moe_research.study import (  # noqa: E402
 )
 from trading_agents.v2.moe_research.synthetic import generate  # noqa: E402
 from trading_agents.v2.moe_research.system import SharedSpecialistSystem  # noqa: E402
-from trading_agents.v2.provenance import canonical, digest  # noqa: E402
+from trading_agents.v2.provenance import canonical, digest, file_digest  # noqa: E402
 
 
 def restore_source(archive, manifest, destination):
@@ -249,7 +251,7 @@ def reproduce(archive, manifest):
         demo["pipeline_checkpoint"]["engine"]["account"]
         == prior["pipeline_checkpoint"]["engine"]["account"]
     )
-    assert demo["independent_cashbook_error"] == 0
+    assert Decimal(str(demo["independent_cashbook_error"])) == 0
     return dict(
         verification=verification,
         datasets=len(datasets),
@@ -262,6 +264,7 @@ def reproduce(archive, manifest):
         demo_metrics=demo["metrics"],
         demo_cashbook_error=demo["independent_cashbook_error"],
         restored_source=str(ROOT),
+        reproducer_sha256=file_digest(__file__),
         seconds=time.monotonic() - start,
         live_or_test_transport=False,
     )
@@ -275,11 +278,23 @@ def main():
     parser.add_argument("--destination", type=Path)
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
-    result = (
-        restore_source(args.archive, args.manifest, args.destination)
-        if args.mode == "source"
-        else reproduce(args.archive, args.manifest)
-    )
+    start = time.monotonic()
+    try:
+        result = (
+            restore_source(args.archive, args.manifest, args.destination)
+            if args.mode == "source"
+            else reproduce(args.archive, args.manifest)
+        )
+    except Exception:
+        write_json(
+            args.output,
+            dict(
+                status="failed",
+                seconds=time.monotonic() - start,
+                traceback=traceback.format_exc(),
+            ),
+        )
+        raise
     write_json(args.output, result)
     print(json.dumps(result))
 
