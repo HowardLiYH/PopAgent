@@ -1,6 +1,6 @@
 # V2.2 acceptance gates and research decisions
 
-**Current ER4 checkpoint:** [Rule-aware results](ER_RULE_AWARE_RESULTS.md) and [documentary source decisions](ER_DATA_ACCESS_DECISIONS.md) are complete. All 26 journals reproduce from restored source; 320 offline tests pass locally and in ER3 CI on Python 3.11/3.12. Canonical **78/126 validated, 48 remaining**. Source-use limits, institutional access, historical metadata and independent backup remain explicit dependencies; no sample was downloaded or provider contacted. Models fixed; schedules/loggers/live/test transport disabled. Final scientific decision and reconciliation follow.
+**Current ER6 closed checkpoint:** [Final delivery](ER_FINAL_CHECKPOINT.md) completes ER0–ER6. All 26 frozen journals reproduce from restored source; 320 offline tests pass locally and in ER3/ER4 CI on Python 3.11/3.12. Canonical **78/126 validated, [48 remaining](ER_REMAINING_TASKS.md)**. Models and prior results are intact. About 128.6 MB retained ER evidence fits the 150 MB cap with a 6 GB reserve. Source decisions and the scientific memo are complete; no model is promoted. Schedules/loggers/live/test transport remain disabled, reservations locked. Stop here; the proposed sample, institutional access and independent backup require their stated decisions.
 
 <details>
 <summary>Historical checkpoint summaries; earlier counts and next steps are superseded</summary>

@@ -5,17 +5,17 @@ can improve financial forecasts and risk decisions. The long-term target remains
 six-domain, multi-asset research system with a coordinated portfolio view, separate
 collateral ledgers, independent risk controls and causal execution. Only supported components should earn inclusion.
 
-**Current status — December 1, 2026:** [ER0–ER6 rule-aware execution package](docs/v2/ER_EXECUTION_PLAN.md) is in progress. **78/126 canonical tasks validated; 48 remain.** ER0–ER4 are complete: all 26 B/C cases ran and reproduced byte-for-byte from a fresh restore. The directional cases remain positive under the tested assumptions; long-only cases remain negative. **320 offline tests pass.** The [source-access review](docs/v2/ER_DATA_ACCESS_DECISIONS.md) is complete; scientific decision and final reconciliation are next. No sample was downloaded or provider contacted. The 6 GB reserve is satisfied after the owner freed space; the ER evidence cap is 150 MB. Models remain fixed; schedules and live trading remain disabled. No candidate is promoted.
+**Current status — December 1, 2026:** The [ER0–ER6 package is complete](docs/v2/ER_FINAL_CHECKPOINT.md). **78/126 canonical tasks validated; [48 remain](docs/v2/ER_REMAINING_TASKS.md).** All 26 frozen rule-aware cases ran and reproduced byte-for-byte from a fresh restore; **320 offline tests pass**. Directional cases remain positive under the named assumptions, long-only cases negative; no candidate is promoted. The source-access review and scientific decision are complete. About 128.6 MB of retained ER evidence fits the 150 MB cap, with about 13.5 GB free and the unchanged 6 GB reserve. Models remain fixed; schedules and live/test trading remain disabled. No further acquisition or experiment starts automatically.
 
 - [x] ER0: reconcile status, verify inputs and freeze protocol.
 - [x] ER1: validate the additive rule-aware execution adapter.
 - [x] ER2: run all 13 cases for both frozen scenarios.
 - [x] ER3: archive, restore, reproduce and document backup dependencies.
 - [x] ER4: clarify free/academic data access using documentation only.
-- [ ] ER5: record the conditional scientific next step.
-- [ ] ER6: reconcile the remaining tasks and close the package.
+- [x] ER5: record the conditional scientific next step.
+- [x] ER6: reconcile the remaining tasks and close the package.
 
-[All-case results](docs/v2/ER_RULE_AWARE_RESULTS.md) · [Archive and backup procedure](docs/v2/ER_BACKUP_AND_REPRODUCTION.md)
+[All-case results](docs/v2/ER_RULE_AWARE_RESULTS.md) · [Source-access decisions](docs/v2/ER_DATA_ACCESS_DECISIONS.md) · [Scientific decision](docs/v2/ER_SCIENTIFIC_DECISION.md) · [Archive and backup procedure](docs/v2/ER_BACKUP_AND_REPRODUCTION.md)
 
 ```mermaid
 flowchart LR
@@ -29,7 +29,9 @@ flowchart LR
  V --> G[Historical depth and complete rules still required]
 ```
 
-[Live checklist](docs/v2/PROGRESS.md) · [ER protocol and limits](docs/v2/ER_EXECUTION_PLAN.md) · [RA remaining dependencies](docs/v2/RA_REMAINING_TASKS.md)
+**Next concrete decisions:** authorize the bounded free BTC quote feasibility sample, verify existing institutional options access, and choose an independent archive destination. [Exact proposals and limits](docs/v2/ER_FINAL_CHECKPOINT.md#three-concrete-owner-decisions).
+
+[Live checklist](docs/v2/PROGRESS.md) · [ER protocol and limits](docs/v2/ER_EXECUTION_PLAN.md) · [All 48 remaining dependencies](docs/v2/ER_REMAINING_TASKS.md)
 
 <details>
 <summary>Historical checkpoints and results (counts below describe those earlier stages)</summary>
