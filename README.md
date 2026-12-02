@@ -5,7 +5,28 @@ can improve financial forecasts and risk decisions. The long-term target remains
 six-domain, multi-asset research system with a coordinated portfolio view, separate
 collateral ledgers, independent risk controls and causal execution. Only supported components should earn inclusion.
 
-**Current status — December 1, 2026:** [MR0–MR5 are complete](docs/v2/MR_FINAL_CHECKPOINT.md). PopAgent now has a working CPU MoE: an always-on shared predictor, three independently trainable specialists, a learned context router, dense and genuine top-1 inference, separate learning states, mature feedback and existing portfolio/risk/ledger integration. **48 synthetic cases and 549 historical fits** are complete. The primary router increment is inconclusive, so it stays opt-in. All forecast rows reproduce from restored source and checkpoints; **337 offline tests** pass. Canonical **78/126** remains unchanged. Live/test trading, schedules and prospective logging stay disabled.
+**Current status — December 2, 2026:** the [focused options-information study](docs/v2/OPTIONS_INFORMATION_STUDY_RESULTS.md) is **blocked before acquisition**. WRDS login works, but its authenticated surface catalog ends **August 29, 2025**, while the fixed SPY/QQQ/NVDA native-perpetual study requires **2026**. No options rows, new fits or comparison scores were produced. The [conditional export request](docs/v2/OPTIONS_INFORMATION_EXPORT_REQUEST.md) records exactly what is needed; no different dates, target or vendor were substituted. Canonical **78/126** remains unchanged. Schedules, prospective logging and live/test trading stay disabled.
+
+- [x] OI: freeze the single A/B/C comparison and verify cached inputs and parameter counts.
+- [x] OI: inspect authenticated coverage/terms and record the exact blocker/export request.
+- [ ] OI: obtain eligible 2026 surfaces and verify units, identifiers and release/version metadata.
+- [ ] OI: validate the additive adapter, execute matched fits and reproduce actual results.
+
+```mermaid
+flowchart LR
+ P[Cached 2026 native perpetual prices] --> M[Identical causal A/B/C sample]
+ O[Required 2026 SPY QQQ NVDA surfaces] -.-> M
+ W[WRDS catalog ends August 2025] --> G[Coverage gate blocked]
+ G -.-> O
+ M -.-> A[A: shared V3 plus price B4]
+ M -.-> B[B: shared V3 plus options B4]
+ M -.-> C[C: shared V3 plus options MoE]
+ A -.-> R[Primary B minus A; secondary C minus B]
+ B -.-> R
+ C -.-> R
+```
+
+**Completed MR architecture:** [MR0–MR5](docs/v2/MR_FINAL_CHECKPOINT.md) delivered a working CPU MoE: an always-on shared predictor, three independently trainable specialists, a learned context router, dense and genuine top-1 inference, separate learning states, mature feedback and existing portfolio/risk/ledger integration. **48 synthetic cases and 549 historical fits** are complete; all forecast rows reproduce from restored source/checkpoints and **337 offline tests** pass at that checkpoint. The price-only router increment remains inconclusive and opt-in.
 
 - [x] MR0: freeze source, models, controls, seeds and budgets.
 - [x] MR1: working trainable MoE and lifecycle/integration tests.
@@ -90,7 +111,7 @@ flowchart LR
  V --> G[Historical depth and complete rules still required]
 ```
 
-**Next concrete research step:** use the owner-confirmed WRDS/OptionMetrics entitlement for a separately bounded SPY/QQQ/NVDA sample export, then test incremental options information against the existing pooled and direct-context controls. No login/query has been made. An independent backup destination remains unselected; the one quote attempt stopped at local TLS verification. [Source decisions](docs/v2/MR_SOURCE_SAMPLE.md) · [All 48 remaining dependencies](docs/v2/MR_REMAINING_TASKS.md).
+**Next concrete dependency:** an entitled institutional delivery of the fixed **2026** surfaces with usable identifier/unit/release metadata and permitted local processing. Login is resolved; no market-data query was submitted. [Exact request and source constraints](docs/v2/OPTIONS_INFORMATION_EXPORT_REQUEST.md). Do not download the known nonoverlapping 2025 history or upload restricted rows into this chat/GitHub. An independent backup destination remains unselected; the earlier quote attempt is closed. [All 48 remaining dependencies](docs/v2/MR_REMAINING_TASKS.md).
 
 [Live checklist](docs/v2/PROGRESS.md) · [ER protocol and limits](docs/v2/ER_EXECUTION_PLAN.md) · [All 48 remaining dependencies](docs/v2/MR_REMAINING_TASKS.md)
 

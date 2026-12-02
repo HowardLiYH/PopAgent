@@ -1,0 +1,152 @@
+{
+  "version": "options-information-001",
+  "adopted_prompt_sha256": "96069b96f0fa5b83cd06af099041609cb23d55f064a4994e29b087342bfb55f8",
+  "base_commit": "0f776bbb71efe6955efb139f49efebf6f267f6b7",
+  "symbols": [
+    "SPYUSDT",
+    "QQQUSDT",
+    "NVDAUSDT"
+  ],
+  "references": {
+    "SPYUSDT": "SPY",
+    "QQQUSDT": "QQQ",
+    "NVDAUSDT": "NVDA"
+  },
+  "date_range": [
+    "2026-01-01",
+    "2026-10-31"
+  ],
+  "schema_sample_dates": [
+    "2026-01-02",
+    "2026-01-05"
+  ],
+  "surface_tenor_calendar_days": 30,
+  "feature_group": [
+    "log_squared_mean_50delta_call_put_iv_decimal",
+    "25absdelta_put_minus_call_iv_decimal"
+  ],
+  "feature_floor": 1e-12,
+  "context": "unchanged_mr_nine",
+  "arms": {
+    "A": {
+      "kind": "B4",
+      "extras": [
+        "own2",
+        "own3"
+      ],
+      "parameters": 49
+    },
+    "B": {
+      "kind": "B4",
+      "extras": [
+        "options_log_iv_variance",
+        "options_skew"
+      ],
+      "parameters": 49
+    },
+    "C": {
+      "kind": "MR-S",
+      "extras": [
+        "options_log_iv_variance",
+        "options_skew"
+      ],
+      "parameters": 48
+    }
+  },
+  "model": {
+    "shared": "XV_V3",
+    "heads": 3,
+    "classes": [
+      "ETF",
+      "crypto",
+      "energy",
+      "equity",
+      "metal"
+    ],
+    "age_cap_days": 3650,
+    "correction_bound": 3.0,
+    "variance_bounds": [
+      1e-12,
+      10.0
+    ],
+    "hidden_width": 3,
+    "epochs": 300,
+    "learning_rate": 0.02,
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.999,
+    "adam_epsilon": 1e-08,
+    "gradient_cap": 10.0,
+    "ridge": 0.001,
+    "initial_sd": 0.03,
+    "fit_seeds": [
+      3701,
+      3702,
+      3703
+    ],
+    "seed_aggregation": "arithmetic_mean_variance_all_seeds",
+    "minimum_oof_rows": 120,
+    "refit": "monthly",
+    "feature_columns": [
+      "x0",
+      "x1",
+      "x2",
+      "extra0",
+      "extra1"
+    ]
+  },
+  "shared_source": "same cached XV V3 monthly forecasts; same MR chronological OOF donor history; no options in shared fit",
+  "availability": {
+    "timezone": "America/New_York",
+    "mode": "retrospective_assumed_next_US_session_close_plus_5min",
+    "strictly_before_origin": true,
+    "primary_session_lag": 1,
+    "sensitivity_session_lag": 2,
+    "maximum_age_calendar_days": 7,
+    "age_from": "as-of session close",
+    "documented_later_bound": "take max; known revision/availability violations remain blocking",
+    "actual_export_receipt": "retain separately; never claim historical observed receipt"
+  },
+  "masks": "all A/B/C eligible extras and HAR/context, identical mature training rows; all fixed seeds finite for common scoring",
+  "evaluation": {
+    "primary": [
+      "B",
+      "A"
+    ],
+    "secondary": [
+      "C",
+      "B"
+    ],
+    "descriptive_anchor": "V3",
+    "date_weighting": "mean paired assets within UTC date, then dates",
+    "bootstrap_seed": 20261202,
+    "bootstrap_draws": 2000,
+    "bootstrap_blocks": [
+      7,
+      14,
+      28
+    ],
+    "primary_block": 14,
+    "minimum_observed_dates": 20,
+    "minimum_calendar_and_observed_blocks": 4,
+    "continuation_q_reduction_pct": 3,
+    "require_primary_interval_upper_below_zero": true,
+    "seed_selection": false,
+    "primary_is_not_rescued_by_secondary": true,
+    "absolute_loss": "log(h) + y/h; h>0, y>=0; paired asset means then date means",
+    "normalized_loss": "y/h - log(y/h) - 1; y>0; same positive-target intersection and positive denominator"
+  },
+  "activate_defaults": false,
+  "continual_updates": false,
+  "target": {
+    "name": "trade_log_rv_24h",
+    "source": "cached XV native Binance USD-M prices only",
+    "decision": "midnight UTC",
+    "consecutive_valid_hourly_endpoints": 25,
+    "native_feature_lag_hours": 1,
+    "modeled_bar_availability_minutes": 5,
+    "training_maturity": "strictly before fit cutoff",
+    "cash_target_substitution": false,
+    "no_trade_gap_policy": "unchanged XV"
+  },
+  "source_schema_status": "2026 relation, units, identifiers and release/version metadata unresolved; no executable intake authorized by this config alone"
+}
