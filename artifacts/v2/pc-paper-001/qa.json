@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-02",
+  "pdfs": {
+    "paper": {
+      "sha256": "a51d5abf41f612a25e9023b1ddadda5cd1bfa1afc5fcf6d2c8219bca2c61036f",
+      "bytes": 391808,
+      "pages": 13
+    },
+    "supplement": {
+      "sha256": "01449609f03d646a0f9a5ddedc1945d74667ab4e58aa8fc84c63caeeccb4883a",
+      "bytes": 314193,
+      "pages": 4
+    }
+  },
+  "visual_review": "pass",
+  "pages_inspected": {
+    "paper": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "supplement": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "render_evidence": [
+    ".evidence/pc-render-001/",
+    ".evidence/pc-render-final/",
+    ".evidence/pc-render-delivery/"
+  ],
+  "inspection_scope": "All body pages inspected after figure-margin correction; final bibliography pages 11-13 and all supplement pages inspected after final spacing changes. Equations, plots, tables, margins, references and page breaks are legible and unclipped.",
+  "compile_checks": {
+    "unresolved_references": 0,
+    "overfull_boxes": 0
+  },
+  "disclosed_scope": "Author-review technical report; no external peer review or publication claim."
+}

@@ -14,3 +14,22 @@
 PC effect estimates, numerical evidence links and final manuscript claim checks are
 added after the committed analysis runs. No post-result architecture search or
 favorable-model selection is authorized.
+
+## Final statement-to-evidence audit
+
+| Manuscript statement | Exact evidence | Decision |
+|---|---|---|
+| Shared/residual/gated architecture is an adaptation | `moe_research/system.py`, `model.py`; primary prior-art register including Ye/Borde and Liu | Retain implementation contribution; no originality claim. |
+| Scalar rule minimizes the bounded one-step objective | Paper equations10–16; `paper_control/diagnostic.py`; independent grid/zero/uncapped tests | Elementary derivation only; explicitly not proper conditional-variance, return or dynamic regret. |
+|364paired dates,1092asset rows; January1held | `pc0-freeze-001/sample.json`, `eligibility.json`, `pc-control-001/sample.json` | Common mask fixed before scores;365account dates retained. |
+| Primary difference−.0006682233; CI[−.0032509171,+.0018521806] | `pc-control-001/diagnostic_summary.json`, `primary`; exact daily differences in `diagnostic.csv` | Inconclusive;7/28sensitivities agree in spanning zero. No equivalence or practical threshold. |
+| Marginal/basket rankings differ; no cap attenuation observed | `diagnostic_summary.json` all6arms; `tracking_summary.json` | Descriptive ranking reversal; zero forecast/operational cap effects, not a manufactured explanation. |
+| Every risky account path loses money | All12`operational.json` cells; cash invariant10000 | Descriptive P1sample; no alpha or cash recommendation. |
+| Base MR-S9803.37vs B49820.33 | Exact model/cost1cells in `operational.json` |16.96USDTdifference, not a new statistical test or mechanism attribution. |
+| Complete source-input replay, zero fitting | `pc-final-001/archive.json`, `restore.json`, `restore.log` |13byte-identical compressed journals and diagnostic; local recovery only. |
+|174060independently reconciled states, max7e-35 | Sum/max over `operational.json` state/error fields | Engineering/accounting acceptance under assumptions, not execution fidelity certification. |
+| XVsharing/MRnegative results unchanged | Original `XV_VOLATILITY_RESULTS.md`, `MR_MARKET_RESULTS.md`, `MR_SYNTHETIC_RESULTS.md`; protected hashes | Different samples remain separate, including adverse controls. |
+| OIblocked, FI not run | Frozen OIcheckpoint, PCscope/repository audit | No information-study result invented or substituted. |
+| No personal contribution/mastery or publication claimed | Paper author-review label; supplement AI disclosure; interview preparation notes | Owner authorship/contribution/venue decisions remain open. |
+
+All retained references have a primary locator and explicit read depth. Metadata or abstracts do not support uninspected detailed methodological claims. The final retained-evidence hash audit and PDF checks are in `pc-paper-001`; old scientific evidence is immutable.

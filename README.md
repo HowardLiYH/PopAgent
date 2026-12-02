@@ -1,32 +1,46 @@
 # PopAgent: Modular Financial Risk and Control
 
-PopAgent asks whether specialized predictors, adaptive learning and reusable knowledge
-can improve financial forecasts and risk decisions. The long-term target remains a
-six-domain, multi-asset research system with a coordinated portfolio view, separate
-collateral ledgers, independent risk controls and causal execution. Only supported components should earn inclusion.
+**Research question:**  does shared-and-specialized variance prediction improve constrained portfolio decisions beyond strong conventional predictors?
 
-**Final research package — December 2, 2026:** [PC0–PC4](docs/v2/paper_completion/PROTOCOL.md) is active: literature/claim audit and frozen analysis implemented; archived forecasts verified. Common causal covariance supports364 of365 calendar2025 days; January1 is a shared hold. No models are refitted. [All final control comparisons](docs/v2/paper_completion/PC_CONTROL_RESULTS.md) are complete: the router increment is inconclusive and all12 risky P1 paths lose money. All13 journals reproduce byte-for-byte from a fresh312-member source/input restore. Next: manuscript, supplement and interview materials. Canonical78/126 stays unchanged.
+**Current stage — December 2, 2026:**  the bounded **PC0–PC4 research package is complete for author review**. The [paper](docs/v2/paper_completion/paper.pdf), [supplement](docs/v2/paper_completion/supplement.pdf), [editable sources and reproduction](docs/v2/paper_completion/BUILD_AND_REPRODUCE.md), and [interview brief](docs/v2/paper_completion/INTERVIEW_RESEARCH_BRIEF.md) are available. Proposed paper title: *From Modular Risk Forecasts to Constrained Portfolio Decisions: An Empirical Study of Mixture-of-Experts in Perpetual Futures Markets*. Repository naming and authorship remain for owner review; no submission or preprint upload has occurred.
 
-**Prior options checkpoint:** the [focused options-information study](docs/v2/OPTIONS_INFORMATION_STUDY_RESULTS.md) is **blocked before acquisition**. WRDS login works, but its authenticated surface catalog ends **August 29, 2025**, while the fixed SPY/QQQ/NVDA native-perpetual study requires **2026**. No options rows, new fits or comparison scores were produced. The [conditional export request](docs/v2/OPTIONS_INFORMATION_EXPORT_REQUEST.md) records exactly what is needed; no different dates, target or vendor were substituted. Canonical **78/126** remains unchanged. Schedules, prospective logging and live/test trading stay disabled.
+The implemented contribution is a trainable shared HAR/residual-expert/router system, controlled conventional comparisons, and a reproducible connection to covariance, independent risk and continuous account simulation. **This exact router has not demonstrated incremental financial value.** This is an empirical technical report, not a new-controller or alpha claim.
 
-- [x] OI: freeze the single A/B/C comparison and verify cached inputs and parameter counts.
-- [x] OI: inspect authenticated coverage/terms and record the exact blocker/export request.
-- [ ] OI: obtain eligible 2026 surfaces and verify units, identifiers and release/version metadata.
-- [ ] OI: validate the additive adapter, execute matched fits and reproduce actual results.
+- **Primary final result:** 364 paired BTC/ETH/SOL dates in 2025; MR-S minus B4 excess risk-target loss **−0.000668**,95% interval **[−0.003251,+0.001852]**. Pooled HAR is descriptively better on joint-risk losses.
+- **Operational result:** all 12 fixed long-only risky paths lose money. At base costs MR-S ends **9803.37 USDT**, B4 **9820.33 USDT**, from 10000; cash stays 10000. No forecast-scale cap actually binds in this sample.
+- **Reproduction:** all 13 compressed journals and diagnostic scores reproduced byte-for-byte from a fresh 312-member source/input extraction, with no new fits. All 174060 account states reconcile independently. Public derived tables are available; complete inputs/checkpoints/journals stay local.
+- **Limits:** reused development data, selected contracts, modeled historical availability, incomplete dated rules, assumed hourly-open liquidity and no intrahour liquidation model. No deployment or reliable-alpha claim.
+
+[Complete results](docs/v2/paper_completion/PC_CONTROL_RESULTS.md) · [Final checkpoint](docs/v2/paper_completion/PAPER_COMPLETION_CHECKPOINT.md) · [Literature/read-depth register](docs/v2/paper_completion/PRIOR_ART_MATRIX.md) · [Claim audit](docs/v2/paper_completion/CLAIM_EVIDENCE.md) · [Slides and technical Q&A](docs/v2/paper_completion/INTERVIEW_SLIDES_AND_QA.md)
+
+- [x] PC0: primary-source literature, claim boundaries and committed analysis before scores.
+- [x] PC1: archive/model identity and common causal sample; January 1 retained as shared hold.
+- [x] PC2: all diagnostic/account cells, complete loss paths, independent reconciliation and source reproduction.
+- [x] PC3: self-contained LaTeX paper, supplement, reproducible figures/tables and rendered PDFs.
+- [x] PC4: interview materials, evidence audit, documentation and author-review checkpoint.
+
+Canonical implementation remains **78/126**, with **48** external, optional or scientific tasks unchecked. Paper completion does not certify those gates. OI remains blocked before acquisition; FI was not started. No new market-data/account requests, refits or external spending. **Schedules, logging and live/test trading remain disabled.** Prior studies, source locks and evaluation reservations are preserved; no next experiment starts automatically.
+
+![Forecast-to-decision architecture](docs/v2/paper_completion/figures/architecture.png)
 
 ```mermaid
 flowchart LR
- P[Cached 2026 native perpetual prices] --> M[Identical causal A/B/C sample]
- O[Required 2026 SPY QQQ NVDA surfaces] -.-> M
- W[WRDS catalog ends August 2025] --> G[Coverage gate blocked]
- G -.-> O
- M -.-> A[A: shared V3 plus price B4]
- M -.-> B[B: shared V3 plus options B4]
- M -.-> C[C: shared V3 plus options MoE]
- A -.-> R[Primary B minus A; secondary C minus B]
- B -.-> R
- C -.-> R
+ A[Archived forecasts: six fixed arms] --> B[Same causal covariance]
+ B --> C[Fixed equal basket and risk scale]
+ C --> D[364 paired proxy-loss dates]
+ B --> E[Existing inverse-volatility policy]
+ E --> F[Dated rules and independent risk]
+ F --> G[Later fills, marks and funding]
+ G --> H[365-day continuous account]
+ D --> I[Inconclusive router increment]
+ H --> J[All risky paths lose money]
 ```
+
+![Matched marginal and basket forecast losses](docs/v2/paper_completion/figures/forecast_losses.png)
+![Paired decision loss and scale comparison](docs/v2/paper_completion/figures/control_diagnostic.png)
+![Actual account risk, exposure and costs](docs/v2/paper_completion/figures/execution_risk_cost.png)
+
+The records below retain historical architecture, roadmap stages and research decisions. Their old next-step notes do not reopen completed or blocked studies; the final bounded checkpoint above governs current work.
 
 **Completed MR architecture:** [MR0–MR5](docs/v2/MR_FINAL_CHECKPOINT.md) delivered a working CPU MoE: an always-on shared predictor, three independently trainable specialists, a learned context router, dense and genuine top-1 inference, separate learning states, mature feedback and existing portfolio/risk/ledger integration. **48 synthetic cases and 549 historical fits** are complete; all forecast rows reproduce from restored source/checkpoints and **337 offline tests** pass at that checkpoint. The price-only router increment remains inconclusive and opt-in.
 
