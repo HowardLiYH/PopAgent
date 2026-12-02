@@ -1,0 +1,23 @@
+{
+  "inputs": {
+    "artifacts/v2/pc-control-001/diagnostic_summary.json": "884723982b9b301c883949d90663ca1597057e05b6c09ee609a5910db117971d",
+    "artifacts/v2/pc-control-001/operational.json": "2d040d6021f138ebfb45a1fa8c4e870dd6a87b968e9664e66c09b9626e6fcce0",
+    "artifacts/v2/pc-control-001/diagnostic.csv": "6f19943ba75804e4405fddf962f0ed7ec52fc7771a53d54d9f301736a38712e0",
+    "artifacts/v2/pc-control-001/account_daily.csv": "9dd1d6bb9fd7248e5bf74634b5853d3eeb0762bc21dcd49ee6e3606bf8713019"
+  },
+  "outputs": {
+    "equity.pdf": "25f958f371831e6e99c68c0f0bc080ea39cb137c399b927b48f8c07027742f46",
+    "equity.png": "1b7b07d54affa600d065efa00acc8c68b56816ede5585a1295c3be719ac37268",
+    "forecast_losses.pdf": "180adc738e7687cd3be0f62bc7eb6a9a199a8f526cd10398ce4bd0fa211bc373",
+    "execution_risk_cost.png": "81a831eb5a559de4ff53a12ccb7b6c4e24da5be822ec763191d0c3db4f617e57",
+    "execution_risk_cost.pdf": "b8936407e71df0f5b99900ef09d1bc3f50b7ad4a84d69c90b2f194517e2fa234",
+    "forecast_losses.png": "308a389ebdc3fef654130edc89c470b7e9fff0db170ca1783a1aa25d7a4cb513",
+    "control_diagnostic.pdf": "6f709a47c32ac7a9ff21e2c76396825a55ffc4f86bb73c5497e01a905b86c648",
+    "forecast_table.tex": "1252db362732d8b41b2cd2f318de4ff0cf29eeb427eaa3b88b4094b6e5f3d4fb",
+    "control_diagnostic.png": "21eb598f141ad3f72a3bf0ce12afbd2e336f5cbccccffff4b4be908c43bc9637",
+    "operational_table.tex": "1afe5a853ab8ec79bf6d4071673926eaab9c864886c21f4bfd97f612091b66fa",
+    "architecture.pdf": "bc65d4c46c9c7828203a65f8cce11b1ac3b9c7b6650d3502099967e95267126f",
+    "architecture.png": "74e08ef6b2035ac93e71ff78d9bb7a7ccb18362491237ad4af22631ad8857600"
+  },
+  "architecture": "schematic; all other figures use named derived data"
+}

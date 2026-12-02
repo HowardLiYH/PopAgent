@@ -1,0 +1,444 @@
+[
+  {
+    "model": "B0",
+    "cost": 1,
+    "origins": 365,
+    "target_tracking_l1_mean": 0.0058443861588443145,
+    "target_tracking_l1_max": 0.025485094093218315,
+    "variance_before_cap_mean": 2.7397260273972614e-05,
+    "variance_after_cap_mean": 2.7397260273972614e-05,
+    "predicted_actual_variance_mean": 2.6629777368280416e-05,
+    "mean_actual_weights": [
+      0.0922670793065214,
+      0.054168245630795135,
+      0.04573008347138919
+    ],
+    "terminal_cash": "10255.44460221287979152107152470394384175",
+    "terminal_equity": "9919.616533472590723673370000000000000022",
+    "residual_positions": {
+      "BTCUSDT": {
+        "entry": "101899.4741638407582007571838484781034476",
+        "q": "0.009786"
+      },
+      "ETHUSDT": {
+        "entry": "3312.300660680453966573804291294909087965",
+        "q": "0.205383"
+      },
+      "SOLUSDT": {
+        "entry": "152.7047834280009228433644698857826473802",
+        "q": "4.472133"
+      }
+    },
+    "missing_decisions": 1,
+    "rule_blocked_symbols": null,
+    "operational_scale_or_concentration_effect_dates": 0
+  },
+  {
+    "model": "B0",
+    "cost": 2,
+    "origins": 365,
+    "target_tracking_l1_mean": 0.0058439245159450474,
+    "target_tracking_l1_max": 0.02550054473313792,
+    "variance_before_cap_mean": 2.7397260273972614e-05,
+    "variance_after_cap_mean": 2.7397260273972614e-05,
+    "predicted_actual_variance_mean": 2.6630575111823467e-05,
+    "mean_actual_weights": [
+      0.09226940292890848,
+      0.05416861342029596,
+      0.045730701484276735
+    ],
+    "terminal_cash": "10247.18398491476134876184532045337712141",
+    "terminal_equity": "9911.411457922165540091499600000000000039",
+    "residual_positions": {
+      "BTCUSDT": {
+        "entry": "101908.6609461622868022228497389621854992",
+        "q": "0.009778"
+      },
+      "ETHUSDT": {
+        "entry": "3312.588348384756507356418570918767178916",
+        "q": "0.205215"
+      },
+      "SOLUSDT": {
+        "entry": "152.7207376626530936121653407387661647548",
+        "q": "4.468437"
+      }
+    },
+    "missing_decisions": 1,
+    "rule_blocked_symbols": null,
+    "operational_scale_or_concentration_effect_dates": 0
+  },
+  {
+    "model": "B1",
+    "cost": 1,
+    "origins": 365,
+    "target_tracking_l1_mean": 0.004981282158018929,
+    "target_tracking_l1_max": 0.025543417805409925,
+    "variance_before_cap_mean": 2.7397260273972614e-05,
+    "variance_after_cap_mean": 2.7397260273972614e-05,
+    "predicted_actual_variance_mean": 2.7472618203822508e-05,
+    "mean_actual_weights": [
+      0.09018691644861171,
+      0.05488730400497817,
+      0.046088917250365256
+    ],
+    "terminal_cash": "9793.582289454088338250978611205258169199",
+    "terminal_equity": "9757.474073400373366572991999999999999936",
+    "residual_positions": {
+      "BTCUSDT": {
+        "entry": "89211.95513087197331475226908227966430535",
+        "q": "0.011091"
+      },
+      "ETHUSDT": {
+        "entry": "2989.956949531844884049264088459268901976",
+        "q": "0.272680"
+      },
+      "SOLUSDT": {
+        "entry": "126.7892359822464502094872084345273662234",
+        "q": "5.893753"
+      }
+    },
+    "missing_decisions": 1,
+    "rule_blocked_symbols": null,
+    "operational_scale_or_concentration_effect_dates": 0
+  },
+  {
+    "model": "B1",
+    "cost": 2,
+    "origins": 365,
+    "target_tracking_l1_mean": 0.005026498009962371,
+    "target_tracking_l1_max": 0.025528148376587147,
+    "variance_before_cap_mean": 2.7397260273972614e-05,
+    "variance_after_cap_mean": 2.7397260273972614e-05,
+    "predicted_actual_variance_mean": 2.7494139769718058e-05,
+    "mean_actual_weights": [
+      0.09026384058395394,
+      0.054888276269417904,
+      0.04609056393002024
+    ],
+    "terminal_cash": "9742.303278313949328491305568819425010626",
+    "terminal_equity": "9707.992452591395316368183800000000000039",
+    "residual_positions": {
+      "BTCUSDT": {
+        "entry": "89050.76661515542217962249529107760699660",
+        "q": "0.011036"
+      },
+      "ETHUSDT": {
+        "entry": "2990.267845162728066292282175506751487868",
+        "q": "0.271305"
+      },
+      "SOLUSDT": {
+        "entry": "126.8024918401153378636713263435863459402",
+        "q": "5.864032"
+      }
+    },
+    "missing_decisions": 1,
+    "rule_blocked_symbols": null,
+    "operational_scale_or_concentration_effect_dates": 0
+  },
+  {
+    "model": "B2",
+    "cost": 1,
+    "origins": 365,
+    "target_tracking_l1_mean": 0.00469786624273619,
+    "target_tracking_l1_max": 0.027002856022041416,
+    "variance_before_cap_mean": 2.7397260273972614e-05,
+    "variance_after_cap_mean": 2.7397260273972614e-05,
+    "predicted_actual_variance_mean": 2.7150063622514523e-05,
+    "mean_actual_weights": [
+      0.09325347077958004,
+      0.054997535092269546,
+      0.04425897334409012
+    ],
+    "terminal_cash": "9919.644747196436798619917945429410322616",
+    "terminal_equity": "9884.339212316357399161607699999999999971",
+    "residual_positions": {
+      "BTCUSDT": {
+        "entry": "88678.61111194857545668213781019766935627",
+        "q": "0.011612"
+      },
+      "ETHUSDT": {
+        "entry": "2984.185322373870379639661820967248935053",
+        "q": "0.279214"
+      },
+      "SOLUSDT": {
+        "entry": "127.9549509463016221986019431337068807732",
+        "q": "5.647320"
+      }
+    },
+    "missing_decisions": 1,
+    "rule_blocked_symbols": null,
+    "operational_scale_or_concentration_effect_dates": 0
+  },
+  {
+    "model": "B2",
+    "cost": 2,
+    "origins": 365,
+    "target_tracking_l1_mean": 0.004724329951624361,
+    "target_tracking_l1_max": 0.026999212830789068,
+    "variance_before_cap_mean": 2.7397260273972614e-05,
+    "variance_after_cap_mean": 2.7397260273972614e-05,
+    "predicted_actual_variance_mean": 2.7139077339986492e-05,
+    "mean_actual_weights": [
+      0.09320128415164959,
+      0.05499859028126266,
+      0.044261110944415046
+    ],
+    "terminal_cash": "9866.702458295401066307437782630216513991",
+    "terminal_equity": "9831.331673737985232130301699999999999998",
+    "residual_positions": {
+      "BTCUSDT": {
+        "entry": "88686.44239152765740490383520940097431004",
+        "q": "0.011550"
+      },
+      "ETHUSDT": {
+        "entry": "2984.490151284612821974815241755990929916",
+        "q": "0.277725"
+      },
+      "SOLUSDT": {
+        "entry": "127.9689327484795401630460954414505823730",
+        "q": "5.617192"
+      }
+    },
+    "missing_decisions": 1,
+    "rule_blocked_symbols": null,
+    "operational_scale_or_concentration_effect_dates": 0
+  },
+  {
+    "model": "B4",
+    "cost": 1,
+    "origins": 365,
+    "target_tracking_l1_mean": 0.005080887898877854,
+    "target_tracking_l1_max": 0.025836012791355417,
+    "variance_before_cap_mean": 2.7397260273972614e-05,
+    "variance_after_cap_mean": 2.7397260273972614e-05,
+    "predicted_actual_variance_mean": 2.7596518743023622e-05,
+    "mean_actual_weights": [
+      0.09112720329749283,
+      0.05839976453205498,
+      0.048455282605704336
+    ],
+    "terminal_cash": "9854.518137064785459579731877162777158508",
+    "terminal_equity": "9820.331650158865478487762699999999999998",
+    "residual_positions": {
+      "BTCUSDT": {
+        "entry": "88636.59296621369238745318108657985274517",
+        "q": "0.009911"
+      },
+      "ETHUSDT": {
+        "entry": "2984.947810223000623883810461630151219936",
+        "q": "0.263954"
+      },
+      "SOLUSDT": {
+        "entry": "128.2590376234651685383696923866168784458",
+        "q": "5.486515"
+      }
+    },
+    "missing_decisions": 1,
+    "rule_blocked_symbols": null,
+    "operational_scale_or_concentration_effect_dates": 0
+  },
+  {
+    "model": "B4",
+    "cost": 2,
+    "origins": 365,
+    "target_tracking_l1_mean": 0.005081410234656456,
+    "target_tracking_l1_max": 0.025840804023212482,
+    "variance_before_cap_mean": 2.7397260273972614e-05,
+    "variance_after_cap_mean": 2.7397260273972614e-05,
+    "predicted_actual_variance_mean": 2.7598231252923934e-05,
+    "mean_actual_weights": [
+      0.09112983771186887,
+      0.05840085079997786,
+      0.04845749082208554
+    ],
+    "terminal_cash": "9802.644151647416911038683856847758353878",
+    "terminal_equity": "9768.389932547353132019031700000000000001",
+    "residual_positions": {
+      "BTCUSDT": {
+        "entry": "88645.72581213941993252527730198973273274",
+        "q": "0.009859"
+      },
+      "ETHUSDT": {
+        "entry": "2985.254920290214089375134767153262396562",
+        "q": "0.262560"
+      },
+      "SOLUSDT": {
+        "entry": "128.2731949394590794451104057698714225658",
+        "q": "5.457536"
+      }
+    },
+    "missing_decisions": 1,
+    "rule_blocked_symbols": null,
+    "operational_scale_or_concentration_effect_dates": 0
+  },
+  {
+    "model": "B5",
+    "cost": 1,
+    "origins": 365,
+    "target_tracking_l1_mean": 0.004469461231206238,
+    "target_tracking_l1_max": 0.023317937160589386,
+    "variance_before_cap_mean": 2.7397260273972614e-05,
+    "variance_after_cap_mean": 2.7397260273972614e-05,
+    "predicted_actual_variance_mean": 2.7613232277860992e-05,
+    "mean_actual_weights": [
+      0.09144810703624859,
+      0.05735832171355552,
+      0.04772908235886045
+    ],
+    "terminal_cash": "9751.566255441213459592087813464889479432",
+    "terminal_equity": "9722.101961446813683997150699999999999973",
+    "residual_positions": {
+      "BTCUSDT": {
+        "entry": "88533.03374066380170652507895572863209719",
+        "q": "0.011297"
+      },
+      "ETHUSDT": {
+        "entry": "2978.124551734999285676279596697400567761",
+        "q": "0.280033"
+      },
+      "SOLUSDT": {
+        "entry": "127.4980014949781554422390458516832502978",
+        "q": "5.786899"
+      }
+    },
+    "missing_decisions": 1,
+    "rule_blocked_symbols": null,
+    "operational_scale_or_concentration_effect_dates": 0
+  },
+  {
+    "model": "B5",
+    "cost": 2,
+    "origins": 365,
+    "target_tracking_l1_mean": 0.004469570362464849,
+    "target_tracking_l1_max": 0.02332155299257415,
+    "variance_before_cap_mean": 2.7397260273972614e-05,
+    "variance_after_cap_mean": 2.7397260273972614e-05,
+    "predicted_actual_variance_mean": 2.7615048784795413e-05,
+    "mean_actual_weights": [
+      0.09145071041016846,
+      0.05735953005665981,
+      0.04773135274754546
+    ],
+    "terminal_cash": "9690.774175384783313762108476260545031062",
+    "terminal_equity": "9661.229252987764207744284700000000000034",
+    "residual_positions": {
+      "BTCUSDT": {
+        "entry": "88542.01597830510789714334356190705300996",
+        "q": "0.011227"
+      },
+      "ETHUSDT": {
+        "entry": "2978.427658356198258642727273246373260028",
+        "q": "0.278288"
+      },
+      "SOLUSDT": {
+        "entry": "127.5116791980569333322833140591436464356",
+        "q": "5.750843"
+      }
+    },
+    "missing_decisions": 1,
+    "rule_blocked_symbols": null,
+    "operational_scale_or_concentration_effect_dates": 0
+  },
+  {
+    "model": "MR-S",
+    "cost": 1,
+    "origins": 365,
+    "target_tracking_l1_mean": 0.004772353253762195,
+    "target_tracking_l1_max": 0.025446255437270228,
+    "variance_before_cap_mean": 2.7397260273972614e-05,
+    "variance_after_cap_mean": 2.7397260273972614e-05,
+    "predicted_actual_variance_mean": 2.7677778445316667e-05,
+    "mean_actual_weights": [
+      0.09202432688563393,
+      0.05800960418157737,
+      0.04828569578174284
+    ],
+    "terminal_cash": "9836.431760505326778611538838145269239367",
+    "terminal_equity": "9803.374025683651481151821000000000000002",
+    "residual_positions": {
+      "BTCUSDT": {
+        "entry": "88659.50492477418281288010799528214222647",
+        "q": "0.009604"
+      },
+      "ETHUSDT": {
+        "entry": "2984.988383950329662571344615952465131557",
+        "q": "0.269572"
+      },
+      "SOLUSDT": {
+        "entry": "127.9936813932867161215918590940345587497",
+        "q": "5.583390"
+      }
+    },
+    "missing_decisions": 1,
+    "rule_blocked_symbols": null,
+    "operational_scale_or_concentration_effect_dates": 0
+  },
+  {
+    "model": "MR-S",
+    "cost": 2,
+    "origins": 365,
+    "target_tracking_l1_mean": 0.004882610690997707,
+    "target_tracking_l1_max": 0.025449362098677382,
+    "variance_before_cap_mean": 2.7397260273972614e-05,
+    "variance_after_cap_mean": 2.7397260273972614e-05,
+    "predicted_actual_variance_mean": 2.7677590758079265e-05,
+    "mean_actual_weights": [
+      0.09201566642938286,
+      0.058010606039320615,
+      0.04828775108905105
+    ],
+    "terminal_cash": "9788.006292863919409855716332427166804284",
+    "terminal_equity": "9755.056027707854743836742100000000000009",
+    "residual_positions": {
+      "BTCUSDT": {
+        "entry": "88648.74963112231851533594610709471400870",
+        "q": "0.009557"
+      },
+      "ETHUSDT": {
+        "entry": "2985.290707688924952520254122775007580581",
+        "q": "0.268246"
+      },
+      "SOLUSDT": {
+        "entry": "128.0074597191928043686200874027382869867",
+        "q": "5.555933"
+      }
+    },
+    "missing_decisions": 1,
+    "rule_blocked_symbols": null,
+    "operational_scale_or_concentration_effect_dates": 0
+  },
+  {
+    "model": "cash",
+    "cost": 1,
+    "origins": 365,
+    "target_tracking_l1_mean": 0.0,
+    "target_tracking_l1_max": 0.0,
+    "variance_before_cap_mean": null,
+    "variance_after_cap_mean": null,
+    "predicted_actual_variance_mean": null,
+    "mean_actual_weights": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "terminal_cash": "10000.0000000000000000",
+    "terminal_equity": "10000.0000000000000000",
+    "residual_positions": {
+      "BTCUSDT": {
+        "entry": "0",
+        "q": "0"
+      },
+      "ETHUSDT": {
+        "entry": "0",
+        "q": "0"
+      },
+      "SOLUSDT": {
+        "entry": "0",
+        "q": "0"
+      }
+    },
+    "missing_decisions": 365,
+    "rule_blocked_symbols": null,
+    "operational_scale_or_concentration_effect_dates": 0
+  }
+]

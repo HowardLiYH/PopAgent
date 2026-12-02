@@ -1,0 +1,18 @@
+{"case": "B0-c1.json.xz", "status": "reproduced", "bytes": 2330296, "seconds": 11.97}
+{"case": "B1-c1.json.xz", "status": "reproduced", "bytes": 2461208, "seconds": 12.56}
+{"case": "B2-c1.json.xz", "status": "reproduced", "bytes": 2466680, "seconds": 12.61}
+{"case": "B4-c1.json.xz", "status": "reproduced", "bytes": 2449724, "seconds": 12.65}
+{"case": "B5-c1.json.xz", "status": "reproduced", "bytes": 2492416, "seconds": 12.89}
+{"case": "MR-S-c1.json.xz", "status": "reproduced", "bytes": 2468804, "seconds": 12.63}
+{"case": "B0-c2.json.xz", "status": "reproduced", "bytes": 2322116, "seconds": 12.34}
+{"case": "B1-c2.json.xz", "status": "reproduced", "bytes": 2462088, "seconds": 12.79}
+{"case": "B2-c2.json.xz", "status": "reproduced", "bytes": 2469580, "seconds": 12.55}
+{"case": "B4-c2.json.xz", "status": "reproduced", "bytes": 2450420, "seconds": 13.07}
+{"case": "B5-c2.json.xz", "status": "reproduced", "bytes": 2483388, "seconds": 12.96}
+{"case": "MR-S-c2.json.xz", "status": "reproduced", "bytes": 2467976, "seconds": 16.21}
+{"case": "cash-c1.json.xz", "status": "reproduced", "bytes": 1367216, "seconds": 8.82}
+{"cases": 13, "forecasts": "restored states/seed aggregation identical", "diagnostic": "byte-identical CSV", "journals": "all compressed bytes identical", "fits": 0, "seconds": 165.46695437499147}
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+/Users/runner/work/crossbow/crossbow/arrow/cpp/src/arrow/util/cpu_info.cc:239: IOError: sysctlbyname failed for 'hw.optional.neon'. Detail: [errno 1] Operation not permitted

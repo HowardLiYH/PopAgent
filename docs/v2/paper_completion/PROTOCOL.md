@@ -15,7 +15,7 @@ Complete PC0–PC4 regardless of sign. No tuning, new fitting, selection or extr
 
 - [x] PC0: literature, claim boundaries, committed protocol and analysis code.
 - [x] PC1: archive/forecast identity, causal clocks, common calendar and source rights.
-- [ ] PC2: fixed-basket diagnostic, all12 operational cases plus cash, independent
+- [x] PC2: fixed-basket diagnostic, all12 operational cases plus cash, independent
   reconciliation and source-driven restore/reproduction.
 - [ ] PC3: self-contained LaTeX manuscript, supplement, reproducible figures, checked PDF.
 - [ ] PC4: interview materials, claim audit, README/checkpoint, merged deliverables; stop.
