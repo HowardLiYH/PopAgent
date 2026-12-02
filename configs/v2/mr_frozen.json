@@ -1,0 +1,92 @@
+{
+  "version": "mr-001",
+  "target": "trade_log_rv_24h",
+  "shared": "XV_V3",
+  "heads": 3,
+  "classes": [
+    "ETF",
+    "crypto",
+    "energy",
+    "equity",
+    "metal"
+  ],
+  "feature_columns": [
+    "x0",
+    "x1",
+    "x2"
+  ],
+  "age_cap_days": 3650,
+  "correction_bound": 3.0,
+  "variance_bounds": [
+    1e-12,
+    10.0
+  ],
+  "hidden_width": 3,
+  "epochs": 300,
+  "learning_rate": 0.02,
+  "adam_beta1": 0.9,
+  "adam_beta2": 0.999,
+  "adam_epsilon": 1e-08,
+  "gradient_cap": 10.0,
+  "ridge": 0.001,
+  "initial_sd": 0.03,
+  "fit_seeds": [
+    3701,
+    3702,
+    3703
+  ],
+  "seed_aggregation": "arithmetic_mean_variance_all_seeds",
+  "minimum_oof_rows": 120,
+  "refit": "monthly",
+  "bootstrap_seed": 20261202,
+  "bootstrap_draws": 2000,
+  "bootstrap_blocks": [
+    7,
+    14,
+    28
+  ],
+  "primary_block": 14,
+  "primary_scope": "cross_2026",
+  "primary_mask": "all_B0_B1_B2_B3_B4_B5_MR_S_all_seeds",
+  "primary_q_improvement_pct": 3,
+  "protection_min_dates": 30,
+  "protection_min_blocks": 4,
+  "protection_harm_pct": 5,
+  "synthetic": {
+    "seeds": [
+      7300,
+      7301,
+      7302,
+      7303,
+      7304,
+      7305,
+      7306,
+      7307
+    ],
+    "families": [
+      "separable",
+      "redundant",
+      "stationary",
+      "rare",
+      "recurrence",
+      "misleading"
+    ],
+    "origins": 512,
+    "assets": 2,
+    "warmup": 128,
+    "refit_every": 64,
+    "label_delay_days": 2,
+    "positive_success_seeds": 6
+  },
+  "market": {
+    "legacy": [
+      "2022-01-01",
+      "2026-03-31"
+    ],
+    "cross": [
+      "2026-01-01",
+      "2026-10-31"
+    ]
+  },
+  "new_default_activation": false
+}

@@ -1,0 +1,34 @@
+{
+  ".evidence/xv-model-001/daily_examples.parquet": {
+    "sha256": "f170b270ba68600e97a3b1fb00e400667016ae1d4d70a924456e91b0c9ed3d68",
+    "bytes": 981855
+  },
+  ".evidence/xv-model-001/cross.parquet": {
+    "sha256": "4174d81f8734fa18a602e4125ff55fba5a7c2570e24f21f160c4ed92177037ec",
+    "bytes": 691527
+  },
+  ".evidence/xv-model-001/legacy.parquet": {
+    "sha256": "c574165506f98133c083d94fdc1c988d1f125d812c392e4c8eb42fff3c49462c",
+    "bytes": 1077054
+  },
+  "artifacts/v2/xv-data-001/sources.json": {
+    "sha256": "a8bd88141b2fac077cb72c8a448813dd134ac722db5d2bb3791609090f7693fd",
+    "bytes": 184235
+  },
+  "artifacts/v2/xv-data-001/instruments.json": {
+    "sha256": "34d778afae5db16727585675b997f72625bcab755c461915ee5c24cb29be06a6",
+    "bytes": 3966
+  },
+  "configs/v2/xv_frozen.json": {
+    "sha256": "0191e865aecec14b2ea3aa098f002e3acfb4d09b2e938902376c7a72f7d83bf9",
+    "bytes": 1312
+  },
+  "configs/v2/requirements.txt": {
+    "sha256": "d223993fe629c684bfbafdc2702692194082ada58750f104e21c40d99ef34373",
+    "bytes": 87
+  },
+  "artifacts/v2/xv-model-001/archive.json": {
+    "sha256": "ec19f58fced553997204bd126af01bb7b4232fbb3949c6f7c53709b1f5bde5ed",
+    "bytes": 75031
+  }
+}
