@@ -1,0 +1,121 @@
+{
+  "date_New_York": "2026-12-01",
+  "scope": "public documentation only; includes repeated opens/finds; unique URL register, not raw HTTP request count",
+  "sources": [
+    {
+      "url": "https://docs.tardis.dev/historical-data-details/binance-futures",
+      "outcome": "read: advertised depth/bookTicker coverage and limitations"
+    },
+    {
+      "url": "https://docs.tardis.dev/historical-data-details/deribit",
+      "outcome": "read: historical options collection and timing caveats"
+    },
+    {
+      "url": "https://docs.tardis.dev/downloadable-csv-files",
+      "outcome": "read: documentation index"
+    },
+    {
+      "url": "https://docs.tardis.dev/downloadable-csv-files/overview",
+      "outcome": "read: first-of-month free sample policy"
+    },
+    {
+      "url": "https://docs.tardis.dev/downloadable-csv-files/data-types",
+      "outcome": "read: clocks, schemas, quote/book distinctions, options chain grouping"
+    },
+    {
+      "url": "https://docs.tardis.dev/faq",
+      "outcome": "read: documentation index"
+    },
+    {
+      "url": "https://docs.tardis.dev/faq/billing-and-subscriptions",
+      "outcome": "read: free trial, academic scope, history windows"
+    },
+    {
+      "url": "https://docs.tardis.dev/api/instruments-metadata-api",
+      "outcome": "read: only multiplier changes complete; fees illustrative"
+    },
+    {
+      "url": "https://docs.tardis.dev/legal/terms-of-service",
+      "outcome": "read: revised2026-10-28; sample retention, redistribution and ML restrictions"
+    },
+    {
+      "url": "https://tardis.dev/",
+      "outcome": "read: official homepage, terms link"
+    },
+    {
+      "url": "https://tardis.dev/terms-of-service",
+      "outcome": "inaccessible via web tool; followed official homepage link instead"
+    },
+    {
+      "url": "https://tardis.dev/pricing",
+      "outcome": "404; official billing documentation used"
+    },
+    {
+      "url": "https://wrds-www.wharton.upenn.edu/pages/about/data-vendors/optionmetrics/",
+      "outcome": "read: US options coverage and fields"
+    },
+    {
+      "url": "https://optionmetrics.com/data-products/",
+      "outcome": "read via official search excerpt: end-of-day US/ETF data, corrections"
+    },
+    {
+      "url": "https://support.wharton.upenn.edu/help/115002504226-how-can-i-log-into-wharton-research-data-services-wrds-",
+      "outcome": "read: institutional eligibility and dataset approvals"
+    },
+    {
+      "url": "https://docs.deribit.com/changelogs/jsonrpc",
+      "outcome": "read: Nov10,24,27 2026 changes; not backdated"
+    },
+    {
+      "url": "https://docs.deribit.com/llms.txt",
+      "outcome": "read: official documentation index"
+    },
+    {
+      "url": "https://docs.deribit.com/_llms/production/api-reference/json-rpc-api.txt",
+      "outcome": "read: separate current and historical methods"
+    },
+    {
+      "url": "https://docs.deribit.com/market-data/public-get_instruments",
+      "outcome": "inaccessible via web tool"
+    },
+    {
+      "url": "https://docs.deribit.com/api-reference/market-data/public-get_instruments.md",
+      "outcome": "inaccessible via web tool"
+    },
+    {
+      "url": "https://docs.deribit.com/api-reference/market-data/public-ticker.md",
+      "outcome": "inaccessible via web tool"
+    },
+    {
+      "url": "https://docs.deribit.com/api-reference/market-data/public-get_mark_price_history.md",
+      "outcome": "inaccessible via web tool"
+    },
+    {
+      "url": "https://docs.deribit.com/api-reference/market-data/public-get_volatility_index_data.md",
+      "outcome": "inaccessible via web tool"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir",
+      "outcome": "read: provider dataset card only; no file payload"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/blob/main/README.md",
+      "outcome": "inaccessible via web tool"
+    },
+    {
+      "url": "https://hydromancer.xyz/blog/exploring-reservoir",
+      "outcome": "inaccessible in ER; prior archived documentary audit explicitly dated"
+    }
+  ],
+  "market_payload_requests": 0,
+  "payload_HEAD_requests": 0,
+  "account_or_WRDS_access": false,
+  "provider_messages_sent": 0,
+  "requester_pays_calls": 0,
+  "usd": 0,
+  "prior_source_evidence": [
+    "docs/v2/FREE_SETTLEMENT_CLARIFICATION.md",
+    "docs/v2/FREE_OPTIONS_CLARIFICATION.md",
+    "docs/v2/RESERVOIR_ACQUISITION_PLAN.md"
+  ]
+}

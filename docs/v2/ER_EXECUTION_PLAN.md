@@ -13,7 +13,7 @@ It cannot establish new alpha or complete historical venue certification.
 - [x] ER1: implement and validate additive rule-aware admission and rounding.
 - [x] ER2: execute all 13 original cases under both frozen B and C scenarios.
 - [x] ER3: preserve complete journals, restore/reproduce results and pin backup dependencies.
-- [ ] ER4: resolve documentary access choices and prepare unsent clarification requests.
+- [x] ER4: resolve documentary access choices and prepare unsent clarification requests.
 - [ ] ER5: record the conditional scientific decision, without new model fitting.
 - [ ] ER6: reconcile all 48 remaining canonical tasks and close this bounded package.
 
@@ -164,3 +164,12 @@ The corrected reproducer companion is 4,050 bytes; the original archive is intac
 [reproduction receipt](../../artifacts/v2/er3-final-001/reproduction.json) and
 [backup dependency manifest](../../artifacts/v2/er3-backup-001/dependencies.json).
 The suite passes 320 offline tests. No model, source, schedule or transport changes.
+
+
+## ER4 completed documentary review
+
+[Data-access decisions and unsent drafts](ER_DATA_ACCESS_DECISIONS.md) cover all six
+requested source routes. The [URL register](../../artifacts/v2/er4-docs-001/source_review.json)
+records public documentation and inaccessible pages separately. No market payload,
+HEAD, account/WRDS query, provider message or requester-pays operation occurred.
+The proposed bounded BTC quote sample remains a future approval item.
