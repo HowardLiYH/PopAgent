@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Current MR3 checkpoint:** [Working MoE](MR_ENGINEERING.md), [48 synthetic cases](MR_SYNTHETIC_RESULTS.md) and [549 historical fits](MR_MARKET_RESULTS.md) are complete. Primary MR-S improvement over matched B4 is 0.0563%, with a block interval spanning benefit and harm; no promotion or tuning. MR4/5 source feasibility and final restoration continue. Canonical 78/126 remains unchanged; live trading, schedules and prospective logging stay disabled.
+**Current MR4 checkpoint:** [MoE implementation](MR_ENGINEERING.md), [synthetic](MR_SYNTHETIC_RESULTS.md) and [historical](MR_MARKET_RESULTS.md) experiments are complete. [One quote attempt](MR_SOURCE_SAMPLE.md) stopped at local TLS verification with zero payload bytes; no retry. Institutional options access and export/model-sharing permission are owner-confirmed, without account access. Final evidence restoration continues. No promotion; canonical 78/126 and disabled operations remain unchanged.
 
 <details>
 <summary>Historical checkpoint summaries; earlier counts and next steps are superseded</summary>

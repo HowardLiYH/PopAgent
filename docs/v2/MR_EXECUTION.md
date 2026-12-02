@@ -10,7 +10,7 @@ and order-book data are not prerequisites. All prior evidence stays immutable.
   genuine top-1 inference, mature feedback, serialization and typed integration.
 - [x] MR2: six known-truth synthetic families, eight fixed seeds; actual results.
 - [x] MR3: frozen exploratory monthly historical comparison, all controls and masks.
-- [ ] MR4: bounded quote sample and specific external decisions, subordinate to MoE.
+- [x] MR4: bounded quote sample and specific external decisions, subordinate to MoE.
 - [ ] MR5: integrated offline demonstration, restored evidence and final decision.
 
 ## Frozen question and controls

@@ -11,7 +11,7 @@ collateral ledgers, independent risk controls and causal execution. Only support
 - [x] MR1: working trainable MoE and lifecycle/integration tests.
 - [x] MR2: actual controlled synthetic experiments.
 - [x] MR3: actual historical comparison against strong baselines.
-- [ ] MR4: subordinate bounded source sample and external decisions.
+- [x] MR4: subordinate bounded source sample and external decisions.
 - [ ] MR5: integrated demonstration, reproducible results and decision.
 
 **Historical ER package (completed):**
