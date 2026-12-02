@@ -1,5 +1,7 @@
 # V2.2 task progress
 
+**December 2 — focused options study stopped before acquisition:** [Result and exact dependency](OPTIONS_INFORMATION_STUDY_RESULTS.md). Authenticated WRDS surface metadata ends **2025-08-29**; fixed native-perpetual/options overlap requires **2026**. Zero received rows/bytes, export batches, fits and scored comparisons. [Frozen A/B/C protocol](../../configs/v2/options_information_frozen.json) and [conditional export request](OPTIONS_INFORMATION_EXPORT_REQUEST.md) are complete; data, adapter, fits and empirical reproduction remain unchecked. No canonical gate or model is promoted: **78/126**, **48 remaining**. Prior MR evidence and disabled schedules/logging/trading remain unchanged.
+
 **MR0–MR5 complete:** [Working trainable MoE, measured results and restored demonstration](MR_FINAL_CHECKPOINT.md). All 48 synthetic cases and 549 historical fits are retained; 399,483 dense forecast rows reproduce with zero numerical difference, plus 110,592 sparse rows and nine exact retrains. The router is not promoted. Quote feasibility stopped at local TLS verification; institutional options permission is confirmed. Canonical **78/126**, **48 remaining**, **337 offline tests**. Schedules, prospective logging and live/test trading stay disabled.
 
 <details>
@@ -53,7 +55,7 @@ owner; [all remaining task IDs](task_crosswalk.json) reconciled. C0–C7 complet
 
 </details>
 
-**Updated December 1, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **78 tasks validated; 48 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.
+**Updated December 2, 2026.** This is the live checkbox register for the [master roadmap](MASTER_ROADMAP.md). It supersedes the earlier phase checklist. All **126 canonical task IDs** are represented once. **78 tasks validated; 48 remain unchecked.** Existing pilot accomplishments are listed in the [evidence index](EVIDENCE.md); they do not complete V2 acceptance milestones.
 
 **Earlier bounded package:** [XP-R checkpoint](XPR_CHECKPOINT.md) is complete: actual N-asset offline integration and eligible exploratory results, with exact TradFi accounting and independent confirmation still blocked/deferred. All schedules remain cancelled. No automatic continuation.
 

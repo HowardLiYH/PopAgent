@@ -1,0 +1,99 @@
+{
+  "status": "source_blocked_not_empirically_executed",
+  "protected_files": 1932,
+  "protected_mismatches": [],
+  "verified_cached_input_files": 11,
+  "adopted_prompt_hash_verified": true,
+  "frozen_MR_training_settings_unchanged": true,
+  "correction_parameters": {
+    "A": 49,
+    "B": 49,
+    "C": 48
+  },
+  "offline_tests": 337,
+  "offline_test_seconds": 9.77,
+  "offline_command": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONPATH=. python tools/v2/check.py",
+  "ruff": "check and format --check passed; 221 Python files already formatted",
+  "git_diff_check": "passed",
+  "CI": "Exact pushed head must pass Python 3.11/3.12 push and pull_request checks before merge; authoritative run links recorded on the PR.",
+  "market_query_batches": 0,
+  "market_received_bytes": 0,
+  "model_fit_attempts": 0,
+  "scored_asset_dates": 0,
+  "statistical_results": null,
+  "new_experimental_archive": null,
+  "usd": 0,
+  "minimum_free_disk_bytes": 6000000000,
+  "free_disk_before_receipt_write_bytes": 9276129280,
+  "complete_evidence_cap_bytes": 150000000,
+  "retained_bytes_inventoried": 494771,
+  "conservative_retained_bytes_with_receipt_headroom": 514771,
+  "accounting": "Counts full updated status documents conservatively, private adopted prompt, configs and public receipts; includes 20 KB receipt headroom. No acquired source rows, forecasts, fits, archives or restore copies exist. Git object storage is repository overhead, not a second evidence bundle.",
+  "files": {
+    "artifacts/v2/options-information-001/source_review.json": {
+      "bytes": 2668,
+      "sha256": "a9999adc1e06088f9ae4389dee95979ba57bfff287ef8da6b21e1b3910989fa7"
+    },
+    "artifacts/v2/options-information-001/inputs.json": {
+      "bytes": 1443,
+      "sha256": "f38df68c0619f47134fc320334397e8f98f8cb697a833c600edba913d32d2b60"
+    },
+    "artifacts/v2/options-information-001/preflight.json": {
+      "bytes": 650,
+      "sha256": "71d3448ffffd603e72674b745b6e073d84db349c1f332f41812ef65c9dde8157"
+    },
+    "artifacts/v2/options-information-001/protected.json": {
+      "bytes": 229363,
+      "sha256": "7ca652f57e2d48acd6f29313f6da6f5bcfdf797b0ccd92e3868c3fc50f0d3dfd"
+    },
+    ".evidence/options-information-001/adopted_prompt.md": {
+      "bytes": 21351,
+      "sha256": "96069b96f0fa5b83cd06af099041609cb23d55f064a4994e29b087342bfb55f8"
+    },
+    "configs/v2/options_information_frozen.json": {
+      "bytes": 4062,
+      "sha256": "dc2518871b93846236b74bcff726c63fd4726f14906fba05485ebe5eb013552a"
+    },
+    "configs/v2/options_information_envelope.json": {
+      "bytes": 381,
+      "sha256": "646131e529badb90f23d679ca7c628681cd6ebfc3ce992dab6b203c5a1261c9f"
+    },
+    "docs/v2/OPTIONS_INFORMATION_STUDY_RESULTS.md": {
+      "bytes": 6933,
+      "sha256": "3a7e16186bad90e1f8d36feffb93d6ae318f403b5af4f010cc423eace94088f9"
+    },
+    "docs/v2/OPTIONS_INFORMATION_EXPORT_REQUEST.md": {
+      "bytes": 5149,
+      "sha256": "958daafc587c502d1a791778984a0b9be54aad8708a81784f1124547bde0cd07"
+    },
+    "README.md": {
+      "bytes": 32355,
+      "sha256": "04b779f871e04c0c6851034ca0f3f12054acb1f5fb48e5d85e6985b900b6e4d6"
+    },
+    "AGENTS.md": {
+      "bytes": 17689,
+      "sha256": "7ae327a797dd3f4f75adbbd199008bf3b8fead41b8ed5de61b27f333d8edbf63"
+    },
+    "docs/v2/PROGRESS.md": {
+      "bytes": 102592,
+      "sha256": "fbf5cb75f94b88acc8d973e82326b27cabca0445b2fc943220e409aee1d4615f"
+    },
+    "docs/v2/GATES.md": {
+      "bytes": 41289,
+      "sha256": "9a402f76a2866b0e923356de77dde8b1a7a33fc9ff423a2eebbd8362f1379e3a"
+    },
+    "docs/v2/EVIDENCE.md": {
+      "bytes": 28846,
+      "sha256": "f21b897682f313db5683f2c59797b91d1dea9f7fd0e39653f4b27668db3ed645"
+    }
+  },
+  "controls": {
+    "prior_runtime_and_defaults_unchanged": true,
+    "prior_research_evidence_unchanged": true,
+    "reserved_outcomes_accessed": false,
+    "new_schedules": false,
+    "logger_activated": false,
+    "live_or_test_transport": false,
+    "collector_modified": false
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "observed_date": "2026-12-02",
+  "mode": "authenticated metadata and public documentation only; no data preview or query submission",
+  "authentication_verified": true,
+  "terms_accepted_by_owner": true,
+  "product_schema": "optionm_all",
+  "latest_ordinary_surface_relation_observed": "vsurfd2025",
+  "surface_relation_2026_listed": false,
+  "latest_table_advertised_date_range": [
+    "2025-01-02",
+    "2025-08-29"
+  ],
+  "query_form_default_end_date": "2025-08-29",
+  "product_updated_display": "June 6, 2026, 12:21 a.m.",
+  "required_as_of_range": [
+    "2026-01-01",
+    "2026-10-31"
+  ],
+  "decision": "STOP_BEFORE_ACQUISITION_COVERAGE_UNSUPPORTED",
+  "inference_limit": "Metadata only; not an exhaustive query or a claim about every institutional delivery.",
+  "verified_latest_table_fields": [
+    "secid",
+    "date",
+    "days",
+    "delta",
+    "cp_flag",
+    "impl_volatility",
+    "dispersion",
+    "impl_strike",
+    "impl_premium"
+  ],
+  "unresolved": [
+    "entitled 2026 relation",
+    "historical identifier mapping",
+    "delta representation and signs",
+    "IV scaling and annualization",
+    "current surface estimation and corporate-action conventions",
+    "release bounds and correction/version history",
+    "specific permitted processing and publication conditions"
+  ],
+  "policy": {
+    "automated_website_queries": "prohibited by WRDS terms",
+    "raw_rows_in_generative_AI": "prohibited by WRDS AI policy; no listed OptionMetrics exception",
+    "raw_rows_uploaded": false,
+    "local_processing": "only within applicable institutional/vendor rights; no raw/model-reconstructive output into model context or public GitHub"
+  },
+  "market_query_batches": 0,
+  "received_market_bytes": 0,
+  "received_surface_rows": 0,
+  "model_fit_attempts": 0,
+  "free_disk_before_document_write_bytes": 9260298240,
+  "source_urls": [
+    "https://wrds-www.wharton.upenn.edu/data-dictionary/optionm_all/",
+    "https://wrds-www.wharton.upenn.edu/data-dictionary/optionm_all/vsurfd2025/",
+    "https://wrds-www.wharton.upenn.edu/pages/get-data/optionmetrics/ivy-db-us/options/volatility-surface/",
+    "https://wrds-www.wharton.upenn.edu/users/tou/",
+    "https://wrds-www.wharton.upenn.edu/pages/about/ai-policy-on-chatgpt-and-other-generative-ai-tools/",
+    "https://wrds-www.wharton.upenn.edu/pages/about/data-download-and-analysis-policy/"
+  ],
+  "background_documentation_not_current_schema_validation": [
+    "https://optionmetrics.com/data-products/",
+    "https://lib.tsinghua.edu.cn/PDF/OptionMetricsshiyongzhinan.pdf",
+    "https://www.nyse.com/trade/hours-calendars"
+  ],
+  "catalog_bytes_and_personal_account_content_published": false
+}
