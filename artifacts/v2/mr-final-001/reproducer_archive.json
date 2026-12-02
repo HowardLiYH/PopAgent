@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "run_id": "mr-reproducer-002",
+  "source_commit": "e72ba3e8bae1ad1fb2da2bfb392dcb1b8c6656a6",
+  "dataset_permission": "Additive source-only correction; local complete reproducibility companion",
+  "archive_file": "mr-reproducer-002.tar.gz",
+  "archive_sha256": "d9a7ac117b1e75906407eae8282a5a82a6b0bc304860ac741e2ef9953a1ccc0d",
+  "archive_bytes": 3711,
+  "uncompressed_bytes": 13235,
+  "files": [
+    {
+      "path": "tools/v2/restore_mr.py",
+      "bytes": 13235,
+      "sha256": "8c0fd9e1973a0973bdfb91681478da995ebea24ec43d63ac66897f1eb12aebf0"
+    }
+  ],
+  "publication": "local only; no upload authorization implied"
+}

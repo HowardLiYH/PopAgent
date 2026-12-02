@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Current MR4 checkpoint:** [MoE implementation](MR_ENGINEERING.md), [synthetic](MR_SYNTHETIC_RESULTS.md) and [historical](MR_MARKET_RESULTS.md) experiments are complete. [One quote attempt](MR_SOURCE_SAMPLE.md) stopped at local TLS verification with zero payload bytes; no retry. Institutional options access and export/model-sharing permission are owner-confirmed, without account access. Final evidence restoration continues. No promotion; canonical 78/126 and disabled operations remain unchanged.
+**MR0–MR5 complete:** [Working trainable MoE, measured results and restored demonstration](MR_FINAL_CHECKPOINT.md). All 48 synthetic cases and 549 historical fits are retained; 399,483 dense forecast rows reproduce with zero numerical difference, plus 110,592 sparse rows and nine exact retrains. The router is not promoted. Quote feasibility stopped at local TLS verification; institutional options permission is confirmed. Canonical **78/126**, **48 remaining**, **337 offline tests**. Schedules, prospective logging and live/test trading stay disabled.
 
 <details>
 <summary>Historical checkpoint summaries; earlier counts and next steps are superseded</summary>
@@ -600,14 +600,17 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 - [ ] <a id="p81"></a> **P81** — `IN_PROGRESS` — Integrate eligible statistical price, funding/positioning, microstructure, liquidation, options/hedging and cross-market domains.
   - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). Typed compatible risk interfaces and six-domain synthetic integration pass; real liquidation/options/cross-market source/model eligibility still absent.
+  - **MR evidence:** [Working prototype and actual results](MR_FINAL_CHECKPOINT.md). Trainable price shared/specialist adapter and six-domain interfaces now exist. Add eligible real funding/flow/liquidation/options/cross-market specialists progressively; typed interfaces do not establish their data or model validity.
   - **Next:** Typed compatible risk interfaces and six-domain synthetic integration pass; real liquidation/options/cross-market source/model eligibility still absent.
 
 - [ ] <a id="p82"></a> **P82** — `IN_PROGRESS` — Upgrade to calibrated predictive distributions and tail estimates where validation supports them.
   - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Proper-score/mixture inversion mathematics pass; learned calibrated distributions/tails and joint market scenarios require actual validation.
+  - **MR evidence:** [Working prototype and actual results](MR_FINAL_CHECKPOINT.md). MR predicts positive mean native-price variance. Calibrated distributions, tails and validated joint scenarios still require a separate target-specific study.
   - **Next:** Proper-score/mixture inversion mathematics pass; learned calibrated distributions/tails and joint market scenarios require actual validation.
 
 - [ ] <a id="p83"></a> **P83** — `DEFERRED` — Enable best supported contextual/hierarchical learning, regime memory, archive and gated transfer independently.
   - **Evidence / decision:** [C0–C7 evidence](FULL_LEARNING_DISPOSITION.md). Failed hierarchy/memory/transfer remain disabled; no supported advanced mechanism to enable. Simple EWMA/HAR controls preserved.
+  - **MR evidence:** [Working prototype and actual results](MR_FINAL_CHECKPOINT.md). Working learned router, independent heads and mature feedback now implemented. MR-S historical increment is inconclusive; keep candidate opt-in and defaults unchanged. Prior hierarchy/memory/transfer failures remain closed.
   - **Next:** Failed hierarchy/memory/transfer remain disabled; no supported advanced mechanism to enable. Simple EWMA/HAR controls preserved.
 
 - [x] <a id="p84"></a> **P84** — `VALIDATED` — Integrate centralized portfolio optimizer, risk engine and simulated OMS.
@@ -616,6 +619,7 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 
 - [ ] <a id="p85"></a> **P85** — `IN_PROGRESS` — Test component additions and leave-one-domain-out/leave-one-mechanism-out ablations.
   - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). Engineering missing-domain ablations pass; scientific R11/causal contribution study deferred without a new eligible useful signal.
+  - **MR evidence:** [Working prototype and actual results](MR_FINAL_CHECKPOINT.md). MR adds direct-context and fixed-uniform mechanism controls, 48 synthetic cases and a matched historical comparison. Six real-domain contribution/leave-one-domain-out acceptance remains incomplete.
   - **Next:** Engineering missing-domain ablations pass; scientific R11/causal contribution study deferred without a new eligible useful signal.
 
 - [ ] <a id="p86"></a> **P86** — `IN_PROGRESS` — Stress robustness under gaps, delayed US feeds, high volatility, low liquidity, fee/funding changes, corrupted features, model drift, rare regimes, solver failure and missing experts.

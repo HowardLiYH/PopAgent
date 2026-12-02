@@ -5,14 +5,66 @@ can improve financial forecasts and risk decisions. The long-term target remains
 six-domain, multi-asset research system with a coordinated portfolio view, separate
 collateral ledgers, independent risk controls and causal execution. Only supported components should earn inclusion.
 
-**Current status — December 1, 2026:** [MR actual MoE implementation](docs/v2/MR_EXECUTION.md) is the primary track. [MR1 is implemented](docs/v2/MR_ENGINEERING.md): one always-on shared predictor, three independently trainable specialists, a learned context router, dense and genuine top-1 inference, mature feedback and existing portfolio/risk/ledger integration. [All 48 synthetic cases are complete](docs/v2/MR_SYNTHETIC_RESULTS.md): the positive control passes 8/8, and negative/recurrence results are retained. [The historical comparison is complete](docs/v2/MR_MARKET_RESULTS.md): 549 fits; soft MoE is essentially tied with the matched conventional control and is not promoted. Missing optional-domain data does not block implementation. Prior ER evidence remains complete; canonical **78/126** and **334 offline tests** are unchanged. Live trading, schedules and prospective logging stay disabled.
+**Current status — December 1, 2026:** [MR0–MR5 are complete](docs/v2/MR_FINAL_CHECKPOINT.md). PopAgent now has a working CPU MoE: an always-on shared predictor, three independently trainable specialists, a learned context router, dense and genuine top-1 inference, separate learning states, mature feedback and existing portfolio/risk/ledger integration. **48 synthetic cases and 549 historical fits** are complete. The primary router increment is inconclusive, so it stays opt-in. All forecast rows reproduce from restored source and checkpoints; **337 offline tests** pass. Canonical **78/126** remains unchanged. Live/test trading, schedules and prospective logging stay disabled.
 
 - [x] MR0: freeze source, models, controls, seeds and budgets.
 - [x] MR1: working trainable MoE and lifecycle/integration tests.
 - [x] MR2: actual controlled synthetic experiments.
 - [x] MR3: actual historical comparison against strong baselines.
 - [x] MR4: subordinate bounded source sample and external decisions.
-- [ ] MR5: integrated demonstration, reproducible results and decision.
+- [x] MR5: integrated demonstration, reproducible results and decision.
+
+### Working MoE architecture
+
+The CPU prototype is implemented and trainable. The current experiments use price
+features; the other domain interfaces are ready for progressively eligible inputs.
+The router's added forecasting value remains inconclusive.
+
+```mermaid
+flowchart LR
+ X[Causal price features] --> S[Always-on trainable shared HAR]
+ C[Observable context] --> G[Learned softmax router]
+ X --> E1[Specialist 1: own parameters and Adam state]
+ X --> E2[Specialist 2: own parameters and Adam state]
+ X --> E3[Specialist 3: own parameters and Adam state]
+ G --> M[Dense weights or pre-compute top-1 selection]
+ E1 --> M
+ E2 --> M
+ E3 --> M
+ S --> V[Positive native-price variance forecast]
+ M --> V
+```
+
+```mermaid
+flowchart LR
+ P[Price: implemented and measured] --> I[Typed domain contracts]
+ F[Funding: future eligible specialist] -.-> I
+ U[Microstructure: future eligible specialist] -.-> I
+ L[Liquidation: future eligible specialist] -.-> I
+ O[Options: institutional permission confirmed] -.-> I
+ C[Cross-market: future eligible specialist] -.-> I
+ I --> A[Explicit opt-in research adapter]
+ A --> R[Existing capability registry and portfolio]
+ R --> K[Independent risk admission]
+ K --> E[Simulated OMS and separate ledgers]
+ E --> Q[Cashbook reconciliation and exact checkpoint restore]
+```
+
+```mermaid
+sequenceDiagram
+ participant D as Causal data
+ participant M as Shared predictor and specialists
+ participant P as Portfolio and simulated execution
+ participant F as Mature feedback store
+ D->>M: Features known before decision
+ M->>P: Typed variance forecast and selected-head IDs
+ P->>P: Risk checks, later simulated fills
+ D->>F: Outcome after strict maturity
+ F->>F: Record losses only for executed experts
+ F-->>M: Records available for future learning policy
+ Note over M,F: Frozen experiment refits only on its declared schedule
+ Note over P: Live orders and schedules remain disabled
+```
 
 **Historical ER package (completed):**
 
@@ -38,9 +90,9 @@ flowchart LR
  V --> G[Historical depth and complete rules still required]
 ```
 
-**Remaining MR work:** bounded quote feasibility and complete archive/restore. The owner has confirmed institutional WRDS/OptionMetrics access and research export/model-sharing rights; no account query has been authorized or made. An independent backup destination remains an owner decision.
+**Next concrete research step:** use the owner-confirmed WRDS/OptionMetrics entitlement for a separately bounded SPY/QQQ/NVDA sample export, then test incremental options information against the existing pooled and direct-context controls. No login/query has been made. An independent backup destination remains unselected; the one quote attempt stopped at local TLS verification. [Source decisions](docs/v2/MR_SOURCE_SAMPLE.md) · [All 48 remaining dependencies](docs/v2/MR_REMAINING_TASKS.md).
 
-[Live checklist](docs/v2/PROGRESS.md) · [ER protocol and limits](docs/v2/ER_EXECUTION_PLAN.md) · [All 48 remaining dependencies](docs/v2/ER_REMAINING_TASKS.md)
+[Live checklist](docs/v2/PROGRESS.md) · [ER protocol and limits](docs/v2/ER_EXECUTION_PLAN.md) · [All 48 remaining dependencies](docs/v2/MR_REMAINING_TASKS.md)
 
 <details>
 <summary>Historical checkpoints and results (counts below describe those earlier stages)</summary>

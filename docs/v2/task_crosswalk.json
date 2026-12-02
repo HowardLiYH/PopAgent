@@ -62,9 +62,13 @@
         "docs/v2/ER_DATA_ACCESS_DECISIONS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Confirm institutional/source entitlement and historical release/units metadata using ER4 drafts; no sample or account access is yet authorized.",
+      "next_decision": "Owner confirmed institutional WRDS/OptionMetrics research exports and model sharing; no account query authorized. Need actual dated sample fields/coverage before a new options study. BTC/ETH chain and cross-market provenance remain unresolved.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false
+      "validated": false,
+      "mr_evidence": [
+        "docs/v2/MR_FINAL_CHECKPOINT.md",
+        "docs/v2/MR_MARKET_RESULTS.md"
+      ]
     },
     {
       "task": "D05",
@@ -516,9 +520,13 @@
         "docs/v2/M8_INTEGRATED_EVALUATION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Typed compatible risk interfaces and six-domain synthetic integration pass; real liquidation/options/cross-market source/model eligibility still absent.",
+      "next_decision": "Trainable price shared/specialist adapter and six-domain interfaces now exist. Add eligible real funding/flow/liquidation/options/cross-market specialists progressively; typed interfaces do not establish their data or model validity.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false
+      "validated": false,
+      "mr_evidence": [
+        "docs/v2/MR_FINAL_CHECKPOINT.md",
+        "docs/v2/MR_MARKET_RESULTS.md"
+      ]
     },
     {
       "task": "P82",
@@ -531,9 +539,13 @@
         "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Proper-score/mixture inversion mathematics pass; learned calibrated distributions/tails and joint market scenarios require actual validation.",
+      "next_decision": "MR predicts positive mean native-price variance. Calibrated distributions, tails and validated joint scenarios still require a separate target-specific study.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false
+      "validated": false,
+      "mr_evidence": [
+        "docs/v2/MR_FINAL_CHECKPOINT.md",
+        "docs/v2/MR_MARKET_RESULTS.md"
+      ]
     },
     {
       "task": "P83",
@@ -546,9 +558,13 @@
         "docs/v2/FULL_LEARNING_DISPOSITION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Failed hierarchy/memory/transfer remain disabled; no supported advanced mechanism to enable. Simple EWMA/HAR controls preserved.",
+      "next_decision": "Working learned router, independent heads and mature feedback now implemented. MR-S historical increment is inconclusive; keep candidate opt-in and defaults unchanged. Prior hierarchy/memory/transfer failures remain closed.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false
+      "validated": false,
+      "mr_evidence": [
+        "docs/v2/MR_FINAL_CHECKPOINT.md",
+        "docs/v2/MR_MARKET_RESULTS.md"
+      ]
     },
     {
       "task": "P84",
@@ -576,9 +592,13 @@
         "docs/v2/M8_INTEGRATED_EVALUATION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Engineering missing-domain ablations pass; scientific R11/causal contribution study deferred without a new eligible useful signal.",
+      "next_decision": "MR adds direct-context and fixed-uniform mechanism controls, 48 synthetic cases and a matched historical comparison. Six real-domain contribution/leave-one-domain-out acceptance remains incomplete.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false
+      "validated": false,
+      "mr_evidence": [
+        "docs/v2/MR_FINAL_CHECKPOINT.md",
+        "docs/v2/MR_MARKET_RESULTS.md"
+      ]
     },
     {
       "task": "P86",
@@ -778,9 +798,13 @@
         "docs/v2/ER_BACKUP_AND_REPRODUCTION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "ER inventories 15 prior archives plus its own complete archive and companion. Owner must authorize an independent destination and hash-verified copy/restore with permitted retention.",
+      "next_decision": "New complete MR archive and streaming restore verified locally; no independent authorized backup destination/copy exists.",
       "owner": "Codex within C0-C7; future operations unassigned",
-      "validated": false
+      "validated": false,
+      "mr_evidence": [
+        "docs/v2/MR_FINAL_CHECKPOINT.md",
+        "docs/v2/MR_MARKET_RESULTS.md"
+      ]
     },
     {
       "task": "S03",
@@ -937,5 +961,5 @@
   ],
   "current_validated": 78,
   "remaining_unchecked": 48,
-  "current_checkpoint": "ER0\u2013ER6 complete and stopped; 78/126 validated, 48 explicit dependencies; no automatic acquisition, fit, reservation access or operation"
+  "current_checkpoint": "MR working prototype and bounded experiments complete; 78/126 validated, 48 dependencies; no promotion or operation"
 }
