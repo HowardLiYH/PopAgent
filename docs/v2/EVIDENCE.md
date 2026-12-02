@@ -1,6 +1,6 @@
 # PopAgent evidence register
 
-**Current ER3 checkpoint:** [Complete rule-aware result](ER_RULE_AWARE_RESULTS.md): all 26 B/C cases and full source reproduction pass; 320 local offline tests. Canonical **78/126 validated, 48 remaining**. Original models/results are intact; schedules/loggers/live/test transport remain disabled. ER retains the 6 GB reserve and 150 MB cap. Large journals remain local with public manifests; independent backup is still missing. Source decisions/final reconciliation follow. Latest completed CI at ER2a passed 319 tests on Python 3.11/3.12.
+**Current ER4 checkpoint:** [Rule-aware results](ER_RULE_AWARE_RESULTS.md) and [documentary source decisions](ER_DATA_ACCESS_DECISIONS.md) are complete. All 26 journals reproduce from restored source; 320 offline tests pass locally and in ER3 CI on Python 3.11/3.12. Canonical **78/126 validated, 48 remaining**. Source-use limits, institutional access, historical metadata and independent backup remain explicit dependencies; no sample was downloaded or provider contacted. Models fixed; schedules/loggers/live/test transport disabled. Final scientific decision and reconciliation follow.
 
 <details>
 <summary>Historical checkpoint summaries; earlier counts and next steps are superseded</summary>

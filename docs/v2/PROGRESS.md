@@ -1,6 +1,6 @@
 # V2.2 task progress
 
-**Current ER3 checkpoint:** [Complete rule-aware result](ER_RULE_AWARE_RESULTS.md): all 26 B/C cases and full source reproduction pass; 320 local offline tests. Canonical **78/126 validated, 48 remaining**. Original models/results are intact; schedules/loggers/live/test transport remain disabled. ER retains the 6 GB reserve and 150 MB cap. Large journals remain local with public manifests; independent backup is still missing. Source decisions/final reconciliation follow. Latest completed CI at ER2a passed 319 tests on Python 3.11/3.12.
+**Current ER4 checkpoint:** [Rule-aware results](ER_RULE_AWARE_RESULTS.md) and [documentary source decisions](ER_DATA_ACCESS_DECISIONS.md) are complete. All 26 journals reproduce from restored source; 320 offline tests pass locally and in ER3 CI on Python 3.11/3.12. Canonical **78/126 validated, 48 remaining**. Source-use limits, institutional access, historical metadata and independent backup remain explicit dependencies; no sample was downloaded or provider contacted. Models fixed; schedules/loggers/live/test transport disabled. Final scientific decision and reconciliation follow.
 
 <details>
 <summary>Historical checkpoint summaries; earlier counts and next steps are superseded</summary>
@@ -80,7 +80,7 @@ The master file is an exact copy of the supplied V2.2 document, SHA-256 `8da4a5b
 
 At the initial documentation snapshot, PRs were unmerged. Subsequent merges and the remaining propagation gap are recorded in the [Stage 16 integration snapshot](REVIEW_FOLLOWUP_20261130.md#integration-snapshot). Frozen pilot sources, protocols and calendars remain unchanged.
 
-## Current stopping point and historical handoffs
+## Historical stopping points and handoffs
 
 [Prior XP-R checkpoint](XPR_CHECKPOINT.md) · [evidence](EVIDENCE.md) · [completed XP checklist](XPR_WORK_PACKAGE.md).
 
@@ -423,8 +423,8 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Next:** New L2/aggregate collection needs explicit operational permission and verified live rights; schedules remain cancelled.
 
 - [ ] <a id="d04"></a> **D04** — `IN_PROGRESS` — Request sample crypto option chain histories and cross-market sources with release-time metadata; inspect coverage, units and license.
-  - **Evidence / decision:** [C0–C7 evidence](OPTIONS_INTELLIGENCE_RESULTS.md). Actual crypto sample obtained; complete historical release metadata and eligible US/cross-market sample permissions still missing; no provider contact authorized.
-  - **Next:** Actual crypto sample obtained; complete historical release metadata and eligible US/cross-market sample permissions still missing; no provider contact authorized.
+  - **Evidence / decision:** [C0–C7 evidence](OPTIONS_INTELLIGENCE_RESULTS.md). Actual crypto sample obtained; complete historical release metadata and eligible US/cross-market sample permissions still missing; no provider contact authorized. [ER scoped evidence](ER_DATA_ACCESS_DECISIONS.md). Confirm institutional/source entitlement and historical release/units metadata using ER4 drafts; no sample or account access is yet authorized.
+  - **Next:** Confirm institutional/source entitlement and historical release/units metadata using ER4 drafts; no sample or account access is yet authorized.
 
 - [x] <a id="d05"></a> **D05** — `VALIDATED` — Maintain dataset-specific readiness matrix: raw rows, usable rows after warmup/masks, common window, mature labels, effective sample count, units, gaps, source version, observed/estimated timestamps, license and cost.
   - **Evidence / decision:** [RA3a measurements](FREE_CAPACITY_READINESS.md). Maintained eleven-group readiness register;991 raw archive references and six frozen Hyperliquid history hashes verified;17 saved forecast tables inspected. Unknown clocks, rights and effective sample counts remain explicit, not cleared.
@@ -449,8 +449,8 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 **Dependency:** Relevant GD dataset gates; G1 and fixed controls for financial comparisons. **Owner:** Unassigned until execution is assigned.
 
 - [ ] <a id="d60"></a> **D60** — `IN_PROGRESS` — Extend A0/A1 to A2 with verified L2/trade features: spread, depth, imbalance, microprice, signed flow, OFI and impact.
-  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). Signed taker flow exists; price-level sequences, spread/OFI/impact and verified L2 units/arrival history remain missing. Band depth is not L2.
-  - **Next:** Signed taker flow exists; price-level sequences, spread/OFI/impact and verified L2 units/arrival history remain missing. Band depth is not L2.
+  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). Signed taker flow exists; price-level sequences, spread/OFI/impact and verified L2 units/arrival history remain missing. Band depth is not L2. [ER scoped evidence](ER_DATA_ACCESS_DECISIONS.md). Approve the bounded native-quote feasibility sample only after source-use review; full price-level sequences and depth/impact remain separate missing prerequisites.
+  - **Next:** Approve the bounded native-quote feasibility sample only after source-use review; full price-level sequences and depth/impact remain separate missing prerequisites.
 
 - [ ] <a id="d61"></a> **D61** — `IN_PROGRESS` — Fit regularized return models and optional GBDT with common target/horizon; add shorter-horizon execution forecasts only when timestamps support them.
   - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). Old return pilot preserved and new flow-risk candidate closed; shorter-horizon return/execution models need eligible timestamps and a fresh justified protocol.
@@ -483,12 +483,12 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 **Dependency:** Options GD gate; liquidation required only for the liquidation interaction sub-study. **Owner:** Unassigned until execution is assigned.
 
 - [ ] <a id="d67"></a> **D67** — `IN_PROGRESS` — Validate historical BTC/ETH option chains, expired contracts, strikes, expiry, quote units, multiplier, underlying, OI, Greeks, trade-side semantics and timestamps.
-  - **Evidence / decision:** [C0–C7 evidence](OPTIONS_INTELLIGENCE_RESULTS.md). Resolve historical contract multiplier, Greek derivative basis, exact expiry and OI-asof/publication; one-day chains are not historical surface coverage.
-  - **Next:** Resolve historical contract multiplier, Greek derivative basis, exact expiry and OI-asof/publication; one-day chains are not historical surface coverage.
+  - **Evidence / decision:** [C0–C7 evidence](OPTIONS_INTELLIGENCE_RESULTS.md). Resolve historical contract multiplier, Greek derivative basis, exact expiry and OI-asof/publication; one-day chains are not historical surface coverage. [ER scoped evidence](ER_DATA_ACCESS_DECISIONS.md). Obtain dated option contract/Greek/OI definitions and time-available full-chain coverage; do not backdate current Deribit or Binance metadata.
+  - **Next:** Obtain dated option contract/Greek/OI definitions and time-available full-chain coverage; do not backdate current Deribit or Binance metadata.
 
 - [ ] <a id="d68"></a> **D68** — `IN_PROGRESS` — Implement IV/skew/term structure, unsigned Greek exposures, scenario signed GEX/DEX and alternative dealer-inventory assumptions.
-  - **Evidence / decision:** [C0–C7 evidence](OPTIONS_INTELLIGENCE_RESULTS.md). Unit-safe feature arithmetic and finite-difference checks pass; real signed/unsigned exposure validation depends on D67 and dealer scenarios stay hypothetical.
-  - **Next:** Unit-safe feature arithmetic and finite-difference checks pass; real signed/unsigned exposure validation depends on D67 and dealer scenarios stay hypothetical.
+  - **Evidence / decision:** [C0–C7 evidence](OPTIONS_INTELLIGENCE_RESULTS.md). Unit-safe feature arithmetic and finite-difference checks pass; real signed/unsigned exposure validation depends on D67 and dealer scenarios stay hypothetical. [ER scoped evidence](ER_DATA_ACCESS_DECISIONS.md). D67 metadata/coverage must pass before economic exposure validation; dealer sign assumptions remain scenarios.
+  - **Next:** D67 metadata/coverage must pass before economic exposure validation; dealer sign assumptions remain scenarios.
 
 - [ ] <a id="d69"></a> **D69** — `REJECTED` — Fit options-only incremental models against the same available price/perp/microstructure baseline; test directional, volatility, tail and risk metrics.
   - **Evidence / decision:** [C0–C7 evidence](OPTIONS_INTELLIGENCE_RESULTS.md). Fixed O1 risk study closed with worse mean losses and uncertain differences; broader directional/tail scope untested. No tuning or enlarged search this cycle.
@@ -513,8 +513,8 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Next:** No eligible new lagged cross-market panel; freeze a specific information-value hypothesis only after release-clock and rights verification.
 
 - [ ] <a id="d73"></a> **D73** — `BLOCKED` — Only after feasibility and a clear hypothesis, evaluate SPX/QQQ options, VIX, broad index/rates and selected crypto-linked equity features.
-  - **Evidence / decision:** [C0–C7 evidence](OPTIONS_INTELLIGENCE_RESULTS.md). US option/index history needs use-specific license, reference/session/holiday and publication proof; public index availability is not OPRA entitlement.
-  - **Next:** US option/index history needs use-specific license, reference/session/holiday and publication proof; public index availability is not OPRA entitlement.
+  - **Evidence / decision:** [C0–C7 evidence](OPTIONS_INTELLIGENCE_RESULTS.md). US option/index history needs use-specific license, reference/session/holiday and publication proof; public index availability is not OPRA entitlement. [ER scoped evidence](ER_DATA_ACCESS_DECISIONS.md). Owner verifies WRDS/OptionMetrics entitlement, export/model-sharing rights, reference/calendar and delivery/correction semantics before any query.
+  - **Next:** Owner verifies WRDS/OptionMetrics entitlement, export/model-sharing rights, reference/calendar and delivery/correction semantics before any query.
 
 - [ ] <a id="d74"></a> **D74** — `BLOCKED` — Evaluate off-exchange prints and options-flow features with reporting delays, venue flags and uncertainty.
   - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). FINRA aggregate delayed reports are not institution-identified flow; exact reporting/venue flags and options-flow rights/history missing.
@@ -531,8 +531,8 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
 **Dependency:** G1 plus stable M2 interfaces; begins independently of M4–M6. **Owner:** Codex; integrated into main (historical delivery: PR #7).
 
 - [ ] <a id="p70"></a> **P70** — `IN_PROGRESS` — Generalize instrument keys, metadata, mark/oracle/funding streams, signed quantity and state accounting to ETH/SOL.
-  - **Evidence / decision:** [EF3 scoped evidence](EXECUTION_FIDELITY_RESULTS.md). The frozen BTC/ETH/SOL native mark-valued, actual-reference-funding replay now passes asset-specific accounting and full source reproduction. Dynamic point-in-time universes, currency conversion, other venue/oracle semantics and historical execution rules remain incomplete.
-  - **Next:** Establish the remaining dated metadata/universe/conversion and venue semantics before full canonical acceptance.
+  - **Evidence / decision:** [EF3 scoped evidence](EXECUTION_FIDELITY_RESULTS.md). The frozen BTC/ETH/SOL native mark-valued, actual-reference-funding replay now passes asset-specific accounting and full source reproduction. Dynamic point-in-time universes, currency conversion, other venue/oracle semantics and historical execution rules remain incomplete. [ER scoped evidence](ER_RULE_AWARE_RESULTS.md). Rule-aware BTC/ETH/SOL scenarios now replay, but complete dated metadata/universe/conversion and venue semantics remain required.
+  - **Next:** Rule-aware BTC/ETH/SOL scenarios now replay, but complete dated metadata/universe/conversion and venue semantics remain required.
 
 - [x] <a id="p71"></a> **P71** — `VALIDATED` — Build joint return scenarios/shrinkage covariance with past-only estimation, PSD tests and missing asset handling.
   - **Evidence / decision:** [Joint foundation validation](M7_FOUNDATION_VALIDATION.md), Stage 8 / PR #7; 81 offline tests, exact shared-account golden case, concurrency, pending reserve, covariance and optimizer checks. Conservative USDT cross 1× scope; no venue liquidation or distributed-state claim.
@@ -619,8 +619,8 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Next:** Engineering missing-domain ablations pass; scientific R11/causal contribution study deferred without a new eligible useful signal.
 
 - [ ] <a id="p86"></a> **P86** — `IN_PROGRESS` — Stress robustness under gaps, delayed US feeds, high volatility, low liquidity, fee/funding changes, corrupted features, model drift, rare regimes, solver failure and missing experts.
-  - **Evidence / decision:** [EF3 scoped evidence](EXECUTION_FIDELITY_RESULTS.md). All frozen base/double-cost and mark-versus-trade cases are retained, with independent cash accounting and exact archive reproduction. Real liquidity/impact, drift and broader failure/regime stress remain unvalidated.
-  - **Next:** Audit dated execution rules and eligible free liquidity evidence before freezing any new fill-stress run; no model retuning or automatic acquisition.
+  - **Evidence / decision:** [EF3 scoped evidence](EXECUTION_FIDELITY_RESULTS.md). All frozen base/double-cost and mark-versus-trade cases are retained, with independent cash accounting and exact archive reproduction. Real liquidity/impact, drift and broader failure/regime stress remain unvalidated. [ER scoped evidence](ER_RULE_AWARE_RESULTS.md). ER adds fixed-model rule/fee sensitivity; calibrated liquidity/impact, exact historical rules and broader real-source stress requirements remain open.
+  - **Next:** ER adds fixed-model rule/fee sensitivity; calibrated liquidity/impact, exact historical rules and broader real-source stress requirements remain open.
 
 - [ ] <a id="p87"></a> **P87** — `IN_PROGRESS` — Freeze final candidate, configs, data versions, registry, model/search budget and acceptance rules before untouched historical test.
   - **Evidence / decision:** [C0–C7 evidence](M8_INTEGRATED_EVALUATION.md). Engineering candidate/config/data/registry frozen; confirmatory meaningful effect, powered sample and human opening approval absent; reservations locked.
@@ -679,8 +679,8 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Next:** Maintain this scoped acceptance; no operational or scientific promotion implied.
 
 - [ ] <a id="s02"></a> **S02** — `IN_PROGRESS` — Establish raw/normalized/derived retention plan, verified archival/backup and restore drill; no unapproved retention, purchases or collector changes.
-  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Complete local bundles and fresh hash-verified restores pass; independent backup/failure-domain copy and approved longer retention still absent.
-  - **Next:** Complete local bundles and fresh hash-verified restores pass; independent backup/failure-domain copy and approved longer retention still absent.
+  - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Complete local bundles and fresh hash-verified restores pass; independent backup/failure-domain copy and approved longer retention still absent. [ER scoped evidence](ER_BACKUP_AND_REPRODUCTION.md). ER inventories 15 prior archives plus its own complete archive and companion. Owner must authorize an independent destination and hash-verified copy/restore with permitted retention.
+  - **Next:** ER inventories 15 prior archives plus its own complete archive and companion. Owner must authorize an independent destination and hash-verified copy/restore with permitted retention.
 
 - [x] <a id="s03"></a> **S03** — `VALIDATED` — Add bounded queues, deterministic ordering, idempotent consumer checkpoints and safe backpressure; test duplicate and interrupted writes.
   - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Bounded ordered queue, transactional idempotency, interrupted/stale writer and killed-writer recovery pass; committed-event RPO0 only, upstream pending replay required.
@@ -719,8 +719,8 @@ Initial documentation-stage checks passed: exact source-copy SHA-256; 126 unique
   - **Next:** Optional large-scale C4 stress requires prior tiers, workload necessity and fresh resource scope; no distributed infrastructure.
 
 - [ ] <a id="s16"></a> **S16** — `BLOCKED` — Evaluate simulation trading capacity vs notional, conservative participation, depth, slippage, liquidity stress and turnover.
-  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). Band-depth sample cannot identify executable spread/impact/participation. Capital-capacity sweep requires eligible L2/trades and calibrated execution assumptions.
-  - **Next:** Band-depth sample cannot identify executable spread/impact/participation. Capital-capacity sweep requires eligible L2/trades and calibrated execution assumptions.
+  - **Evidence / decision:** [C0–C7 evidence](FLOW_RISK_AND_SOURCE_RESULTS.md). Band-depth sample cannot identify executable spread/impact/participation. Capital-capacity sweep requires eligible L2/trades and calibrated execution assumptions. [ER scoped evidence](ER_RULE_AWARE_RESULTS.md). ER completes the fixed-model rule-aware replay. Capacity still requires permitted historical depth/spread/impact evidence and a frozen notional/participation stress design; hourly full-fill assumptions do not satisfy it.
+  - **Next:** ER completes the fixed-model rule-aware replay. Capacity still requires permitted historical depth/spread/impact evidence and a frozen notional/participation stress design; hourly full-fill assumptions do not satisfy it.
 
 - [x] <a id="s17"></a> **S17** — `VALIDATED` — Publish scaling report per level: hardware, trace/seed/hash, rates, active instances and forecasts per clock, latency percentiles, CPU/RAM/storage, costs, missingness, fault outcomes, RPO/RTO, decisions and unresolved bottlenecks.
   - **Evidence / decision:** [C0–C7 evidence](FULL_RUNTIME_AND_CAPACITY.md). Measured C0/scoped-C1 report includes hardware, jobs, traces, costs, latency/resources/faults/RPO/RTO; higher tiers explicitly unresolved, not certified.

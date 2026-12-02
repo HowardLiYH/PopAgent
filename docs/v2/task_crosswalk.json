@@ -54,14 +54,15 @@
       "canonical_definition": "Request sample crypto option chain histories and cross-market sources with release-time metadata; inspect coverage, units and license. Prioritize direct crypto connections. Budget approval is a separate user decision; no purchases assumed.",
       "baseline_status": "TODO",
       "disposition": "partial",
-      "stage": "C1",
+      "stage": "ER",
       "evidence": [
         "docs/v2/PROGRESS.md#d04",
         "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md",
-        "docs/v2/FREE_OPTIONS_CLARIFICATION.md"
+        "docs/v2/FREE_OPTIONS_CLARIFICATION.md",
+        "docs/v2/ER_DATA_ACCESS_DECISIONS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Actual crypto sample obtained; complete historical release metadata and eligible US/cross-market sample permissions still missing; no provider contact authorized.",
+      "next_decision": "Confirm institutional/source entitlement and historical release/units metadata using ER4 drafts; no sample or account access is yet authorized.",
       "owner": "Codex within C0-C7; future operations unassigned",
       "validated": false
     },
@@ -137,13 +138,14 @@
       "canonical_definition": "Extend A0/A1 to A2 with verified L2/trade features: spread, depth, imbalance, microprice, signed flow, OFI and impact. Label snapshot-derived approximations; separate execution-cost models from return forecasts.",
       "baseline_status": "IN_PROGRESS",
       "disposition": "partial",
-      "stage": "C3",
+      "stage": "ER",
       "evidence": [
         "docs/v2/PROGRESS.md#d60",
-        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md",
+        "docs/v2/ER_DATA_ACCESS_DECISIONS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [matched pilot evidence](https://github.com/HowardLiYH/PopAgent/blob/5c6b2f523ac2c4ec654d629ee7193836a4bd68dc/pilots/free/results/STAGE2_RESULTS.md). Signed-flow pilot exists; full L2 spread/depth/OFI/impact coverage and V2 A2 remain.\n  - **Next:** Complete the remaining acceptance work described above and in the master.",
-      "next_decision": "Signed taker flow exists; price-level sequences, spread/OFI/impact and verified L2 units/arrival history remain missing. Band depth is not L2.",
+      "next_decision": "Approve the bounded native-quote feasibility sample only after source-use review; full price-level sequences and depth/impact remain separate missing prerequisites.",
       "owner": "Codex within C0-C7; future operations unassigned",
       "validated": false
     },
@@ -242,14 +244,15 @@
       "canonical_definition": "Validate historical BTC/ETH option chains, expired contracts, strikes, expiry, quote units, multiplier, underlying, OI, Greeks, trade-side semantics and timestamps. Use point-in-time chain data; no reconstruction from today's universe.",
       "baseline_status": "TODO",
       "disposition": "partial",
-      "stage": "C1",
+      "stage": "ER",
       "evidence": [
         "docs/v2/PROGRESS.md#d67",
         "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md",
-        "docs/v2/FREE_OPTIONS_CLARIFICATION.md"
+        "docs/v2/FREE_OPTIONS_CLARIFICATION.md",
+        "docs/v2/ER_DATA_ACCESS_DECISIONS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Resolve historical contract multiplier, Greek derivative basis, exact expiry and OI-asof/publication; one-day chains are not historical surface coverage.",
+      "next_decision": "Obtain dated option contract/Greek/OI definitions and time-available full-chain coverage; do not backdate current Deribit or Binance metadata.",
       "owner": "Codex within C0-C7; future operations unassigned",
       "validated": false
     },
@@ -258,14 +261,15 @@
       "canonical_definition": "Implement IV/skew/term structure, unsigned Greek exposures, scenario signed GEX/DEX and alternative dealer-inventory assumptions. Keep observed flow/OI separate from modeled dealer sign. Reconcile units and stress spot/vol shocks.",
       "baseline_status": "TODO",
       "disposition": "partial",
-      "stage": "C1",
+      "stage": "ER",
       "evidence": [
         "docs/v2/PROGRESS.md#d68",
         "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md",
-        "docs/v2/FREE_OPTIONS_CLARIFICATION.md"
+        "docs/v2/FREE_OPTIONS_CLARIFICATION.md",
+        "docs/v2/ER_DATA_ACCESS_DECISIONS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Unit-safe feature arithmetic and finite-difference checks pass; real signed/unsigned exposure validation depends on D67 and dealer scenarios stay hypothetical.",
+      "next_decision": "D67 metadata/coverage must pass before economic exposure validation; dealer sign assumptions remain scenarios.",
       "owner": "Codex within C0-C7; future operations unassigned",
       "validated": false
     },
@@ -334,14 +338,15 @@
       "canonical_definition": "Only after feasibility and a clear hypothesis, evaluate SPX/QQQ options, VIX, broad index/rates and selected crypto-linked equity features. Test conditional relevance and multiple-testing burden.",
       "baseline_status": "TODO",
       "disposition": "blocked",
-      "stage": "C1",
+      "stage": "ER",
       "evidence": [
         "docs/v2/PROGRESS.md#d73",
         "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md",
-        "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md"
+        "docs/v2/OPTIONS_INTELLIGENCE_RESULTS.md",
+        "docs/v2/ER_DATA_ACCESS_DECISIONS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "US option/index history needs use-specific license, reference/session/holiday and publication proof; public index availability is not OPRA entitlement.",
+      "next_decision": "Owner verifies WRDS/OptionMetrics entitlement, export/model-sharing rights, reference/calendar and delivery/correction semantics before any query.",
       "owner": "Codex within C0-C7; future operations unassigned",
       "validated": false
     },
@@ -380,14 +385,15 @@
       "canonical_definition": "Generalize instrument keys, metadata, mark/oracle/funding streams, signed quantity and state accounting to ETH/SOL. Add asset-specific fixtures and multi-asset reconciliation. Validate point-in-time universe membership and quote/settlement currency conversions.",
       "baseline_status": "IN_PROGRESS",
       "disposition": "partial",
-      "stage": "C2",
+      "stage": "ER",
       "evidence": [
         "docs/v2/PROGRESS.md#p70",
         "docs/v2/FULL_SETTLEMENT_READINESS.md",
-        "docs/v2/EXECUTION_FIDELITY_RESULTS.md"
+        "docs/v2/EXECUTION_FIDELITY_RESULTS.md",
+        "docs/v2/ER_RULE_AWARE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** [Joint replay validation](M7_PORTFOLIO_VALIDATION.md), Stage 9 / PR #7; 21 repeated trials and restored shared-account checkpoints, 81 tests, complete target/risk/cost logs and funding bridges. Conservative 1\u00d7 cross scope; no efficacy or venue liquidation claim. Non-USDT conversion/dynamic universe remain unsupported.\n  - **Next:** Preserve joint invariants; separately freeze longer risk-matched/generalization studies and complete eligible data/systems work.",
-      "next_decision": "Establish the remaining dated metadata/universe/conversion and venue semantics before full canonical acceptance.",
+      "next_decision": "Rule-aware BTC/ETH/SOL scenarios now replay, but complete dated metadata/universe/conversion and venue semantics remain required.",
       "owner": "Codex within C0-C7; future operations unassigned",
       "validated": false,
       "sf2_evidence": "docs/v2/FREE_SETTLEMENT_CLARIFICATION.md; no canonical acceptance change",
@@ -579,14 +585,15 @@
       "canonical_definition": "Stress robustness under gaps, delayed US feeds, high volatility, low liquidity, fee/funding changes, corrupted features, model drift, rare regimes, solver failure and missing experts. Measure compute/latency/memory, data costs, coverage and net equity utility; enforce resource caps.",
       "baseline_status": "TODO",
       "disposition": "partial",
-      "stage": "C4",
+      "stage": "ER",
       "evidence": [
         "docs/v2/PROGRESS.md#p86",
         "docs/v2/M8_INTEGRATED_EVALUATION.md",
-        "docs/v2/EXECUTION_FIDELITY_RESULTS.md"
+        "docs/v2/EXECUTION_FIDELITY_RESULTS.md",
+        "docs/v2/ER_RULE_AWARE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Audit dated execution rules and eligible free liquidity evidence before freezing any new fill-stress run; no model retuning or automatic acquisition.",
+      "next_decision": "ER adds fixed-model rule/fee sensitivity; calibrated liquidity/impact, exact historical rules and broader real-source stress requirements remain open.",
       "owner": "Codex within C0-C7; future operations unassigned",
       "validated": false,
       "ef_evidence": "All frozen base/double-cost and mark-versus-trade cases are retained, with independent cash accounting and exact archive reproduction. Real liquidity/impact, drift and broader failure/regime stress remain unvalidated."
@@ -764,13 +771,14 @@
       "canonical_definition": "Establish raw/normalized/derived retention plan, verified archival/backup and restore drill; no unapproved retention, purchases or collector changes. Coordinate with D06.",
       "baseline_status": "TODO",
       "disposition": "partial",
-      "stage": "C4",
+      "stage": "ER",
       "evidence": [
         "docs/v2/PROGRESS.md#s02",
-        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md"
+        "docs/v2/FULL_RUNTIME_AND_CAPACITY.md",
+        "docs/v2/ER_BACKUP_AND_REPRODUCTION.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "Complete local bundles and fresh hash-verified restores pass; independent backup/failure-domain copy and approved longer retention still absent.",
+      "next_decision": "ER inventories 15 prior archives plus its own complete archive and companion. Owner must authorize an independent destination and hash-verified copy/restore with permitted retention.",
       "owner": "Codex within C0-C7; future operations unassigned",
       "validated": false
     },
@@ -900,13 +908,14 @@
       "canonical_definition": "Evaluate simulation trading capacity vs notional, conservative participation, depth, slippage, liquidity stress and turnover. Do not extrapolate tiny-trade returns to large capital; report limits/uncertainty.",
       "baseline_status": "TODO",
       "disposition": "blocked",
-      "stage": "C4",
+      "stage": "ER",
       "evidence": [
         "docs/v2/PROGRESS.md#s16",
-        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md"
+        "docs/v2/FLOW_RISK_AND_SOURCE_RESULTS.md",
+        "docs/v2/ER_RULE_AWARE_RESULTS.md"
       ],
       "baseline_notes": "- **Evidence / decision:** No verified V2 implementation or acceptance artifact yet.\n  - **Next:** Implement and validate after the group dependencies; use the full canonical acceptance criteria.",
-      "next_decision": "RA2 audits all12,946 quantities against dated/current-only rule scenarios and causal volume. Many minimum-size/step mismatches remain; hourly volume cannot verify instantaneous spread, depth, impact or capacity. Need permitted historical execution evidence and a frozen rule-aware replay.",
+      "next_decision": "ER completes the fixed-model rule-aware replay. Capacity still requires permitted historical depth/spread/impact evidence and a frozen notional/participation stress design; hourly full-fill assumptions do not satisfy it.",
       "owner": "Codex within C0-C7; future operations unassigned",
       "validated": false
     },
@@ -928,5 +937,5 @@
   ],
   "current_validated": 78,
   "remaining_unchecked": 48,
-  "current_checkpoint": "RA4 complete; final archive/source-only reproduction; models fixed and operations disabled"
+  "current_checkpoint": "ER0\u2013ER4 complete; scientific decision and final reconciliation pending; 78/126 unchanged"
 }
