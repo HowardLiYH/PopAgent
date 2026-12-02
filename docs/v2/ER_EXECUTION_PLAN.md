@@ -115,3 +115,30 @@ check also passes the targeted ER suite. Original EF/RA/XP files are unchanged.
 No new historical replay result was observed before this stage's code/protocol
 freeze. The runner stores full case journals and derived tables in deterministic
 XZ bundles and reserves archive, extraction and reproduction copies before writing.
+
+## ER2a: dated scenario complete; lossless storage refinement
+
+All 13 B cases completed in 167.1 seconds with 485.1 MB peak process RSS. Full case
+journals occupy 30,377,700 bytes. [All B results](../../artifacts/v2/er2-B-001/results.json)
+and [receipt](../../artifacts/v2/er2-B-001/receipt.json) retain every control. P2/R0
+returns are +3.8158% / +2.8220%; P2/R1 and R2 are +4.5638% / +3.2181% at base/double
+cost. P0 is zero and all P1 cases are negative. These are conditional research
+scenarios, not verified historical exchange execution; C is still pending.
+
+The initial four literal-copy estimate cannot fit both scenarios within 150 MB.
+[Storage layout v2](../../configs/v2/er_storage_v2.json) replaces that storage
+implementation only, without changing the original protocol or envelope files,
+models, weights, economics or B results. B files remain intact. C is assembled in
+RAM directly into a complete B/C archive with content-addressed compressed sections;
+identical sections share storage, while all case identities, fields, hashes and
+losing outcomes remain. The source-driven replay compares every reconstructed full
+canonical and original compressed case byte sequence in RAM, avoiding a fourth
+on-disk copy. Fresh restore retains the complete compressed object set.
+
+The actual B packing experiment preserves 13 cases in 112 sections (23,516,740
+compressed bytes). Before each C case, reserve an upper bound for the complete
+archive and fresh restore plus the unchanged 8 MB closing allowance. Before the
+final write, check actual archive and extraction sizes. The 6 GB free reserve,
+150 MB total including failed attempts, 45-minute phase limit and no-deletion
+rule stay unchanged. A failure to fit is a hard stop, never a partial-data result.
+The added corruption/deduplication test brings the offline suite to 319 tests.
