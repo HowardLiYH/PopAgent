@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img" aria-labelledby="title desc">
+  <title id="title">Financial Risk and Control</title>
+  <desc id="desc">Three forecast paths converge into a decision within a bounded square.</desc>
+  <rect x="3" y="3" width="74" height="74" rx="18" fill="#eff6ff"/>
+  <g fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 22H29L41 40M19 40H41M19 58H29L41 40H55"/>
+    <rect x="53" y="31" width="16" height="18" rx="4" stroke="#0f766e"/>
+  </g>
+  <g fill="#2563eb"><circle cx="19" cy="22" r="4"/><circle cx="19" cy="40" r="4"/><circle cx="19" cy="58" r="4"/></g>
+  <circle cx="41" cy="40" r="5" fill="#0f766e"/>
+</svg>
