@@ -1,0 +1,12 @@
+{
+  "version": "mr-storage-1",
+  "reason": "Full synthetic evidence uses about44.4MB; retain all existing attempts and avoid an unnecessary third full on-disk copy.",
+  "main_archive": "All MR inputs, fits, traces, masks, predictions, reports and source; standard compressed archive with per-member hashes.",
+  "restore": "Freshly extract code/config/small inputs; restore every other complete member in memory, verify all bytes and regenerate predictions from restored model states. No case omitted.",
+  "new_evidence_cap": 150000000,
+  "free_reserve": 6000000000,
+  "closing_allowance": 20000000,
+  "estimate": "About52MB original evidence plus52MB archive plus3MB persisted restore, leaving room for bounded sample and closing; guard actual size before writes.",
+  "deletion": false,
+  "model_or_protocol_change": false
+}
