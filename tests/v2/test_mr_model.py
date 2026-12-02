@@ -153,7 +153,8 @@ def test_prequential_future_mutation_cannot_change_earlier_predictions():
     later, _ = prequential(mutated, cutoffs, deadline=time.monotonic() + 10)
     eligible = earlier.origin < 80 * DAY
     np.testing.assert_equal(
-        earlier.loc[eligible, "oof_base"], later.loc[eligible, "oof_base"]
+        earlier.loc[eligible, "oof_base"].to_numpy(),
+        later.loc[eligible, "oof_base"].to_numpy(),
     )
     observed = earlier[np.isfinite(earlier.oof_base)]
     assert (observed.oof_max_maturity < observed.oof_cutoff).all()

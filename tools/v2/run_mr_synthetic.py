@@ -5,6 +5,8 @@ import json
 from pathlib import Path
 import sys
 import time
+import subprocess
+import traceback
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
@@ -29,8 +31,11 @@ from trading_agents.v2.moe_research.features import context  # noqa: E402
 from trading_agents.v2.moe_research.integration import offline_demo  # noqa: E402
 from trading_agents.v2.moe_research.resources import guard  # noqa: E402
 
+ACTIVE_RUN = None
+
 
 def main():
+    global ACTIVE_RUN
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", default=".evidence/mr-synthetic-001")
     parser.add_argument("--artifact", default="artifacts/v2/mr-synthetic-001")
@@ -44,6 +49,18 @@ def main():
     start, cpu = time.monotonic(), time.process_time()
     deadline = start + 2700
     out.mkdir(parents=True)
+    ACTIVE_RUN = dict(output=str(out), start=start, cpu=cpu)
+    write_json(
+        out / "run.json",
+        dict(
+            source_commit=subprocess.check_output(["git", "rev-parse", "HEAD"])
+            .decode()
+            .strip(),
+            protocol=config["version"],
+            phase="synthetic",
+            source="committed generator and fixed seed list",
+        ),
+    )
     summaries = []
     demonstration = None
     spec = config["synthetic"]
@@ -140,9 +157,12 @@ def main():
                             evaluate[f"top1_requested_{fit_seed}"] = requested
                             evaluate[f"top1_actual_{fit_seed}"] = actual
                             if demonstration is None:
+                                demo_origin = evaluate.loc[
+                                    evaluate.origin > cutoff, "origin"
+                                ].min()
                                 demonstration = offline_demo(
                                     model,
-                                    evaluate[evaluate.origin.eq(evaluate.origin.min())],
+                                    evaluate[evaluate.origin.eq(demo_origin)],
                                 )
                                 write_json(
                                     out / "integrated-demo.json.xz", demonstration
@@ -255,4 +275,17 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception:
+        if ACTIVE_RUN:
+            write_json(
+                Path(ACTIVE_RUN["output"]) / "failure.json",
+                dict(
+                    traceback=traceback.format_exc(),
+                    elapsed_seconds=time.monotonic() - ACTIVE_RUN["start"],
+                    cpu_seconds=time.process_time() - ACTIVE_RUN["cpu"],
+                    retained=True,
+                ),
+            )
+        raise
