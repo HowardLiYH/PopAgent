@@ -1,6 +1,6 @@
 # V2.2 acceptance gates and research decisions
 
-**Current MR2 checkpoint:** [Working MoE](MR_ENGINEERING.md) and [all 48 synthetic experiments](MR_SYNTHETIC_RESULTS.md) are complete. The positive-control learning check passes 8/8; redundant/stationary/recurrence harm and worse top-1 accuracy are retained. MR3 proceeds with frozen models/controls on cached XV data. Canonical 78/126 and default release remain unchanged; live trading and schedules stay disabled.
+**Current MR3 checkpoint:** [Working MoE](MR_ENGINEERING.md), [48 synthetic cases](MR_SYNTHETIC_RESULTS.md) and [549 historical fits](MR_MARKET_RESULTS.md) are complete. Primary MR-S improvement over matched B4 is 0.0563%, with a block interval spanning benefit and harm; no promotion or tuning. MR4/5 source feasibility and final restoration continue. Canonical 78/126 remains unchanged; live trading, schedules and prospective logging stay disabled.
 
 <details>
 <summary>Historical checkpoint summaries; earlier counts and next steps are superseded</summary>

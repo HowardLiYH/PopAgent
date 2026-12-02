@@ -9,7 +9,7 @@ and order-book data are not prerequisites. All prior evidence stays immutable.
 - [x] MR1: trainable shared predictor, independent heads, learned router, dense and
   genuine top-1 inference, mature feedback, serialization and typed integration.
 - [x] MR2: six known-truth synthetic families, eight fixed seeds; actual results.
-- [ ] MR3: frozen exploratory monthly historical comparison, all controls and masks.
+- [x] MR3: frozen exploratory monthly historical comparison, all controls and masks.
 - [ ] MR4: bounded quote sample and specific external decisions, subordinate to MoE.
 - [ ] MR5: integrated offline demonstration, restored evidence and final decision.
 
