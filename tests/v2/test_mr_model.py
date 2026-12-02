@@ -140,6 +140,27 @@ def test_scaling_uses_training_only():
     assert canonical(scaling.state()) == before
 
 
+def test_prequential_future_mutation_cannot_change_earlier_predictions():
+    from trading_agents.v2.moe_research.study import prequential
+
+    rows = fixture_rows()
+    rows["feature_valid"] = True
+    rows["target_valid"] = True
+    cutoffs = [0, 40 * DAY, 80 * DAY, 120 * DAY]
+    earlier, _ = prequential(rows, cutoffs, deadline=time.monotonic() + 10)
+    mutated = rows.copy()
+    mutated.loc[mutated.origin >= 80 * DAY, "target"] *= 1000
+    later, _ = prequential(mutated, cutoffs, deadline=time.monotonic() + 10)
+    eligible = earlier.origin < 80 * DAY
+    np.testing.assert_equal(
+        earlier.loc[eligible, "oof_base"].to_numpy(),
+        later.loc[eligible, "oof_base"].to_numpy(),
+    )
+    observed = earlier[np.isfinite(earlier.oof_base)]
+    assert (observed.oof_max_maturity < observed.oof_cutoff).all()
+    assert (observed.oof_cutoff <= observed.origin).all()
+
+
 def test_mature_observed_only_feedback_and_idempotency():
     model = CorrectionModel("MR-S", config(), 9)
     prediction = model.infer_one(

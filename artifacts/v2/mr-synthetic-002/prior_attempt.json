@@ -1,0 +1,9 @@
+{
+  "source_commit": "d322acc",
+  "status": "engineering_abort_before_first_case_aggregate",
+  "error": "First-day demo forecast was timestamped before its model cutoff; existing adapter correctly rejected it.",
+  "retained_fits": 7,
+  "correction": "Use next synthetic origin for adapter demonstration; experiment data, models, optimizer, evaluation windows and seeds unchanged.",
+  "elapsed_and_rss": "not captured by first runner; subsequent runner records failures",
+  "test_harness_correction": "Convert pandas Series to arrays for future-mutation assert; all 12 MR tests pass."
+}

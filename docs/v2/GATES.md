@@ -1,6 +1,6 @@
 # V2.2 acceptance gates and research decisions
 
-**Current MR1 checkpoint:** [Working CPU MoE](MR_ENGINEERING.md) implements trained shared/residual predictors, learned routing, genuine top-1 dispatch, independent optimizer states and mature feedback. Eleven new tests include finite-difference gradients and the existing multi-asset portfolio/risk/ledger integration; 331 offline tests pass locally. [MR2/MR3 experiments](MR_EXECUTION.md) follow directly using cached data. No scientific promotion or default activation; canonical 78/126, prior evidence and reservations unchanged.
+**Current MR2 checkpoint:** [Working MoE](MR_ENGINEERING.md) and [all 48 synthetic experiments](MR_SYNTHETIC_RESULTS.md) are complete. The positive-control learning check passes 8/8; redundant/stationary/recurrence harm and worse top-1 accuracy are retained. MR3 proceeds with frozen models/controls on cached XV data. Canonical 78/126 and default release remain unchanged; live trading and schedules stay disabled.
 
 <details>
 <summary>Historical checkpoint summaries; earlier counts and next steps are superseded</summary>
