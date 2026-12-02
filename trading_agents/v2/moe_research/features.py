@@ -16,7 +16,7 @@ def context(frame, config):
     age = np.where(
         known, np.clip(frame.age_days.to_numpy(float), 0, config["age_cap_days"]), 0
     )
-    return np.column_stack(
+    result = np.column_stack(
         [
             (frame.x0 - frame.x1).to_numpy(),
             (frame.x1 - frame.x2).to_numpy(),
@@ -25,6 +25,9 @@ def context(frame, config):
             *[(frame.asset_class == k).to_numpy(float) for k in config["classes"]],
         ]
     )
+    if "context_available" in frame:
+        result[~frame.context_available.to_numpy(bool)] = np.nan
+    return result
 
 
 @dataclass(frozen=True)
