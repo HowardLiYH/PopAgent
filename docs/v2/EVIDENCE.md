@@ -1,3 +1,12 @@
+# PC final research status — December 2, 2026
+
+- [x] PC0: [literature/claims/protocol](paper_completion/PROTOCOL.md), analysis code and regression fixtures prepared before new decision scores.
+- [x] PC1: [pinned archive/sample](../../artifacts/v2/pc0-freeze-001/sample.json),388 restoration/identity checks,1095 forecasts/364 common decision dates; one shared warmup abstention.
+- [ ] PC2: run all fixed comparisons and source-driven reproduction.
+- [ ] PC3–PC4: paper, supplement, interview materials and final checkpoint.
+
+No canonical task promotion:78/126,48remain. Zero new market requests/fits, no operational changes.
+
 # PopAgent evidence register
 
 **December 2 — focused options study stopped before acquisition:** [Result and exact dependency](OPTIONS_INFORMATION_STUDY_RESULTS.md). Authenticated WRDS surface metadata ends **2025-08-29**; fixed native-perpetual/options overlap requires **2026**. Zero received rows/bytes, export batches, fits and scored comparisons. [Frozen A/B/C protocol](../../configs/v2/options_information_frozen.json) and [conditional export request](OPTIONS_INFORMATION_EXPORT_REQUEST.md) are complete; data, adapter, fits and empirical reproduction remain unchecked. No canonical gate or model is promoted: **78/126**, **48 remaining**. Prior MR evidence and disabled schedules/logging/trading remain unchanged.
