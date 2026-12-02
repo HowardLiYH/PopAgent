@@ -1,0 +1,112 @@
+{
+  "source_commit": "a890da2614b60b3d5d6306231e3c1f82712763ed",
+  "scenario": "B",
+  "runs": 13,
+  "seconds": 167.11225679201016,
+  "peak_process_rss_bytes": 485146624,
+  "before_stored_bytes": 605243,
+  "files": {
+    "er-B-crypto2025-verified_funding_trade_valuation-P0-cash-c1.json.xz": {
+      "bytes": 1366876,
+      "sha256": "f5fd5cb7013d9b00f121152766c3acdee50c7832f2fac023a8d2306ecd67df90"
+    },
+    "er-B-crypto2025-verified_funding_trade_valuation-P1-R0-c1.json.xz": {
+      "bytes": 2293720,
+      "sha256": "533527b79f957f8a714655e4dea49a8608597b47130b8723df466cf19538945a"
+    },
+    "er-B-crypto2025-verified_funding_trade_valuation-P1-R0-c2.json.xz": {
+      "bytes": 2292004,
+      "sha256": "59d231808d6a06d86a3218ffaa1c8e1c6c774513aac9bdd65f919c4ffe324d86"
+    },
+    "er-B-crypto2025-verified_funding_trade_valuation-P1-R1-c1.json.xz": {
+      "bytes": 2444356,
+      "sha256": "a3eaeb1a63ded3ed2d8bb91f6230c97c00e2ebb62fcc036f427df29cc1af67f9"
+    },
+    "er-B-crypto2025-verified_funding_trade_valuation-P1-R1-c2.json.xz": {
+      "bytes": 2433488,
+      "sha256": "0e65cec7908f9de0771ffc403729fa9373e14b1b86b3cf865b57c59e1d398c58"
+    },
+    "er-B-crypto2025-verified_funding_trade_valuation-P1-R2-c1.json.xz": {
+      "bytes": 2444360,
+      "sha256": "6438b3619e121df065a5ba16a522a95d1b3445f645a6d5c19a944a1054e8b185"
+    },
+    "er-B-crypto2025-verified_funding_trade_valuation-P1-R2-c2.json.xz": {
+      "bytes": 2433488,
+      "sha256": "13a2e79893d926a8875818b8a425e082cc4b7becc142b3333efdd6939b7b43ce"
+    },
+    "er-B-crypto2025-verified_funding_trade_valuation-P2-R0-c1.json.xz": {
+      "bytes": 2358524,
+      "sha256": "9755af196165c40f321cbaebf8e3f9cdd915d38ce557d313c64923926cf142d0"
+    },
+    "er-B-crypto2025-verified_funding_trade_valuation-P2-R0-c2.json.xz": {
+      "bytes": 2371428,
+      "sha256": "c346951498253080817c1134b6f8fdf7a63514aa42fbde55acd91d713bc18975"
+    },
+    "er-B-crypto2025-verified_funding_trade_valuation-P2-R1-c1.json.xz": {
+      "bytes": 2484128,
+      "sha256": "84403103c57a748fa3d13b12cf080eaa8dcbe242ab6465cf679e1d64104b8ecf"
+    },
+    "er-B-crypto2025-verified_funding_trade_valuation-P2-R1-c2.json.xz": {
+      "bytes": 2485600,
+      "sha256": "a69912d12262aef141dabbb6ca4dd4a046193dc4f86a4d4886e3d31f9328d9ec"
+    },
+    "er-B-crypto2025-verified_funding_trade_valuation-P2-R2-c1.json.xz": {
+      "bytes": 2484128,
+      "sha256": "f8d51b69aba64359062d1edd0cde255e1cd09633e7f8abc98aa766476831ef89"
+    },
+    "er-B-crypto2025-verified_funding_trade_valuation-P2-R2-c2.json.xz": {
+      "bytes": 2485600,
+      "sha256": "27e2c0fef0b72d695b984d1277eea866321c22401f25ce5186d81281d5573639"
+    }
+  },
+  "config_sha256": "db7c0de872d494bb687732b9ba65ab22deb61b7d49df9e0f224d7e3b89143ad2",
+  "input_manifest_sha256": "fd93fef9fdec0b96f883bd7e113853992b6a1d1dff84424f3c1ab0d423e08007",
+  "market_requests": 0,
+  "new_fits": 0,
+  "usd": 0,
+  "storage": {
+    "stored_bytes": 30983040,
+    "free_disk_bytes": 13900537856,
+    "files": {
+      ".evidence/er-replay-B-001/er-B-crypto2025-verified_funding_trade_valuation-P0-cash-c1.json.xz": 1366876,
+      ".evidence/er-replay-B-001/er-B-crypto2025-verified_funding_trade_valuation-P1-R0-c1.json.xz": 2293720,
+      ".evidence/er-replay-B-001/er-B-crypto2025-verified_funding_trade_valuation-P1-R0-c2.json.xz": 2292004,
+      ".evidence/er-replay-B-001/er-B-crypto2025-verified_funding_trade_valuation-P1-R1-c1.json.xz": 2444356,
+      ".evidence/er-replay-B-001/er-B-crypto2025-verified_funding_trade_valuation-P1-R1-c2.json.xz": 2433488,
+      ".evidence/er-replay-B-001/er-B-crypto2025-verified_funding_trade_valuation-P1-R2-c1.json.xz": 2444360,
+      ".evidence/er-replay-B-001/er-B-crypto2025-verified_funding_trade_valuation-P1-R2-c2.json.xz": 2433488,
+      ".evidence/er-replay-B-001/er-B-crypto2025-verified_funding_trade_valuation-P2-R0-c1.json.xz": 2358524,
+      ".evidence/er-replay-B-001/er-B-crypto2025-verified_funding_trade_valuation-P2-R0-c2.json.xz": 2371428,
+      ".evidence/er-replay-B-001/er-B-crypto2025-verified_funding_trade_valuation-P2-R1-c1.json.xz": 2484128,
+      ".evidence/er-replay-B-001/er-B-crypto2025-verified_funding_trade_valuation-P2-R1-c2.json.xz": 2485600,
+      ".evidence/er-replay-B-001/er-B-crypto2025-verified_funding_trade_valuation-P2-R2-c1.json.xz": 2484128,
+      ".evidence/er-replay-B-001/er-B-crypto2025-verified_funding_trade_valuation-P2-R2-c2.json.xz": 2485600,
+      "AGENTS.md": 14528,
+      "README.md": 27107,
+      "artifacts/v2/er0-freeze-001/preflight.json": 1698,
+      "artifacts/v2/er0-freeze-001/protected.json": 224513,
+      "artifacts/v2/er1-adapter-001/validation.json": 162,
+      "artifacts/v2/er2-B-001/progress.json": 97,
+      "configs/v2/er_envelope.json": 335,
+      "configs/v2/er_frozen.json": 7036,
+      "docs/v2/ER_EXECUTION_PLAN.md": 7560,
+      "docs/v2/EVIDENCE.md": 28074,
+      "docs/v2/GATES.md": 39182,
+      "docs/v2/PROGRESS.md": 98773,
+      "docs/v2/task_crosswalk.json": 65410,
+      "tests/v2/test_er_engine.py": 7743,
+      "tests/v2/test_er_replay.py": 2335,
+      "tests/v2/test_er_resources.py": 561,
+      "tools/v2/run_er_benchmark.py": 7930,
+      "trading_agents/v2/rule_execution/__init__.py": 79,
+      "trading_agents/v2/rule_execution/__pycache__/__init__.cpython-311.pyc": 304,
+      "trading_agents/v2/rule_execution/__pycache__/engine.cpython-311.pyc": 10135,
+      "trading_agents/v2/rule_execution/__pycache__/replay.cpython-311.pyc": 23762,
+      "trading_agents/v2/rule_execution/__pycache__/report.cpython-311.pyc": 10210,
+      "trading_agents/v2/rule_execution/engine.py": 7052,
+      "trading_agents/v2/rule_execution/replay.py": 14638,
+      "trading_agents/v2/rule_execution/report.py": 4366,
+      "trading_agents/v2/rule_execution/resources.py": 1750
+    }
+  }
+}

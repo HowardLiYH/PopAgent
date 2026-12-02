@@ -5,7 +5,7 @@ can improve financial forecasts and risk decisions. The long-term target remains
 six-domain, multi-asset research system with a coordinated portfolio view, separate
 collateral ledgers, independent risk controls and causal execution. Only supported components should earn inclusion.
 
-**Current status — December 1, 2026:** [ER0–ER6 rule-aware execution package](docs/v2/ER_EXECUTION_PLAN.md) is in progress. **78/126 canonical tasks validated; 48 remain.** ER0 has verified the inputs and frozen the B/C comparison. ER1 validates the additive rule-aware adapter with 318 passing offline tests; all-case replay is next. The 6 GB reserve is satisfied after the owner freed space; the ER evidence cap is 150 MB. Models remain fixed; schedules and live trading remain disabled. No candidate is promoted.
+**Current status — December 1, 2026:** [ER0–ER6 rule-aware execution package](docs/v2/ER_EXECUTION_PLAN.md) is in progress. **78/126 canonical tasks validated; 48 remain.** ER0/ER1 are complete. All 13 dated-rule B cases have run; current-rule C and full archive reproduction are next. The adapter and lossless archive layout pass 319 offline tests. The 6 GB reserve is satisfied after the owner freed space; the ER evidence cap is 150 MB. Models remain fixed; schedules and live trading remain disabled. No candidate is promoted.
 
 - [x] ER0: reconcile status, verify inputs and freeze protocol.
 - [x] ER1: validate the additive rule-aware execution adapter.

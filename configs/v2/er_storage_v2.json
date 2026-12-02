@@ -1,0 +1,15 @@
+{
+  "version": "er-lossless-sections-v2",
+  "reason": "The completed B journals occupy 30377700 bytes. Four literal copies of both scenarios cannot fit 150 MB. Preserve B unchanged; store C directly in the complete final archive using content-addressed sections shared across identical cases.",
+  "unchanged_protocol": "configs/v2/er_frozen.json",
+  "unchanged_limits": "configs/v2/er_envelope.json",
+  "stored_layout": "existing B case bundles + one complete B/C archive + fresh restore of compressed sections + closing receipts",
+  "source_reproduction": "Every full case regenerated from restored inputs in RAM and compared to canonical and original compressed hashes; no fourth on-disk reproduction copy",
+  "source_package_bytes_max": 6000000,
+  "source_package_members_max": 500,
+  "guard": "Before every C case is accepted reserve the full measured compressed section archive upper bound and fresh restore; final exact preflight before writing. The 6 GB reserve, 150 MB total and 8 MB closing allowance remain unchanged.",
+  "deletion": false,
+  "sampling_or_trial_removal": false,
+  "models_and_execution_logic_changed": false,
+  "original_B_archive_projection": {"cases": 13, "unique_sections": 112, "compressed_section_bytes": 23516740, "individual_case_bytes": 30377700, "seconds": 191.590725209011}
+}
