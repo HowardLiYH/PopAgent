@@ -2,7 +2,7 @@
 
 - [x] PC0: [literature/claims/protocol](paper_completion/PROTOCOL.md), analysis code and regression fixtures prepared before new decision scores.
 - [x] PC1: [pinned archive/sample](../../artifacts/v2/pc0-freeze-001/sample.json),388 restoration/identity checks,1095 forecasts/364 common decision dates; one shared warmup abstention.
-- [ ] PC2: run all fixed comparisons and source-driven reproduction.
+- [x] PC2: [all fixed control results](paper_completion/PC_CONTROL_RESULTS.md),174060 reconciled states and all13 byte-identical source-restored journals; primary difference−.000668,95%CI[−.003251,+.001852].
 - [ ] PC3–PC4: paper, supplement, interview materials and final checkpoint.
 
 No canonical task promotion:78/126,48remain. Zero new market requests/fits, no operational changes.

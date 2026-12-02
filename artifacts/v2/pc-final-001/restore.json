@@ -1,0 +1,16 @@
+{
+  "returncode": 0,
+  "seconds": 166.15817275000154,
+  "archive_sha256": "c3d5ef115929b5237c4ce807c4d4d1a59f3c149d129f84e64f09c9eb574680f4",
+  "verified_members": 312,
+  "resources": {
+    "stored_bytes": 117506508,
+    "free_disk_bytes": 11091165184,
+    "reserve_bytes": 6000000000,
+    "cap_bytes": 150000000,
+    "market_requests": 0,
+    "spending_usd": 0
+  },
+  "external_independent_replication": false,
+  "separate_failure_domain_backup": false
+}
