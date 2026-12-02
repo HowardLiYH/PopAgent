@@ -1,11 +1,13 @@
-# PopAgent: adaptive expert populations for perpetuals research
+# PopAgent: Modular Financial Risk and Control
 
 PopAgent asks whether specialized predictors, adaptive learning and reusable knowledge
 can improve financial forecasts and risk decisions. The long-term target remains a
 six-domain, multi-asset research system with a coordinated portfolio view, separate
 collateral ledgers, independent risk controls and causal execution. Only supported components should earn inclusion.
 
-**Current status — December 2, 2026:** the [focused options-information study](docs/v2/OPTIONS_INFORMATION_STUDY_RESULTS.md) is **blocked before acquisition**. WRDS login works, but its authenticated surface catalog ends **August 29, 2025**, while the fixed SPY/QQQ/NVDA native-perpetual study requires **2026**. No options rows, new fits or comparison scores were produced. The [conditional export request](docs/v2/OPTIONS_INFORMATION_EXPORT_REQUEST.md) records exactly what is needed; no different dates, target or vendor were substituted. Canonical **78/126** remains unchanged. Schedules, prospective logging and live/test trading stay disabled.
+**Final research package — December 2, 2026:** [PC0–PC4](docs/v2/paper_completion/PROTOCOL.md) is active: literature/claim audit and frozen analysis implemented; archived forecasts verified. Common causal covariance supports364 of365 calendar2025 days; January1 is a shared hold. No models are refitted. Next: all six fixed models through the diagnostic and dated-rule execution, then manuscript/supplement/interview materials. Canonical78/126 stays unchanged.
+
+**Prior options checkpoint:** the [focused options-information study](docs/v2/OPTIONS_INFORMATION_STUDY_RESULTS.md) is **blocked before acquisition**. WRDS login works, but its authenticated surface catalog ends **August 29, 2025**, while the fixed SPY/QQQ/NVDA native-perpetual study requires **2026**. No options rows, new fits or comparison scores were produced. The [conditional export request](docs/v2/OPTIONS_INFORMATION_EXPORT_REQUEST.md) records exactly what is needed; no different dates, target or vendor were substituted. Canonical **78/126** remains unchanged. Schedules, prospective logging and live/test trading stay disabled.
 
 - [x] OI: freeze the single A/B/C comparison and verify cached inputs and parameter counts.
 - [x] OI: inspect authenticated coverage/terms and record the exact blocker/export request.
