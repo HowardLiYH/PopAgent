@@ -1,6 +1,6 @@
 # V2.2 acceptance gates and research decisions
 
-**Current MR4 checkpoint:** [MoE implementation](MR_ENGINEERING.md), [synthetic](MR_SYNTHETIC_RESULTS.md) and [historical](MR_MARKET_RESULTS.md) experiments are complete. [One quote attempt](MR_SOURCE_SAMPLE.md) stopped at local TLS verification with zero payload bytes; no retry. Institutional options access and export/model-sharing permission are owner-confirmed, without account access. Final evidence restoration continues. No promotion; canonical 78/126 and disabled operations remain unchanged.
+**MR0–MR5 complete:** [Working trainable MoE, measured results and restored demonstration](MR_FINAL_CHECKPOINT.md). All 48 synthetic cases and 549 historical fits are retained; 399,483 dense forecast rows reproduce with zero numerical difference, plus 110,592 sparse rows and nine exact retrains. The router is not promoted. Quote feasibility stopped at local TLS verification; institutional options permission is confirmed. Canonical **78/126**, **48 remaining**, **337 offline tests**. Schedules, prospective logging and live/test trading stay disabled.
 
 <details>
 <summary>Historical checkpoint summaries; earlier counts and next steps are superseded</summary>

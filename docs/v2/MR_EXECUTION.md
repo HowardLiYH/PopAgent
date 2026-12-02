@@ -11,7 +11,7 @@ and order-book data are not prerequisites. All prior evidence stays immutable.
 - [x] MR2: six known-truth synthetic families, eight fixed seeds; actual results.
 - [x] MR3: frozen exploratory monthly historical comparison, all controls and masks.
 - [x] MR4: bounded quote sample and specific external decisions, subordinate to MoE.
-- [ ] MR5: integrated offline demonstration, restored evidence and final decision.
+- [x] MR5: integrated offline demonstration, restored evidence and final decision.
 
 ## Frozen question and controls
 
