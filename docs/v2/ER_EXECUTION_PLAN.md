@@ -142,3 +142,12 @@ final write, check actual archive and extraction sizes. The 6 GB free reserve,
 150 MB total including failed attempts, 45-minute phase limit and no-deletion
 rule stay unchanged. A failure to fit is a hard stop, never a partial-data result.
 The added corruption/deduplication test brings the offline suite to 319 tests.
+
+
+Reproducer serialization clarification: the archived first reproducer included a
+Python-object equality check between in-memory Decimal quantities and decoded JSON
+strings. These are different Python types despite identical canonical evidence.
+The additive `tools/v2/reproduce_er_v2.py` compares canonical representations, while
+retaining full canonical hashes, original compressed hashes, original source replay
+and all cashbook checks. Its small companion archive accompanies the untouched
+main bundle. This is a serialization correction, not an economics or result change.
