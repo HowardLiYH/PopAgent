@@ -5,7 +5,16 @@ can improve financial forecasts and risk decisions. The long-term target remains
 six-domain, multi-asset research system with a coordinated portfolio view, separate
 collateral ledgers, independent risk controls and causal execution. Only supported components should earn inclusion.
 
-**Current status — December 1, 2026:** The [ER0–ER6 package is complete](docs/v2/ER_FINAL_CHECKPOINT.md). **78/126 canonical tasks validated; [48 remain](docs/v2/ER_REMAINING_TASKS.md).** All 26 frozen rule-aware cases ran and reproduced byte-for-byte from a fresh restore; **320 offline tests pass**. Directional cases remain positive under the named assumptions, long-only cases negative; no candidate is promoted. The source-access review and scientific decision are complete. About 128.6 MB of retained ER evidence fits the 150 MB cap, with about 13.5 GB free and the unchanged 6 GB reserve. Models remain fixed; schedules and live/test trading remain disabled. No further acquisition or experiment starts automatically.
+**Current status — December 1, 2026:** [MR actual MoE implementation](docs/v2/MR_EXECUTION.md) is the primary track. Build one always-on shared predictor, three independently trainable specialists, a learned context router, dense and genuine top-1 inference, mature feedback and an integrated offline demonstration. Controlled synthetic and historical experiments follow the frozen comparison. Missing optional-domain data does not block implementation. Prior ER evidence remains complete; canonical **78/126** and baseline **320 tests** are unchanged. Live trading, schedules and prospective logging stay disabled.
+
+- [x] MR0: freeze source, models, controls, seeds and budgets.
+- [ ] MR1: working trainable MoE and lifecycle/integration tests.
+- [ ] MR2: actual controlled synthetic experiments.
+- [ ] MR3: actual historical comparison against strong baselines.
+- [ ] MR4: subordinate bounded source sample and external decisions.
+- [ ] MR5: integrated demonstration, reproducible results and decision.
+
+**Historical ER package (completed):**
 
 - [x] ER0: reconcile status, verify inputs and freeze protocol.
 - [x] ER1: validate the additive rule-aware execution adapter.

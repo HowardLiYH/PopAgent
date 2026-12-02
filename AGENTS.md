@@ -102,3 +102,7 @@ stop after ER6 and retain unresolved canonical requirements as unchecked.
   model fit, provider contact, account query, reservation access or operation.
   Stop here; preserve the 6 GB ER reserve, 150 MB cap, complete local archives,
   cancelled schedules, disabled loggers/live/test transport and collector settings.
+
+## MR implementation authorization
+
+The owner explicitly requests working trainable MoE and adopts [MR](docs/v2/MR_EXECUTION.md). This supersedes ER stopping and F1 deferral for this bounded new candidate. MR1–MR3 are primary: implement first, then assess scientific usefulness. Optional-domain data and prior lack of MoE superiority are not prerequisites. Use additive CPU-only code and the frozen MR envelope, preserve all previous evidence/defaults/reservations, and complete independent stages without routine permission. Push/merge after exact-head CI. No live/test trading, schedules, prospective logging, provider messages or collector changes. Stop after the MR checkpoint; negative experimental results still complete the research task.

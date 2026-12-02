@@ -1,6 +1,6 @@
 # V2.2 acceptance gates and research decisions
 
-**Current ER6 closed checkpoint:** [Final delivery](ER_FINAL_CHECKPOINT.md) completes ER0–ER6. All 26 frozen journals reproduce from restored source; 320 offline tests pass locally and in ER3/ER4 CI on Python 3.11/3.12. Canonical **78/126 validated, [48 remaining](ER_REMAINING_TASKS.md)**. Models and prior results are intact. About 128.6 MB retained ER evidence fits the 150 MB cap with a 6 GB reserve. Source decisions and the scientific memo are complete; no model is promoted. Schedules/loggers/live/test transport remain disabled, reservations locked. Stop here; the proposed sample, institutional access and independent backup require their stated decisions.
+**Current MR0 checkpoint:** [Actual MoE implementation](MR_EXECUTION.md) is authorized and frozen; MR1–MR3 are primary. One shared predictor, three trainable specialists, learned routing and true top-1 activation will be implemented and evaluated on existing eligible inputs. No optional-domain data prerequisite, no default activation. Baseline 320 tests and 78/126 canonical acceptances remain; all prior studies and reservations are preserved.
 
 <details>
 <summary>Historical checkpoint summaries; earlier counts and next steps are superseded</summary>

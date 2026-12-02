@@ -1,0 +1,11 @@
+{
+  "free_disk_bytes": 10959065088,
+  "model_evidence_estimate_including_copies": 80000000,
+  "quote_branch_ceiling": 50000000,
+  "closing_headroom": 20000000,
+  "source_files": 8,
+  "protected_files": 1834,
+  "new_fits": 0,
+  "old_replays_repeated": 0,
+  "config_sha256": "ba1d164f0f00d70cd79ddddb6c426c9d9285300cd246ae52a9929d1a97e6baf1"
+}
