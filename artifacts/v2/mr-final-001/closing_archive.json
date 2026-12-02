@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "run_id": "mr-closing-001",
+  "source_commit": "e2684ac09129e81da70c1ce9ba56b02319c6696e",
+  "dataset_permission": "Complete closing reports, source/restore manifests and original failed verification receipt; local only.",
+  "archive_file": "mr-closing-001.tar.gz",
+  "archive_sha256": "be370e1cfeb238d897a0cd4c7c755e7314c5dc76ef8f939779eb5453ad0c6776",
+  "archive_bytes": 275895,
+  "uncompressed_bytes": 1079444,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 16440,
+      "sha256": "15fec4cb76bc94f1df7141c2974c92128e8dc028996c6166759ffeb7f84918a3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 30955,
+      "sha256": "da380e64c8dec549ce7ca0ed4e541de4e71e6341c0d713feece9c959292c3d3d"
+    },
+    {
+      "path": "artifacts/v2/mr-final-001/archive.json",
+      "bytes": 737722,
+      "sha256": "84e63d6b520712cb50503b4869edd96794452a4a733d0348c5473994fa3bdb31"
+    },
+    {
+      "path": "artifacts/v2/mr-final-001/backup.json",
+      "bytes": 10270,
+      "sha256": "fe4db7e8324f4c391a4316dc2e4d556a9589b01d777fae3c2ab27883dca10d92"
+    },
+    {
+      "path": "artifacts/v2/mr-final-001/first_restore_failure.json",
+      "bytes": 509,
+      "sha256": "769ebd76681f1ebdbfa371f9f96545fe0a534b31cae856931641fb6060eb8d1b"
+    },
+    {
+      "path": "artifacts/v2/mr-final-001/reproducer_archive.json",
+      "bytes": 645,
+      "sha256": "2f0776f4fe08730ab5a9dfaa1a5e2db10ab10c34b8232408309aa35512ec0640"
+    },
+    {
+      "path": "artifacts/v2/mr-final-001/reproduction_v2.json",
+      "bytes": 1691,
+      "sha256": "5a51d18a91fcba7826d6931a8ab74e6b513c8ed36540706ed712694e80aeec23"
+    },
+    {
+      "path": "artifacts/v2/mr-final-001/source_restore.json",
+      "bytes": 215,
+      "sha256": "15118e494f95b98d9590f0d6e304144208f52ee50bcf58b14d78f211a13c5b25"
+    },
+    {
+      "path": "artifacts/v2/mr-final-001/source_restore_v2.json",
+      "bytes": 404,
+      "sha256": "fe4e3343aaa85e510e78357ec43feb60134fe26dd8c53e6e999e4bacdafcf80f"
+    },
+    {
+      "path": "artifacts/v2/mr-final-001/validation.json",
+      "bytes": 874,
+      "sha256": "ba10bfa83084ffa05860bc4ffe37af9b053ab68c2443543eef6c26c1ae843886"
+    },
+    {
+      "path": "docs/v2/EVIDENCE.md",
+      "bytes": 28151,
+      "sha256": "f0fd68c8c813038c25ddc4fefaf6941d4f7f526c2e26baeacf8826c0c5d003da"
+    },
+    {
+      "path": "docs/v2/GATES.md",
+      "bytes": 40594,
+      "sha256": "ff3700484bbb7782f7634ec372f78208139ea3ec27c47bf0df6991c2a6f4adf8"
+    },
+    {
+      "path": "docs/v2/MR_ENGINEERING.md",
+      "bytes": 3536,
+      "sha256": "f765874025de482485742e00b0194fc4274d53e72b9412aaa37c5e988d77df76"
+    },
+    {
+      "path": "docs/v2/MR_EXECUTION.md",
+      "bytes": 8612,
+      "sha256": "a86580dfa76c83dabc8817022285464ca637f31457d47090a9c5ba3c9530f96a"
+    },
+    {
+      "path": "docs/v2/MR_FINAL_CHECKPOINT.md",
+      "bytes": 9216,
+      "sha256": "5a7657b261da6e302c4d1c3243694ee3d3683473cc64d4beddc0eefc58b1b64f"
+    },
+    {
+      "path": "docs/v2/MR_MARKET_RESULTS.md",
+      "bytes": 4558,
+      "sha256": "5eb3fb97ba45cd198e53b6dc85fb73a5b345fc355c33dde5ea39cf24c4b826a4"
+    },
+    {
+      "path": "docs/v2/MR_REMAINING_TASKS.md",
+      "bytes": 8918,
+      "sha256": "389d71ee456d5717c4999b80255cdf87c14f641d6535a70d53aedee7e08767aa"
+    },
+    {
+      "path": "docs/v2/MR_SOURCE_SAMPLE.md",
+      "bytes": 3401,
+      "sha256": "7a22f5507d8216af8e205206254e2d4183d9937ddba71aa12896d25e29b689d3"
+    },
+    {
+      "path": "docs/v2/MR_SYNTHETIC_RESULTS.md",
+      "bytes": 4082,
+      "sha256": "05bb41720c177edfcfeb83213e097dda7faf77b65b69b472c38145cb0d188f5f"
+    },
+    {
+      "path": "docs/v2/PROGRESS.md",
+      "bytes": 101897,
+      "sha256": "5aaa2e5fbc1c3129d58146fa09c4a14c396c7eceb4668ffb238f77c33c62c136"
+    },
+    {
+      "path": "docs/v2/task_crosswalk.json",
+      "bytes": 66754,
+      "sha256": "7ad3536418e7910fb59529c7ca61f716a033e8f86834e63eb1b2beddc43a06ac"
+    }
+  ],
+  "publication": "local only; no upload authorization implied"
+}
