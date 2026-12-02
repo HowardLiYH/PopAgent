@@ -937,5 +937,5 @@
   ],
   "current_validated": 78,
   "remaining_unchecked": 48,
-  "current_checkpoint": "ER0\u2013ER4 complete; scientific decision and final reconciliation pending; 78/126 unchanged"
+  "current_checkpoint": "ER0\u2013ER6 complete and stopped; 78/126 validated, 48 explicit dependencies; no automatic acquisition, fit, reservation access or operation"
 }

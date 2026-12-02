@@ -94,3 +94,11 @@ ordinary public documentation, not samples/HEAD, accounts/WRDS, provider contact
 requester-pays access or purchases. No fresh collector reads/changes, schedules,
 loggers, live/test transport or reserved outcomes. Push and merge each tested stage;
 stop after ER6 and retain unresolved canonical requirements as unchecked.
+
+- **ER0–ER6 closed checkpoint:** [Final delivery](docs/v2/ER_FINAL_CHECKPOINT.md)
+  completes the adopted package: all 26 frozen B/C cases and byte-exact restored
+  source reproduction, 320 offline tests, 78/126 canonical tasks, 48 remaining.
+  The documentary access review and scientific decision authorize no next payload,
+  model fit, provider contact, account query, reservation access or operation.
+  Stop here; preserve the 6 GB ER reserve, 150 MB cap, complete local archives,
+  cancelled schedules, disabled loggers/live/test transport and collector settings.

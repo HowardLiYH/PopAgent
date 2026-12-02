@@ -14,8 +14,8 @@ It cannot establish new alpha or complete historical venue certification.
 - [x] ER2: execute all 13 original cases under both frozen B and C scenarios.
 - [x] ER3: preserve complete journals, restore/reproduce results and pin backup dependencies.
 - [x] ER4: resolve documentary access choices and prepare unsent clarification requests.
-- [ ] ER5: record the conditional scientific decision, without new model fitting.
-- [ ] ER6: reconcile all 48 remaining canonical tasks and close this bounded package.
+- [x] ER5: record the conditional scientific decision, without new model fitting.
+- [x] ER6: reconcile all 48 remaining canonical tasks and close this bounded package.
 
 ## Frozen comparison
 
@@ -116,7 +116,7 @@ No new historical replay result was observed before this stage's code/protocol
 freeze. The runner stores full case journals and derived tables in deterministic
 XZ bundles and reserves archive, extraction and reproduction copies before writing.
 
-## ER2a: dated scenario complete; lossless storage refinement
+## Historical ER2a: dated scenario complete; lossless storage refinement
 
 All 13 B cases completed in 167.1 seconds with 485.1 MB peak process RSS. Full case
 journals occupy 30,377,700 bytes. [All B results](../../artifacts/v2/er2-B-001/results.json)
@@ -173,3 +173,13 @@ requested source routes. The [URL register](../../artifacts/v2/er4-docs-001/sour
 records public documentation and inaccessible pages separately. No market payload,
 HEAD, account/WRDS query, provider message or requester-pays operation occurred.
 The proposed bounded BTC quote sample remains a future approval item.
+
+
+## ER5–ER6 completed and stopped
+
+The [scientific decision](ER_SCIENTIFIC_DECISION.md) keeps models fixed and prioritizes
+source/execution feasibility before any new model hypothesis. [All 48 remaining
+canonical dependencies](ER_REMAINING_TASKS.md) are reconciled against the unchanged
+126-task checklist. The [final checkpoint](ER_FINAL_CHECKPOINT.md) records results,
+resources, preservation, next owner decisions and the stop. No follow-on action
+is authorized merely by completing this bounded package.
