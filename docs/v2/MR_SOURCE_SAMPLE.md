@@ -38,3 +38,16 @@ release/label-rights and causal availability dependencies remain. No extra vendo
 download, S3 operation or provider message is authorized here. Missing domains do
 not impede the implemented price MoE. No independent backup destination has been
 selected; final inventory will include the new MR bundle. No evidence is deleted.
+
+## Actual result
+
+The single allowed attempt stopped during TLS certificate verification: Python
+could not find the issuing CA (`CERTIFICATE_VERIFY_FAILED`). No HTTP response or
+market-data payload was received: **one connection attempt, zero payload bytes,
+0.514 seconds, $0**. [Receipt](../../artifacts/v2/mr-quote-001/receipt.json).
+This is a local certificate-chain blocker, not evidence that Tardis lacks the
+object. No retry, alternate client/date, certificate bypass or new PnL replay was
+performed. A future explicitly authorized request can follow repair/verification
+of the local trust store. Gzip/schema/clocks/spreads remain unmeasured for this
+object; the bounded parser is verified only on synthetic fixtures. MR4 closes with
+this precise blocker, while the completed MoE results and final restore continue.
