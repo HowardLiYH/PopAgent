@@ -1,6 +1,6 @@
 # V2.2 acceptance gates and research decisions
 
-**Current MR0 checkpoint:** [Actual MoE implementation](MR_EXECUTION.md) is authorized and frozen; MR1–MR3 are primary. One shared predictor, three trainable specialists, learned routing and true top-1 activation will be implemented and evaluated on existing eligible inputs. No optional-domain data prerequisite, no default activation. Baseline 320 tests and 78/126 canonical acceptances remain; all prior studies and reservations are preserved.
+**Current MR1 checkpoint:** [Working CPU MoE](MR_ENGINEERING.md) implements trained shared/residual predictors, learned routing, genuine top-1 dispatch, independent optimizer states and mature feedback. Eleven new tests include finite-difference gradients and the existing multi-asset portfolio/risk/ledger integration; 331 offline tests pass locally. [MR2/MR3 experiments](MR_EXECUTION.md) follow directly using cached data. No scientific promotion or default activation; canonical 78/126, prior evidence and reservations unchanged.
 
 <details>
 <summary>Historical checkpoint summaries; earlier counts and next steps are superseded</summary>

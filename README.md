@@ -5,10 +5,10 @@ can improve financial forecasts and risk decisions. The long-term target remains
 six-domain, multi-asset research system with a coordinated portfolio view, separate
 collateral ledgers, independent risk controls and causal execution. Only supported components should earn inclusion.
 
-**Current status — December 1, 2026:** [MR actual MoE implementation](docs/v2/MR_EXECUTION.md) is the primary track. Build one always-on shared predictor, three independently trainable specialists, a learned context router, dense and genuine top-1 inference, mature feedback and an integrated offline demonstration. Controlled synthetic and historical experiments follow the frozen comparison. Missing optional-domain data does not block implementation. Prior ER evidence remains complete; canonical **78/126** and baseline **320 tests** are unchanged. Live trading, schedules and prospective logging stay disabled.
+**Current status — December 1, 2026:** [MR actual MoE implementation](docs/v2/MR_EXECUTION.md) is the primary track. [MR1 is implemented](docs/v2/MR_ENGINEERING.md): one always-on shared predictor, three independently trainable specialists, a learned context router, dense and genuine top-1 inference, mature feedback and existing portfolio/risk/ledger integration. Controlled synthetic and historical experiments follow the frozen comparison. Missing optional-domain data does not block implementation. Prior ER evidence remains complete; canonical **78/126** and **331 offline tests** are unchanged. Live trading, schedules and prospective logging stay disabled.
 
 - [x] MR0: freeze source, models, controls, seeds and budgets.
-- [ ] MR1: working trainable MoE and lifecycle/integration tests.
+- [x] MR1: working trainable MoE and lifecycle/integration tests.
 - [ ] MR2: actual controlled synthetic experiments.
 - [ ] MR3: actual historical comparison against strong baselines.
 - [ ] MR4: subordinate bounded source sample and external decisions.
