@@ -62,7 +62,7 @@ The controlled diagnostic fixes an equal BTC/ETH/SOL basket and changes only its
 For predicted basket variance $h$, daily risk target $\tau=0.10/\sqrt{365}$ and gross cap $0.75$, the diagnostic uses
 
 $$
-s(h)=\min\!\left(0.75,\frac{\tau}{\sqrt{h}}\right).
+s(h)=\min\left(0.75,\frac{\tau}{\sqrt{h}}\right).
 $$
 
 It scores realized risk-target deviation against a bounded hindsight reference. That reference is available only to evaluation. This is a risk-sizing diagnostic; it does not predict positive returns or implement dynamic optimal control.
