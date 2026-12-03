@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="#watch-the-58-second-overview"><strong>Watch the video</strong></a> &nbsp;·&nbsp;
   <a href="docs/v2/paper_completion/paper.pdf"><strong>Paper</strong></a> &nbsp;·&nbsp;
   <a href="docs/v2/paper_completion/supplement.pdf"><strong>Supplement</strong></a> &nbsp;·&nbsp;
   <a href="docs/v2/paper_completion/INTERVIEW_RESEARCH_BRIEF.md"><strong>Research brief</strong></a> &nbsp;·&nbsp;
@@ -23,6 +24,16 @@
 </p>
 
 > **Research complete · Technical report / author-review draft.** The implementation and frozen empirical comparison are complete. Learned routing has not demonstrated incremental financial value over strong conventional controls. **Financial Risk and Control** is the current repository identity; **PopAgent** names the preserved historical system.
+
+## Watch the 58-second overview
+
+**From risk forecasts to portfolio decisions—in under a minute.** Animated diagrams introduce the shared predictor, residual experts and router, then distinguish the fixed-basket diagnostic from the simulated account replay. Narration and burned-in English captions are included.
+
+https://github.com/user-attachments/assets/f4a0a279-305b-4430-9da1-cd1872ab1a94
+
+[Read the paper](docs/v2/paper_completion/paper.pdf) · [Transcript](assets/financial-risk-control/video/animation-transcript.md) · [Download MP4](assets/financial-risk-control/video/financial-risk-control-animation-captioned.mp4) · [Video sources and evidence](docs/animated-overview/README.md)
+
+<sub>Presented for Yuhao Li · Synthetic narration · Results from the completed study; no new experiments.</sub>
 
 ## The question
 

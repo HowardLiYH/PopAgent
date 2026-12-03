@@ -1,0 +1,91 @@
+{
+  "audio_measurement": {
+    "input_i": "-15.99",
+    "input_tp": "-1.50",
+    "input_lra": "2.30",
+    "input_thresh": "-26.13",
+    "output_i": "-15.99",
+    "output_tp": "-1.50",
+    "output_lra": "2.30",
+    "output_thresh": "-26.13",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.01"
+  },
+  "audio_scope": "Encoded track measured for loudness/peak; no claim of independent human listening review.",
+  "motion": [
+    {
+      "scene": "question",
+      "times": [
+        0.4,
+        2.2
+      ],
+      "body_mean_abs_rgb_difference": [
+        5.888223057184751,
+        5.540647910557185,
+        5.8782844574780055
+      ]
+    },
+    {
+      "scene": "architecture",
+      "times": [
+        7.789020833333334,
+        9.589020833333333
+      ],
+      "body_mean_abs_rgb_difference": [
+        1.3715863269794721,
+        1.0932487170087977,
+        1.2624184384164223
+      ]
+    },
+    {
+      "scene": "evaluations",
+      "times": [
+        17.560458333333333,
+        19.360458333333334
+      ],
+      "body_mean_abs_rgb_difference": [
+        0.327699780058651,
+        0.2878106671554252,
+        0.32939974340175954
+      ]
+    },
+    {
+      "scene": "evidence",
+      "times": [
+        29.39708333333333,
+        31.19708333333333
+      ],
+      "body_mean_abs_rgb_difference": [
+        1.6367989369501466,
+        1.0590120967741936,
+        0.6874945014662757
+      ]
+    },
+    {
+      "scene": "accounts",
+      "times": [
+        40.745416666666664,
+        42.54541666666667
+      ],
+      "body_mean_abs_rgb_difference": [
+        0.6433284457478006,
+        0.5729866202346041,
+        0.724454728739003
+      ]
+    },
+    {
+      "scene": "lesson",
+      "times": [
+        48.172104166666664,
+        49.97210416666667
+      ],
+      "body_mean_abs_rgb_difference": [
+        7.5183559384164225,
+        7.023880131964809,
+        7.531149193548387
+      ]
+    }
+  ],
+  "motion_scope": "Decoded scene-body crops exclude captions and footer; diagram reveals and route dots are schematic.",
+  "visual_review": "All six scene layouts inspected; captions and plot labels readable; architecture line-label overlap corrected before final render."
+}
