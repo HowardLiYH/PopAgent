@@ -29,7 +29,7 @@
 
 **From risk forecasts to portfolio decisions—in under a minute.** Animated diagrams introduce the shared predictor, residual experts and router, then distinguish the fixed-basket diagnostic from the simulated account replay. Narration and burned-in English captions are included.
 
-[Watch the captioned animation](assets/financial-risk-control/video/financial-risk-control-animation-captioned.mp4)
+https://github.com/user-attachments/assets/f4a0a279-305b-4430-9da1-cd1872ab1a94
 
 [Read the paper](docs/v2/paper_completion/paper.pdf) · [Transcript](assets/financial-risk-control/video/animation-transcript.md) · [Download MP4](assets/financial-risk-control/video/financial-risk-control-animation-captioned.mp4) · [Video sources and evidence](docs/animated-overview/README.md)
 
