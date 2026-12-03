@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:03.988
+Can a better risk forecast make a better portfolio decision?
+
+2
+00:00:04.168 --> 00:00:06.579
+This project tests the entire chain.
+
+3
+00:00:07.689 --> 00:00:10.204
+A shared predictor estimates variance.
+
+4
+00:00:10.384 --> 00:00:16.350
+Three residual experts correct its log forecast, while a learned router weights their contributions.
+
+5
+00:00:17.460 --> 00:00:28.187
+Frozen forecasts for Bitcoin, Ether, and Solana enter two evaluations: a fixed-basket risk-sizing diagnostic, and a separate simulated trading account.
+
+6
+00:00:29.297 --> 00:00:36.096
+Across three hundred sixty-four paired dates, the routing advantage over direct context was inconclusive.
+
+7
+00:00:36.276 --> 00:00:39.535
+The pooled baseline had the lowest risk-target point loss.
+
+8
+00:00:40.645 --> 00:00:46.962
+All twelve risky account replays finished below their starting value, after the declared costs and funding.
+
+9
+00:00:48.072 --> 00:00:53.503
+The lesson: evaluate forecasts, decisions, and account outcomes separately.
+
+10
+00:00:53.683 --> 00:00:57.190
+Better prediction alone does not establish financial value.

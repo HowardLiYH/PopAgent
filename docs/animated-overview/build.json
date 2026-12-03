@@ -1,0 +1,20 @@
+{
+  "python": "3.11.7 (main, Dec 15 2023, 12:09:56) [Clang 14.0.6 ]",
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "pillow": "10.2.0",
+  "ffmpeg": "ffmpeg version 8.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "font_path": "/System/Library/Fonts/Avenir Next.ttc",
+  "font_sha256": "98dec241f3ee712a37fad61aafdb83e225ed54c3e5b6e9f0abeb24eba13743ba",
+  "voice": "Samantha",
+  "voice_rate": 161,
+  "narration_sha256": "9de27b99cf2a2f946c61453a87dfad2025479aec9558b69dafd6e2b2afeebac8",
+  "script_sha256": "ec554d7274f46611a2cfe49b6e550f62291d5250415a72ffd1bf0d1e7fa2fc27",
+  "builder_sha256": "2fd74535d48ffd9ed630a36a2ae7bf9d19e89d54b1981120e59db5b6b173439f",
+  "render": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "seconds": 58
+  },
+  "note": "Visual rendering is deterministic; system voice/encoder versions may affect byte-for-byte rebuilds."
+}
