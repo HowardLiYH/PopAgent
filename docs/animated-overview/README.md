@@ -24,12 +24,12 @@ The result chart and account dots read the saved JSON files directly. No fitting
 ## Media and reproduction
 
 - 1920 × 1080, 30 fps, 58 seconds; H.264/YUV420p video and AAC audio, fast-start MP4.
-- English synthetic speech using macOS **Samantha**, not the author's recorded voice.
+- English synthetic speech using Kokoro **Michael** (`am_michael`), not the author's recorded voice.
 - Sentence-level captions use the measured boundaries of separately synthesized sentences. The README uses the captioned MP4, so captions are visible without an external subtitle track.
 - Original code-drawn diagrams use the existing Learning Allocation renderer's layout primitives and timing machinery, adapted to this paper. No paper result figure or experimental artifact is overwritten.
 - The opening frame contains the title and diagrams, making the native video preview identifiable before playback.
 
-Requirements: macOS with Samantha and Avenir Next; Python with Pillow; FFmpeg and FFprobe on `PATH`. See [build.json](build.json) for the exact tool/font/source hashes used for the published render. Font files and system voice assets are not redistributed. System speech/encoder changes may change output bytes.
+Requirements: Avenir Next font; Python with Kokoro 0.9.4, soundfile and Pillow; FFmpeg and FFprobe on `PATH`. See [build.json](build.json) for the exact tool/font/source hashes used for the published render. Font files and system voice assets are not redistributed. System speech/encoder changes may change output bytes.
 
 From the repository root:
 
@@ -44,4 +44,12 @@ The builder reads [script.json](script.json), writes [timeline.json](timeline.js
 
 The pre-video presentation baseline is `da37668` ([previous README](https://github.com/HowardLiYH/financial-risk-control/blob/da37668/README.md)). Its scientific paper/results are preserved. GitHub's native video attachment is used as a bare URL in the root README, because a repository MP4 link or ordinary HTML video element does not provide the same inline README player. The committed MP4 and transcript provide durable fallbacks.
 
-[File and claim verification](verification.json), [decoded media review](media-review.json) and [native-player publication verification](publication.json) accompany this package. Rendering and media inspection are presentation checks, not new scientific evidence or independent replication. Canonical engineering completion remains **78/126** and the research remains complete for author review.
+[File and claim verification](verification.json), [decoded media review](media-review.json) and [Michael publication verification](michael-publication.json) accompany this package. Rendering and media inspection are presentation checks, not new scientific evidence or independent replication. Canonical engineering completion remains **78/126** and the research remains complete for author review.
+
+## Michael narration update — 4 December 2026
+
+The owner selected sample 2, **Michael**, for both project videos. The same Kokoro `am_michael` voice and speed 1.04 (a 4% pace increase over the audition to fit the original duration) are used here. Sentence audio is generated locally on CPU from the unchanged scientific script; scene holds and captions are recalculated from measured audio durations, retaining the 58-second video. No music is added.
+
+Install rendering dependencies in an isolated Python environment with `pip install kokoro==0.9.4 soundfile Pillow==11.3.0`. The builder uses the pinned official model revision in `script.json` through `tools/publication/kokoro_narration.py`; set `HF_HOME` to reuse an existing model cache. After the initial model/phonemizer downloads, rendering can run offline. The speech is synthetic, not Yuhao Li's own voice.
+
+The pre-update video remains in Git history. Previous build/verification/publication JSON files are preserved byte-for-byte under `archive-samantha/`; December 2 browser and motion receipts describe that earlier render. Current file hashes and sentence timings are in `build.json`, `verification.json`, and `timeline.json`; the Michael publication receipt identifies the replacement attachment. Research evidence and paper PDFs remain unchanged.
