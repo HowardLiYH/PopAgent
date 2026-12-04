@@ -44,7 +44,7 @@ The builder reads [script.json](script.json), writes [timeline.json](timeline.js
 
 The pre-video presentation baseline is `da37668` ([previous README](https://github.com/HowardLiYH/financial-risk-control/blob/da37668/README.md)). Its scientific paper/results are preserved. GitHub's native video attachment is used as a bare URL in the root README, because a repository MP4 link or ordinary HTML video element does not provide the same inline README player. The committed MP4 and transcript provide durable fallbacks.
 
-[File and claim verification](verification.json), [decoded media review](media-review.json) and [native-player publication verification](publication.json) accompany this package. Rendering and media inspection are presentation checks, not new scientific evidence or independent replication. Canonical engineering completion remains **78/126** and the research remains complete for author review.
+[File and claim verification](verification.json), [decoded media review](media-review.json) and [Michael publication verification](michael-publication.json) accompany this package. Rendering and media inspection are presentation checks, not new scientific evidence or independent replication. Canonical engineering completion remains **78/126** and the research remains complete for author review.
 
 ## Michael narration update — 4 December 2026
 
