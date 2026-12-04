@@ -1,8 +1,8 @@
 # Financial Risk and Control — animated overview
 
-**Yuhao Li · 58 seconds · 2 December 2026**
+**Yuhao Li · 58 seconds · 4 December 2026**
 
-Synthetic narration (Samantha), not a recording of the author’s voice.
+Synthetic narration (Kokoro Michael), not a recording of the author’s voice.
 
 ## 00:00:00 — Does better forecasting make a better decision?
 
@@ -16,7 +16,7 @@ A shared predictor estimates variance. Three residual experts correct its log fo
 
 Frozen forecasts for Bitcoin, Ether, and Solana enter two evaluations: a fixed-basket risk-sizing diagnostic, and a separate simulated trading account.
 
-## 00:00:28 — The incremental routing benefit is inconclusive
+## 00:00:29 — The incremental routing benefit is inconclusive
 
 Across three hundred sixty-four paired dates, the routing advantage over direct context was inconclusive. The pooled baseline had the lowest risk-target point loss.
 
@@ -24,7 +24,7 @@ Across three hundred sixty-four paired dates, the routing advantage over direct 
 
 All twelve risky account replays finished below their starting value, after the declared costs and funding.
 
-## 00:00:47 — Evaluate the complete chain
+## 00:00:48 — Evaluate the complete chain
 
 The lesson: evaluate forecasts, decisions, and account outcomes separately. Better prediction alone does not establish financial value.
 

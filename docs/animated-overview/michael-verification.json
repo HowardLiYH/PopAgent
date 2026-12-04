@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "selected_sample": "2: Michael (am_michael)",
+  "engine": "kokoro-0.9.4",
+  "voice_speed": 1.04,
+  "model_revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "duration_seconds": 58,
+  "speech_seconds": 53.71779166666667,
+  "caption_cues": 10,
+  "narration_sha256": "2cb15a618601c705dcf825204709c6c15320f9e06fa2ad358265c739c7253cd2",
+  "previous_narration_sha256": "9de27b99cf2a2f946c61453a87dfad2025479aec9558b69dafd6e2b2afeebac8",
+  "audio_measurement": {
+    "input_i": "-17.07",
+    "input_tp": "-1.43",
+    "input_lra": "2.50",
+    "input_thresh": "-27.53",
+    "output_i": "-16.36",
+    "output_tp": "-1.50",
+    "output_lra": "2.50",
+    "output_thresh": "-26.77",
+    "normalization_type": "dynamic",
+    "target_offset": "0.36"
+  },
+  "scientific_script": "unchanged",
+  "visual_review": "six-scene contact sheet reviewed with retimed captions; no clipped text",
+  "audio_review_scope": "Generation, sentence timing, decode and level verification; no claim of human listening review",
+  "publication": "See michael-publication.json after upload"
+}

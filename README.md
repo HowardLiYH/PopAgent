@@ -33,7 +33,7 @@ https://github.com/user-attachments/assets/f4a0a279-305b-4430-9da1-cd1872ab1a94
 
 [Read the paper](docs/v2/paper_completion/paper.pdf) · [Transcript](assets/financial-risk-control/video/animation-transcript.md) · [Download MP4](assets/financial-risk-control/video/financial-risk-control-animation-captioned.mp4) · [Video sources and evidence](docs/animated-overview/README.md)
 
-<sub>Presented for Yuhao Li · Synthetic narration · Results from the completed study; no new experiments.</sub>
+<sub>Presented for Yuhao Li · Synthetic narration: Michael (Kokoro) · Results from the completed study; no new experiments.</sub>
 
 ## The question
 

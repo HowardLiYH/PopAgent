@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render a 58-second, deterministic vector-style research animation.
 
-Presentation only: Pillow drawing, macOS speech and FFmpeg encoding. No learner,
+Presentation only: Pillow drawing, Kokoro CPU speech and FFmpeg encoding. No learner,
 dataset or experimental evaluation is invoked. All research implementations, frozen results and paper PDFs are untouched.
 All scene/caption timings derive from individually measured spoken sentences.
 """
@@ -63,14 +63,16 @@ def prepare():
         for j, sentence in enumerate(scene['sentences']):
             stem = WORK / f'speech-{i}-{j}'
             textfile = stem.with_suffix('.txt')
-            aiff = stem.with_suffix('.aiff')
             wav = stem.with_suffix('.wav')
-            key = sentence + '\n' + SPEC['voice'] + '\n' + str(SPEC['words_per_minute'])
+            key = json.dumps({'text': sentence, 'engine': SPEC['engine'],
+                              'revision': SPEC['model_revision'], 'voice': SPEC['voice'], 'speed': SPEC['speed']}, sort_keys=True)
             cache = stem.with_suffix('.key')
             if not wav.exists() or not cache.exists() or cache.read_text() != key:
+                from kokoro_narration import synthesize
                 textfile.write_text(sentence)
-                run(['/usr/bin/say', '-v', SPEC['voice'], '-r', SPEC['words_per_minute'], '-f', textfile, '-o', aiff])
-                run(['ffmpeg', '-v', 'error', '-y', '-i', aiff, '-ar', rate, '-ac', 1, '-c:a', 'pcm_s16le', wav])
+                source = stem.with_suffix('.kokoro.wav')
+                synthesize(sentence, source, SPEC['speed'])
+                run(['ffmpeg', '-v', 'error', '-y', '-i', source, '-ar', rate, '-ac', 1, '-c:a', 'pcm_s16le', wav])
                 cache.write_text(key)
             with wave.open(str(wav)) as w:
                 frames = w.readframes(w.getnframes())
@@ -128,8 +130,8 @@ def prepare():
         vtt += [str(i), f"{timestamp(cue['start'])} --> {timestamp(cue['end'])}", cue['text'], '']
     (MEDIA / 'animation-en.vtt').write_text('\n'.join(vtt))
     md = ['# Financial Risk and Control — animated overview', '',
-          '**Yuhao Li · 58 seconds · 2 December 2026**', '',
-          'Synthetic narration (Samantha), not a recording of the author’s voice.', '']
+          '**Yuhao Li · 58 seconds · 4 December 2026**', '',
+          'Synthetic narration (Kokoro Michael), not a recording of the author’s voice.', '']
     for s in timeline:
         md += [f"## {timestamp(s['start'])[:8]} — {s['title']}", '', ' '.join(s['sentences']), '']
     md += ['## Evidence and interpretation', '',
@@ -463,8 +465,8 @@ def main():
         provenance={'python':sys.version,'platform':platform.platform(),'pillow':PIL_VERSION,
                     'ffmpeg':run(['ffmpeg','-version']).stdout.decode().splitlines()[0],
                     'font_path':str(FONT),'font_sha256':sha(FONT),'voice':SPEC['voice'],
-                    'voice_rate':SPEC['words_per_minute'],'narration_sha256':sha(WORK/'narration.wav'),
-                    'script_sha256':sha(DOC/'script.json'),'builder_sha256':sha(Path(__file__)),
+                    'voice_speed':SPEC['speed'], 'engine':SPEC['engine'], 'model_revision':SPEC['model_revision'],'narration_sha256':sha(WORK/'narration.wav'),
+                    'script_sha256':sha(DOC/'script.json'),'narration_helper_sha256':sha(ROOT/'tools/publication/kokoro_narration.py'),'builder_sha256':sha(Path(__file__)),
                     'render':{'width':WIDTH,'height':HEIGHT,'fps':FPS,'seconds':data['duration_seconds']},
                     'note':'Visual rendering is deterministic; system voice/encoder versions may affect byte-for-byte rebuilds.'}
         (DOC/'build.json').write_text(json.dumps(provenance,indent=2)+'\n')

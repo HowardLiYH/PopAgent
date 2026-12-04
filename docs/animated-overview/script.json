@@ -1,14 +1,57 @@
 {
-  "title": "Financial Risk and Control — from forecasts to decisions",
+  "title": "Financial Risk and Control \u2014 from forecasts to decisions",
   "duration_seconds": 58,
-  "voice": "Samantha",
-  "words_per_minute": 161,
+  "voice": "Michael (Kokoro am_michael)",
   "scenes": [
-    {"id": "question", "title": "Does better forecasting make a better decision?", "sentences": ["Can a better risk forecast make a better portfolio decision?", "This project tests the entire chain."]},
-    {"id": "architecture", "title": "A shared predictor, residual experts and a router", "sentences": ["A shared predictor estimates variance.", "Three residual experts correct its log forecast, while a learned router weights their contributions."]},
-    {"id": "evaluations", "title": "One forecast set, two separate evaluations", "sentences": ["Frozen forecasts for Bitcoin, Ether, and Solana enter two evaluations: a fixed-basket risk-sizing diagnostic, and a separate simulated trading account."]},
-    {"id": "evidence", "title": "The incremental routing benefit is inconclusive", "sentences": ["Across three hundred sixty-four paired dates, the routing advantage over direct context was inconclusive.", "The pooled baseline had the lowest risk-target point loss."]},
-    {"id": "accounts", "title": "All twelve risky account replays lost money", "sentences": ["All twelve risky account replays finished below their starting value, after the declared costs and funding."]},
-    {"id": "lesson", "title": "Evaluate the complete chain", "sentences": ["The lesson: evaluate forecasts, decisions, and account outcomes separately.", "Better prediction alone does not establish financial value."]}
-  ]
+    {
+      "id": "question",
+      "title": "Does better forecasting make a better decision?",
+      "sentences": [
+        "Can a better risk forecast make a better portfolio decision?",
+        "This project tests the entire chain."
+      ]
+    },
+    {
+      "id": "architecture",
+      "title": "A shared predictor, residual experts and a router",
+      "sentences": [
+        "A shared predictor estimates variance.",
+        "Three residual experts correct its log forecast, while a learned router weights their contributions."
+      ]
+    },
+    {
+      "id": "evaluations",
+      "title": "One forecast set, two separate evaluations",
+      "sentences": [
+        "Frozen forecasts for Bitcoin, Ether, and Solana enter two evaluations: a fixed-basket risk-sizing diagnostic, and a separate simulated trading account."
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "The incremental routing benefit is inconclusive",
+      "sentences": [
+        "Across three hundred sixty-four paired dates, the routing advantage over direct context was inconclusive.",
+        "The pooled baseline had the lowest risk-target point loss."
+      ]
+    },
+    {
+      "id": "accounts",
+      "title": "All twelve risky account replays lost money",
+      "sentences": [
+        "All twelve risky account replays finished below their starting value, after the declared costs and funding."
+      ]
+    },
+    {
+      "id": "lesson",
+      "title": "Evaluate the complete chain",
+      "sentences": [
+        "The lesson: evaluate forecasts, decisions, and account outcomes separately.",
+        "Better prediction alone does not establish financial value."
+      ]
+    }
+  ],
+  "engine": "kokoro-0.9.4",
+  "model_revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "speed": 1.04,
+  "date": "2026-12-04"
 }

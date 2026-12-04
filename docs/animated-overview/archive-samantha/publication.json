@@ -1,0 +1,18 @@
+{
+  "attachment_url": "https://github.com/user-attachments/assets/f4a0a279-305b-4430-9da1-cd1872ab1a94",
+  "pull_request": "https://github.com/HowardLiYH/financial-risk-control/pull/77",
+  "readme_anchor": "watch-the-58-second-overview",
+  "bytes": 2946442,
+  "sha256": "19e07cf12ff8718b393458276b17d54d8cd5e3744330a465d68141afd168036f",
+  "anonymous_download": "passed; exact byte match",
+  "browser": "Chrome; native README video element",
+  "duration_seconds": 58,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "ready_state": 4,
+  "playback": "started in README and reached 58-second end without navigation; seek to 13.328282 seconds verified",
+  "caption_review": "Burned-in architecture caption visible at 13.328282 seconds",
+  "scientific_changes": false
+}

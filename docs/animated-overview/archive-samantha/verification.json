@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "baseline": "da376683ec2c8b0f144c893bc57f41bd65f9124e",
+  "preserved_preexisting_files": 2010,
+  "allowed_preexisting_edits": [
+    "README.md",
+    "docs/v2/REPOSITORY_PRESENTATION.md"
+  ],
+  "frozen_inputs": {
+    "artifacts/v2/pc-control-001/diagnostic_summary.json": "884723982b9b301c883949d90663ca1597057e05b6c09ee609a5910db117971d",
+    "artifacts/v2/pc-control-001/operational.json": "2d040d6021f138ebfb45a1fa8c4e870dd6a87b968e9664e66c09b9626e6fcce0",
+    "artifacts/v2/pc-control-001/diagnostic.csv": "6f19943ba75804e4405fddf962f0ed7ec52fc7771a53d54d9f301736a38712e0",
+    "artifacts/v2/pc-control-001/account_daily.csv": "9dd1d6bb9fd7248e5bf74634b5853d3eeb0762bc21dcd49ee6e3606bf8713019"
+  },
+  "paper_sha256": "a51d5abf41f612a25e9023b1ddadda5cd1bfa1afc5fcf6d2c8219bca2c61036f",
+  "claim_checks": "364 dates; rounded primary estimate and interval; no caps; pooled minimum; all 12 risky endpoints below start",
+  "caption_cues": 10,
+  "media": {
+    "financial-risk-control-animation.mp4": {
+      "bytes": 2751518,
+      "sha256": "5a88756a3622df20fc5105c32fa83d07d813d661bd205b44df86fc72c9d52ad5",
+      "duration": 58.0,
+      "frames": 1740,
+      "decoded_audio_hash": "SHA256=118225f464a72dcb2bc9204b38e8668aefe7d57f0b06baaa700928220291b03e",
+      "full_decode": "passed"
+    },
+    "financial-risk-control-animation-captioned.mp4": {
+      "bytes": 2946442,
+      "sha256": "19e07cf12ff8718b393458276b17d54d8cd5e3744330a465d68141afd168036f",
+      "duration": 58.0,
+      "frames": 1740,
+      "decoded_audio_hash": "SHA256=118225f464a72dcb2bc9204b38e8668aefe7d57f0b06baaa700928220291b03e",
+      "full_decode": "passed"
+    }
+  },
+  "scope": "Presentation verification only; no new scientific calculations or model execution."
+}

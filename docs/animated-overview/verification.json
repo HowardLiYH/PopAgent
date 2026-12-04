@@ -17,19 +17,19 @@
   "caption_cues": 10,
   "media": {
     "financial-risk-control-animation.mp4": {
-      "bytes": 2751518,
-      "sha256": "5a88756a3622df20fc5105c32fa83d07d813d661bd205b44df86fc72c9d52ad5",
+      "bytes": 2746798,
+      "sha256": "17caf6ac24f3c744f58cbed12c5515e36f38109fa3460eb43d976a3c7e20861d",
       "duration": 58.0,
       "frames": 1740,
-      "decoded_audio_hash": "SHA256=118225f464a72dcb2bc9204b38e8668aefe7d57f0b06baaa700928220291b03e",
+      "decoded_audio_hash": "SHA256=bb07c0a2b1e76857df6b1a996e7cf4f19a123b098ebd5ef9a020f577d6ab0abd",
       "full_decode": "passed"
     },
     "financial-risk-control-animation-captioned.mp4": {
-      "bytes": 2946442,
-      "sha256": "19e07cf12ff8718b393458276b17d54d8cd5e3744330a465d68141afd168036f",
+      "bytes": 2953693,
+      "sha256": "14f1369130b0d8921ad4b1341bce459104bce69a7bda3941783f5d5660e9e1e9",
       "duration": 58.0,
       "frames": 1740,
-      "decoded_audio_hash": "SHA256=118225f464a72dcb2bc9204b38e8668aefe7d57f0b06baaa700928220291b03e",
+      "decoded_audio_hash": "SHA256=bb07c0a2b1e76857df6b1a996e7cf4f19a123b098ebd5ef9a020f577d6ab0abd",
       "full_decode": "passed"
     }
   },

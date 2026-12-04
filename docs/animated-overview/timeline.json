@@ -1,14 +1,14 @@
 {
   "duration_seconds": 58,
   "fps": 30,
-  "speech_seconds": 50.619770833333334,
+  "speech_seconds": 53.71779166666667,
   "caption_timing": "Exact measured sentence-audio boundaries; full-sentence cues.",
   "scenes": [
     {
       "id": "question",
       "title": "Does better forecasting make a better decision?",
       "start": 0.0,
-      "end": 7.389020833333333,
+      "end": 7.263270833333333,
       "sentences": [
         "Can a better risk forecast make a better portfolio decision?",
         "This project tests the entire chain."
@@ -17,8 +17,8 @@
     {
       "id": "architecture",
       "title": "A shared predictor, residual experts and a router",
-      "start": 7.389020833333333,
-      "end": 17.160458333333334,
+      "start": 7.263270833333333,
+      "end": 17.552729166666666,
       "sentences": [
         "A shared predictor estimates variance.",
         "Three residual experts correct its log forecast, while a learned router weights their contributions."
@@ -27,8 +27,8 @@
     {
       "id": "evaluations",
       "title": "One forecast set, two separate evaluations",
-      "start": 17.160458333333334,
-      "end": 28.997083333333332,
+      "start": 17.552729166666666,
+      "end": 29.3878125,
       "sentences": [
         "Frozen forecasts for Bitcoin, Ether, and Solana enter two evaluations: a fixed-basket risk-sizing diagnostic, and a separate simulated trading account."
       ]
@@ -36,8 +36,8 @@
     {
       "id": "evidence",
       "title": "The incremental routing benefit is inconclusive",
-      "start": 28.997083333333332,
-      "end": 40.345416666666665,
+      "start": 29.3878125,
+      "end": 40.67758333333333,
       "sentences": [
         "Across three hundred sixty-four paired dates, the routing advantage over direct context was inconclusive.",
         "The pooled baseline had the lowest risk-target point loss."
@@ -46,8 +46,8 @@
     {
       "id": "accounts",
       "title": "All twelve risky account replays lost money",
-      "start": 40.345416666666665,
-      "end": 47.772104166666665,
+      "start": 40.67758333333333,
+      "end": 48.010645833333335,
       "sentences": [
         "All twelve risky account replays finished below their starting value, after the declared costs and funding."
       ]
@@ -55,7 +55,7 @@
     {
       "id": "lesson",
       "title": "Evaluate the complete chain",
-      "start": 47.772104166666665,
+      "start": 48.010645833333335,
       "end": 58,
       "sentences": [
         "The lesson: evaluate forecasts, decisions, and account outcomes separately.",
@@ -66,61 +66,61 @@
   "cues": [
     {
       "start": 0.3,
-      "end": 3.9878958333333334,
+      "end": 4.280958333333333,
       "text": "Can a better risk forecast make a better portfolio decision?",
       "scene": "question"
     },
     {
-      "start": 4.167895833333334,
-      "end": 6.578979166666667,
+      "start": 4.460958333333333,
+      "end": 6.9695625,
       "text": "This project tests the entire chain.",
       "scene": "question"
     },
     {
-      "start": 7.689020833333333,
-      "end": 10.203916666666666,
+      "start": 7.563270833333333,
+      "end": 10.335875,
       "text": "A shared predictor estimates variance.",
       "scene": "architecture"
     },
     {
-      "start": 10.383916666666666,
-      "end": 16.350416666666668,
+      "start": 10.515875,
+      "end": 17.259020833333334,
       "text": "Three residual experts correct its log forecast, while a learned router weights their contributions.",
       "scene": "architecture"
     },
     {
-      "start": 17.46045833333333,
-      "end": 28.187041666666666,
+      "start": 17.852729166666666,
+      "end": 29.094104166666668,
       "text": "Frozen forecasts for Bitcoin, Ether, and Solana enter two evaluations: a fixed-basket risk-sizing diagnostic, and a separate simulated trading account.",
       "scene": "evaluations"
     },
     {
-      "start": 29.297083333333333,
-      "end": 36.095958333333336,
+      "start": 29.6878125,
+      "end": 36.6958125,
       "text": "Across three hundred sixty-four paired dates, the routing advantage over direct context was inconclusive.",
       "scene": "evidence"
     },
     {
-      "start": 36.275958333333335,
-      "end": 39.535375,
+      "start": 36.8758125,
+      "end": 40.383875,
       "text": "The pooled baseline had the lowest risk-target point loss.",
       "scene": "evidence"
     },
     {
-      "start": 40.64541666666667,
-      "end": 46.9620625,
+      "start": 40.977583333333335,
+      "end": 47.7169375,
       "text": "All twelve risky account replays finished below their starting value, after the declared costs and funding.",
       "scene": "accounts"
     },
     {
-      "start": 48.07210416666667,
-      "end": 53.502583333333334,
+      "start": 48.31064583333333,
+      "end": 53.338770833333335,
       "text": "The lesson: evaluate forecasts, decisions, and account outcomes separately.",
       "scene": "lesson"
     },
     {
-      "start": 53.68258333333333,
-      "end": 57.18997916666667,
+      "start": 53.518770833333335,
+      "end": 57.70633333333333,
       "text": "Better prediction alone does not establish financial value.",
       "scene": "lesson"
     }
